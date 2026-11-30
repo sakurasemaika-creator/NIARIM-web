@@ -40,6 +40,23 @@
     "NotoSerifKR-subset.v4-home.woff2": "8b3826ea58df6d27cac86211b469ee81941fe4779ef7c167f7b24edd717857b3",
     "NotoSerifKR-subset.v4-pages.woff2": "8e27cfd84583cbf2f5b945d165c819b402f60d016598fdbdb537c5c3ddb0c31f",
     "NotoSerifKR-subset.v4-legal.woff2": "25f0088ae27ea1aff2fcc7eca2ab6d990e651bccdcfc4dcbd95e19345184e602",
-    "NotoSerifKR-subset.v4-rest.woff2": "6c26e84048a79aeb3f906d4fa4d6afb9d8675e783641605fe87652e5e7b2e3aa"
+    "NotoSerifKR-subset.v4-rest.woff2": "6c26e84048a79aeb3f906d4fa4d6afb9d8675e783641605fe87652e5e7b2e3aa",
+    "NotoSerifSC-subset.v6-kern.woff2": "47ebad0cb6b90367e3d66fe857baf97181eab8cdc29f2f43ee1266462d0d7dbc",
+    "NotoSerifSC-subset.v6-home.woff2": "4b4023a45181629a5738056a4406afc40e7667398753952df6a6682087677bd8",
+    "NotoSerifSC-subset.v6-pages.woff2": "5b4f1f2c02f79278b3d9015ce902fe64e631c7df61340f9a1399c7d52e88587f",
+    "NotoSerifSC-subset.v6-legal.woff2": "bba9205f881b33c33eb9cc0b53a3f78f51c70f8ad5f1831092a7e1b8dc45e056",
+    "NotoSerifSC-subset.v6-rest.woff2": "cd5bf67d351304145787426dc4a4962a91f04eef7c4291e8e6e03d32d89c344c",
+    "NotoSerifTC-subset.v6-kern.woff2": "2dca44b538bd350ac23383c5d07fec70cf9e7d1328d3b500744d74589c3d51f8",
+    "NotoSerifTC-subset.v6-home.woff2": "fab49ba7f8dca448aafc411b77a3c648544ca7ca2c158da76bd570b189db094a",
+    "NotoSerifTC-subset.v6-pages.woff2": "b63e158c1de0e6bba326a4d59a786a151e94fde13b201970b8e60e9c1a06e84b",
+    "NotoSerifTC-subset.v6-legal.woff2": "59f2a4130bbd0932eaf96dfcd2bec9cf15a5a632aa1fe43aec49f6474f4a9cab",
+    "NotoSerifTC-subset.v6-rest.woff2": "9a96c358cc807d091fe38d5e7543bab6af7007178386b82a67e6cff7a1a40efc",
+    "HakkouMincho-subset.v7-kern.woff2": "1c9a744ba746747dec281f3828b3916b9afafbd83f8b15f933e5d4d8d44c1e9d",
+    "HakkouMincho-subset.v7-latin.woff2": "3dbfa3f14ad24fcfad7de4621858c13f9dec5f5326b536f8f4095aef3150dc8f",
+    "HakkouMincho-subset.v7-intl.woff2": "336255779f3840ced0fc2df96e19690ca8029ed77a1cbd3d7a8f7a1f5f400f5f",
+    "HakkouMincho-subset.v7-home.woff2": "d1fc36cd3c66ae2df50b86c461077b10ebbdce9dffb4d22b6d2c0f91cd397754",
+    "HakkouMincho-subset.v7-pages.woff2": "cdd7b7aaf6126212f68527548ce3d0dc36f50ba694eb88e6a75321c130edd86c",
+    "HakkouMincho-subset.v7-legal.woff2": "25e92c4e09654921fe4c54663e17f27682c705872736c5643772feb42919f4e4",
+    "HakkouMincho-subset.v7-rest.woff2": "2197bff0dec9fcfb59b005596b8d50d9d1cf970f2da9a62b5ece25f9b2a8e888"
   }
 }
