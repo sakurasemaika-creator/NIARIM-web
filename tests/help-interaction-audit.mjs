@@ -193,16 +193,19 @@ try {
         assert.equal(new URL(page.url()).hash, "#help-save");
 
         await input.fill("zz-niarim-audit-no-match");
-        const featureJump = page.locator('.help-overview-nav a[href="#drawing"]');
+        // The standalone overview nav was removed. The feature introduction
+        // remains at the top of its Help category, reachable from the category
+        // nav; moving there must still clear a no-results search.
+        const featureJump = page.locator('.help-category-nav a[href="#help-tool"]');
         if (mode === "sp") await featureJump.tap();
         else await featureJump.press("Enter");
         assert.equal(
           await input.inputValue(),
           "",
-          `${language}/${mode}: feature jump clears Help search`,
+          `${language}/${mode}: category jump clears Help search`,
         );
         assert.ok(await page.locator("#drawing").isVisible());
-        assert.equal(new URL(page.url()).hash, "#drawing");
+        assert.equal(new URL(page.url()).hash, "#help-tool");
         passed++;
         console.log(
           `PASS help search and category navigation: ${language}/${mode}`,
