@@ -151,7 +151,7 @@
     // Category navigation leaves the search results and opens the full section.
     // Restore its content before native/smooth anchor scrolling measures it.
     document
-      .querySelectorAll('.feature-nav a[href^="#help-"]')
+      .querySelectorAll('.feature-nav a[href^="#help-"], .help-overview-nav a[href^="#"]')
       .forEach(function (link) {
         link.addEventListener("click", function (event) {
           if (
