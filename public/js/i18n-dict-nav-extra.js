@@ -17,9 +17,11 @@
         "手描きアニメ制作アプリNIARIMのコンセプト、対応環境、他にはない特徴的な機能をご紹介します。",
       "meta.help.title": "使い方ガイド | NIARIM",
       "meta.help.description":
-        "NIARIMの使い方を、アプリ内ヘルプと同じ内容でウェブからも検索・閲覧できます。",
+        "NIARIMの機能概要とアプリ画面の図解、各機能の詳しい使い方を検索・閲覧できます。",
       "help.lead":
-        "アプリ内の「ヘルプ」画面とほぼ同じ内容を、ウェブからも検索・閲覧いただけます。気になるキーワードを入力してください。",
+        "機能の全体像から、各ツールの詳しい使い方まで。画面イメージとあわせて確認できます。知りたい機能や操作を検索してください。",
+      "help.detailsHeading": "各機能の詳しい使い方",
+      "help.featureNavLabel": "機能の概要",
       "help.backToTop": "カテゴリ一覧へ戻る",
     },
     en: {
@@ -34,9 +36,11 @@
         "Learn about NIARIM's concept, supported environments, and the features that set it apart.",
       "meta.help.title": "Guide | NIARIM",
       "meta.help.description":
-        "Search and browse the same content as the app's built-in Help screen, right from the web.",
+        "Explore NIARIM's features and app-screen diagrams, and search detailed guides for each tool.",
       "help.lead":
-        "This mirrors the app's built-in Help screen. Type a keyword to search.",
+        "Explore NIARIM's features, view app-screen diagrams, and find detailed instructions for individual tools. Search for the feature or operation you need.",
+      "help.detailsHeading": "Detailed how-to guides",
+      "help.featureNavLabel": "Feature overview",
       "help.backToTop": "Back to categories",
     },
     "zh-Hans": {
@@ -51,9 +55,11 @@
         "介绍手绘动画制作应用 NIARIM 的理念、支持环境以及独有的特色功能。",
       "meta.help.title": "使用指南 | NIARIM",
       "meta.help.description":
-        "可在网页上搜索、浏览与应用内「帮助」画面几乎相同的内容。",
+        "浏览 NIARIM 的功能总览和应用界面示意图，并搜索各项功能的详细使用指南。",
       "help.lead":
-        "这里的内容与应用内的「帮助」画面基本相同，可在网页上搜索浏览。请输入想查找的关键词。",
+        "从功能总览到各项工具的详细操作，都可以结合应用界面示意图查看。搜索想了解的功能或操作即可。",
+      "help.detailsHeading": "详细操作指南",
+      "help.featureNavLabel": "功能概览",
       "help.backToTop": "返回分类列表",
     },
     "zh-Hant": {
@@ -68,9 +74,11 @@
         "介紹手繪動畫製作應用程式 NIARIM 的理念、支援環境以及獨有的特色功能。",
       "meta.help.title": "使用指南 | NIARIM",
       "meta.help.description":
-        "可在網頁上搜尋、瀏覽與應用程式內「說明」畫面幾乎相同的內容。",
+        "瀏覽 NIARIM 的功能總覽與應用介面示意圖，並搜尋各項功能的詳細使用指南。",
       "help.lead":
-        "這裡的內容與應用程式內的「說明」畫面基本相同，可在網頁上搜尋瀏覽。請輸入想查詢的關鍵字。",
+        "從功能總覽到各項工具的詳細操作，都能搭配應用介面示意圖查看。搜尋想了解的功能或操作即可。",
+      "help.detailsHeading": "詳細操作指南",
+      "help.featureNavLabel": "功能總覽",
       "help.backToTop": "返回分類列表",
     },
     ko: {
@@ -85,9 +93,11 @@
         "손그림 애니메이션 제작 앱 NIARIM의 콘셉트, 지원 환경, 다른 앱에 없는 특징적인 기능을 소개합니다.",
       "meta.help.title": "이용 가이드 | NIARIM",
       "meta.help.description":
-        "앱 내 도움말 화면과 거의 동일한 내용을 웹에서도 검색·열람할 수 있습니다.",
+        "NIARIM의 기능 개요와 앱 화면 예시를 살펴보고 각 기능의 자세한 사용법을 검색할 수 있습니다.",
       "help.lead":
-        '앱 내 "도움말" 화면과 거의 동일한 내용을 웹에서도 검색·열람하실 수 있습니다. 찾고 싶은 키워드를 입력해 주세요.',
+        "기능 전체 보기부터 각 도구의 자세한 사용법까지 앱 화면 예시와 함께 확인할 수 있습니다. 궁금한 기능이나 조작을 검색하세요.",
+      "help.detailsHeading": "자세한 사용 방법",
+      "help.featureNavLabel": "기능 개요",
       "help.backToTop": "카테고리 목록으로 돌아가기",
     },
     fr: {
@@ -102,9 +112,11 @@
         "Découvrez le concept de NIARIM, les environnements pris en charge et les fonctionnalités qui le distinguent.",
       "meta.help.title": "Guide | NIARIM",
       "meta.help.description":
-        "Recherchez et parcourez depuis le web le même contenu que l'écran d'aide intégré à l'application.",
+        "Découvrez les fonctionnalités et les schémas de l’interface de NIARIM, puis recherchez des guides détaillés pour chaque outil.",
       "help.lead":
-        "Ce contenu reprend l'écran d'aide intégré à l'application. Saisissez un mot-clé pour rechercher.",
+        "Découvrez les fonctionnalités de NIARIM et les instructions détaillées de chaque outil, accompagnées de schémas de l’interface. Recherchez la fonction ou l’opération souhaitée.",
+      "help.detailsHeading": "Guides d’utilisation détaillés",
+      "help.featureNavLabel": "Aperçu des fonctionnalités",
       "help.backToTop": "Retour aux catégories",
     },
     es: {
@@ -119,9 +131,11 @@
         "Descubre el concepto de NIARIM, los entornos compatibles y las funciones que lo distinguen.",
       "meta.help.title": "Guía | NIARIM",
       "meta.help.description":
-        "Busca y consulta desde la web el mismo contenido que la pantalla de ayuda integrada en la app.",
+        "Explora las funciones y los esquemas de la interfaz de NIARIM, y busca guías detalladas para cada herramienta.",
       "help.lead":
-        "Este contenido refleja la pantalla de ayuda integrada en la app. Escribe una palabra clave para buscar.",
+        "Consulta un resumen de las funciones y las instrucciones detalladas de cada herramienta junto con esquemas de la interfaz. Busca la función o la operación que necesitas.",
+      "help.detailsHeading": "Guías de uso detalladas",
+      "help.featureNavLabel": "Resumen de funciones",
       "help.backToTop": "Volver a las categorías",
     },
   };
