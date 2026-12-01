@@ -24,7 +24,6 @@ const BASE = process.env.BASE_URL || "http://localhost:8787";
 const PAGES = [
   "/",
   "/about/",
-  "/features/",
   "/help/",
   "/premium/",
   "/community/",
