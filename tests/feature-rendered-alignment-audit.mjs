@@ -67,8 +67,18 @@ for (const width of widths) {
     const steps = [...(section?.querySelectorAll(".tp-step-no") || [])].map(
       (el) => el.textContent.trim(),
     );
+    const descriptionCopies = [
+      ...(section?.querySelectorAll(
+        ".tp-feature > p:not(.tp-note):not(.tp-subnote), .tp-fill-text > p:not(.tp-note):not(.tp-subnote)",
+      ) || []),
+    ].map((paragraph) => ({
+      key: paragraph.dataset.i18n || "",
+      width: paragraph.getBoundingClientRect().width,
+      containerWidth: paragraph.parentElement.getBoundingClientRect().width,
+    }));
     return {
       section: section ? rect(section) : null,
+      descriptionCopies,
       heading: section?.querySelector(".tp-head h1")?.textContent?.trim() || "",
       number: section?.querySelector(".tp-index")?.textContent?.trim() || "",
       cardCount: section?.querySelectorAll(".tp-feature").length || 0,
@@ -102,6 +112,13 @@ for (const width of widths) {
     if (state.heading !== "NIARIMのおすすめ機能")
       fail("heading-mismatch", { heading: state.heading });
     if (state.number !== "01") fail("section-number-mismatch", { number: state.number });
+    const narrowDescriptions = state.descriptionCopies.filter(
+      (copy) => copy.width < copy.containerWidth * 0.95,
+    );
+    if (narrowDescriptions.length)
+      fail("feature-descriptions-do-not-use-full-width", {
+        descriptions: narrowDescriptions,
+      });
     if (state.cardCount < 4) fail("feature-cards-missing", { count: state.cardCount });
     if (state.autoFillSteps.join(",") !== "1,2,3,4")
       fail("auto-fill-step-order", { steps: state.autoFillSteps });
