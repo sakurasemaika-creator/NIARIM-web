@@ -16,7 +16,7 @@
   var DICT = window.NIARIM_I18N_DICT || (window.NIARIM_I18N_DICT = {});
 
   DICT["zh-Hans"] = Object.assign(DICT["zh-Hans"] || {}, {
-    "nav.features": "功能",
+    "nav.features": "功能介绍",
     "nav.news": "最新消息",
     "nav.faq": "常见问题",
     "nav.contact": "联系我们",
@@ -102,7 +102,7 @@
     "footer.tagline": "Android 手绘动画制作应用",
     "footer.product": "产品",
     "footer.support": "支持",
-    "footer.legal": "法律信息",
+    "footer.legal": "法律与相关信息",
     "footer.privacy": "隐私政策",
     "footer.terms": "使用条款",
     "footer.x": "X（原 Twitter）",
@@ -317,7 +317,7 @@
   });
 
   DICT["zh-Hant"] = Object.assign(DICT["zh-Hant"] || {}, {
-    "nav.features": "功能",
+    "nav.features": "功能介紹",
     "nav.news": "最新消息",
     "nav.faq": "常見問題",
     "nav.contact": "聯絡我們",
@@ -403,7 +403,7 @@
     "footer.tagline": "Android 手繪動畫製作應用程式",
     "footer.product": "產品",
     "footer.support": "支援",
-    "footer.legal": "法律資訊",
+    "footer.legal": "法律與相關資訊",
     "footer.privacy": "隱私權政策",
     "footer.terms": "使用條款",
     "footer.x": "X（原 Twitter）",
@@ -618,7 +618,7 @@
   });
 
   DICT["ko"] = Object.assign(DICT["ko"] || {}, {
-    "nav.features": "기능",
+    "nav.features": "기능 소개",
     "nav.news": "소식",
     "nav.faq": "자주 묻는 질문",
     "nav.contact": "문의하기",
@@ -711,7 +711,7 @@
     "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
     "footer.product": "제품",
     "footer.support": "지원",
-    "footer.legal": "약관",
+    "footer.legal": "약관 및 고지",
     "footer.privacy": "개인정보처리방침",
     "footer.terms": "이용약관",
     "footer.x": "X(구 Twitter)",
@@ -1048,7 +1048,7 @@
     "footer.tagline": "Application d’animation dessinée à la main pour Android",
     "footer.product": "Produit",
     "footer.support": "Aide",
-    "footer.legal": "Juridique",
+    "footer.legal": "Mentions légales",
     "footer.privacy": "Politique de confidentialité",
     "footer.terms": "Conditions d’utilisation",
     "footer.x": "X (anciennement Twitter)",
@@ -1392,7 +1392,7 @@
     "footer.tagline": "App de animación dibujada a mano para Android",
     "footer.product": "Producto",
     "footer.support": "Ayuda",
-    "footer.legal": "Legal",
+    "footer.legal": "Información legal",
     "footer.privacy": "Política de privacidad",
     "footer.terms": "Términos de Servicio",
     "footer.x": "X (antes Twitter)",
