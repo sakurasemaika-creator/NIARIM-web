@@ -22,7 +22,6 @@ const { chromium } = require("playwright");
 const PAGES = [
   "/",
   "/about/",
-  "/features/",
   "/help/",
   "/premium/",
   "/community/",
