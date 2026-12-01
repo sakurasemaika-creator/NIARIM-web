@@ -1670,6 +1670,22 @@ p {
     U+9830, U+9910, U+99C1, U+9ECE, U+9F4A, U+FF5C;
 }
 
+@font-face {
+  font-family: "HakkouMinchoCJKFallback";
+  src:
+    local("Noto Serif CJK JP"), local("Noto Serif CJK JP Regular"),
+    local("NotoSerifCJKjp-Regular"), local("Noto Serif JP Regular"),
+    local("NotoSerifJP-Regular"), local("Hiragino Mincho ProN W3"),
+    local("HiraMinProN-W3"), local("Yu Mincho Regular"),
+    local("YuMincho-Regular"), local("MS Mincho"), local("Noto Sans CJK JP"),
+    local("Noto Sans CJK JP Regular"), local("NotoSansCJKjp-Regular"),
+    local("Hiragino Sans W3"), local("HiraginoSans-W3"),
+    local("Yu Gothic Regular"), local("YuGothic-Regular"), local("Meiryo"),
+    local("Droid Sans Fallback"), local("DroidSansFallback"),
+    local("IPAGothic"), local("IPAPGothic");
+  size-adjust: 65%;
+  unicode-range: U+63FA;
+}
 /* === END generated font-face === */
 /* Stand-ins for the Latin faces while they load (font-display: swap): a
    device font scaled to the same width and line metrics, so the swap does
