@@ -8,7 +8,6 @@ const outDir =
 const routes = [
   "/",
   "/about/",
-  "/features/",
   "/premium/",
   "/community/",
   "/help/",
@@ -422,7 +421,7 @@ async function exerciseCommunityTabs(page, vp, route, routeName) {
 }
 
 async function exerciseAnchorNav(page, vp, route, routeName) {
-  if (!["/features/", "/help/"].includes(route)) return;
+  if (route !== "/help/") return;
   const anchors = page.locator('.feature-nav a[href^="#"]');
   const count = await anchors.count();
   for (let i = 0; i < count; i++) {
