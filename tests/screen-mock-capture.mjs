@@ -15,7 +15,7 @@ const context = await browser.newContext({
 const page = await context.newPage();
 const manifest = [];
 
-for (const route of ["/", "/features/"]) {
+for (const route of ["/", "/help/"]) {
   await page.goto(baseURL + route, { waitUntil: "networkidle" });
   await page.addStyleTag({
     content: `
@@ -45,7 +45,7 @@ for (const route of ["/", "/features/"]) {
         height: Math.round(rect.height),
       };
     }, i);
-    const routeName = route === "/" ? "home" : "features";
+    const routeName = route === "/" ? "home" : "help-guide";
     const sectionName = (
       meta.sectionId || (meta.inGallery ? "gallery" : "screen")
     ).replace(/[^a-zA-Z0-9_-]+/g, "-");
