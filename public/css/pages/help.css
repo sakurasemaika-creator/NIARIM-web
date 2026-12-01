@@ -749,3 +749,56 @@ html
 .is-fit-scaled {
   transition: none !important;
 }
+
+
+/* The guide keeps operation search and feature discovery distinct. */
+#main .help-overview-nav {
+  position: static;
+  inset: auto;
+  margin: 0 auto var(--space-xl);
+  justify-content: center;
+}
+#main .help-operation-heading {
+  margin: 0 0 var(--space-md);
+}
+#main .help-operation-heading h2 {
+  font-size: var(--fs-h2);
+}
+#main .help-operation-heading p {
+  margin-top: var(--space-xs);
+  color: var(--color-text-muted);
+}
+#main .help-feature-overview {
+  margin-top: clamp(3.5rem, 8vw, 7rem);
+}
+#main .help-feature-heading {
+  position: relative;
+  padding-block: var(--space-2xl) var(--space-xl);
+  margin-bottom: var(--space-lg);
+  text-align: center;
+}
+#main .help-feature-heading h2 {
+  font-size: clamp(2rem, 4vw + 1rem, 3.5rem);
+  text-wrap: balance;
+}
+#main .help-feature-heading p {
+  max-width: calc(56 * var(--measure-ch));
+  margin: var(--space-sm) auto 0;
+  color: var(--color-text-muted);
+  overflow-wrap: normal;
+  word-break: normal;
+}
+#main .help-feature-nav {
+  position: static;
+  inset: auto;
+}
+@media (max-width: 640px) {
+  #main .help-overview-nav {
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+  #main .help-feature-heading {
+    padding-block: var(--space-xl);
+  }
+}
