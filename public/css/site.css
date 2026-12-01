@@ -1688,6 +1688,22 @@ body[data-i18n-title="meta.home.title"] #faq + .section {
   size-adjust: 65%;
   unicode-range: U+63FA;
 }
+@font-face {
+  font-family: "KuramubonCJKFallback";
+  font-weight: 100 900;
+  src:
+    local("Noto Sans CJK JP Black"), local("NotoSansCJKjp-Black"),
+    local("Noto Sans CJK JP Bold"), local("NotoSansCJKjp-Bold"),
+    local("Noto Sans JP Black"), local("NotoSansJP-Black"),
+    local("Hiragino Sans W8"), local("HiraginoSans-W8"),
+    local("Hiragino Sans W6"), local("HiraginoSans-W6"),
+    local("Hiragino Kaku Gothic ProN W6"), local("HiraKakuProN-W6"),
+    local("Yu Gothic Bold"), local("YuGothic-Bold"), local("Meiryo Bold"),
+    local("Meiryo-Bold"), local("Noto Sans CJK JP"),
+    local("Droid Sans Fallback"), local("DroidSansFallback"),
+    local("IPAGothic"), local("IPAPGothic");
+  unicode-range: U+629C;
+}
 /* === END generated font-face === */
 /* Stand-ins for the Latin faces while they load (font-display: swap): a
    device font scaled to the same width and line metrics, so the swap does
