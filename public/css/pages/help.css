@@ -59,7 +59,7 @@
 
 /* The feature overview now lives inside the help guide. Keep its index in normal
    flow so it does not compete with the sticky detailed-help category index. */
-.guide-feature-nav {
+.feature-nav.guide-feature-nav {
   position: static;
   top: auto;
   margin-bottom: var(--space-lg);
