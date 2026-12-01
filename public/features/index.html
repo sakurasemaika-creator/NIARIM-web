@@ -450,102 +450,67 @@
           </article>
         </div>
 
-        <div class="tp-fill">
+        <article class="tp-bucket-feature" aria-labelledby="tp-bucket-title">
+          <div class="tp-bucket-copy">
+            <p class="tp-bucket-kicker" data-i18n="top.unique.bucket.kicker">
+              線の小さなすき間も、形を崩さず
+            </p>
+            <h3 id="tp-bucket-title" data-i18n="top.unique.bucket.title">バケツ塗り</h3>
+            <p data-i18n="top.unique.bucket.body">
+              線で囲まれた領域を、タップひとつでまとめて塗りつぶせます。
+            </p>
+            <p data-i18n="top.unique.bucket.detail">
+              「途切れた線をつないで塗る」をオンにすると、線の両端近くから向きと曲がり具合を読み取り、その流れのまま線を延ばして、交わるところで閉じます。少し長めの区間をならして読み取るため、手ぶれに引っ張られにくくなっています。設定画面の「バケツ塗り」からオンにできます。
+            </p>
+          </div>
+          <figure class="tp-bucket-visual">
+            <span class="tp-bucket-visual-label" data-i18n="top.unique.bucket.visualLabel">
+              接続の動作イメージ
+            </span>
+            <img
+              src="/assets/images/engine/bucket-gap-join.svg"
+              width="1000"
+              height="480"
+              alt="少し開いたC字の線が、曲がりを保ったまま閉じて内側を塗る前後の比較イメージ"
+              data-i18n-attr="alt:top.unique.bucket.visualAlt"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption data-i18n="top.unique.bucket.visualCaption">
+              左：線の端が開いた状態。右：線の流れを保ってつなぎ、閉じた領域を塗った状態。
+            </figcaption>
+          </figure>
+          <ul class="tp-bucket-callouts">
+            <li data-i18n="top.unique.bucket.round">C字や顔の輪郭は、丸みを保ってつながる</li>
+            <li data-i18n="top.unique.bucket.corner">直角に交わる線は、角を保って閉じる</li>
+            <li data-i18n="top.unique.bucket.edge">キャンバス端で切れた線も、曲がりに沿って端までつなぐ</li>
+          </ul>
+          <p class="tp-bucket-scope" data-i18n="top.unique.bucket.scope">
+            同じ補完処理は投げ縄塗りの「囲って塗る」と自動塗りにも対応。選択ツールの「線に吸着」は別の機能です。
+          </p>
+        </article>
+
+        <div class="tp-fill tp-fill--compact">
           <div class="tp-fill-text">
             <h3 data-i18n="refresh.tool1.title">自動塗り</h3>
             <p data-i18n="top.unique.fill.body">
-              自動塗り設定で、肌・髪・服やその影など、パーツごとの色を先に決めておきます。描く人はパーツごとに専用の自動塗り用線画レイヤーを作り、塗ってほしい範囲をすき間なく線で囲むだけです。パーツの「途切れた線をつないで塗る」をオンにすると、少し途切れた線も、その向きと曲がりのまま延ばしてつないでから塗ります。色を塗るのはアプリです。タイムラインのメニューから「自動塗り実行」を選ぶと、指定したフレーム範囲や1つのシーン、プロジェクト全体のフレームが決めた色でまとめて塗られます。
-            </p>
-            <p data-i18n="top.unique.fill.body2">
-              設定でパーツの色を変えてから自動塗りし直すと、すべてのフレームが新しい色で一度に塗り直されます。プロジェクトを共有するときは自動塗り設定も一緒に渡せるので、原画にパーツごとの範囲の線を描く人と塗り色を決める人で、作業を分けて何度でもやり取りできます。色を変えて送り返しても、パーツを割り当て直す必要はありません。
-            </p>
-            <p class="tp-note" data-i18n="top.unique.fill.note">
-              3と4はどちらも人が塗ったものではなく、アプリが自動塗りした絵です。3は影・ハイライト・二号影の線画色と塗り色を、アニメの原画の塗り分けでよく使われる色にして自動塗りした例です。4はパーツの色を1の色に変えて自動塗りし直した絵で、線画色を「塗り色と同じ」にしてあるので、境目の線も塗りの色になっています。
+              自動塗り設定でパーツごとの色を決め、専用の線画レイヤーに描いた範囲をまとめて塗れます。
             </p>
           </div>
-          <ol class="tp-steps">
-            <li class="tp-step-capture">
-              <figure>
-                <img
-                  src="/assets/images/engine/autofill-settings-parts-ja.webp"
-                  width="600"
-                  height="800"
-                  alt="パーツごとに色を決めた自動塗り設定の画面"
-                  data-i18n-attr="src:img.autofill-settings-parts|alt:top.unique.fill.s1.alt"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <figcaption>
-                  <span class="tp-step-no">1</span
-                  ><span data-i18n="top.unique.fill.s1"
-                    >パーツの色を決める</span
-                  >
-                </figcaption>
-              </figure>
-            </li>
-            <li>
-              <figure>
-                <img
-                  src="/assets/images/engine/autofill-drawn-parts.webp"
-                  width="346"
-                  height="464"
-                  alt="肌・髪・服と、その影やハイライトの範囲を、パーツごとの専用レイヤーに線だけで囲んだ絵"
-                  data-i18n-attr="alt:top.unique.fill.s2.alt"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <figcaption>
-                  <span class="tp-step-no">2</span
-                  ><span data-i18n="top.unique.fill.s2"
-                    >パーツごとに線を描く</span
-                  >
-                </figcaption>
-              </figure>
-            </li>
-            <li>
-              <figure>
-                <img
-                  src="/assets/images/engine/autofill-separation.webp"
-                  width="346"
-                  height="464"
-                  alt="影は水色の塗りと青い線、ハイライトは黄色の塗りと赤い線、二号影はピンクの塗りと赤紫の線、肌・髪・服は白にして、アプリが自動塗りした絵"
-                  data-i18n-attr="alt:top.unique.fill.s3.alt"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <figcaption>
-                  <span class="tp-step-no">3</span
-                  ><span data-i18n="top.unique.fill.s3">自動塗り実行</span>
-                </figcaption>
-              </figure>
-              <ul class="tp-legend">
-                <li class="is-shadow" data-i18n="top.unique.fill.shadow">影</li>
-                <li class="is-highlight" data-i18n="top.unique.fill.highlight">
-                  ハイライト
-                </li>
-                <li class="is-deep" data-i18n="top.unique.fill.deep">二号影</li>
-              </ul>
-            </li>
-            <li>
-              <figure>
-                <img
-                  src="/assets/images/engine/autofill-colour.webp"
-                  width="346"
-                  height="464"
-                  alt="同じ絵を、パーツの色を1の設定の色に変えて、アプリが自動塗りし直した絵"
-                  data-i18n-attr="alt:top.unique.fill.s4.alt"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <figcaption>
-                  <span class="tp-step-no">4</span
-                  ><span data-i18n="top.unique.fill.s4"
-                    >色を変えて自動塗りし直す</span
-                  >
-                </figcaption>
-              </figure>
-            </li>
-          </ol>
+          <figure class="tp-fill-compact-capture">
+            <img
+              src="/assets/images/engine/autofill-settings-parts-ja.webp"
+              width="600"
+              height="800"
+              alt="パーツごとに色を決めた自動塗り設定の画面"
+              data-i18n-attr="src:img.autofill-settings-parts|alt:top.unique.fill.s1.alt"
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption data-i18n="top.unique.fill.captureCaption">
+              パーツごとの色を設定する画面
+            </figcaption>
+          </figure>
         </div>
 
         <div class="tp-filters tp-share">

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" role="img" aria-labelledby="title desc">
+  <title id="title">Join open lines before bucket filling</title>
+  <desc id="desc">An open C-shaped line on the left is extended along its curve to close a rounded region on the right.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#e85b78"/>
+    </marker>
+  </defs>
+  <rect x="12" y="12" width="450" height="456" rx="28" fill="#fff8f6" stroke="#eadfdd" stroke-width="2"/>
+  <rect x="538" y="12" width="450" height="456" rx="28" fill="#fff8f6" stroke="#eadfdd" stroke-width="2"/>
+  <path d="M 306 121 C 247 66 151 76 105 153 C 54 237 85 342 171 374 C 228 395 279 370 306 337" fill="none" stroke="#373039" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#e85b78" stroke="#fff" stroke-width="5">
+    <circle cx="306" cy="121" r="11"/>
+    <circle cx="306" cy="337" r="11"/>
+  </g>
+  <path d="M 462 240 H 520" stroke="#e85b78" stroke-width="7" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <path d="M 832 121 C 773 66 677 76 631 153 C 580 237 611 342 697 374 C 754 395 805 370 832 337 C 875 280 875 177 832 121 Z" fill="#ffd8df" stroke="#373039" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
