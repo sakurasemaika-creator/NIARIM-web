@@ -482,7 +482,7 @@ try {
     if (response?.status() !== 200 || !(await page.locator(selector).count()))
       log("Interior missing", path, selector);
   }
-  await page.goto(base + "/features/", { waitUntil: "networkidle" });
+  await page.goto(base + "/features/?lang=ja", { waitUntil: "networkidle" });
   await page.evaluate(async () => {
     const images = [...document.querySelectorAll("#recommended-features img")];
     images.forEach((image) => {
