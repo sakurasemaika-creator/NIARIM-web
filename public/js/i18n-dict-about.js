@@ -55,7 +55,7 @@
       "about.device.item3.body":
         "Galaxy端末のDeXモードでのデスクトップ的な操作や、Sペンでの筆圧・傾き検知に対応しています。",
       "about.unique.title": "NIARIMでできること",
-      "about.unique.pointer": "主な機能は、トップページの「おすすめ機能」で、実際の画面と描いた結果を見せながら紹介しています。機能ページには、種類ごとの詳しい説明があります。",
+      "about.unique.pointer": "主な機能は、機能ページで実際の画面と描いた結果を見せながら紹介しています。使い方は使い方ガイドで確認できます。",
       "about.unique.linkHome": "おすすめ機能を見る",
       "about.unique.linkFeatures": "機能ページを見る",
       "about.cta.title": "使い方をもっと詳しく知りたい方へ",
@@ -106,7 +106,7 @@
       "about.device.item3.body":
         "Supports desktop-like operation via Galaxy DeX mode, plus pressure and tilt detection with the S Pen.",
       "about.unique.title": "What you can do in NIARIM",
-      "about.unique.pointer": "The home page’s “Featured tools in NIARIM” shows the main features with real screens and drawn results. The Features page explains them in detail, area by area.",
+      "about.unique.pointer": "The Features page highlights NIARIM’s recommended tools with real app screens and drawing results. For instructions, see the Help Guide.",
       "about.unique.linkHome": "See the featured tools",
       "about.unique.linkFeatures": "See the Features page",
       "about.cta.title": "Want to learn more about using NIARIM?",
@@ -155,7 +155,7 @@
       "about.device.item3.body":
         "支持 Galaxy 设备 DeX 模式下的桌面式操作，以及 S Pen 的压感与倾斜检测。",
       "about.unique.title": "在 NIARIM 中可以做的事",
-      "about.unique.pointer": "首页的“NIARIM 的推荐功能”用实际界面和绘制结果介绍主要功能。功能页面按类别详细说明。",
+      "about.unique.pointer": "功能页面通过实际应用界面和绘制效果介绍 NIARIM 的推荐功能。操作方法请查看使用指南。",
       "about.unique.linkHome": "查看推荐功能",
       "about.unique.linkFeatures": "查看功能页面",
       "about.cta.title": "想更详细了解使用方法？",
@@ -204,7 +204,7 @@
       "about.device.item3.body":
         "支援 Galaxy 裝置 DeX 模式下的桌面式操作，以及 S Pen 的壓感與傾斜偵測。",
       "about.unique.title": "在 NIARIM 中可以做的事",
-      "about.unique.pointer": "首頁的「NIARIM 的推薦功能」用實際畫面和繪製結果介紹主要功能。功能頁面按類別詳細說明。",
+      "about.unique.pointer": "功能頁面透過實際應用畫面與繪製成果介紹 NIARIM 的推薦功能。操作方法請參閱使用指南。",
       "about.unique.linkHome": "查看推薦功能",
       "about.unique.linkFeatures": "查看功能頁面",
       "about.cta.title": "想更詳細了解使用方法？",
@@ -253,7 +253,7 @@
       "about.device.item3.body":
         "Galaxy 기기의 DeX 모드를 통한 데스크톱 방식 조작과, S펜의 필압·기울기 감지를 지원합니다.",
       "about.unique.title": "NIARIM으로 할 수 있는 것",
-      "about.unique.pointer": "홈페이지의 ‘NIARIM의 추천 기능’에서 주요 기능을 실제 화면과 그린 결과로 소개합니다. 기능 페이지에는 분야별로 자세한 설명이 있습니다.",
+      "about.unique.pointer": "기능 페이지에서 실제 앱 화면과 그림 결과를 통해 NIARIM의 추천 기능을 소개합니다. 사용 방법은 가이드에서 확인할 수 있습니다.",
       "about.unique.linkHome": "추천 기능 보기",
       "about.unique.linkFeatures": "기능 페이지 보기",
       "about.cta.title": "사용법을 더 자세히 알고 싶다면",
@@ -306,7 +306,7 @@
         "Prend en charge une utilisation façon bureau via le mode DeX de Galaxy, ainsi que la détection de la pression et de l’inclinaison du S Pen.",
       "about.unique.title":
         "Ce que vous pouvez faire dans NIARIM",
-      "about.unique.pointer": "Sur la page d’accueil, « Fonctions phares de NIARIM » présente les fonctions principales avec de vrais écrans et des résultats dessinés. La page Fonctions les explique en détail, par domaine.",
+      "about.unique.pointer": "La page Fonctions présente les outils phares de NIARIM avec de vrais écrans et des résultats dessinés. Pour apprendre à les utiliser, consultez le guide.",
       "about.unique.linkHome": "Voir les fonctions phares",
       "about.unique.linkFeatures": "Voir la page Fonctions",
       "about.cta.title":
@@ -358,7 +358,7 @@
       "about.device.item3.body":
         "Compatible con un uso tipo escritorio mediante el modo DeX de Galaxy, además de la detección de presión e inclinación del S Pen.",
       "about.unique.title": "Lo que puedes hacer en NIARIM",
-      "about.unique.pointer": "En la página de inicio, «Funciones destacadas de NIARIM» muestra las funciones principales con pantallas reales y resultados dibujados. La página Funciones las explica en detalle, por áreas.",
+      "about.unique.pointer": "La página de funciones presenta las herramientas destacadas de NIARIM con pantallas reales y resultados dibujados. Para aprender a usarlas, consulta la guía.",
       "about.unique.linkHome": "Ver las funciones destacadas",
       "about.unique.linkFeatures": "Ver la página Funciones",
       "about.cta.title": "¿Quieres saber más sobre cómo usar NIARIM?",
