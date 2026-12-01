@@ -9,7 +9,6 @@ const outDir = "artifacts/autonomous-browser-audit/complete-scroll";
 const routes = [
   "/",
   "/about/",
-  "/features/",
   "/premium/",
   "/community/",
   "/help/",
