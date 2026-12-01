@@ -8,7 +8,7 @@
       "help.searchHint": "検索...",
       "help.clearSearch": "検索をやめる",
       "help.resultCount": "検索結果 {count}件",
-      "help.noResults": "該当する項目が見つかりません"
+      "help.noResults": "該当する項目が見つかりません",
       "help.sectionNavLabel": "ページ内ナビゲーション",
       "help.sectionNav.operations": "操作方法を探す",
       "help.sectionNav.features": "機能と画面を見る",
@@ -20,7 +20,7 @@
       "help.searchHint": "Search...",
       "help.clearSearch": "Clear search",
       "help.resultCount": "Results ({count})",
-      "help.noResults": "No matching items found"
+      "help.noResults": "No matching items found",
       "help.sectionNavLabel": "On this page",
       "help.sectionNav.operations": "Find instructions",
       "help.sectionNav.features": "Explore features and screens",
@@ -32,7 +32,7 @@
       "help.searchHint": "搜索...",
       "help.clearSearch": "清除搜索",
       "help.resultCount": "搜索结果（{count}）",
-      "help.noResults": "未找到相关项目"
+      "help.noResults": "未找到相关项目",
       "help.sectionNavLabel": "本页导航",
       "help.sectionNav.operations": "查找操作说明",
       "help.sectionNav.features": "查看功能与应用画面",
@@ -44,7 +44,7 @@
       "help.searchHint": "搜尋...",
       "help.clearSearch": "清除搜尋",
       "help.resultCount": "搜尋結果（{count}）",
-      "help.noResults": "找不到相符的項目"
+      "help.noResults": "找不到相符的項目",
       "help.sectionNavLabel": "本頁導覽",
       "help.sectionNav.operations": "查詢操作說明",
       "help.sectionNav.features": "查看功能與應用程式畫面",
@@ -56,7 +56,7 @@
       "help.searchHint": "검색...",
       "help.clearSearch": "검색 지우기",
       "help.resultCount": "검색 결과 {count}개",
-      "help.noResults": "해당하는 항목을 찾을 수 없습니다"
+      "help.noResults": "해당하는 항목을 찾을 수 없습니다",
       "help.sectionNavLabel": "페이지 내 탐색",
       "help.sectionNav.operations": "사용 방법 찾기",
       "help.sectionNav.features": "기능 및 앱 화면 보기",
@@ -68,7 +68,7 @@
       "help.searchHint": "Rechercher...",
       "help.clearSearch": "Effacer la recherche",
       "help.resultCount": "Résultats ({count})",
-      "help.noResults": "Aucun élément correspondant trouvé"
+      "help.noResults": "Aucun élément correspondant trouvé",
       "help.sectionNavLabel": "Sur cette page",
       "help.sectionNav.operations": "Rechercher une aide",
       "help.sectionNav.features": "Voir les fonctions et les écrans",
@@ -80,7 +80,7 @@
       "help.searchHint": "Buscar...",
       "help.clearSearch": "Borrar búsqueda",
       "help.resultCount": "Resultados ({count})",
-      "help.noResults": "No se encontraron elementos coincidentes"
+      "help.noResults": "No se encontraron elementos coincidentes",
       "help.sectionNavLabel": "En esta página",
       "help.sectionNav.operations": "Buscar instrucciones",
       "help.sectionNav.features": "Ver funciones y pantallas",
