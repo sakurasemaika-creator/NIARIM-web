@@ -751,7 +751,8 @@ html
 }
 
 
-/* The guide keeps operation search and feature discovery distinct. */
+
+/* The guide keeps instruction search and feature discovery easy to distinguish. */
 #main .help-overview-nav {
   position: static;
   inset: auto;
@@ -768,76 +769,197 @@ html
   margin-top: var(--space-xs);
   color: var(--color-text-muted);
 }
-#main .help-feature-overview {
-  margin-top: clamp(3.5rem, 8vw, 7rem);
+
+/* Feature introductions sit above the existing operation accordions. */
+#main .help-feature-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(460px, 55%);
+  column-gap: clamp(28px, 4vw, 56px);
+  row-gap: var(--space-md);
+  width: 100%;
+  min-width: 0;
+  margin-block: 0 var(--space-xl);
+  padding-bottom: var(--space-xl);
+  border-bottom: 1px solid var(--color-border);
 }
-#main .help-feature-heading {
-  position: relative;
-  padding-block: var(--space-2xl) var(--space-xl);
-  margin-bottom: var(--space-lg);
-  text-align: center;
+#main .help-feature-intro-head {
+  grid-column: 1 / -1;
+  margin: 0;
 }
-#main .help-feature-heading h2 {
-  font-size: clamp(2rem, 4vw + 1rem, 3.5rem);
-  text-wrap: balance;
+#main .help-feature-intro-head h3 {
+  margin: 0;
+  font-size: var(--fs-h2);
+  line-height: 1.4;
 }
-#main .help-feature-heading p {
-  max-width: calc(56 * var(--measure-ch));
-  margin: var(--space-sm) auto 0;
+#main .help-feature-intro-head .help-feature-intro-lead {
+  display: block;
+  margin-top: var(--space-xs);
   color: var(--color-text-muted);
-  overflow-wrap: normal;
-  word-break: normal;
 }
-#main .help-feature-nav {
+#main .help-feature-intro > .feature-narrative {
+  grid-column: 1;
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+}
+#main .help-feature-intro .nr-feature-duo {
+  grid-column: 2;
+  grid-row: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+  min-width: 0;
+}
+#main .help-feature-intro .nr-feature-duo > .feature-diagram--real {
+  width: min(40%, 220px) !important;
+  flex: none !important;
+}
+#main .help-feature-intro .nr-feature-duo > .feature-diagram--pc {
+  width: min(55%, 315px) !important;
+  flex: none !important;
+  aspect-ratio: 1440 / 900 !important;
+}
+#main .help-feature-intro .nr-feature-duo > .feature-diagram--pc picture,
+#main .help-feature-intro .nr-feature-duo > .feature-diagram--pc img {
+  aspect-ratio: 1440 / 900 !important;
+  object-fit: cover !important;
+}
+
+/* Keep the feature-page detail cards separate from the Help accordions. */
+[data-help-category] .help-feature-intro .spec-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: var(--space-md);
+  grid-column: 1 / -1;
+  width: 100%;
+  min-width: 0;
+  margin-top: var(--space-md);
+  padding: 0;
+  border: 0;
+}
+[data-help-category] .help-feature-intro .spec-item {
+  width: auto;
+  min-width: 0;
+  padding: var(--space-md);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-md);
+  background: transparent;
+}
+[data-help-category] .help-feature-intro .spec-item h3 {
   position: static;
-  inset: auto;
+  margin: 0 0 var(--space-xs);
+  padding: 0;
+  font-size: 1rem;
+  line-height: 1.5;
 }
-@media (max-width: 640px) {
+[data-help-category] .help-feature-intro .spec-item h3::after {
+  content: none;
+}
+[data-help-category] .help-feature-intro .spec-item p {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  line-height: 1.8;
+}
+
+/* The operation accordion occupies the full category width. Its answer text
+   previously inherited a narrow reading measure and a large empty icon gutter. */
+[data-help-category] > .spec-grid {
+  width: 100%;
+  min-width: 0;
+}
+[data-help-category] > .spec-grid > .spec-item {
+  width: 100%;
+  min-width: 0;
+  flex: 0 0 auto;
+  box-sizing: border-box;
+}
+[data-help-category] > .spec-grid > .spec-item p {
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+  padding: 0.1rem 0.25rem 1.25rem;
+}
+
+/* The real capture pair lives inside the intro, not as a grid column beside
+   the entire Help category. Reset the legacy Features-section grid here. */
+@media (min-width: 900px) {
+  html body #main .feature-section[data-help-category] {
+    display: block;
+    width: 100%;
+  }
+  html body #main .feature-section[data-help-category] > .feature-section-head,
+  html body #main .feature-section[data-help-category] > .help-feature-intro,
+  html body #main .feature-section[data-help-category] > .spec-grid {
+    width: 100%;
+    min-width: 0;
+    grid-column: auto;
+    grid-row: auto;
+  }
+}
+@media (max-width: 1150px) {
+  #main .help-feature-intro {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #main .help-feature-intro-head,
+  #main .help-feature-intro > .feature-narrative,
+  #main .help-feature-intro .nr-feature-duo,
+  #main .help-feature-intro > .spec-grid {
+    grid-column: 1;
+    grid-row: auto;
+  }
+  #main .help-feature-intro .nr-feature-duo {
+    max-width: 680px;
+    margin-inline: auto;
+  }
+}
+@media (max-width: 740px) {
   #main .help-overview-nav {
     justify-content: flex-start;
     flex-wrap: nowrap;
     overflow-x: auto;
   }
-  #main .help-feature-heading {
-    padding-block: var(--space-xl);
+  #main .help-feature-intro {
+    row-gap: var(--space-sm);
+    padding-bottom: var(--space-lg);
+  }
+  #main .help-feature-intro .nr-feature-duo {
+    gap: 12px;
+  }
+  #main .help-feature-intro .nr-feature-duo > .feature-diagram--real {
+    width: min(40%, 160px) !important;
+  }
+  #main .help-feature-intro .nr-feature-duo > .feature-diagram--pc {
+    width: min(55%, 235px) !important;
   }
 }
 
-
-/* Keep the Japanese feature copy as legible as it is on the standalone feature page. */
+/* Match the Japanese feature-copy typography while keeping the source text. */
 html:lang(ja)
   body[data-i18n-title="meta.help.title"]
-  .help-feature-overview
-  .feature-section
-  :is(h2, h3, p),
-html:lang(ja)
-  body[data-i18n-title="meta.help.title"]
-  .help-feature-overview
-  .feature-narrative
-  :is(h2, h3, p),
-html:lang(ja)
-  body[data-i18n-title="meta.help.title"]
-  .help-feature-overview
-  .spec-grid
+  .help-feature-intro
   :is(h2, h3, p) {
   font-family:
     "Noto Sans CJK JP", "Noto Sans JP", "Hiragino Kaku Gothic ProN",
     "Yu Gothic", "Meiryo", sans-serif;
   font-synthesis: none;
 }
-html:lang(ja) body[data-i18n-title="meta.help.title"] .help-feature-overview .feature-section p,
-html:lang(ja) body[data-i18n-title="meta.help.title"] .help-feature-overview .feature-narrative p,
-html:lang(ja) body[data-i18n-title="meta.help.title"] .help-feature-overview .spec-grid p {
+html:lang(ja) body[data-i18n-title="meta.help.title"] .help-feature-intro .feature-section p,
+html:lang(ja) body[data-i18n-title="meta.help.title"] .help-feature-intro .feature-narrative p,
+html:lang(ja) body[data-i18n-title="meta.help.title"] .help-feature-intro .spec-grid p {
   color: #49454c;
   font-weight: 400;
   line-height: 1.85;
 }
-html:lang(ja) body[data-i18n-title="meta.help.title"] .help-feature-overview .feature-section h3 {
+html:lang(ja) body[data-i18n-title="meta.help.title"] .help-feature-intro h3 {
   font-weight: 800;
   line-height: 1.45;
 }
 @media (max-width: 740px) {
-  html:lang(ja) body[data-i18n-title="meta.help.title"] .help-feature-overview .feature-section p {
+  html:lang(ja) body[data-i18n-title="meta.help.title"] .help-feature-intro .feature-narrative p {
     font-size: 0.92rem;
     line-height: 1.85;
   }
