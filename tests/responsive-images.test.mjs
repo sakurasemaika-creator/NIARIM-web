@@ -1,8 +1,8 @@
-// The wide screens of the top page come in smaller copies (srcset) so a
-// screen that needs fewer pixels downloads fewer bytes. Every language has the
-// same copies, each copy is the picture at that width (same aspect ratio), the
-// largest one is the original file, and the Japanese HTML and the dictionary
-// list the same files.
+// The featured-tools images now live on the Features page. Their responsive
+// copies (srcset) let a screen that needs fewer pixels download fewer bytes.
+// Every language has the same copies, each copy is the picture at that width
+// (same aspect ratio), the largest one is the original file, and the Japanese
+// HTML and the dictionary list the same files.
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import test from "node:test";
@@ -69,7 +69,7 @@ test("every language has each copy, at its width and the original's shape", () =
 });
 
 test("the Japanese HTML lists the same copies and localizes them", () => {
-  const html = read("index.html");
+  const html = read("features/index.html");
   const dict = dictionary();
   for (const name of Object.keys(images)) {
     const tag = [...html.matchAll(/<img\b[^>]*>/g)]
