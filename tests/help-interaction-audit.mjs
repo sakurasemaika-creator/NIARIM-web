@@ -54,6 +54,18 @@ try {
           pressure,
         );
         assert.ok(await visibleTopics.first().locator("p").isVisible());
+        const accordionWidth = await visibleTopics
+          .first()
+          .evaluate((card) => {
+            const paragraph = card.querySelector("p");
+            const cardWidth = card.getBoundingClientRect().width;
+            const paragraphWidth = paragraph.getBoundingClientRect().width;
+            return { cardWidth, paragraphWidth };
+          });
+        assert.ok(
+          accordionWidth.paragraphWidth >= accordionWidth.cardWidth * 0.82,
+          `${language}/${mode}: accordion answer should use the available width: ${JSON.stringify(accordionWidth)}`,
+        );
         assert.equal(await page.locator("[data-help-card][open]").count(), 1);
         const countFormat = await page.evaluate(
           (lang) => window.NIARIM_I18N.translate(lang, "help.resultCount"),
@@ -179,6 +191,18 @@ try {
           return rect.top >= 0 && rect.bottom <= window.innerHeight;
         });
         assert.equal(new URL(page.url()).hash, "#help-save");
+
+        await input.fill("zz-niarim-audit-no-match");
+        const featureJump = page.locator('.help-overview-nav a[href="#drawing"]');
+        if (mode === "sp") await featureJump.tap();
+        else await featureJump.press("Enter");
+        assert.equal(
+          await input.inputValue(),
+          "",
+          `${language}/${mode}: feature jump clears Help search`,
+        );
+        assert.ok(await page.locator("#drawing").isVisible());
+        assert.equal(new URL(page.url()).hash, "#drawing");
         passed++;
         console.log(
           `PASS help search and category navigation: ${language}/${mode}`,
