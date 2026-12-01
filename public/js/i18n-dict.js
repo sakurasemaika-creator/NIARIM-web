@@ -16,7 +16,7 @@
   var DICT = window.NIARIM_I18N_DICT || (window.NIARIM_I18N_DICT = {});
   var BASE = {
     ja: {
-      "nav.features": "機能",
+      "nav.features": "機能紹介",
       "nav.news": "お知らせ",
       "nav.faq": "よくある質問",
       "nav.contact": "お問い合わせ",
@@ -113,7 +113,7 @@
       "footer.tagline": "Android向け手描きアニメーション制作アプリ",
       "footer.product": "アプリ",
       "footer.support": "サポート",
-      "footer.legal": "規約",
+      "footer.legal": "規約・各種表記",
       "footer.privacy": "プライバシーポリシー",
       "footer.terms": "利用規約",
       "footer.x": "X（旧Twitter）",
@@ -446,7 +446,7 @@
       "footer.tagline": "Hand-drawn animation app for Android",
       "footer.product": "Product",
       "footer.support": "Support",
-      "footer.legal": "Legal",
+      "footer.legal": "Legal & Notices",
       "footer.privacy": "Privacy Policy",
       "footer.terms": "Terms of Service",
       "footer.x": "X (formerly Twitter)",
