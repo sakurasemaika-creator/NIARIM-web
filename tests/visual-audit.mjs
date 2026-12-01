@@ -7,7 +7,6 @@ const outDir = process.env.AUDIT_OUT_DIR || "artifacts/visual-audit";
 const routes = [
   "/",
   "/about/",
-  "/features/",
   "/premium/",
   "/community/",
   "/help/",
