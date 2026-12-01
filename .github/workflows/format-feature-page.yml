@@ -27,8 +27,8 @@ jobs:
       - name: Install locked dependencies
         run: npm ci
 
-      - name: Format the changed feature page
-        run: npx prettier public/features/index.html --write
+      - name: Format the changed feature showcase files
+        run: npx prettier public/features/index.html public/css/pages/features.css --write
 
       - name: Commit formatting when needed
         shell: bash
