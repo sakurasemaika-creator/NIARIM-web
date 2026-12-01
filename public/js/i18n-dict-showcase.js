@@ -82,7 +82,7 @@
     "top.unique.brush.pixelOn": "オン",
     "top.unique.brush.pixelOff": "オフ",
     "top.unique.brush.body": "ブラシは、縁取り・折り畳みモード・筆圧・入り抜き・混色・ドット絵モードなどを組み合わせて、自分好みに作れます。折り畳みモードをオンにすると、線が曲がる所で折り返し、折り目の線と縁取りが付きます。折り畳みタイプは5つで、ウェーブ俯瞰は先に描いた側を、ウェーブ煽りは後に描いた側を手前にし、右巻き・左巻きは描く向きの右・左へ巻き込みます（もう1つは三日月カール。下の例は赤いリボンのブラシ）。前髪・三日月カールヘアなど、髪の毛を描くためのブラシもプリセットとして入っています。ドット絵モードをオンにすると、アンチエイリアスの無い、1ピクセルずつくっきりした線になります。",
-    "top.unique.brush.title": "カスタムブラシ",
+    "top.unique.brush.title": "ブラシカスタム"
     "top.unique.tone.tights": "ストッキング 20デニール・タイツ 40・80デニール",
     "top.unique.tone.hatch": "クロスハッチ",
     "top.unique.tone.halftone": "網点",
@@ -113,21 +113,18 @@
     "top.unique.fill.s2": "パーツごとに線を描く",
     "top.unique.fill.note": "3と4はどちらも人が塗ったものではなく、アプリが自動塗りした絵です。3は影・ハイライト・二号影の線画色と塗り色を、アニメの原画の塗り分けでよく使われる色にして自動塗りした例です。4はパーツの色を1の色に変えて自動塗りし直した絵で、線画色を「塗り色と同じ」にしてあるので、境目の線も塗りの色になっています。",
     "top.unique.fill.body": "自動塗り設定でパーツごとの色を決め、専用の線画レイヤーに描いた範囲をまとめて塗れます。",
-    "top.unique.bucket.kicker": "線の小さなすき間も、形を崩さず",
-    "top.unique.bucket.title": "バケツ塗り",
-    "top.unique.bucket.body": "線で囲まれた領域を、タップひとつでまとめて塗りつぶせます。",
-    "top.unique.bucket.detail": "「途切れた線をつないで塗る」をオンにすると、線の両端近くから向きと曲がり具合を読み取り、その流れのまま線を延ばして、交わるところで閉じます。少し長めの区間をならして読み取るため、手ぶれに引っ張られにくくなっています。設定画面の「バケツ塗り」からオンにできます。",
-    "top.unique.bucket.round": "C字や顔の輪郭は、丸みを保ってつながる",
-    "top.unique.bucket.corner": "直角に交わる線は、角を保って閉じる",
-    "top.unique.bucket.edge": "キャンバス端で切れた線も、曲がりに沿って端までつなぐ",
-    "top.unique.bucket.scope": "同じ補完処理は投げ縄塗りの「囲って塗る」と自動塗りにも対応。選択ツールの「線に吸着」は別の機能です。",
-    "top.unique.bucket.visualLabel": "接続の動作イメージ",
-    "top.unique.bucket.visualAlt": "少し開いたC字の線が、曲がりを保ったまま閉じて内側を塗る前後の比較イメージ",
-    "top.unique.bucket.visualCaption": "左：線の端が開いた状態。右：線の流れを保ってつなぎ、閉じた領域を塗った状態。",
+    "top.unique.bucket.kicker": "塗り範囲だけを補完。線画はそのまま。"
+    "top.unique.bucket.title": "途切れた線をつないで塗る"
+    "top.unique.bucket.body": "線のすき間を閉じてから塗るので、線画の描き足しや修正をせずに、塗り範囲だけを整えられます。"
+    "top.unique.bucket.detail": "線の始点と終点が離れていたり、線の端が別の線の手前で止まっていたりするときに、端の向きと曲がり具合を保って補助境界をつくり、塗り範囲を閉じます。途切れた円は円のまま、2本の直線は角のまま閉じます。この補助境界は塗り範囲の判定にだけ使われ、元の線画は変わりません。設定画面の「バケツ塗り」からオンにできます。"
+    "top.unique.bucket.round": "C字や半円の輪郭も、丸みを保って塗り範囲を閉じる"
+    "top.unique.bucket.corner": "直角に交わる線は、角を保って塗り範囲を閉じる"
+    "top.unique.bucket.edge": "キャンバス端で切れた輪郭も、曲線に沿って塗り止める"
+    "top.unique.bucket.scope": "同じ補完処理は投げ縄塗りの「囲って塗る」と自動塗りにも対応します。選択ツールの「線に吸着」は別の機能です。"
     "top.unique.fill.captureCaption": "パーツごとの色を設定する画面",
     "top.unique.fill.body2": "設定でパーツの色を変えてから自動塗りし直すと、すべてのフレームが新しい色で一度に塗り直されます。プロジェクトを共有するときは自動塗り設定も一緒に渡せるので、原画にパーツごとの範囲の線を描く人と塗り色を決める人で、作業を分けて何度でもやり取りできます。色を変えて送り返しても、パーツを割り当て直す必要はありません。",
     "top.unique.title": "NIARIMのおすすめ機能",
-    "top.unique.lead": "下の例では、アプリの実際の画面・描画結果と、機能の動作イメージを紹介します。",
+    "top.unique.lead": "下の例では、アプリの実際の画面・描画結果を紹介します。"
     "top.unique.lineart.title": "自動線画",
     "top.unique.lineart.body": "ラフから、形を保ったまま整った線画を作ります。近くに並んだ線は、1本にまとめずに別の線として残します。",
     "top.unique.lineart.before": "ラフ",
@@ -239,7 +236,7 @@
     "top.unique.brush.pixelOn": "On",
     "top.unique.brush.pixelOff": "Off",
     "top.unique.brush.body": "Build brushes to your taste by combining outline, fold mode, pressure, taper, color mixing, pixel mode and more. With fold mode on, a stroke turns over at its bends with a fold line and an outline. There are five fold types: Wave (top view) brings the part drawn first to the front, Wave (low angle) the part drawn later, and Right curl and Left curl roll toward the right or left of the drawing direction; the fifth is Crescent curl (shown below with the red ribbon brushes). Brushes for drawing hair, such as Bangs and Crescent hair curl, are included as presets. With pixel mode on, lines are crisp pixel by pixel, without anti-aliasing.",
-    "top.unique.brush.title": "Custom Brushes",
+    "top.unique.brush.title": "Brush customization"
     "top.unique.tone.tights": "Pantyhose 20D, Tights 40D and 80D",
     "top.unique.tone.hatch": "Crosshatch",
     "top.unique.tone.halftone": "Halftone dots",
@@ -270,21 +267,18 @@
     "top.unique.fill.s2": "Outline each part on its own layer",
     "top.unique.fill.note": "Neither step 3 nor step 4 is painted by hand: the app autofilled both. Step 3 is an example with the line and fill colors of the shadows, highlight and second shadow set to colors often used to mark animation key drawings. Step 4 is the same drawing autofilled again after changing the parts’ colors to those in step 1; with the line color set to “Same as fill”, the boundary lines take the fill’s color too.",
     "top.unique.fill.body": "Set a color for each part in Autofill Settings, then fill the areas outlined on dedicated line-art layers.",
-    "top.unique.bucket.kicker": "Close small gaps without losing the shape",
-    "top.unique.bucket.title": "Bucket Fill",
-    "top.unique.bucket.body": "Tap inside a line-art region to fill the enclosed area in one go.",
-    "top.unique.bucket.detail": "Turn on “Join open lines and fill” to read the direction and curvature near both line ends, then extend the strokes along that path until the gap closes. A slightly longer stretch is smoothed when reading the line, reducing the influence of hand jitter. Enable it in Settings → Bucket Fill.",
-    "top.unique.bucket.round": "C-shaped lines and facial contours stay rounded.",
-    "top.unique.bucket.corner": "Lines that meet at a right angle keep a sharp corner.",
-    "top.unique.bucket.edge": "Lines cut off at the canvas edge follow their curve to the edge.",
-    "top.unique.bucket.scope": "The same joining is available in Lasso Fill’s “Fill enclosed area” mode and Autofill. The Selection tool’s “Snap to lines” is a separate feature.",
-    "top.unique.bucket.visualLabel": "How the line joining works",
-    "top.unique.bucket.visualAlt": "Before-and-after illustration showing an open C-shaped line smoothly closed along its curve and the inside filled",
-    "top.unique.bucket.visualCaption": "Left: the line is open. Right: its curve is extended to close the area before filling.",
+    "top.unique.bucket.kicker": "Only the fill boundary is completed. Your line art stays untouched."
+    "top.unique.bucket.title": "Join open lines and fill"
+    "top.unique.bucket.body": "NIARIM closes small gaps for the fill operation, so you can clean up the filled area without drawing over or editing the original line art."
+    "top.unique.bucket.detail": "When a contour is open or a stroke stops just short of another line, NIARIM creates a temporary fill boundary that follows the direction and curve at the stroke end. Broken circles stay round, and two straight strokes meet at a sharp corner. This boundary is used only to determine the fill area; the original line art is left untouched. Turn it on in Bucket Fill settings."
+    "top.unique.bucket.round": "C-shaped and semicircular contours keep their curves"
+    "top.unique.bucket.corner": "Right-angle joins keep their sharp corners"
+    "top.unique.bucket.edge": "Contours cut off by the canvas edge can close along their curve"
+    "top.unique.bucket.scope": "The same joining is available in Lasso Fill’s “Fill enclosed area” mode and AutoFill. Selection’s “Snap to lines” is a separate feature."
     "top.unique.fill.captureCaption": "Autofill settings for choosing each part’s color",
     "top.unique.fill.body2": "Change a part’s color in the settings and run autofill again, and every frame is refilled with the new color at once. When you share a project, its autofill settings can go with it, so the person who draws the part outlines on the key drawings and the person who chooses the colors can pass the work back and forth as often as needed. Sending it back with new colors never means reassigning the parts.",
     "top.unique.title": "Featured tools in NIARIM",
-    "top.unique.lead": "The examples below combine real app screens and drawing results with simple illustrations of how features work.",
+    "top.unique.lead": "The examples below show actual app screens and drawing results."
     "top.unique.lineart.title": "Auto line art",
     "top.unique.lineart.body": "Turns a rough sketch into clean line art that keeps its shapes. Lines that run close together stay separate instead of merging into one.",
     "top.unique.lineart.before": "Rough",
@@ -396,7 +390,7 @@
     "top.unique.brush.pixelOn": "开",
     "top.unique.brush.pixelOff": "关",
     "top.unique.brush.body": "可以组合描边、折叠模式、笔压、起收笔、混色、像素模式等，做出合自己心意的画笔。打开折叠模式后，线会在弯曲处折过来，并加上折线和描边。折叠类型有5种：波浪俯视让先画的一侧在前，波浪仰视让后画的一侧在前，右卷和左卷朝画线方向的右侧或左侧卷入；另一种是月牙卷（下图为红色丝带画笔）。预设里也有画头发用的画笔，例如刘海和月牙卷发。打开像素模式后，线条一像素一像素地清晰，没有抗锯齿。",
-    "top.unique.brush.title": "自定义画笔",
+    "top.unique.brush.title": "笔刷自定义"
     "top.unique.tone.tights": "丝袜 20D 和 40D、打底袜 80D",
     "top.unique.tone.hatch": "排线",
     "top.unique.tone.halftone": "网点",
@@ -427,21 +421,18 @@
     "top.unique.fill.s2": "每个部分单独画线",
     "top.unique.fill.note": "第 3 步和第 4 步都不是手工涂的，而是应用自动上色的画。第 3 步是把阴影、高光、二层阴影的线稿颜色和填充颜色设为动画原画分色中常用的颜色后自动上色的例子。第 4 步是把各部分的颜色改成第 1 步的颜色后重新自动上色的画，线稿颜色设为“与填色相同”，所以分界线也变成了填充的颜色。",
     "top.unique.fill.body": "在自动上色设置中为各部分设定颜色，即可批量填充专用线稿图层围出的区域。",
-    "top.unique.bucket.kicker": "补上细小断口，也不破坏原有形状",
-    "top.unique.bucket.title": "桶形填充",
-    "top.unique.bucket.body": "轻点线稿围出的区域，即可一次性填满整个封闭区域。",
-    "top.unique.bucket.detail": "开启“连接断开的线条后填充”后，NIARIM会读取线条两端附近的方向和弯曲趋势，沿原有走势延长线条，直到断口闭合。读取时会平滑稍长一段线条，减少手抖造成的影响。可在“设置”→“桶形填充”中开启。",
-    "top.unique.bucket.round": "C形线条和脸部轮廓会保持圆润。",
-    "top.unique.bucket.corner": "原本呈直角相接的线条会保留尖角。",
-    "top.unique.bucket.edge": "被画布边缘截断的线条也会沿曲线连接到边缘。",
-    "top.unique.bucket.scope": "同样的连接处理也适用于套索填充的“填充封闭区域”模式和自动上色。选择工具的“吸附到线条”是另一项功能。",
-    "top.unique.bucket.visualLabel": "线条连接示意",
-    "top.unique.bucket.visualAlt": "断开的C形线条沿原有曲线闭合并填充内部的前后示意图",
-    "top.unique.bucket.visualCaption": "左：线条断开。右：沿原有曲线延长并闭合后填充。",
+    "top.unique.bucket.kicker": "只补全填充边界，线稿保持不变。"
+    "top.unique.bucket.title": "连接断开的线条后填充"
+    "top.unique.bucket.body": "填充前先补上线条之间的空隙，无需在原线稿上添画或修改，也能让填充区域更完整。"
+    "top.unique.bucket.detail": "当轮廓没有闭合，或线段末端停在另一条线前方时，NIARIM 会沿着线端原有的方向和弯曲趋势生成临时填充边界。断开的圆仍按圆弧闭合，两条直线则以清晰的直角相接。该边界仅用于判断填充范围，不会改动原始线稿。可在桶形填充设置中启用。"
+    "top.unique.bucket.round": "C 形和半圆轮廓保持原有弧度"
+    "top.unique.bucket.corner": "直角交点保持清晰的尖角"
+    "top.unique.bucket.edge": "被画布边缘截断的轮廓也能沿曲线闭合"
+    "top.unique.bucket.scope": "同样的补全处理也适用于套索填充的「填充封闭区域」和自动填充。「线条吸附」是选择工具的另一项功能。"
     "top.unique.fill.captureCaption": "为各部分设置颜色的自动上色界面",
     "top.unique.fill.body2": "在设置中修改部分的颜色后重新执行自动上色，所有帧都会一次性以新颜色重新上色。共享项目时可以连同自动上色设置一起传递，因此在原画上画出各部分范围的线的人和决定填充颜色的人可以分工，并反复来回传递。改了颜色再传回去，也不需要重新分配部分。",
     "top.unique.title": "NIARIM 的推荐功能",
-    "top.unique.lead": "下方展示应用实际界面、绘图结果，以及功能原理示意图。",
+    "top.unique.lead": "以下示例展示应用的实际界面和绘制结果。"
     "top.unique.lineart.title": "自动线稿",
     "top.unique.lineart.body": "从草图生成保持形状的整洁线稿。靠得很近的线不会合成一条，会分开保留。",
     "top.unique.lineart.before": "草图",
@@ -553,7 +544,7 @@
     "top.unique.brush.pixelOn": "開",
     "top.unique.brush.pixelOff": "關",
     "top.unique.brush.body": "可以組合描邊、折疊模式、筆壓、起收筆、混色、像素模式等，做出合自己心意的筆刷。開啟折疊模式後，線會在彎曲處折過來，並加上折線與描邊。折疊類型有5種：波浪俯視讓先畫的一側在前，波浪仰視讓後畫的一側在前，右捲和左捲朝畫線方向的右側或左側捲入；另一種是月牙捲（下圖為紅色緞帶筆刷）。預設集裡也有畫頭髮用的筆刷，例如瀏海和月牙捲髮。開啟像素模式後，線條一像素一像素地清晰，沒有反鋸齒。",
-    "top.unique.brush.title": "自訂筆刷",
+    "top.unique.brush.title": "筆刷自訂"
     "top.unique.tone.tights": "絲襪 20D、褲襪 40D 和 80D",
     "top.unique.tone.hatch": "排線",
     "top.unique.tone.halftone": "網點",
@@ -584,21 +575,18 @@
     "top.unique.fill.s2": "每個部分單獨畫線",
     "top.unique.fill.note": "第 3 步和第 4 步都不是手工塗的，而是應用程式自動上色的畫。第 3 步是把陰影、高光、二層陰影的線稿顏色與填色設為動畫原畫分色中常用的顏色後自動上色的例子。第 4 步是把各部分的顏色改成第 1 步的顏色後重新自動上色的畫，線稿顏色設為「與填色相同」，所以分界線也變成填色的顏色。",
     "top.unique.fill.body": "在自動上色設定中為各部分設定顏色，即可批次填滿專用線稿圖層圍出的區域。",
-    "top.unique.bucket.kicker": "補上細小斷口，也不破壞原有形狀",
-    "top.unique.bucket.title": "桶形填色",
-    "top.unique.bucket.body": "輕點線稿圍出的區域，即可一次填滿整個封閉區域。",
-    "top.unique.bucket.detail": "開啟「連接斷開的線條後填色」後，NIARIM會讀取線條兩端附近的方向和彎曲走勢，沿原有路徑延長線條，直到斷口閉合。讀取時會平滑稍長一段線條，減少手抖造成的影響。可在「設定」→「桶形填色」中開啟。",
-    "top.unique.bucket.round": "C形線條和臉部輪廓會保持圓潤。",
-    "top.unique.bucket.corner": "原本以直角相接的線條會保留尖角。",
-    "top.unique.bucket.edge": "被畫布邊緣截斷的線條也會沿曲線連接到邊緣。",
-    "top.unique.bucket.scope": "相同的連接處理也適用於套索填色的「填滿封閉區域」模式和自動上色。選取工具的「吸附至線條」是另一項功能。",
-    "top.unique.bucket.visualLabel": "線條連接示意",
-    "top.unique.bucket.visualAlt": "斷開的C形線條沿原有曲線閉合並填滿內部的前後示意圖",
-    "top.unique.bucket.visualCaption": "左：線條斷開。右：沿原有曲線延伸並閉合後填色。",
+    "top.unique.bucket.kicker": "只補全填色邊界，線稿保持不變。"
+    "top.unique.bucket.title": "連接斷開的線條後填色"
+    "top.unique.bucket.body": "填色前先補上線條之間的空隙，不必在原線稿上添畫或修改，也能讓填色區域更完整。"
+    "top.unique.bucket.detail": "當輪廓沒有閉合，或線段末端停在另一條線前方時，NIARIM 會沿著線端原有的方向和彎曲趨勢產生暫時的填色邊界。斷開的圓仍沿圓弧閉合，兩條直線則以俐落的直角相接。這條邊界只用來判斷填色範圍，不會改動原始線稿。可在桶狀填色設定中啟用。"
+    "top.unique.bucket.round": "C 形和半圓輪廓保留原有弧度"
+    "top.unique.bucket.corner": "直角交會處仍保有俐落的尖角"
+    "top.unique.bucket.edge": "被畫布邊緣截斷的輪廓也能沿曲線閉合"
+    "top.unique.bucket.scope": "相同的補全處理也適用於套索填色的「填滿封閉區域」和自動填色。「線條吸附」則是選取工具的另一項功能。"
     "top.unique.fill.captureCaption": "設定各部分顏色的自動上色畫面",
     "top.unique.fill.body2": "在設定中修改部分的顏色後重新執行自動上色，所有影格都會一次以新顏色重新上色。共享專案時可以連同自動上色設定一起傳遞，因此在原畫上畫出各部分範圍的線的人和決定填色的人可以分工，並反覆來回傳遞。改了顏色再傳回去，也不需要重新分配部分。",
     "top.unique.title": "NIARIM 的推薦功能",
-    "top.unique.lead": "下方展示應用程式實際畫面、繪圖結果，以及功能原理示意圖。",
+    "top.unique.lead": "以下範例展示應用程式的實際畫面與繪製結果。"
     "top.unique.lineart.title": "自動線稿",
     "top.unique.lineart.body": "從草圖產生保持形狀的整潔線稿。靠得很近的線不會合成一條，會分開保留。",
     "top.unique.lineart.before": "草圖",
@@ -710,7 +698,7 @@
     "top.unique.brush.pixelOn": "사용",
     "top.unique.brush.pixelOff": "사용 안 함",
     "top.unique.brush.body": "윤곽선, 접힘 모드, 필압, 시작·끝 테이퍼, 혼색, 픽셀 모드 등을 조합해 원하는 브러시를 만들 수 있습니다. 접힘 모드를 켜면 선이 굽은 곳에서 접히고 접힌 선과 윤곽선이 붙습니다. 접힘 유형은 다섯 가지로, 웨이브 (위에서 보기)는 먼저 그린 쪽을, 웨이브 (아래에서 보기)는 나중에 그린 쪽을 앞에 두고, 오른쪽 컬과 왼쪽 컬은 그리는 방향의 오른쪽이나 왼쪽으로 말려 들어갑니다(나머지 하나는 초승달 컬. 아래 예시는 빨간 리본 브러시). 앞머리, 초승달 컬 등 머리카락을 그리는 브러시도 프리셋으로 들어 있습니다. 픽셀 모드를 켜면 안티에일리어싱 없이 한 픽셀씩 또렷한 선이 됩니다.",
-    "top.unique.brush.title": "커스텀 브러시",
+    "top.unique.brush.title": "브러시 사용자 지정"
     "top.unique.tone.tights": "스타킹 20D·40D, 타이츠 80D",
     "top.unique.tone.hatch": "격자",
     "top.unique.tone.halftone": "망점",
@@ -741,21 +729,18 @@
     "top.unique.fill.s2": "파츠마다 선 그리기",
     "top.unique.fill.note": "3과 4는 모두 손으로 칠한 것이 아니라 앱이 자동 채색한 그림입니다. 3은 그림자·하이라이트·2차 그림자의 선화 색상과 채우기 색상을 애니메이션 원화의 색 구분에 자주 쓰는 색으로 설정해 자동 채색한 예입니다. 4는 파츠의 색을 1의 색으로 바꿔 다시 자동 채색한 그림으로, 선화 색상을 \"채우기 색상과 동일\"로 해 두어 경계선도 채우기 색이 되었습니다.",
     "top.unique.fill.body": "자동 채색 설정에서 파츠별 색을 정한 뒤, 전용 선화 레이어에 그린 영역을 한꺼번에 채울 수 있습니다.",
-    "top.unique.bucket.kicker": "작은 틈도 형태를 무너뜨리지 않고 연결",
-    "top.unique.bucket.title": "버킷 채우기",
-    "top.unique.bucket.body": "선으로 둘러싸인 영역을 한 번 탭해 한꺼번에 채울 수 있습니다.",
-    "top.unique.bucket.detail": "“끊긴 선을 이어서 채우기”를 켜면 선의 양 끝 주변에서 방향과 곡률을 읽고, 원래 흐름대로 선을 연장해 만나는 지점에서 닫습니다. 조금 더 긴 구간을 부드럽게 처리해 손떨림의 영향을 줄입니다. 설정의 “버킷 채우기”에서 켤 수 있습니다.",
-    "top.unique.bucket.round": "C자 선과 얼굴 윤곽은 둥근 모양을 유지합니다.",
-    "top.unique.bucket.corner": "직각으로 만나야 하는 선은 뾰족한 모서리를 유지합니다.",
-    "top.unique.bucket.edge": "캔버스 가장자리에서 잘린 선도 곡선을 따라 가장자리까지 이어집니다.",
-    "top.unique.bucket.scope": "같은 연결 기능은 올가미 채우기의 “둘러싼 영역 채우기” 모드와 자동 채색에도 적용됩니다. 선택 도구의 “선에 맞추기”는 별도의 기능입니다.",
-    "top.unique.bucket.visualLabel": "선 연결 동작 이미지",
-    "top.unique.bucket.visualAlt": "끊어진 C자 선이 곡선을 유지하며 닫히고 안쪽이 채워지는 전후 이미지",
-    "top.unique.bucket.visualCaption": "왼쪽: 선이 끊어진 상태. 오른쪽: 선의 흐름을 유지해 닫은 뒤 안쪽을 채운 상태.",
+    "top.unique.bucket.kicker": "채울 경계만 보완하고, 선화는 그대로 둡니다."
+    "top.unique.bucket.title": "끊긴 선을 이어서 채우기"
+    "top.unique.bucket.body": "채우기 전에 선 사이의 틈을 보완하므로 원래 선화를 덧그리거나 수정하지 않고도 채워지는 영역을 깔끔하게 만들 수 있습니다."
+    "top.unique.bucket.detail": "윤곽이 열려 있거나 선의 끝이 다른 선에 조금 못 미쳐 멈춘 경우, 선 끝의 방향과 곡률을 따라 임시 채우기 경계를 만듭니다. 끊긴 원은 둥글게, 두 직선은 날카로운 모서리로 닫힙니다. 이 경계는 채울 영역을 판단할 때만 사용되며 원래 선화는 바뀌지 않습니다. 버킷 채우기 설정에서 켤 수 있습니다."
+    "top.unique.bucket.round": "C자와 반원 윤곽의 곡선을 그대로 유지합니다"
+    "top.unique.bucket.corner": "직각으로 만나는 선은 모서리를 유지해 닫습니다"
+    "top.unique.bucket.edge": "캔버스 가장자리에서 잘린 윤곽도 곡선을 따라 닫습니다"
+    "top.unique.bucket.scope": "같은 보완 처리는 올가미 채우기의 '닫힌 영역 채우기'와 자동 채우기에서도 사용할 수 있습니다. 선택 도구의 '선에 맞추기'와는 별개의 기능입니다."
     "top.unique.fill.captureCaption": "파츠별 색을 설정하는 자동 채색 화면",
     "top.unique.fill.body2": "설정에서 파츠의 색을 바꾼 뒤 자동 채색을 다시 실행하면 모든 프레임이 새 색으로 한 번에 다시 칠해집니다. 프로젝트를 공유할 때 자동 채색 설정도 함께 보낼 수 있어서, 원화에 파츠별 범위의 선을 그리는 사람과 채색할 색을 정하는 사람이 작업을 나눠 몇 번이든 주고받을 수 있습니다. 색을 바꿔 돌려보내도 파츠를 다시 지정할 필요가 없습니다.",
     "top.unique.title": "NIARIM의 추천 기능",
-    "top.unique.lead": "아래 예시는 실제 앱 화면과 그리기 결과, 기능의 작동 원리 이미지로 구성되어 있습니다.",
+    "top.unique.lead": "아래 예시에서는 앱의 실제 화면과 그리기 결과를 소개합니다."
     "top.unique.lineart.title": "자동 선화",
     "top.unique.lineart.body": "러프에서 형태를 유지한 깔끔한 선화를 만듭니다. 가까이 나란히 있는 선은 하나로 합치지 않고 따로 남깁니다.",
     "top.unique.lineart.before": "러프",
@@ -867,7 +852,7 @@
     "top.unique.brush.pixelOn": "Activé",
     "top.unique.brush.pixelOff": "Désactivé",
     "top.unique.brush.body": "Créez des pinceaux à votre goût en combinant contour, mode pliage, pression, effilés, mélange des couleurs, mode pixel et plus encore. Avec le mode pliage, le trait se retourne dans les courbes avec une ligne de pli et un contour. Il existe cinq types de pliage : Ondulation en plongée met devant la partie tracée en premier, Ondulation en contre-plongée celle tracée ensuite, et Boucle à droite et Boucle à gauche s’enroulent vers la droite ou la gauche du sens du trait ; le cinquième est Boucle en croissant (ci-dessous avec les pinceaux ruban rouges). Des pinceaux pour dessiner les cheveux, comme Frange et Boucle en croissant, sont fournis en préréglages. Avec le mode pixel, les traits sont nets pixel par pixel, sans anticrénelage.",
-    "top.unique.brush.title": "Pinceaux personnalisés",
+    "top.unique.brush.title": "Personnalisation des pinceaux"
     "top.unique.tone.tights": "Collant voile 20D, semi-opaque 40D et opaque 80D",
     "top.unique.tone.hatch": "Hachures croisées",
     "top.unique.tone.halftone": "Points de demi-teinte",
@@ -898,21 +883,18 @@
     "top.unique.fill.s2": "Tracer chaque partie sur son calque",
     "top.unique.fill.note": "Ni l’étape 3 ni l’étape 4 ne sont peintes à la main : l’application les a remplies toutes les deux. L’étape 3 est un exemple où les couleurs du trait et du remplissage des ombres, du reflet et de l’ombre secondaire sont réglées sur celles qu’on utilise souvent pour marquer les dessins clés en animation. L’étape 4 est le même dessin rempli à nouveau après avoir donné aux parties les couleurs de l’étape 1 ; avec la couleur du trait « Identique au remplissage », les limites prennent aussi la couleur du remplissage.",
     "top.unique.fill.body": "Définissez une couleur par partie dans les réglages du remplissage auto, puis remplissez les zones tracées sur des calques dédiés.",
-    "top.unique.bucket.kicker": "Comblez les petites coupures sans déformer la forme",
-    "top.unique.bucket.title": "Pot de peinture",
-    "top.unique.bucket.body": "Touchez une zone délimitée par le trait pour la remplir entièrement en une fois.",
-    "top.unique.bucket.detail": "Activez « Relier les traits ouverts et remplir » : NIARIM lit la direction et la courbure près des deux extrémités, puis prolonge les traits dans leur continuité jusqu’à fermer l’ouverture. La lecture est lissée sur un segment un peu plus long pour réduire l’effet des tremblements de la main. L’option se trouve dans Paramètres → Pot de peinture.",
-    "top.unique.bucket.round": "Les formes en C et les contours du visage restent arrondis.",
-    "top.unique.bucket.corner": "Les traits qui se rejoignent à angle droit gardent un angle net.",
-    "top.unique.bucket.edge": "Les traits coupés par le bord du canevas suivent leur courbe jusqu’au bord.",
-    "top.unique.bucket.scope": "La même jonction est disponible dans le mode « Remplir les zones fermées » du remplissage au lasso et dans le remplissage auto. L’option « Accrocher aux traits » de l’outil de sélection est différente.",
-    "top.unique.bucket.visualLabel": "Principe de la jonction des traits",
-    "top.unique.bucket.visualAlt": "Illustration avant-après montrant un trait en C ouvert refermé en suivant sa courbe, avec la zone intérieure remplie",
-    "top.unique.bucket.visualCaption": "À gauche : le trait est ouvert. À droite : sa courbe est prolongée pour fermer la zone avant le remplissage.",
+    "top.unique.bucket.kicker": "Seule la limite de remplissage est complétée. Le trait reste intact."
+    "top.unique.bucket.title": "Relier les traits ouverts et remplir"
+    "top.unique.bucket.body": "Les petites ouvertures sont refermées pour le remplissage, sans ajouter ni modifier de traits sur le dessin d’origine."
+    "top.unique.bucket.detail": "Lorsqu’un contour reste ouvert ou qu’un trait s’arrête juste avant un autre, NIARIM crée une limite temporaire qui suit la direction et la courbure de son extrémité. Un cercle interrompu reste rond et deux traits droits se rejoignent en angle net. Cette limite sert uniquement à déterminer la zone à remplir ; le dessin au trait d’origine reste inchangé. Activez l’option dans les réglages du pot de peinture."
+    "top.unique.bucket.round": "Les contours en C et les demi-cercles gardent leur courbe"
+    "top.unique.bucket.corner": "Les angles droits restent nets aux jonctions"
+    "top.unique.bucket.edge": "Les contours coupés par le bord du canevas se referment en suivant leur courbe"
+    "top.unique.bucket.scope": "La même liaison est disponible dans le mode « Remplir la zone fermée » du remplissage au lasso et dans le remplissage automatique. L’option « Accrocher aux traits » de la sélection est différente."
     "top.unique.fill.captureCaption": "Réglages du remplissage auto pour choisir la couleur de chaque partie",
     "top.unique.fill.body2": "Changez la couleur d’une partie dans les réglages, relancez le remplissage auto, et toutes les images sont remplies d’un coup avec la nouvelle couleur. Le projet partagé peut emporter ses réglages de remplissage auto : la personne qui trace les contours des parties sur les dessins clés et celle qui choisit les couleurs peuvent ainsi se renvoyer le travail autant de fois que nécessaire, sans jamais réattribuer les parties.",
     "top.unique.title": "Fonctions phares de NIARIM",
-    "top.unique.lead": "Les exemples ci-dessous réunissent de véritables écrans et résultats de dessin de l’application, ainsi que des schémas explicatifs.",
+    "top.unique.lead": "Les exemples ci-dessous montrent les écrans réels de l’application et les résultats du dessin."
     "top.unique.lineart.title": "Encrage automatique",
     "top.unique.lineart.body": "Transforme une esquisse en encrage net qui garde les formes. Les traits proches restent séparés au lieu de se fondre en un seul.",
     "top.unique.lineart.before": "Esquisse",
@@ -1024,7 +1006,7 @@
     "top.unique.brush.pixelOn": "Activado",
     "top.unique.brush.pixelOff": "Desactivado",
     "top.unique.brush.body": "Crea pinceles a tu gusto combinando contorno, modo de pliegue, presión, entrada y salida, mezcla de color, modo píxel y más. Con el modo de pliegue activado, el trazo se da la vuelta en las curvas con una línea de pliegue y un contorno. Hay cinco tipos de pliegue: Onda (vista superior) pone delante la parte dibujada primero, Onda (contrapicado) la dibujada después, y Rizo a la derecha y Rizo a la izquierda se enrollan hacia la derecha o la izquierda del sentido del trazo; el quinto es Rizo de media luna (abajo, con los pinceles de cinta roja). Se incluyen como preajustes pinceles para dibujar pelo, como Flequillo y Rizo de media luna. Con el modo píxel activado, las líneas salen nítidas píxel a píxel, sin suavizado.",
-    "top.unique.brush.title": "Pinceles personalizados",
+    "top.unique.brush.title": "Personalización de pinceles"
     "top.unique.tone.tights": "Medias 20D, medias opacas 40D y 80D",
     "top.unique.tone.hatch": "Tramado",
     "top.unique.tone.halftone": "Puntos de semitono",
@@ -1055,21 +1037,18 @@
     "top.unique.fill.s2": "Trazar cada parte en su capa",
     "top.unique.fill.note": "Ni el paso 3 ni el paso 4 están pintados a mano: los rellenó la aplicación. El paso 3 es un ejemplo con el color del trazo y del relleno de las sombras, el brillo y la segunda sombra en los colores que se suelen usar para marcar los dibujos clave de animación. El paso 4 es el mismo dibujo rellenado de nuevo tras cambiar los colores de las partes por los del paso 1; como el color del trazo está en «Igual que el relleno», las líneas de los límites también toman el color del relleno.",
     "top.unique.fill.body": "Elige un color para cada parte en los ajustes de relleno automático y rellena las zonas trazadas en capas de línea dedicadas.",
-    "top.unique.bucket.kicker": "Cierra pequeñas aberturas sin deformar la forma",
-    "top.unique.bucket.title": "Relleno de cubeta",
-    "top.unique.bucket.body": "Toca dentro de una zona delimitada por líneas para rellenarla de una sola vez.",
-    "top.unique.bucket.detail": "Activa «Unir líneas abiertas y rellenar»: NIARIM lee la dirección y la curvatura cerca de ambos extremos y prolonga los trazos siguiendo su recorrido hasta cerrar la abertura. Suaviza un tramo algo más largo para reducir la influencia de los pequeños temblores de la mano. Puedes activarlo en Ajustes → Relleno de cubeta.",
-    "top.unique.bucket.round": "Las formas en C y los contornos del rostro mantienen su redondez.",
-    "top.unique.bucket.corner": "Las líneas que deben unirse en ángulo recto conservan una esquina marcada.",
-    "top.unique.bucket.edge": "Los trazos cortados por el borde del lienzo siguen su curva hasta el borde.",
-    "top.unique.bucket.scope": "La misma unión está disponible en «Rellenar áreas cerradas» del relleno con lazo y en el relleno automático. «Ajustar a las líneas» de la herramienta de selección es una función distinta.",
-    "top.unique.bucket.visualLabel": "Cómo se unen las líneas",
-    "top.unique.bucket.visualAlt": "Ilustración de antes y después: una línea en C abierta se cierra siguiendo su curva y se rellena el interior",
-    "top.unique.bucket.visualCaption": "Izquierda: la línea está abierta. Derecha: se prolonga la curva para cerrar el área antes de rellenarla.",
+    "top.unique.bucket.kicker": "Solo se completa el límite del relleno. El trazo original no cambia."
+    "top.unique.bucket.title": "Unir líneas abiertas y rellenar"
+    "top.unique.bucket.body": "Los pequeños huecos se cierran para realizar el relleno, sin añadir ni modificar trazos en el dibujo original."
+    "top.unique.bucket.detail": "Cuando un contorno queda abierto o un trazo termina justo antes de otra línea, NIARIM crea un límite temporal que sigue la dirección y la curvatura del extremo. Los círculos interrumpidos conservan su forma redonda y dos líneas rectas se unen en una esquina definida. Este límite solo determina el área que se rellena; el dibujo original permanece intacto. Actívalo en los ajustes del cubo de pintura."
+    "top.unique.bucket.round": "Los contornos en C y los semicírculos mantienen su curva"
+    "top.unique.bucket.corner": "Las uniones en ángulo recto conservan las esquinas"
+    "top.unique.bucket.edge": "Los contornos cortados por el borde del lienzo se cierran siguiendo la curva"
+    "top.unique.bucket.scope": "La misma unión está disponible en el modo «Rellenar área cerrada» del relleno con lazo y en el relleno automático. «Ajustar a líneas» de la selección es una función distinta."
     "top.unique.fill.captureCaption": "Ajustes de relleno automático para elegir el color de cada parte",
     "top.unique.fill.body2": "Si cambias el color de una parte en los ajustes y vuelves a ejecutar el relleno automático, todos los fotogramas se rellenan a la vez con el nuevo color. Al compartir un proyecto, sus ajustes de relleno automático pueden ir con él, así que quien traza los contornos de las partes en los dibujos clave y quien elige los colores pueden pasarse el trabajo tantas veces como haga falta, sin volver a asignar las partes.",
     "top.unique.title": "Funciones destacadas de NIARIM",
-    "top.unique.lead": "Los ejemplos siguientes combinan pantallas y resultados de dibujo reales de la aplicación con esquemas explicativos.",
+    "top.unique.lead": "Los ejemplos siguientes muestran pantallas reales de la aplicación y resultados de dibujo."
     "top.unique.lineart.title": "Entintado automático",
     "top.unique.lineart.body": "Convierte un boceto en un entintado limpio que conserva las formas. Las líneas cercanas siguen separadas en vez de fundirse en una.",
     "top.unique.lineart.before": "Boceto",

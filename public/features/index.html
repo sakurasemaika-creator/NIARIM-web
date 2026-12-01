@@ -6,7 +6,7 @@
     <title>NIARIMのおすすめ機能 | NIARIM</title>
     <meta
       name="description"
-      content="カスタムブラシ、自動線画、墨溜まり、混色、自動塗りなど、NIARIMのおすすめ機能を実際の画面と描画結果で紹介します。"
+      content="ブラシカスタム、自動線画、墨溜まり、混色、自動塗りなど、NIARIMのおすすめ機能を実際の画面と描画結果で紹介します。"
     />
     <meta name="robots" content="index,follow" />
     <link rel="canonical" href="https://niarim.miranima-studio.com/features/" />
@@ -15,7 +15,7 @@
     <meta property="og:title" content="NIARIMのおすすめ機能 | NIARIM" />
     <meta
       property="og:description"
-      content="カスタムブラシ、自動線画、墨溜まり、混色、自動塗りなど、NIARIMのおすすめ機能を実際の画面と描画結果で紹介します。"
+      content="ブラシカスタム、自動線画、墨溜まり、混色、自動塗りなど、NIARIMのおすすめ機能を実際の画面と描画結果で紹介します。"
     />
     <meta
       property="og:url"
@@ -31,7 +31,7 @@
     <meta name="twitter:title" content="NIARIMのおすすめ機能 | NIARIM" />
     <meta
       name="twitter:description"
-      content="カスタムブラシ、自動線画、墨溜まり、混色、自動塗りなど、NIARIMのおすすめ機能を実際の画面と描画結果で紹介します。"
+      content="ブラシカスタム、自動線画、墨溜まり、混色、自動塗りなど、NIARIMのおすすめ機能を実際の画面と描画結果で紹介します。"
     />
     <meta
       name="twitter:image"
@@ -158,14 +158,14 @@
         </header>
         <div class="tp-unique-list">
           <article class="tp-feature tp-feature--wide">
-            <h3 data-i18n="top.unique.brush.title">カスタムブラシ</h3>
+            <h3 data-i18n="top.unique.brush.title">ブラシカスタム</h3>
             <p data-i18n="top.unique.brush.body">
               ブラシは、縁取り・折り畳みモード・筆圧・入り抜き・混色・ドット絵モードなどを組み合わせて、自分好みに作れます。折り畳みモードをオンにすると、線が曲がる所で折り返し、折り目の線と縁取りが付きます。折り畳みタイプは5つで、ウェーブ俯瞰は先に描いた側を、ウェーブ煽りは後に描いた側を手前にし、右巻き・左巻きは描く向きの右・左へ巻き込みます（もう1つは三日月カール。上の例は赤いリボンのブラシ）。前髪・三日月カールヘアなど、髪の毛を描くためのブラシもプリセットとして入っています。ドット絵モードをオンにすると、アンチエイリアスの無い、1ピクセルずつくっきりした線になります。
             </p>
             <div
               class="tp-brush-sheet"
               role="group"
-              aria-label="カスタムブラシ"
+              aria-label="ブラシカスタム"
               data-i18n-attr="aria-label:top.unique.brush.title"
             >
               <div class="tp-brush-group tp-brush-group--fold">
@@ -453,40 +453,23 @@
         <article class="tp-bucket-feature" aria-labelledby="tp-bucket-title">
           <div class="tp-bucket-copy">
             <p class="tp-bucket-kicker" data-i18n="top.unique.bucket.kicker">
-              線の小さなすき間も、形を崩さず
+              塗り範囲だけを補完。線画はそのまま。
             </p>
-            <h3 id="tp-bucket-title" data-i18n="top.unique.bucket.title">バケツ塗り</h3>
+            <h3 id="tp-bucket-title" data-i18n="top.unique.bucket.title">途切れた線をつないで塗る</h3>
             <p data-i18n="top.unique.bucket.body">
-              線で囲まれた領域を、タップひとつでまとめて塗りつぶせます。
+              線のすき間を閉じてから塗るので、線画の描き足しや修正をせずに、塗り範囲だけを整えられます。
             </p>
             <p data-i18n="top.unique.bucket.detail">
-              「途切れた線をつないで塗る」をオンにすると、線の両端近くから向きと曲がり具合を読み取り、その流れのまま線を延ばして、交わるところで閉じます。少し長めの区間をならして読み取るため、手ぶれに引っ張られにくくなっています。設定画面の「バケツ塗り」からオンにできます。
+              線の始点と終点が離れていたり、線の端が別の線の手前で止まっていたりするときに、端の向きと曲がり具合を保って補助境界をつくり、塗り範囲を閉じます。途切れた円は円のまま、2本の直線は角のまま閉じます。この補助境界は塗り範囲の判定にだけ使われ、元の線画は変わりません。設定画面の「バケツ塗り」からオンにできます。
             </p>
           </div>
-          <figure class="tp-bucket-visual">
-            <span class="tp-bucket-visual-label" data-i18n="top.unique.bucket.visualLabel">
-              接続の動作イメージ
-            </span>
-            <img
-              src="/assets/images/engine/bucket-gap-join.svg"
-              width="1000"
-              height="480"
-              alt="少し開いたC字の線が、曲がりを保ったまま閉じて内側を塗る前後の比較イメージ"
-              data-i18n-attr="alt:top.unique.bucket.visualAlt"
-              loading="lazy"
-              decoding="async"
-            />
-            <figcaption data-i18n="top.unique.bucket.visualCaption">
-              左：線の端が開いた状態。右：線の流れを保ってつなぎ、閉じた領域を塗った状態。
-            </figcaption>
-          </figure>
           <ul class="tp-bucket-callouts">
-            <li data-i18n="top.unique.bucket.round">C字や顔の輪郭は、丸みを保ってつながる</li>
-            <li data-i18n="top.unique.bucket.corner">直角に交わる線は、角を保って閉じる</li>
-            <li data-i18n="top.unique.bucket.edge">キャンバス端で切れた線も、曲がりに沿って端までつなぐ</li>
+            <li data-i18n="top.unique.bucket.round">C字や半円の輪郭も、丸みを保って塗り範囲を閉じる</li>
+            <li data-i18n="top.unique.bucket.corner">直角に交わる線は、角を保って塗り範囲を閉じる</li>
+            <li data-i18n="top.unique.bucket.edge">キャンバス端で切れた輪郭も、曲線に沿って塗り止める</li>
           </ul>
           <p class="tp-bucket-scope" data-i18n="top.unique.bucket.scope">
-            同じ補完処理は投げ縄塗りの「囲って塗る」と自動塗りにも対応。選択ツールの「線に吸着」は別の機能です。
+            同じ補完処理は投げ縄塗りの「囲って塗る」と自動塗りにも対応します。選択ツールの「線に吸着」は別の機能です。
           </p>
         </article>
 
