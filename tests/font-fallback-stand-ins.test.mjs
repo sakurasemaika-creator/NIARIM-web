@@ -45,6 +45,7 @@ function faceRange(sheet, family) {
 
 const LOCAL_ONLY_SUPPLEMENTS = {
   HakkouMinchoCJKFallback: [0x63fa], // 「揺」 in the synchronized Japanese Help copy
+  KuramubonCJKFallback: [0x629c], // 「抜」 in the Japanese Help heading
 };
 
 for (const [subset, standIn, sizeAdjust] of [
