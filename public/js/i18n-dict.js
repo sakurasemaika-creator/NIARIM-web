@@ -173,9 +173,9 @@
       "meta.contact.description":
         "NIARIMへのお問い合わせはこちらから。不具合報告・機能要望・使い方に関するご質問を受け付けています。",
 
-      "meta.features.title": "機能紹介 | NIARIM",
+      "meta.features.title": "NIARIMのおすすめ機能 | NIARIM",
       "meta.features.description":
-        "NIARIMの描画・アニメーション・編集・音声・書き出し機能をご紹介します。",
+        "カスタムブラシ、自動線画、墨溜まり、混色、自動塗りなど、NIARIMならではの機能を実際の画面と描画結果で紹介します。",
       "featuresPage.eyebrow": "Features",
       "featuresPage.title": "NIARIMでできること",
       "featuresPage.lead":
@@ -506,9 +506,9 @@
       "meta.contact.description":
         "Get in touch with the NIARIM team for bug reports, feature requests, or usage questions.",
 
-      "meta.features.title": "Features | NIARIM",
+      "meta.features.title": "NIARIM Featured Tools | NIARIM",
       "meta.features.description":
-        "Explore NIARIM’s drawing, animation, editing, audio, and export features.",
+        "Explore NIARIM’s distinctive tools with real app screens and drawing results, including custom brushes, automatic line art, ink pooling, color mixing and auto fill.",
       "featuresPage.eyebrow": "Features",
       "featuresPage.title": "What You Can Do with NIARIM",
       "featuresPage.lead":
