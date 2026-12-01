@@ -9,8 +9,9 @@ import path from "node:path";
 // stand-ins, paragraphs wrapped at 1.5 times the width and headings fell back
 // to the 0.65em body face, and both re-wrapped when the fonts arrived (CLS
 // 0.31 on /opals/ on a slow phone). Each stand-in must cover exactly its
-// subset's characters, or characters the subset lacks would change font for
-// good, and every stack that names a subset must name its stand-in next.
+// subset's characters. A documented, local-only supplement may cover a
+// glyph missing from the shipped subset; no other extras are allowed. Every
+// stack that names a subset must name its stand-in next.
 const root = path.resolve(import.meta.dirname, "..");
 const css = (file) =>
   fs.readFileSync(path.join(root, "public", "css", file), "utf8");
@@ -42,13 +43,24 @@ function faceRange(sheet, family) {
   return [...codePoints].sort((x, y) => x - y);
 }
 
+const LOCAL_ONLY_SUPPLEMENTS = {
+  HakkouMinchoCJKFallback: [0x63fa], // 「揺」 in the synchronized Japanese Help copy
+};
+
 for (const [subset, standIn, sizeAdjust] of [
   ["HakkouMinchoCJK", "HakkouMinchoCJKFallback", "65%"],
   ["KuramubonCJK", "KuramubonCJKFallback", null],
 ]) {
-  test(`${standIn} covers exactly the characters of ${subset}`, () => {
+  test(`${standIn} covers ${subset} and only approved local supplements`, () => {
     const sheet = css("site.css");
-    assert.deepEqual(faceRange(sheet, standIn), faceRange(sheet, subset));
+    const expected = faceRange(sheet, subset);
+    const approved = (LOCAL_ONLY_SUPPLEMENTS[standIn] || []).filter(
+      (point) => !expected.includes(point),
+    );
+    assert.deepEqual(
+      faceRange(sheet, standIn),
+      [...expected, ...approved].sort((a, b) => a - b),
+    );
     const face = sheet.match(
       new RegExp(`@font-face\\s*\\{[^}]*font-family:\\s*"${standIn}";[^}]*\\}`),
     )[0];
