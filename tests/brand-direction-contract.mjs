@@ -24,10 +24,9 @@ const pageFiles = pages.filter((path) => {
     return false;
   }
 });
-// Every stylesheet of a page is one of the consolidated files: the shared
-// /css/site.css plus the page's own file (the three standalone pages link only
-// their own file). The art direction (formerly brand-direction-2026.css) is
-// part of site.css and of those standalone files.
+// Most public pages load site.css plus their own page stylesheet.
+// The Guide additionally shares features.css because its feature introductions
+// reuse the same app-capture and feature-card presentation.
 const STANDALONE = {
   "404.html": "/css/pages/404.css",
   "account-deletion/index.html": "/css/pages/account-deletion.css",
@@ -42,6 +41,16 @@ for (const path of pageFiles) {
     .filter((href) => href.startsWith("/css/"));
   if (STANDALONE[path]) {
     assert.deepEqual(sheets, [STANDALONE[path]], path);
+  } else if (path === "help/index.html") {
+    assert.deepEqual(
+      sheets,
+      [
+        "/css/site.css",
+        "/css/pages/features.css",
+        "/css/pages/help.css",
+      ],
+      path + ": the Guide shares feature styles before its Help overrides",
+    );
   } else {
     assert.equal(sheets.length, 2, path + ": " + sheets.join(" "));
     assert.equal(sheets[0], "/css/site.css", path + ": site.css comes first");
