@@ -1951,7 +1951,7 @@ body:has(.capture-viewer[open]) {
 }
 
 #main .tp-feature p {
-  max-width: var(--measure-text);
+  max-width: none;
   margin: 10px 0 0;
   color: var(--ink-2);
   font: 400 var(--fs-body) / 1.85 var(--font-sans);
@@ -2204,7 +2204,7 @@ body:has(.capture-viewer[open]) {
 }
 
 #main .tp-fill-text {
-  max-width: 44em;
+  max-width: none;
 }
 
 #main .tp-fill-text h3 {
@@ -2214,7 +2214,7 @@ body:has(.capture-viewer[open]) {
 }
 
 #main .tp-fill-text p {
-  max-width: var(--measure-text);
+  max-width: none;
   margin: 10px 0 0;
   color: var(--ink-2);
   font: 400 var(--fs-body) / 1.85 var(--font-sans);
@@ -2398,7 +2398,7 @@ body:has(.capture-viewer[open]) {
 }
 
 #main .tp-subnote {
-  max-width: min(44em, var(--measure-text));
+  max-width: none;
   margin: 8px 0 0;
   color: var(--ink-2);
   font: 400 var(--fs-body) / 1.85 var(--font-sans);
