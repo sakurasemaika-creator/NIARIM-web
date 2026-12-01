@@ -13,12 +13,9 @@ assert.match(js, /className = "feature-pair"/);
 assert.match(js, /pair\.append\(copyColumn, stack\)/);
 assert.match(js, /copyColumn\.append\(narrative\)/);
 assert.match(js, /stack\.append\(diagram\)/);
-// The Features page pairs each section's captures with its text in
-// .nr-feature-duo (pc-paired-captures.js) before user-request-fixes.js looks
-// for loose diagrams, so no .feature-pair is built today (checked in the
-// browser at 390 and 1366px in seven languages, 2026-11-24). Its grid rules
-// matched nothing and went with the stylesheet consolidation; what stays is
-// that no layer forces the old grid back onto the sections.
+// The Features page now uses the homepage's curated .tp-* showcase rather
+// than the old .feature-section catalogue. Keep the retired pair-layout grid
+// from being reintroduced by a broad selector.
 assert.doesNotMatch(
   css,
   /\.features-header ~ \.feature-section\s*\{[\s\S]*?display:\s*grid\s*!important/,
