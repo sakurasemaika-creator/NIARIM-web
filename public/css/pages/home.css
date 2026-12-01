@@ -2628,7 +2628,3 @@ body:has(.capture-viewer[open]) {
   color: var(--ink-2);
   font: 400 var(--fs-small) / 1.8 var(--font-sans);
 }
-/* The wide brush text keeps a readable line length. */
-#main .tp-feature--wide > p {
-  max-width: min(44em, var(--measure-text));
-}
