@@ -94,10 +94,10 @@
         "ブラシ・フォント・スタンプにピクセルモードを適用できます。アンチエイリアスを取り除き、くっきりとしたドット絵風の表現に。スタンプをピクセルモードで加工して、ドット絵風の素材として使うこともできます。",
       "narrative.advanced.9.heading": "描画フィルター",
       "narrative.advanced.9.body":
-        "レイヤーごとにフィルターを適用できます。ぼかし、シャープ、アンシャープマスク、トーンカーブ、レベル補正、周辺減光、ノイズ、レトロアニメ、ブラウン管、アニメ風加工、縁取り、ドット絵、魚眼レンズ、質感変更、背景馴染ませなど。さらに、眼鏡断層フィルターでは、レンズの度数によってレンズ越しの景色がどのように歪んで見えるかを再現できます。",
+        "レイヤーごとにフィルターを適用できます。ぼかし、シャープ、アンシャープマスク、トーンカーブ、レベル補正、周辺減光、ノイズ、レトロアニメ、ブラウン管、モニター風、アニメ風加工、縁取り、ドット絵、魚眼レンズ、質感変更、背景馴染ませなど。さらに、眼鏡断層フィルターでは、レンズの度数によってレンズ越しの景色がどのように歪んで見えるかを再現できます。",
       "narrative.advanced.10.heading": "演出フィルター",
       "narrative.advanced.10.body":
-        "こちらはフレームやシーンごとに適用できる映像効果です。複数フレームをまとめて処理できるので、作品全体や一つのシーンに同じ演出を加えることもできます。ノイズや雨、ホログラムや金属のような光沢をまとわせる質感変更などの演出を重ねて、作品全体の雰囲気を仕上げられます。レイヤーを直接加工するなら描画フィルター。フレームやシーン全体を演出するなら演出フィルター。用途に合わせて使い分けられます。",
+        "こちらはフレームやシーンごとに適用できる映像効果です。複数フレームをまとめて処理できるので、作品全体や一つのシーンに同じ演出を加えることもできます。ノイズや雨、モニター越しに見たような質感にするモニター風、ホログラムや金属のような光沢をまとわせる質感変更などの演出を重ねて、作品全体の雰囲気を仕上げられます。レイヤーを直接加工するなら描画フィルター。フレームやシーン全体を演出するなら演出フィルター。用途に合わせて使い分けられます。",
 
       "narrative.save.1.heading": "作品を軽く。制作を快適に。",
       "narrative.save.1.body":
@@ -255,10 +255,10 @@
         "Apply pixel mode to brushes, fonts, and stamps. It removes anti-aliasing for a crisp, pixel-art look. You can even process a stamp in pixel mode to use it as pixel-art-style material.",
       "narrative.advanced.9.heading": "Draw filters",
       "narrative.advanced.9.body":
-        "Apply a filter to each layer. Blur, sharpen, unsharp mask, tone curve, levels, vignette, noise, retro anime, CRT, anime-style, outline, pixel art, fisheye lens, texture, background blend, and more. The Lens Distortion filter can even reproduce how the view through a lens looks distorted, depending on the strength of the lens.",
+        "Apply a filter to each layer. Blur, sharpen, unsharp mask, tone curve, levels, vignette, noise, retro anime, CRT, monitor screen, anime-style, outline, pixel art, fisheye lens, texture, background blend, and more. The Lens Distortion filter can even reproduce how the view through a lens looks distorted, depending on the strength of the lens.",
       "narrative.advanced.10.heading": "Effect filters",
       "narrative.advanced.10.body":
-        "These are visual effects you can apply per frame or per scene. Since multiple frames can be processed together, you can add the same effect across an entire piece or a single scene. Layer on effects like noise, rain, or Texture (which adds a holographic or metallic sheen) to finish the mood of the whole piece. Use a draw filter when you want to work on a layer directly; use an effect filter when you want to direct a whole frame or scene. Pick whichever fits what you’re doing.",
+        "These are visual effects you can apply per frame or per scene. Since multiple frames can be processed together, you can add the same effect across an entire piece or a single scene. Layer on effects like noise, rain, Monitor Screen (which makes the picture look as if seen on a screen), or Texture (which adds a holographic or metallic sheen) to finish the mood of the whole piece. Use a draw filter when you want to work on a layer directly; use an effect filter when you want to direct a whole frame or scene. Pick whichever fits what you’re doing.",
 
       "narrative.save.1.heading":
         "Keep your work light. Keep creating comfortably.",
@@ -408,10 +408,10 @@
         "可以为画笔、字体、图章应用像素模式。去除抗锯齿，呈现出清晰的像素画风格。也可以用像素模式处理图章，将其作为像素风格的素材使用。",
       "narrative.advanced.9.heading": "绘图滤镜",
       "narrative.advanced.9.body":
-        "可以为每个图层应用滤镜。模糊、锐化、USM锐化、色调曲线、色阶、暗角、噪点、复古动漫、老电视、动漫风格、描边、像素画、鱼眼镜头、质感变换、背景融入等等。此外，眼镜断层滤镜还能再现透过不同度数镜片观察景物时产生的畸变效果。",
+        "可以为每个图层应用滤镜。模糊、锐化、USM锐化、色调曲线、色阶、暗角、噪点、复古动漫、老电视、显示器风格、动漫风格、描边、像素画、鱼眼镜头、质感变换、背景融入等等。此外，眼镜断层滤镜还能再现透过不同度数镜片观察景物时产生的畸变效果。",
       "narrative.advanced.10.heading": "演出滤镜",
       "narrative.advanced.10.body":
-        "这是一种可按帧或按场景应用的影像效果。由于可以一次性处理多个帧，因此能为整部作品或某个场景统一添加相同的演出效果。叠加噪点、下雨，以及带来全息或金属般光泽的质感变换等演出效果，来完成整部作品的氛围。想直接加工图层，就用绘图滤镜；想为整个帧或场景增添演出效果，就用演出滤镜。可根据用途灵活选用。",
+        "这是一种可按帧或按场景应用的影像效果。由于可以一次性处理多个帧，因此能为整部作品或某个场景统一添加相同的演出效果。叠加噪点、下雨、让画面像隔着显示器观看的显示器风格，以及带来全息或金属般光泽的质感变换等演出效果，来完成整部作品的氛围。想直接加工图层，就用绘图滤镜；想为整个帧或场景增添演出效果，就用演出滤镜。可根据用途灵活选用。",
 
       "narrative.save.1.heading": "让作品更轻量，创作更舒适。",
       "narrative.save.1.body":
@@ -554,10 +554,10 @@
         "可以為筆刷、字型、印章套用像素模式。去除反鋸齒，呈現出清晰的像素畫風格。也可以用像素模式處理印章，將其作為像素風格的素材使用。",
       "narrative.advanced.9.heading": "繪圖濾鏡",
       "narrative.advanced.9.body":
-        "可以為每個圖層套用濾鏡。模糊、銳化、USM銳化、色調曲線、色階、暗角、雜訊、復古動漫、老電視、動漫風格、描邊、像素畫、魚眼鏡頭、質感變換、背景融入等等。此外，眼鏡斷層濾鏡還能重現透過不同度數鏡片觀察景物時產生的扭曲效果。",
+        "可以為每個圖層套用濾鏡。模糊、銳化、USM銳化、色調曲線、色階、暗角、雜訊、復古動漫、老電視、螢幕風格、動漫風格、描邊、像素畫、魚眼鏡頭、質感變換、背景融入等等。此外，眼鏡斷層濾鏡還能重現透過不同度數鏡片觀察景物時產生的扭曲效果。",
       "narrative.advanced.10.heading": "特效濾鏡",
       "narrative.advanced.10.body":
-        "這是一種可依影格或依場景套用的影像效果。由於可以一次處理多個影格，因此能為整部作品或某個場景統一加上相同的特效。疊加雜訊、下雨，以及能呈現全息或金屬般光澤的質感變換等特效，來完成整部作品的氛圍。想直接加工圖層，就用繪圖濾鏡；想為整個影格或場景增添特效，就用特效濾鏡。可依用途靈活選用。",
+        "這是一種可依影格或依場景套用的影像效果。由於可以一次處理多個影格，因此能為整部作品或某個場景統一加上相同的特效。疊加雜訊、下雨、讓畫面像隔著螢幕觀看的螢幕風格，以及能呈現全息或金屬般光澤的質感變換等特效，來完成整部作品的氛圍。想直接加工圖層，就用繪圖濾鏡；想為整個影格或場景增添特效，就用特效濾鏡。可依用途靈活選用。",
 
       "narrative.save.1.heading": "讓作品更輕量，創作更舒適。",
       "narrative.save.1.body":
@@ -701,10 +701,10 @@
         "브러시·폰트·스탬프에 픽셀 모드를 적용할 수 있습니다. 안티에일리어싱을 제거해 또렷한 픽셀 아트풍 표현으로. 스탬프를 픽셀 모드로 가공해 픽셀 아트풍 소재로 사용할 수도 있습니다.",
       "narrative.advanced.9.heading": "그리기 필터",
       "narrative.advanced.9.body":
-        "레이어별로 필터를 적용할 수 있습니다. 흐림, 샤프, 언샤프 마스크, 톤 커브, 레벨 보정, 비네트, 노이즈, 레트로 애니메, 브라운관, 애니메 스타일, 테두리, 픽셀 아트, 어안 렌즈, 질감 변경, 배경 어우러짐 등. 게다가 안경 렌즈 왜곡 필터에서는 렌즈 도수에 따라 렌즈 너머의 풍경이 어떻게 왜곡되어 보이는지를 재현할 수 있습니다.",
+        "레이어별로 필터를 적용할 수 있습니다. 흐림, 샤프, 언샤프 마스크, 톤 커브, 레벨 보정, 비네트, 노이즈, 레트로 애니메, 브라운관, 모니터 화면, 애니메 스타일, 테두리, 픽셀 아트, 어안 렌즈, 질감 변경, 배경 어우러짐 등. 게다가 안경 렌즈 왜곡 필터에서는 렌즈 도수에 따라 렌즈 너머의 풍경이 어떻게 왜곡되어 보이는지를 재현할 수 있습니다.",
       "narrative.advanced.10.heading": "연출 필터",
       "narrative.advanced.10.body":
-        "이쪽은 프레임이나 씬 단위로 적용할 수 있는 영상 효과입니다. 여러 프레임을 한 번에 처리할 수 있어, 작품 전체나 하나의 씬에 같은 연출을 더할 수도 있습니다. 노이즈나 비, 홀로그램이나 금속 같은 광택을 입히는 질감 변경 등의 연출을 겹쳐 작품 전체의 분위기를 완성할 수 있습니다. 레이어를 직접 가공하려면 그리기 필터. 프레임이나 씬 전체를 연출하려면 연출 필터. 용도에 맞춰 구분해 사용할 수 있습니다.",
+        "이쪽은 프레임이나 씬 단위로 적용할 수 있는 영상 효과입니다. 여러 프레임을 한 번에 처리할 수 있어, 작품 전체나 하나의 씬에 같은 연출을 더할 수도 있습니다. 노이즈나 비, 모니터 너머로 보는 듯한 질감을 내는 모니터 화면, 홀로그램이나 금속 같은 광택을 입히는 질감 변경 등의 연출을 겹쳐 작품 전체의 분위기를 완성할 수 있습니다. 레이어를 직접 가공하려면 그리기 필터. 프레임이나 씬 전체를 연출하려면 연출 필터. 용도에 맞춰 구분해 사용할 수 있습니다.",
 
       "narrative.save.1.heading": "작품을 가볍게. 제작을 쾌적하게.",
       "narrative.save.1.body":
@@ -857,10 +857,10 @@
         "Appliquez le mode pixel aux pinceaux, polices et tampons. Il supprime l’anticrénelage pour un rendu pixel art net. Vous pouvez même traiter un tampon en mode pixel pour l’utiliser comme matériau de style pixel art.",
       "narrative.advanced.9.heading": "Filtres de dessin",
       "narrative.advanced.9.body":
-        "Appliquez des filtres calque par calque. Flou, netteté, masque flou, courbe de tons, niveaux, vignettage, bruit, anime rétro, CRT, style anime, contour, pixel art, objectif fisheye, changement de texture, fondu avec l’arrière-plan, et plus. Le filtre de distorsion de lentille peut même reproduire la façon dont une scène se déforme lorsqu’elle est vue à travers des verres de différentes puissances.",
+        "Appliquez des filtres calque par calque. Flou, netteté, masque flou, courbe de tons, niveaux, vignettage, bruit, anime rétro, CRT, écran de moniteur, style anime, contour, pixel art, objectif fisheye, changement de texture, fondu avec l’arrière-plan, et plus. Le filtre de distorsion de lentille peut même reproduire la façon dont une scène se déforme lorsqu’elle est vue à travers des verres de différentes puissances.",
       "narrative.advanced.10.heading": "Filtres d’effet",
       "narrative.advanced.10.body":
-        "Ce sont des effets visuels que vous pouvez appliquer par image ou par scène. Comme plusieurs images peuvent être traitées ensemble, vous pouvez ajouter le même effet sur une œuvre entière ou une seule scène. Superposez des effets comme le bruit, la pluie ou le changement de texture, qui donne un éclat holographique ou métallique, pour finaliser l’ambiance de toute l’œuvre. Utilisez un filtre de dessin quand vous voulez travailler directement sur un calque ; utilisez un filtre d’effet quand vous voulez mettre en scène une image ou une scène entière. Choisissez celui qui convient à ce que vous faites.",
+        "Ce sont des effets visuels que vous pouvez appliquer par image ou par scène. Comme plusieurs images peuvent être traitées ensemble, vous pouvez ajouter le même effet sur une œuvre entière ou une seule scène. Superposez des effets comme le bruit, la pluie, l’écran de moniteur (une image vue à travers un écran) ou le changement de texture, qui donne un éclat holographique ou métallique, pour finaliser l’ambiance de toute l’œuvre. Utilisez un filtre de dessin quand vous voulez travailler directement sur un calque ; utilisez un filtre d’effet quand vous voulez mettre en scène une image ou une scène entière. Choisissez celui qui convient à ce que vous faites.",
 
       "narrative.save.1.heading":
         "Gardez votre travail léger. Continuez à créer confortablement.",
@@ -1018,10 +1018,10 @@
         "Aplica el modo píxel a pinceles, fuentes y sellos. Elimina el suavizado para lograr un look de pixel art nítido. Incluso puedes procesar un sello en modo píxel para usarlo como material de estilo pixel art.",
       "narrative.advanced.9.heading": "Filtros de dibujo",
       "narrative.advanced.9.body":
-        "Aplica un filtro a cada capa. Desenfoque, nitidez, máscara de enfoque, curva de tonos, niveles, viñeta, ruido, anime retro, tubo de rayos catódicos, estilo anime, contorno, pixel art, lente ojo de pez, cambio de textura, mimetismo de fondo, y más. Además, el filtro Distorsión de lente puede reproducir cómo se distorsiona el paisaje visto a través de una lente según su graduación.",
+        "Aplica un filtro a cada capa. Desenfoque, nitidez, máscara de enfoque, curva de tonos, niveles, viñeta, ruido, anime retro, tubo de rayos catódicos, pantalla de monitor, estilo anime, contorno, pixel art, lente ojo de pez, cambio de textura, mimetismo de fondo, y más. Además, el filtro Distorsión de lente puede reproducir cómo se distorsiona el paisaje visto a través de una lente según su graduación.",
       "narrative.advanced.10.heading": "Filtros de efecto",
       "narrative.advanced.10.body":
-        "Estos son efectos visuales que puedes aplicar por fotograma o por escena. Como se pueden procesar varios fotogramas juntos, puedes añadir el mismo efecto a toda una obra o a una sola escena. Superpón efectos como ruido, lluvia o el cambio de textura, que envuelve la imagen en un brillo holográfico o metálico, para terminar el ambiente de toda la pieza. Usa un filtro de dibujo cuando quieras trabajar directamente sobre una capa; usa un filtro de efecto cuando quieras dirigir un fotograma o una escena completa. Elige el que se ajuste a lo que estás haciendo.",
+        "Estos son efectos visuales que puedes aplicar por fotograma o por escena. Como se pueden procesar varios fotogramas juntos, puedes añadir el mismo efecto a toda una obra o a una sola escena. Superpón efectos como ruido, lluvia, la pantalla de monitor (una imagen vista a través de una pantalla) o el cambio de textura, que envuelve la imagen en un brillo holográfico o metálico, para terminar el ambiente de toda la pieza. Usa un filtro de dibujo cuando quieras trabajar directamente sobre una capa; usa un filtro de efecto cuando quieras dirigir un fotograma o una escena completa. Elige el que se ajuste a lo que estás haciendo.",
 
       "narrative.save.1.heading":
         "Mantén tu trabajo ligero. Sigue creando cómodamente.",

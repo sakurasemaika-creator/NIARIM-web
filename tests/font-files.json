@@ -57,6 +57,21 @@
     "HakkouMincho-subset.v7-home.woff2": "d1fc36cd3c66ae2df50b86c461077b10ebbdce9dffb4d22b6d2c0f91cd397754",
     "HakkouMincho-subset.v7-pages.woff2": "cdd7b7aaf6126212f68527548ce3d0dc36f50ba694eb88e6a75321c130edd86c",
     "HakkouMincho-subset.v7-legal.woff2": "25e92c4e09654921fe4c54663e17f27682c705872736c5643772feb42919f4e4",
-    "HakkouMincho-subset.v7-rest.woff2": "2197bff0dec9fcfb59b005596b8d50d9d1cf970f2da9a62b5ece25f9b2a8e888"
+    "HakkouMincho-subset.v7-rest.woff2": "2197bff0dec9fcfb59b005596b8d50d9d1cf970f2da9a62b5ece25f9b2a8e888",
+    "NotoSerifKR-subset.v5-kern.woff2": "985a13ceb8d4cb49a1632d6db542b084136649335e52605f89c06c3dfb6d41d8",
+    "NotoSerifKR-subset.v5-home.woff2": "3c6fae7b45a96241074153327d48f573456c9c4dd51f7ae1330e4a6a6af5ca58",
+    "NotoSerifKR-subset.v5-pages.woff2": "01e4cd0209c3a4fded1dc6205607986af408bda79a951f99c8c86f6b2d9f5540",
+    "NotoSerifKR-subset.v5-legal.woff2": "a4406273797cfc6d7c9b082fb74ce2b03a8d1defdd7ac1aa8f90422d6fae0b3f",
+    "NotoSerifKR-subset.v5-rest.woff2": "14df43953edeeee571eb2df8d78a59e9060648ada4f60cd0dde9c7cd682a55a8",
+    "NotoSerifSC-subset.v7-kern.woff2": "9f48a11aa7ecb307090e420b68239a44101ef8190a704d08ff05275908f48d17",
+    "NotoSerifSC-subset.v7-home.woff2": "db42a7dc0065ad6b4c7f280bd15e0f8a66328795e331e59145bb7397fa6eacb1",
+    "NotoSerifSC-subset.v7-pages.woff2": "4591223df5976191101ba9e054b1ae5a0a515f46852c56cc908aeaaeab46e18b",
+    "NotoSerifSC-subset.v7-legal.woff2": "33298660b9dba5ffd7a5c6774ccab7631d0628db01f23358f37ab22fba76072b",
+    "NotoSerifSC-subset.v7-rest.woff2": "7a9e3cd7c1849b38750f9f7806502178252cb404e0337f1cfdbe1feff05ebd58",
+    "NotoSerifTC-subset.v7-kern.woff2": "cdde70ba91b72645d83ab156e1cd73cdfd7d907b02d880de216208c40aefae31",
+    "NotoSerifTC-subset.v7-home.woff2": "4604121e47adb7f6f5de2354b8d03b69266c0c040fd91ac49a685eceff400f96",
+    "NotoSerifTC-subset.v7-pages.woff2": "c31850e2b3a046ffa64ba0b5354bb812796fefc6c45ef5a76ea4723a8f9045e0",
+    "NotoSerifTC-subset.v7-legal.woff2": "0b5c14aab4656da5dd6c89029e5eef3922db241067ecbbe1130d5ede8d271fe8",
+    "NotoSerifTC-subset.v7-rest.woff2": "c1ba0a869409619512dddc2b02c24ea0222d7eeea749a799bd3517201322dfa9"
   }
 }
