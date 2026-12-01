@@ -130,6 +130,8 @@ jobs:
           node tests/studio-heading-glyph-contract.mjs
       - name: Run language, responsive, image and palette smoke checks
         run: node tests/refresh-2026-smoke.mjs
+      - name: Verify curated Features page and captures at phone through desktop widths
+        run: node tests/feature-rendered-alignment-audit.mjs
       - name: Verify editorial fonts, motion and native screenshots in browser
         run: node tests/studio-2026-browser.mjs
       - name: Test in-place redaction of newly private ranked works
