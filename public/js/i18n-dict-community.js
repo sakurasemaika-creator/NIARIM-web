@@ -59,7 +59,7 @@
         "作品カードをタップしても、いきなり別の画面に切り替わりません。画面の隅に小さなプレビューウィンドウが表示され、動画を再生したままほかの画面を見て回れます。ドラッグで移動、リサイズも自由。「詳細へ」をタップすると、投稿日・投稿者・タグ・ブックマーク数などをまとめた作品詳細画面を確認できます。",
       "communityPage.advanced.shorts.title": "縦画面モード",
       "communityPage.advanced.shorts.body":
-        "作品一覧は「総合」「縦画面のみ」「横画面のみ」で絞り込めます。縦長（縦画面）の作品は、ボタン1つで全画面縦スクロール再生に切り替えられます。",
+        "作品一覧は「総合」「縦画面のみ」「横画面のみ」で絞り込めます。「縦画面のみ」に絞って作品をタップすると、その作品から全画面の縦スクロール再生になり、上へスクロールすると前の作品、下へスクロールすると次の作品に移ります。",
       "communityPage.cta.title": "あなたの作品も、ここに。",
       "communityPage.cta.body":
         "NIARIMでアニメを制作して、作品広場に投稿してみませんか？",
@@ -111,7 +111,7 @@
         'Tapping a work card doesn’t jump straight to another screen. A small preview window appears in the corner, letting the video keep playing while you browse elsewhere. Drag it around or resize it freely. Tap "Details" to see the full work-detail screen with post date, author, tags, and bookmark count.',
       "communityPage.advanced.shorts.title": "Vertical mode",
       "communityPage.advanced.shorts.body":
-        "Filter the gallery by All, Portrait only, or Landscape only. Portrait works can switch to a full-screen, vertically scrolling viewer with one tap.",
+        "Filter the gallery by All, Portrait only, or Landscape only. With Portrait only selected, tap a work to open it in a full-screen, vertically scrolling viewer: scroll up for the previous work and down for the next.",
       "communityPage.cta.title": "Your work could be here too.",
       "communityPage.cta.body":
         "Why not make an animation with NIARIM and post it to the Work Plaza for everyone to see?",
@@ -163,7 +163,7 @@
         "点击作品卡片不会立即跳转到其他界面。屏幕角落会出现一个小型预览窗口，让视频继续播放的同时可以浏览其他界面。可自由拖动、调整大小。点击“查看详情”即可看到汇总了投稿日期、投稿者、标签、收藏数等信息的作品详情页面。",
       "communityPage.advanced.shorts.title": "竖屏模式",
       "communityPage.advanced.shorts.body":
-        "作品列表可按“全部”“仅竖屏”“仅横屏”筛选。竖屏作品只需点击一个按钮，即可切换为全屏纵向连续播放模式。",
+        "作品列表可按“全部”“仅竖屏”“仅横屏”筛选。筛选为“仅竖屏”后点按作品，即可从该作品开始全屏纵向播放，向上滚动切换到上一个作品，向下滚动切换到下一个作品。",
       "communityPage.cta.title": "你的作品，也能在这里展示。",
       "communityPage.cta.body":
         "用 NIARIM 制作动画，投稿到作品广场，与大家分享吧。",
@@ -215,7 +215,7 @@
         "點擊作品卡片不會立即跳轉到其他畫面。螢幕角落會出現一個小型預覽視窗，讓影片繼續播放的同時可以瀏覽其他畫面。可自由拖曳、調整大小。點擊「查看詳情」即可看到彙整了投稿日期、投稿者、標籤、收藏數等資訊的作品詳情畫面。",
       "communityPage.advanced.shorts.title": "直向模式",
       "communityPage.advanced.shorts.body":
-        "作品清單可依「綜合」「僅直向」「僅橫向」篩選。直向作品只需點擊一個按鈕，即可切換為全螢幕縱向連續播放模式。",
+        "作品清單可依「綜合」「僅直向」「僅橫向」篩選。篩選為「僅直向」後點按作品，即可從該作品開始全螢幕縱向播放，向上捲動切換到上一個作品，向下捲動切換到下一個作品。",
       "communityPage.cta.title": "你的作品，也能在這裡展示。",
       "communityPage.cta.body":
         "用 NIARIM 製作動畫，投稿到作品廣場，與大家分享吧。",
@@ -267,7 +267,7 @@
         "작품 카드를 탭해도 바로 다른 화면으로 전환되지 않습니다. 화면 구석에 작은 미리보기 창이 표시되어, 영상을 재생한 채로 다른 화면을 둘러볼 수 있습니다. 드래그로 이동하거나 자유롭게 크기를 조절할 수 있습니다. “상세보기”를 탭하면 게시일·작가·태그·북마크 수 등을 정리한 작품 상세 화면을 확인할 수 있습니다.",
       "communityPage.advanced.shorts.title": "세로 화면 모드",
       "communityPage.advanced.shorts.body":
-        "작품 목록을 전체·세로 화면만·가로 화면만으로 필터링할 수 있습니다. 세로 화면 작품은 버튼 하나로 전체 화면 세로 스크롤 재생으로 전환할 수 있습니다.",
+        "작품 목록을 전체·세로 화면만·가로 화면만으로 필터링할 수 있습니다. 세로 화면만으로 좁힌 뒤 작품을 탭하면 그 작품부터 전체 화면 세로 스크롤 재생으로 열리며, 위로 스크롤하면 이전 작품, 아래로 스크롤하면 다음 작품으로 넘어갑니다.",
       "communityPage.cta.title": "당신의 작품도, 이곳에.",
       "communityPage.cta.body":
         "NIARIM으로 애니메이션을 만들어 작품 광장에 게시해 보지 않으시겠어요?",
@@ -322,7 +322,7 @@
         "Toucher une carte d’œuvre ne bascule pas immédiatement vers un autre écran. Une petite fenêtre d’aperçu apparaît dans un coin, laissant la vidéo continuer à jouer pendant que vous parcourez d’autres écrans. Déplacez-la ou redimensionnez-la librement. Touchez « Détails » pour voir l’écran complet avec la date de publication, l’auteur, les tags et le nombre de favoris.",
       "communityPage.advanced.shorts.title": "Mode portrait",
       "communityPage.advanced.shorts.body":
-        "Filtrez la liste des œuvres par « Tous », « Vertical uniquement » ou « Horizontal uniquement ». Les œuvres verticales peuvent basculer d’un seul bouton vers un lecteur plein écran à défilement vertical.",
+        "Filtrez la liste des œuvres par « Tous », « Vertical uniquement » ou « Horizontal uniquement ». Avec « Vertical uniquement », touchez une œuvre pour l’ouvrir dans un lecteur plein écran à défilement vertical : faites défiler vers le haut pour l’œuvre précédente et vers le bas pour la suivante.",
       "communityPage.cta.title": "Votre œuvre pourrait aussi être ici.",
       "communityPage.cta.body":
         "Pourquoi ne pas créer une animation avec NIARIM et la publier dans la Place des œuvres pour que tout le monde la voie ?",
@@ -375,7 +375,7 @@
         "Tocar la tarjeta de una obra no te lleva de inmediato a otra pantalla. Aparece una pequeña ventana de vista previa en una esquina, dejando que el vídeo siga reproduciéndose mientras navegas por otras pantallas. Puedes arrastrarla o cambiar su tamaño libremente. Toca «Detalles» para ver la pantalla de detalles de la obra, con la fecha de publicación, el autor, las etiquetas y el número de marcadores.",
       "communityPage.advanced.shorts.title": "Modo vertical",
       "communityPage.advanced.shorts.body":
-        "Filtra la lista de obras por «Todos», «Solo vertical» o «Solo horizontal». Las obras verticales pueden pasar con un toque a un visor de pantalla completa con desplazamiento vertical.",
+        "Filtra la lista de obras por «Todos», «Solo vertical» o «Solo horizontal». Con «Solo vertical», toca una obra para abrirla en un visor de pantalla completa con desplazamiento vertical: desliza hacia arriba para la obra anterior y hacia abajo para la siguiente.",
       "communityPage.cta.title": "Tu obra también podría estar aquí.",
       "communityPage.cta.body":
         "Crea una animación con NIARIM y publícala en la Plaza de Obras para que todos la vean.",
