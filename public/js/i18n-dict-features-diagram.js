@@ -12,7 +12,7 @@
     ja: {
       "img.autofill-before": "/assets/images/app-captures/autofill-before-ja.webp",
       "img.autofill-result": "/assets/images/app-captures/autofill-result-ja.webp",
-      "fd.autofill.before": "自動塗りの前（線画と原画の塗り分け）",
+      "fd.autofill.before": "自動塗りの前（パーツごとのレイヤーに描いた線）",
       "fd.autofill.result": "自動塗りのあと",
       "fd.autofill.beforeAlt": "NIARIMのキャンバス。自動塗りを実行する前の線画で、影とハイライトの境目は色の線で描いてある",
       "fd.autofill.resultAlt": "同じキャンバスで自動塗りを実行したあと。肌・髪・服と、影・ハイライトが自動塗り設定の色で塗られている",
@@ -115,7 +115,7 @@
     en: {
       "img.autofill-before": "/assets/images/app-captures/autofill-before-en.webp",
       "img.autofill-result": "/assets/images/app-captures/autofill-result-en.webp",
-      "fd.autofill.before": "Before autofill (line art and color separation)",
+      "fd.autofill.before": "Before autofill (the lines drawn on each part’s layer)",
       "fd.autofill.result": "After autofill",
       "fd.autofill.beforeAlt": "The NIARIM canvas before autofill: the line art, with the edges of the shadows and highlights drawn in colored lines",
       "fd.autofill.resultAlt": "The same canvas after autofill: the skin, hair and clothes, and their shadows and highlights, painted in the colors of the autofill settings",
@@ -219,7 +219,7 @@
     "zh-Hans": {
       "img.autofill-before": "/assets/images/app-captures/autofill-before-zh-Hans.webp",
       "img.autofill-result": "/assets/images/app-captures/autofill-result-zh-Hans.webp",
-      "fd.autofill.before": "自动上色前（线稿与原画分色）",
+      "fd.autofill.before": "自动上色前（在各部分图层上画的线）",
       "fd.autofill.result": "自动上色后",
       "fd.autofill.beforeAlt": "NIARIM的画布：自动上色前的线稿，阴影和高光的边界用彩色线条画出",
       "fd.autofill.resultAlt": "同一画布自动上色后：皮肤、头发、衣服以及阴影和高光，都按自动上色设置的颜色上色",
@@ -320,7 +320,7 @@
     "zh-Hant": {
       "img.autofill-before": "/assets/images/app-captures/autofill-before-zh-Hant.webp",
       "img.autofill-result": "/assets/images/app-captures/autofill-result-zh-Hant.webp",
-      "fd.autofill.before": "自動上色前（線稿與原畫分色）",
+      "fd.autofill.before": "自動上色前（在各部分圖層上畫的線）",
       "fd.autofill.result": "自動上色後",
       "fd.autofill.beforeAlt": "NIARIM的畫布：自動上色前的線稿，陰影和高光的邊界用彩色線條畫出",
       "fd.autofill.resultAlt": "同一畫布自動上色後：皮膚、頭髮、衣服以及陰影和高光，都依自動上色設定的顏色上色",
@@ -421,7 +421,7 @@
     ko: {
       "img.autofill-before": "/assets/images/app-captures/autofill-before-ko.webp",
       "img.autofill-result": "/assets/images/app-captures/autofill-result-ko.webp",
-      "fd.autofill.before": "자동 채색 전(선화와 원화 색 구분)",
+      "fd.autofill.before": "자동 채색 전(파츠별 레이어에 그린 선)",
       "fd.autofill.result": "자동 채색 후",
       "fd.autofill.beforeAlt": "자동 채색 전의 NIARIM 캔버스. 선화와 함께 그림자와 하이라이트의 경계를 색 선으로 그려 두었습니다",
       "fd.autofill.resultAlt": "자동 채색 후의 같은 캔버스. 피부·머리카락·옷과 그림자·하이라이트가 자동 채색 설정의 색으로 칠해졌습니다",
@@ -523,7 +523,7 @@
     fr: {
       "img.autofill-before": "/assets/images/app-captures/autofill-before-fr.webp",
       "img.autofill-result": "/assets/images/app-captures/autofill-result-fr.webp",
-      "fd.autofill.before": "Avant le remplissage automatique (trait et séparation des couleurs)",
+      "fd.autofill.before": "Avant le remplissage automatique (les traits tracés sur le calque de chaque partie)",
       "fd.autofill.result": "Après le remplissage automatique",
       "fd.autofill.beforeAlt": "Le canevas de NIARIM avant le remplissage automatique : le trait, avec les limites des ombres et des reflets tracées en couleur",
       "fd.autofill.resultAlt": "Le même canevas après le remplissage automatique : la peau, les cheveux et les vêtements, avec leurs ombres et leurs reflets, peints aux couleurs des réglages du remplissage automatique",
@@ -628,7 +628,7 @@
     es: {
       "img.autofill-before": "/assets/images/app-captures/autofill-before-es.webp",
       "img.autofill-result": "/assets/images/app-captures/autofill-result-es.webp",
-      "fd.autofill.before": "Antes del relleno automático (dibujo lineal y separación de colores)",
+      "fd.autofill.before": "Antes del relleno automático (las líneas trazadas en la capa de cada parte)",
       "fd.autofill.result": "Después del relleno automático",
       "fd.autofill.beforeAlt": "El lienzo de NIARIM antes del relleno automático: el dibujo lineal, con los bordes de las sombras y las luces trazados con líneas de color",
       "fd.autofill.resultAlt": "El mismo lienzo después del relleno automático: la piel, el pelo y la ropa, con sus sombras y luces, pintados con los colores de los ajustes de relleno automático",
