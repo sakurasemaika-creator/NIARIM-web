@@ -16,7 +16,8 @@
     var(--color-bg);
 }
 
-.features-header h1 {
+.features-header h1,
+.features-header h2 {
   font-size: clamp(2.4rem, 4vw + 1rem, 4rem);
 }
 
