@@ -12,6 +12,7 @@ on:
       - "tests/help-interaction-audit.mjs"
       - "tests/export-format-guide.mjs"
       - "public/css/pages/features.css"
+      - "public/css/pages/home.css"
       - "public/js/i18n-dict-features-diagram.js"
       - "tests/opal-brand-contract.mjs"
       - "tests/i18n-browser-detection-audit.mjs"
