@@ -91,7 +91,7 @@ test("the Features page bundle carries the moved showcase in all languages", () 
       "top.unique.title",
       "top.unique.lead",
       "top.unique.brush.title",
-      "top.unique.autofill.title",
+      "top.unique.fill.body",
       "top.unique.speech.title",
       "img.timeline-speech-timestamps",
       "img.timeline-speech-timestamps.srcset",
