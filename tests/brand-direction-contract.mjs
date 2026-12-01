@@ -27,6 +27,11 @@ const pageFiles = pages.filter((path) => {
 // Most public pages load site.css plus their own page stylesheet.
 // The Guide additionally shares features.css because its feature introductions
 // reuse the same app-capture and feature-card presentation.
+const GUIDE_STYLES = [
+  "/css/site.css",
+  "/css/pages/features.css",
+  "/css/pages/help.css",
+];
 const STANDALONE = {
   "404.html": "/css/pages/404.css",
   "account-deletion/index.html": "/css/pages/account-deletion.css",
@@ -42,15 +47,7 @@ for (const path of pageFiles) {
   if (STANDALONE[path]) {
     assert.deepEqual(sheets, [STANDALONE[path]], path);
   } else if (path === "help/index.html") {
-    assert.deepEqual(
-      sheets,
-      [
-        "/css/site.css",
-        "/css/pages/features.css",
-        "/css/pages/help.css",
-      ],
-      path + ": the Guide shares feature styles before its Help overrides",
-    );
+    assert.deepEqual(sheets, GUIDE_STYLES, path);
   } else {
     assert.equal(sheets.length, 2, path + ": " + sheets.join(" "));
     assert.equal(sheets[0], "/css/site.css", path + ": site.css comes first");
