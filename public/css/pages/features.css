@@ -1740,3 +1740,11 @@ html
     min-height: 0;
   }
 }
+
+
+/* These compact comparison labels use the body face so every locale can
+   render the full CJK wording without relying on Kuramubon's limited cmap. */
+.tp-bucket-comparison .tp-subhead,
+.tp-monitor-control h5 {
+  font-family: var(--font-sans);
+}
