@@ -159,9 +159,9 @@
     "meta.contact.description":
       "欢迎联系 NIARIM，反馈故障、提出功能需求或咨询使用方法。",
 
-    "meta.features.title": "功能介绍 | NIARIM",
+    "meta.features.title": "NIARIM 推荐功能 | NIARIM",
     "meta.features.description":
-      "了解 NIARIM 的绘画、动画、编辑、音频与导出功能。",
+      "通过实际应用界面和绘制效果，了解 NIARIM 的特色功能，包括自定义画笔、自动线稿、墨色积聚、混色和自动填色。",
     "featuresPage.eyebrow": "Features",
     "featuresPage.title": "NIARIM 能做什么",
     "featuresPage.lead":
@@ -460,9 +460,9 @@
     "meta.contact.description":
       "歡迎聯絡 NIARIM 團隊，回報問題、提出功能需求或詢問使用方法。",
 
-    "meta.features.title": "功能介紹 | NIARIM",
+    "meta.features.title": "NIARIM 推薦功能 | NIARIM",
     "meta.features.description":
-      "了解 NIARIM 的繪畫、動畫、編輯、音訊與匯出功能。",
+      "透過實際應用畫面與繪製成果，了解 NIARIM 的特色功能，包括自訂筆刷、自動線稿、墨色堆積、混色與自動上色。",
     "featuresPage.eyebrow": "Features",
     "featuresPage.title": "NIARIM 能做什麼",
     "featuresPage.lead":
@@ -770,9 +770,9 @@
     "meta.contact.description":
       "NIARIM 팀에 오류 신고, 기능 요청, 사용법 문의를 남겨 주세요.",
 
-    "meta.features.title": "기능 소개 | NIARIM",
+    "meta.features.title": "NIARIM 추천 기능 | NIARIM",
     "meta.features.description":
-      "NIARIM의 드로잉, 애니메이션, 편집, 오디오, 내보내기 기능을 소개합니다.",
+      "실제 앱 화면과 그림 결과를 통해 커스텀 브러시, 자동 선화, 먹 번짐, 혼색, 자동 채색 등 NIARIM만의 기능을 소개합니다.",
     "featuresPage.eyebrow": "Features",
     "featuresPage.title": "NIARIM으로 할 수 있는 것",
     "featuresPage.lead":
@@ -1111,9 +1111,9 @@
     "meta.contact.description":
       "Contactez l’équipe NIARIM pour un signalement de bug, une demande de fonctionnalité ou une question d’utilisation.",
 
-    "meta.features.title": "Fonctionnalités | NIARIM",
+    "meta.features.title": "Fonctions phares de NIARIM | NIARIM",
     "meta.features.description":
-      "Découvrez les fonctionnalités de dessin, d’animation, d’édition, audio et d’export de NIARIM.",
+      "Découvrez les outils distinctifs de NIARIM à travers de vrais écrans et des résultats dessinés : pinceaux personnalisés, line art automatique, accumulation d’encre, mélange des couleurs et remplissage automatique.",
     "featuresPage.eyebrow": "Features",
     "featuresPage.title": "Ce que vous pouvez faire avec NIARIM",
     "featuresPage.lead":
@@ -1453,9 +1453,9 @@
     "meta.contact.description":
       "Ponte en contacto con el equipo de NIARIM para reportar errores, solicitar funciones o resolver dudas de uso.",
 
-    "meta.features.title": "Funciones | NIARIM",
+    "meta.features.title": "Funciones destacadas de NIARIM | NIARIM",
     "meta.features.description":
-      "Descubre las funciones de dibujo, animación, edición, audio y exportación de NIARIM.",
+      "Descubre las herramientas propias de NIARIM con pantallas reales y resultados dibujados: pinceles personalizados, línea limpia automática, acumulación de tinta, mezcla de colores y relleno automático.",
     "featuresPage.eyebrow": "Features",
     "featuresPage.title": "Qué puedes hacer con NIARIM",
     "featuresPage.lead":
