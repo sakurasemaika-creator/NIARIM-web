@@ -1,14 +1,9 @@
-/* Features: each section's real app captures beside (or below) its text.
+/* Responsive visual audit for the curated Features page.
  *
- * Every Features section has its text (.feature-narrative), one pair of real
- * app captures (.nr-feature-duo: the phone screen and the PC screen, built by
- * pc-paired-captures.js) and its ruled list (.spec-grid). This audit used to
- * look for .feature-diagram-stack, which the page no longer builds (the pair
- * is formed first), so it measured nothing and passed; it now measures the
- * pair and fails when it finds no sections. It also carries the checks of the
- * retired user-request-screen-mock-consistency-audit that still apply: every
- * capture is the real app screen and has loaded, no hand-drawn screen mock is
- * visible, and no fd.* placeholder token shows on the page.
+ * The former nine-category catalogue has been replaced by the homepage's
+ * NIARIM recommended-features section. Keep its original images and copy,
+ * make sure the four auto-fill steps stay in order, and verify that the
+ * complete section fits common phone, tablet and desktop widths.
  */
 import { chromium } from "playwright";
 import { launchOptions } from "./browser-launch.mjs";
@@ -22,33 +17,38 @@ for (const width of widths) {
   const context = await browser.newContext({
     viewport: { width, height: 1200 },
     reducedMotion: "reduce",
+    locale: "ja-JP",
   });
   const page = await context.newPage();
   await page.goto(baseURL + "/features/", { waitUntil: "networkidle" });
   await page.evaluate(() => document.fonts.ready);
-  // Bring every capture near the viewport so the lazy images load.
+  await page.waitForSelector("#recommended-features .tp-head h1");
+
   await page.evaluate(async () => {
-    document.documentElement.style.scrollBehavior = "auto";
-    for (const duo of document.querySelectorAll(".nr-feature-duo")) {
-      duo.scrollIntoView({ block: "center" });
-      await new Promise((resolve) => setTimeout(resolve, 60));
+    const images = [...document.querySelectorAll("#recommended-features img")];
+    for (const img of images) {
+      img.loading = "eager";
+      img.scrollIntoView({ block: "center" });
+      await new Promise((resolve) => requestAnimationFrame(resolve));
     }
     await Promise.all(
-      [...document.querySelectorAll(".nr-feature-duo img")].map((img) =>
-        img.complete
-          ? 0
-          : new Promise((resolve) => {
-              img.addEventListener("load", resolve, { once: true });
-              img.addEventListener("error", resolve, { once: true });
-              setTimeout(resolve, 5000);
-            }),
+      images.map(
+        (img) =>
+          img.complete
+            ? Promise.resolve()
+            : new Promise((resolve) => {
+                img.addEventListener("load", resolve, { once: true });
+                img.addEventListener("error", resolve, { once: true });
+                setTimeout(resolve, 7000);
+              }),
       ),
     );
     window.scrollTo(0, 0);
   });
 
   const state = await page.evaluate(() => {
-    const box = (el) => {
+    const section = document.querySelector("#recommended-features");
+    const rect = (el) => {
       const r = el.getBoundingClientRect();
       return {
         left: r.left,
@@ -59,113 +59,75 @@ for (const width of widths) {
         height: r.height,
       };
     };
-    const visible = (el) => {
-      const cs = getComputedStyle(el);
-      const r = el.getBoundingClientRect();
-      return (
-        cs.display !== "none" &&
-        cs.visibility !== "hidden" &&
-        r.width > 1 &&
-        r.height > 1
-      );
-    };
-    const sections = [...document.querySelectorAll(".feature-section")].map(
-      (section) => {
-        const narrative = section.querySelector(":scope > .feature-narrative");
-        const duo = section.querySelector(":scope > .nr-feature-duo");
-        const spec = section.querySelector(":scope > .spec-grid");
-        const captures = duo
-          ? [...duo.querySelectorAll(":scope > .feature-diagram")]
-              .filter(visible)
-              .map((el) => {
-                const img = el.querySelector("img");
-                return {
-                  ...box(el),
-                  src: img?.currentSrc || img?.src || "",
-                  loaded: Boolean(img?.naturalWidth),
-                };
-              })
-          : [];
-        return {
-          id: section.id,
-          column: box(section),
-          narrative: narrative && visible(narrative) ? box(narrative) : null,
-          duo: duo && visible(duo) ? box(duo) : null,
-          spec: spec && visible(spec) ? box(spec) : null,
-          captures,
-        };
-      },
+    const images = [...(section?.querySelectorAll("img") || [])].map((img) => ({
+      src: img.currentSrc || img.src || "",
+      loaded: img.complete && img.naturalWidth > 0,
+      ...rect(img),
+    }));
+    const steps = [...(section?.querySelectorAll(".tp-step-no") || [])].map(
+      (el) => el.textContent.trim(),
     );
-    const mocks = [
-      ...document.querySelectorAll(
-        ".fd-canvas-screen, .fd-app-screen, .fd-timeline-screen, .fd-topbar",
-      ),
-    ].filter(visible).length;
-    const leaked = /\bfd\.[a-z][\w.]*/i.test(document.body.innerText);
     return {
-      sections,
-      mocks,
-      leaked,
+      section: section ? rect(section) : null,
+      heading: section?.querySelector(".tp-head h1")?.textContent?.trim() || "",
+      number: section?.querySelector(".tp-index")?.textContent?.trim() || "",
+      cardCount: section?.querySelectorAll(".tp-feature").length || 0,
+      autoFillSteps: steps,
+      images,
+      oldCatalogueSections: document.querySelectorAll(".feature-section").length,
+      oldNarrativeBlocks: document.querySelectorAll(".feature-narrative").length,
+      leakedKey: /\b(?:top\.unique|img)\.[a-z][\w.]*/i.test(
+        document.body.innerText,
+      ),
+      mocks: document.querySelectorAll(
+        ".fd-canvas-screen, .fd-app-screen, .fd-timeline-screen",
+      ).length,
       clientWidth: document.documentElement.clientWidth,
+      overflow:
+        document.documentElement.scrollWidth -
+        document.documentElement.clientWidth,
     };
   });
 
-  const fail = (section, kind, detail = {}) =>
-    issues.push({ width, section, kind, ...detail });
-  const measured = state.sections.filter((s) => s.narrative && s.duo);
-  if (measured.length < 9)
-    fail("", "sections-not-measured", {
-      measured: measured.length,
-      ids: state.sections.map((s) => s.id),
-    });
-  if (state.mocks) fail("", "hand-drawn-mock-visible", { count: state.mocks });
-  if (state.leaked) fail("", "fd-token-leaked");
-
-  for (const s of measured) {
-    const { narrative, duo, spec, captures } = s;
-    if (duo.left < s.column.left - 1 || duo.right > state.clientWidth + 1)
-      fail(s.id, "capture-pair-outside-column", { duo, column: s.column });
-    if (captures.length !== 2)
-      fail(s.id, "capture-pair-incomplete", { count: captures.length });
-    for (const c of captures) {
-      if (!/\/app-captures\/[\w-]+\.(?:webp|avif)/.test(c.src))
-        fail(s.id, "not-a-real-capture", { src: c.src });
-      else if (!c.loaded) fail(s.id, "capture-not-loaded", { src: c.src });
-      if (c.right > state.clientWidth + 1)
-        fail(s.id, "capture-outside-viewport", { capture: c });
+  const fail = (kind, detail = {}) => issues.push({ width, kind, ...detail });
+  if (!state.section) {
+    fail("showcase-section-missing");
+  } else {
+    if (
+      state.section.left < -1 ||
+      state.section.right > state.clientWidth + 1
+    ) {
+      fail("showcase-outside-viewport", { section: state.section });
     }
-    for (let i = 1; i < captures.length; i++) {
-      const a = captures[i - 1];
-      const b = captures[i];
-      const ox = Math.min(a.right, b.right) - Math.max(a.left, b.left);
-      const oy = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
-      if (ox > 1 && oy > 1)
-        fail(s.id, "captures-overlap", { first: a, second: b });
-    }
-    // Beside the text: the pair starts at the text's top. Otherwise it is
-    // stacked and must not overlap the text or the list.
-    const beside = duo.left >= narrative.right - 2;
-    if (beside) {
-      if (Math.abs(duo.top - narrative.top) > 3)
-        fail(s.id, "top-axis-drift", { narrative, duo });
-      if (spec && spec.top < Math.max(narrative.bottom, duo.bottom) - 1)
-        fail(s.id, "list-overlaps-text-or-captures", { spec, narrative, duo });
-    } else {
-      for (const [name, other] of [
-        ["text", narrative],
-        ["list", spec],
-      ]) {
-        if (!other) continue;
-        const oy =
-          Math.min(other.bottom, duo.bottom) - Math.max(other.top, duo.top);
-        if (oy > 1) fail(s.id, `captures-overlap-${name}`, { duo, other });
-      }
-    }
+    if (state.heading !== "NIARIMのおすすめ機能")
+      fail("heading-mismatch", { heading: state.heading });
+    if (state.number !== "01") fail("section-number-mismatch", { number: state.number });
+    if (state.cardCount < 4) fail("feature-cards-missing", { count: state.cardCount });
+    if (state.autoFillSteps.join(",") !== "1,2,3,4")
+      fail("auto-fill-step-order", { steps: state.autoFillSteps });
+    if (state.images.length < 20)
+      fail("too-few-images", { count: state.images.length });
+    const failed = state.images.filter((img) => !img.loaded);
+    if (failed.length)
+      fail("images-not-loaded", {
+        count: failed.length,
+        src: failed.slice(0, 8).map((img) => img.src),
+      });
+    if (state.images.some((img) => img.right > state.clientWidth + 1))
+      fail("image-outside-viewport");
+    if (state.oldCatalogueSections || state.oldNarrativeBlocks)
+      fail("old-feature-catalogue-remains", {
+        sections: state.oldCatalogueSections,
+        narratives: state.oldNarrativeBlocks,
+      });
   }
+  if (state.leakedKey) fail("translation-key-leaked");
+  if (state.mocks) fail("hand-drawn-ui-mock-visible", { count: state.mocks });
+  if (state.overflow > 2) fail("horizontal-overflow", { overflow: state.overflow });
+
   await context.close();
 }
+
 await browser.close();
-console.log(
-  JSON.stringify({ widths, issues: issues.length, details: issues }, null, 2),
-);
+console.log(JSON.stringify({ widths, issues: issues.length, details: issues }, null, 2));
 if (issues.length) process.exit(1);
