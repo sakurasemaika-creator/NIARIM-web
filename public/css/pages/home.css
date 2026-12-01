@@ -2272,7 +2272,7 @@ body:has(.capture-viewer[open]) {
   font: 400 0.8125rem / 1 var(--font-serif);
   font-variant-numeric: tabular-nums;
 }
-/* The colour marks of step 4: each name beside the line and fill colour
+/* The colour marks of step 3: each name beside the line and fill colour
    set for it. */
 #main .tp-legend {
   display: flex;

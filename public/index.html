@@ -998,7 +998,7 @@
               設定でパーツの色を変えてから自動塗りし直すと、すべてのフレームが新しい色で一度に塗り直されます。プロジェクトと自動塗り設定を共有すれば、原画にパーツごとの範囲の線を描く人と、塗り色を決める人で作業を分けられます。
             </p>
             <p class="tp-note" data-i18n="top.unique.fill.note">
-              3は線画色を「塗り色と同じ」にして塗った絵で、影とハイライトの境目の線も塗りと同じ色になっています。4も人が塗ったものではなく、影・ハイライト・二号影の線画色と塗り色を、アニメの原画の塗り分けでよく使われる色にして、自動塗りし直した例です。
+              3と4はどちらも人が塗ったものではなく、アプリが自動塗りした絵です。3は影・ハイライト・二号影の線画色と塗り色を、アニメの原画の塗り分けでよく使われる色にして自動塗りした例です。4はパーツの色を1の色に変えて自動塗りし直した絵で、線画色を「塗り色と同じ」にしてあるので、境目の線も塗りの色になっています。
             </p>
           </div>
           <ol class="tp-steps">
@@ -1043,10 +1043,10 @@
             <li>
               <figure>
                 <img
-                  src="/assets/images/engine/autofill-colour.webp"
+                  src="/assets/images/engine/autofill-separation.webp"
                   width="346"
                   height="464"
-                  alt="1の設定の色でアプリが自動塗りした絵"
+                  alt="影は水色の塗りと青い線、ハイライトは黄色の塗りと赤い線、二号影はピンクの塗りと赤紫の線、肌・髪・服は白にして、アプリが自動塗りした絵"
                   data-i18n-attr="alt:top.unique.fill.s3.alt"
                   loading="lazy"
                   decoding="async"
@@ -1056,14 +1056,21 @@
                   ><span data-i18n="top.unique.fill.s3">自動塗り実行</span>
                 </figcaption>
               </figure>
+              <ul class="tp-legend">
+                <li class="is-shadow" data-i18n="top.unique.fill.shadow">影</li>
+                <li class="is-highlight" data-i18n="top.unique.fill.highlight">
+                  ハイライト
+                </li>
+                <li class="is-deep" data-i18n="top.unique.fill.deep">二号影</li>
+              </ul>
             </li>
             <li>
               <figure>
                 <img
-                  src="/assets/images/engine/autofill-separation.webp"
+                  src="/assets/images/engine/autofill-colour.webp"
                   width="346"
                   height="464"
-                  alt="同じ絵を、影は水色の塗りと青い線、ハイライトは黄色の塗りと赤い線、二号影はピンクの塗りと赤紫の線、肌・髪・服は白にして自動塗りし直した絵"
+                  alt="同じ絵を、パーツの色を1の設定の色に変えて、アプリが自動塗りし直した絵"
                   data-i18n-attr="alt:top.unique.fill.s4.alt"
                   loading="lazy"
                   decoding="async"
@@ -1075,13 +1082,6 @@
                   >
                 </figcaption>
               </figure>
-              <ul class="tp-legend">
-                <li class="is-shadow" data-i18n="top.unique.fill.shadow">影</li>
-                <li class="is-highlight" data-i18n="top.unique.fill.highlight">
-                  ハイライト
-                </li>
-                <li class="is-deep" data-i18n="top.unique.fill.deep">二号影</li>
-              </ul>
             </li>
           </ol>
         </div>
