@@ -1,0 +1,139 @@
+name: Generate real feature comparison images
+
+on:
+  push:
+    branches: [dev_branch]
+    paths:
+      - ".github/workflows/generate-feature-showcases.yml"
+      - "public/assets/images/engine/filter-original.webp"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Checkout NIARIM-web
+        uses: actions/checkout@v4
+        with:
+          ref: dev_branch
+
+      - name: Checkout NIARIM app source
+        run: |
+          git clone --depth 1 --branch dev_branch \
+            https://github.com/sakurasemaika-creator/NIARIM.git niarim-app
+
+      - name: Install Flutter stable
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Get NIARIM dependencies
+        working-directory: niarim-app
+        run: flutter pub get
+
+      - name: Capture real Bucket Fill before and after
+        working-directory: niarim-app
+        run: flutter test test/visual/bucket_fill_open_line_capture_test.dart --reporter expanded
+
+      - name: Render monitor slider values from the website's original artwork
+        working-directory: niarim-app
+        run: >-
+          flutter test test/visual/monitor_filter_comparison_capture_test.dart
+          --reporter expanded
+          --dart-define=MONITOR_SOURCE_PATH=../public/assets/images/engine/filter-original.webp
+
+      - name: Install image optimizer
+        run: python -m pip install --disable-pip-version-check Pillow
+
+      - name: Crop real app canvas captures and convert all comparisons to WebP
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+
+          asset_dir = Path("public/assets/images/engine")
+          bucket_dir = Path("niarim-app/build/bucket-fill-captures")
+          monitor_dir = Path("niarim-app/build/monitor-filter-captures")
+
+          bucket_cases = {
+              "01-c-shaped-curve": "bucket-join-c-shape",
+              "02-face-contour": "bucket-join-face-contour",
+              "03-sharp-corners": "bucket-join-sharp-corners",
+              "04-canvas-edge-curve": "bucket-join-canvas-edge",
+          }
+
+          for source_stem, output_stem in bucket_cases.items():
+              for state in ("before", "after"):
+                  source = bucket_dir / f"{source_stem}-{state}.png"
+                  if not source.is_file() or source.stat().st_size == 0:
+                      raise SystemExit(f"Missing Flutter capture: {source}")
+                  with Image.open(source) as im:
+                      # Keep the artwork canvas only; discard the grey side
+                      # rails and Flutter's debug banner outside the canvas.
+                      if im.width >= 1700 and im.height >= 1300:
+                          im = im.crop((155, 0, 1650, 1400))
+                      im.convert("RGB").save(
+                          asset_dir / f"{output_stem}-{state}.webp",
+                          "WEBP",
+                          quality=90,
+                          method=6,
+                      )
+
+          monitor_files = [
+              "monitor-size-0.png", "monitor-size-30.png", "monitor-size-100.png",
+              "monitor-distance-0.png", "monitor-distance-35.png", "monitor-distance-100.png",
+              "monitor-glow-0.png", "monitor-glow-45.png", "monitor-glow-100.png",
+              "monitor-vignette-0.png", "monitor-vignette-30.png", "monitor-vignette-100.png",
+          ]
+          for name in monitor_files:
+              source = monitor_dir / name
+              if not source.is_file() or source.stat().st_size == 0:
+                  raise SystemExit(f"Missing monitor comparison: {source}")
+              with Image.open(source) as im:
+                  im.convert("RGB").save(
+                      asset_dir / source.with_suffix(".webp").name,
+                      "WEBP",
+                      quality=90,
+                      method=6,
+                  )
+
+          print("Created 8 Bucket Fill comparison images and 12 monitor slider images.")
+          PY
+
+      - name: Confirm every generated image exists
+        run: |
+          test "$(find public/assets/images/engine -maxdepth 1 -name 'bucket-join-*.webp' | wc -l)" -eq 8
+          test "$(find public/assets/images/engine -maxdepth 1 -name 'monitor-*.webp' | wc -l)" -eq 12
+
+      - name: Commit generated showcase images to dev_branch
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/assets/images/engine/bucket-join-*.webp
+          git add public/assets/images/engine/monitor-*.webp
+          if git diff --cached --quiet; then
+            echo "Generated showcase images are already up to date."
+            exit 0
+          fi
+          git commit -m "Add real Bucket Fill and monitor filter comparisons"
+          git push origin HEAD:dev_branch
+
+      - name: Upload source PNGs and optimized WebP comparisons
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: niarim-web-feature-showcase-captures
+          path: |
+            niarim-app/build/bucket-fill-captures/*.png
+            niarim-app/build/monitor-filter-captures/*.png
+            public/assets/images/engine/bucket-join-*.webp
+            public/assets/images/engine/monitor-*.webp
+          if-no-files-found: warn
+          retention-days: 14
