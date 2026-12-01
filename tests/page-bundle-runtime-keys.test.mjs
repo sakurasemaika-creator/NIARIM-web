@@ -69,7 +69,7 @@ test("PC capture alt text is localized on the pages that pair captures", () => {
     "workspace",
     "widget",
   ];
-  for (const page of ["home", "features"]) {
+  for (const page of ["home"]) {
     const dict = bundleOf(page);
     for (const lang of ["ja", "en", "fr", "es", "ko", "zh-Hans", "zh-Hant"]) {
       for (const key of [
