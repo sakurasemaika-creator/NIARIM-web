@@ -972,5 +972,5 @@ html:lang(ja)
 /* A few existing Help labels and one synchronized answer need glyphs that
    the Japanese display fonts do not include. Keep those strings intact. */
 html:lang(ja) body[data-i18n-title="meta.help.title"] [data-i18n="help.entry81.title"] {
-  font-family: var(--font-sans) !important;
+  font-family: var(--font-serif) !important;
 }
