@@ -48,7 +48,7 @@ for (const path of pageFiles) {
   const sheets = [
     ...html.matchAll(/<link\s+rel="stylesheet"\s+href="([^"]+)"/g),
   ]
-    .map((m) => m[1])
+    .map((m) => m[1].split("?")[0])
     .filter((href) => href.startsWith("/css/"));
   if (STANDALONE[path]) {
     assert.deepEqual(sheets, [STANDALONE[path]], path);
