@@ -49,9 +49,8 @@ test("every page bundle names the menu button in each language", () => {
   }
 });
 
-// The PC captures paired with the phone ones on the top page and /features/
-// get their alt text ("Canvas · PC / DeX") from the page dictionary. It was a
-// Japanese string ("NIARIM PCモード版 canvas 画面") in every language.
+// The top page pairs some phone captures with PC / DeX versions. Their alt
+// text comes from the page dictionary and must be localized.
 test("PC capture alt text is localized on the pages that pair captures", () => {
   const source = fs.readFileSync(
     path.join(root, "public", "js", "pc-paired-captures.js"),
@@ -81,3 +80,26 @@ test("PC capture alt text is localized on the pages that pair captures", () => {
     }
   }
 });
+test("the Features page bundle carries the moved showcase in all languages", () => {
+  execFileSync(process.execPath, ["tools/generate-seo-i18n.mjs"], {
+    cwd: root,
+    stdio: "ignore",
+  });
+  const dict = bundleOf("features");
+  for (const lang of ["ja", "en", "fr", "es", "ko", "zh-Hans", "zh-Hant"]) {
+    for (const key of [
+      "top.unique.title",
+      "top.unique.lead",
+      "top.unique.brush.title",
+      "top.unique.autofill.title",
+      "top.unique.speech.title",
+      "img.timeline-speech-timestamps",
+      "img.timeline-speech-timestamps.srcset",
+      "img.save-slots",
+      "img.save-slots.srcset",
+    ]) {
+      assert.ok(dict[lang]?.[key], `features: ${lang} ${key} missing`);
+    }
+  }
+});
+
