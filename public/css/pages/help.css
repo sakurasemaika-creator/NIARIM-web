@@ -967,3 +967,15 @@ html:lang(ja)
     line-height: 1.85;
   }
 }
+
+
+/* A few existing Help labels and one synchronized answer need glyphs that
+   the Japanese display fonts do not include. Keep those strings intact. */
+html:lang(ja) body[data-i18n-title="meta.help.title"] [data-i18n="help.entry81.title"] {
+  font-family: var(--font-sans) !important;
+}
+html:lang(ja) body[data-i18n-title="meta.help.title"] [data-i18n="help.entry46.desc"] {
+  font-family:
+    "Noto Sans CJK JP", "Noto Sans JP", "Hiragino Kaku Gothic ProN",
+    "Yu Gothic", "Meiryo", sans-serif;
+}
