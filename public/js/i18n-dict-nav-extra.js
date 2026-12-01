@@ -30,9 +30,9 @@
         "手描きアニメ制作アプリNIARIMのコンセプト、対応環境、おすすめ機能をご紹介します。",
       "meta.help.title": "使い方ガイド | NIARIM",
       "meta.help.description":
-        "NIARIMの使い方を、アプリ内ヘルプと同じ内容でウェブからも検索・閲覧できます。",
+        "NIARIMの機能やアプリ画面と、描画・アニメーション・保存・書き出しなどの操作方法を紹介します。",
       "help.lead":
-        "アプリ内の「ヘルプ」画面とほぼ同じ内容を、ウェブからも検索・閲覧いただけます。気になるキーワードを入力してください。",
+        "機能やアプリ画面を見て、各ツールの使い方を検索できるガイドです。",
       "help.backToTop": "カテゴリ一覧へ戻る",
     },
     en: {
@@ -60,9 +60,9 @@
         "Learn about NIARIM’s concept, supported environments and recommended features.",
       "meta.help.title": "Guide | NIARIM",
       "meta.help.description":
-        "Search and browse the same content as the app’s built-in Help screen, right from the web.",
+        "Explore NIARIM’s features and app screens, and find instructions for drawing, animation, saving, exporting and more.",
       "help.lead":
-        "This mirrors the app’s built-in Help screen. Type a keyword to search.",
+        "Explore the app’s features and screens, and search for instructions on using its tools.",
       "help.backToTop": "Back to categories",
     },
     "zh-Hans": {
@@ -90,9 +90,9 @@
         "介绍手绘动画制作应用 NIARIM 的理念、支持环境以及推荐功能。",
       "meta.help.title": "使用指南 | NIARIM",
       "meta.help.description":
-        "可在网页上搜索、浏览与应用内“帮助”页面几乎相同的内容。",
+        "浏览 NIARIM 的功能与应用画面，并查找绘画、动画、保存和导出等操作说明。",
       "help.lead":
-        "这里的内容与应用内的“帮助”页面基本相同，可在网页上搜索浏览。请输入想查找的关键词。",
+        "在这里查看应用功能与画面，并搜索各项工具的使用方法。",
       "help.backToTop": "返回分类列表",
     },
     "zh-Hant": {
@@ -120,9 +120,9 @@
         "介紹手繪動畫製作應用程式 NIARIM 的理念、支援環境以及推薦功能。",
       "meta.help.title": "使用指南 | NIARIM",
       "meta.help.description":
-        "可在網頁上搜尋、瀏覽與應用程式內「說明」畫面幾乎相同的內容。",
+        "瀏覽 NIARIM 的功能與應用程式畫面，並查找繪圖、動畫、儲存和匯出等操作說明。",
       "help.lead":
-        "這裡的內容與應用程式內的「說明」畫面基本相同，可在網頁上搜尋瀏覽。請輸入想查詢的關鍵字。",
+        "在這裡查看應用程式的功能與畫面，並搜尋各項工具的使用方式。",
       "help.backToTop": "返回分類列表",
     },
     ko: {
@@ -150,9 +150,9 @@
         "손그림 애니메이션 제작 앱 NIARIM의 콘셉트, 지원 환경, 추천 기능을 소개합니다.",
       "meta.help.title": "이용 가이드 | NIARIM",
       "meta.help.description":
-        "앱 내 도움말 화면과 거의 동일한 내용을 웹에서도 검색·열람할 수 있습니다.",
+        "NIARIM의 기능과 앱 화면을 살펴보고 그리기, 애니메이션, 저장, 내보내기 등의 사용 방법을 확인할 수 있습니다.",
       "help.lead":
-        '앱 내 "도움말" 화면과 거의 동일한 내용을 웹에서도 검색·열람하실 수 있습니다. 찾고 싶은 키워드를 입력해 주세요.',
+        '앱의 기능과 화면을 살펴보고 각 도구의 사용 방법을 검색할 수 있습니다.',
       "help.backToTop": "카테고리 목록으로 돌아가기",
     },
     fr: {
@@ -180,9 +180,9 @@
         "Découvrez le concept de NIARIM, les environnements pris en charge et les fonctionnalités recommandées.",
       "meta.help.title": "Guide | NIARIM",
       "meta.help.description":
-        "Recherchez et parcourez depuis le web le même contenu que l’écran d’aide intégré à l’application.",
+        "Découvrez les fonctionnalités et les écrans de NIARIM, ainsi que des instructions pour le dessin, l’animation, l’enregistrement et l’exportation.",
       "help.lead":
-        "Ce contenu reprend l’écran d’aide intégré à l’application. Saisissez un mot-clé pour rechercher.",
+        "Découvrez les fonctions et les écrans de l’application, puis recherchez comment utiliser les outils.",
       "help.backToTop": "Retour aux catégories",
     },
     es: {
@@ -210,9 +210,9 @@
         "Descubre el concepto de NIARIM, los entornos compatibles y las funciones recomendadas.",
       "meta.help.title": "Guía | NIARIM",
       "meta.help.description":
-        "Busca y consulta desde la web el mismo contenido que la pantalla de ayuda integrada en la app.",
+        "Explora las funciones y pantallas de NIARIM y encuentra instrucciones sobre dibujo, animación, guardado y exportación.",
       "help.lead":
-        "Este contenido refleja la pantalla de ayuda integrada en la app. Escribe una palabra clave para buscar.",
+        "Consulta las funciones y pantallas de la app y busca cómo utilizar sus herramientas.",
       "help.backToTop": "Volver a las categorías",
     },
   };
