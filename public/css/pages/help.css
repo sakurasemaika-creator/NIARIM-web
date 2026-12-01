@@ -55,3 +55,28 @@
   color: var(--color-text-muted);
   font-weight: 400;
 }
+
+
+/* The feature overview now lives inside the help guide. Keep its index in normal
+   flow so it does not compete with the sticky detailed-help category index. */
+.guide-feature-nav {
+  position: static;
+  top: auto;
+  margin-bottom: var(--space-lg);
+}
+
+.guide-detail-heading-wrap {
+  margin-top: var(--space-2xl);
+  padding-top: var(--space-xl);
+  border-top: 1px solid var(--color-border);
+}
+
+.guide-detail-heading {
+  margin: 0 0 var(--space-lg);
+  text-align: center;
+  font-size: var(--fs-h2);
+}
+
+.guide-feature-section {
+  scroll-margin-top: calc(var(--header-height) + 4.5rem);
+}
