@@ -457,7 +457,7 @@ try {
     viewport: { width: 1280, height: 960 },
   });
   for (const [path, selector] of [
-    ["/features/", ".feature-nav"],
+    ["/features/", "#recommended-features .tp-head h1"],
     ["/premium/", ".nr-notice"],
     ["/opals/", "#benefits .coins-table--priced"],
     ["/help/", "#help-search-input"],
@@ -483,21 +483,40 @@ try {
       log("Interior missing", path, selector);
   }
   await page.goto(base + "/features/", { waitUntil: "networkidle" });
-  const featurePairs = await page.evaluate(() => {
-    const sp = [
-      ...document.querySelectorAll(
-        ".feature-diagram--real[data-capture-theme]:not(.feature-diagram--pc)",
-      ),
-    ];
-    const bad = sp.filter(
-      (x) =>
-        !x.closest(".nr-feature-duo") ||
-        !x.closest(".nr-feature-duo").querySelector(".feature-diagram--pc"),
-    );
-    return { sp: sp.length, bad: bad.length };
+  await page.evaluate(async () => {
+    const images = [...document.querySelectorAll("#recommended-features img")];
+    images.forEach((image) => {
+      image.loading = "eager";
+    });
+    await Promise.all(images.map((image) => image.decode().catch(() => null)));
   });
-  if (featurePairs.sp !== 9 || featurePairs.bad)
-    log("Feature PC pairing incomplete", JSON.stringify(featurePairs));
+  const featureShowcase = await page.evaluate(() => {
+    const section = document.querySelector("#recommended-features");
+    const images = [...(section?.querySelectorAll("img") || [])];
+    return {
+      title: section?.querySelector(".tp-head h1")?.textContent.trim() || "",
+      number: section?.querySelector(".tp-index")?.textContent.trim() || "",
+      cards: section?.querySelectorAll(".tp-feature").length || 0,
+      steps: [...(section?.querySelectorAll(".tp-step-no") || [])].map((node) =>
+        node.textContent.trim(),
+      ),
+      imageCount: images.length,
+      failedImages: images.filter((image) => image.naturalWidth <= 0).length,
+      oldCatalogue: document.querySelectorAll(".feature-section").length,
+      overflow: document.documentElement.scrollWidth - innerWidth,
+    };
+  });
+  if (
+    featureShowcase.title !== "NIARIMのおすすめ機能" ||
+    featureShowcase.number !== "01" ||
+    featureShowcase.cards < 4 ||
+    featureShowcase.steps.join(",") !== "1,2,3,4" ||
+    featureShowcase.imageCount < 40 ||
+    featureShowcase.failedImages ||
+    featureShowcase.oldCatalogue ||
+    featureShowcase.overflow > 2
+  )
+    log("Featured tools page", JSON.stringify(featureShowcase));
   // Check that the priced coin benefits page is actually usable, not just
   // advertised in landing-page copy, and that the cross-links work both ways.
   await page.goto(base + "/opals/?lang=ja", { waitUntil: "networkidle" });
