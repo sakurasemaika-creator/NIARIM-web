@@ -65,13 +65,12 @@ CHUNKED_FAMILIES = {
     "NotoSerifKR": "ko",
 }
 
-// Device-font stand-ins can cover narrowly scoped characters that are needed
-// by synchronized Japanese Help text but are absent from the shipped subset.
-// U+63FA (揺) is supplied by local Japanese serif fonts; it is not downloaded.
-SUPPLEMENTAL_LOCAL_FALLBACK_GLYPHS = {
-    "HakkouMinchoCJK": {0x63FA},  # 「揺」 in synced Help copy
-    "KuramubonCJK": {0x629C},  # 「抜」 in a Help heading
-}
+# Device-font stand-ins could cover narrowly scoped characters a page needs
+# but the shipped subset lacks. None are needed now: 「揺」(U+63FA) and
+# 「抜」(U+629C) of the Japanese Help, which were drawn by local fonts here,
+# are in the HakkouMinchoCJK and KuramubonCJK subsets
+# (tools/locale-font-characters.json), so they are downloaded like the rest.
+SUPPLEMENTAL_LOCAL_FALLBACK_GLYPHS = {}
 VERTICAL = {"vert", "vrt2", "vkrn", "vpal", "vhal", "vchw", "valt", "vkna"}
 HOME = {"/"}
 LEGAL = {"/privacy/", "/terms/", "/tokushoho/", "/font-licenses/"}

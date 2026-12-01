@@ -43,10 +43,9 @@ function faceRange(sheet, family) {
   return [...codePoints].sort((x, y) => x - y);
 }
 
-const LOCAL_ONLY_SUPPLEMENTS = {
-  HakkouMinchoCJKFallback: [0x63fa], // 「揺」 in the synchronized Japanese Help copy
-  KuramubonCJKFallback: [0x629c], // 「抜」 in the Japanese Help heading
-};
+// None now: 「揺」 and 「抜」 of the Japanese Help, once supplied by local
+// fonts here, are in the downloaded subsets.
+const LOCAL_ONLY_SUPPLEMENTS = {};
 
 for (const [subset, standIn, sizeAdjust] of [
   ["HakkouMinchoCJK", "HakkouMinchoCJKFallback", "65%"],
