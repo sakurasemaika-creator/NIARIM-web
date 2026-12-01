@@ -117,9 +117,9 @@ for (const vp of viewports) {
 
   // The feature index is a persistent orientation aid. A later polish layer must not
   // accidentally downgrade it from sticky to relative/static just to position decoration.
-  await page.goto(baseURL + "/features/", { waitUntil: "networkidle" });
+  await page.goto(baseURL + "/help/", { waitUntil: "networkidle" });
   const featureNav = await page.evaluate(() => {
-    const nav = document.querySelector(".feature-nav");
+    const nav = document.querySelector(".help-category-nav");
     if (!nav) return null;
     const cs = getComputedStyle(nav);
     const after = getComputedStyle(nav, "::after");
