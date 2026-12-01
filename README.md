@@ -92,6 +92,7 @@ NIARIM-web/
 │   ├── build-fonts.py      # フォントのサブセット生成 + site.cssの@font-face更新
 │   ├── measure-serif-chars.js  # 見出しフォントで実際に使う文字の実測（Playwright）
 │   ├── serif-chars.txt     # 上の実測結果（先頭行が対象ファイルの指紋）
+│   ├── sync-latest-news.mjs  # /news/ の最新のお知らせをトップの1行に書く（`--check` で確かめる）
 │   └── audit-site.js       # 全ページの回帰チェック（`npm run audit`）
 ├── wrangler.jsonc
 └── package.json
@@ -257,7 +258,7 @@ Googleの公式のGoogle Playのバッジ（7言語、手を加えずに）を `
 ## 所有者の作業として残っている項目
 
 - 公式のXのアカウントを載せるときは `public/js/config.js` の `X_URL` に入れる（空の間はXのリンクを出さない）。
-- 運用：お問い合わせのメールの送信（Resendの送信元ドメインの認証）、スパムが増えたときのCloudflare Turnstileの追加、お知らせ（`public/news/`）の掲載。
+- 運用：お問い合わせのメールの送信（Resendの送信元ドメインの認証）、スパムが増えたときのCloudflare Turnstileの追加、お知らせ（`public/news/`）の掲載。お知らせを足したら `node tools/sync-latest-news.mjs` でトップの「最新のお知らせ」の1行を書き直す（お知らせが無い間、その行は出ない。書き方は `public/news/index.html` のコメントと `tools/sync-latest-news.mjs` の冒頭）。
 
 ## セキュリティ対策の概要（`/api/contact`）
 

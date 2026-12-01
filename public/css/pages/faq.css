@@ -579,3 +579,8 @@ html
 .faq-question {
   min-height: 56px;
 }
+
+/* The contact line after the questions keeps the list's width. */
+.faq-list + .support-next {
+  width: min(100%, 980px);
+}

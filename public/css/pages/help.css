@@ -485,29 +485,51 @@
 [data-help-card] > summary[id] {
   scroll-margin-block-start: calc(var(--header-height, 4rem) + 6rem);
 }
-/* FAQ and contact left the header; the guide is where people look when
-   something does not work, so both are offered under its lead. */
-.help-support-links {
+/* The header's "Support" opens this page. The guide (this page), the FAQ and
+   the contact form are one row under its lead, the current one underlined
+   in the red pencil like the header's current item. */
+.support-hub {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.25rem 1rem;
-  margin: 0.75rem 0 0;
-  color: var(--ink-2);
-  font-size: var(--fs-small);
+  gap: 0 clamp(20px, 3vw, 32px);
+  margin: 1rem 0 0;
 }
 
-.help-support-links a {
+.support-hub a {
   display: inline-flex;
-  min-height: 44px;
-  /* 英語・仏語の「FAQ」は3文字で35pxしかなく、押せる幅が足りなかった。 */
+  min-height: 48px;
+  /* 英語・仏語の「FAQ」は3文字で35pxしかなく、押せる幅が足りなかった。
+     The text stays on the left of that width, in line with the title. */
   min-width: 44px;
-  justify-content: center;
   align-items: center;
-  color: var(--pencil-ink);
+  color: var(--ink-2);
   font: 600 0.9375rem/1.4 var(--font-serif);
   text-decoration: underline;
-  text-underline-offset: 0.2em;
+  text-decoration-color: var(--rule-strong);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.35em;
+}
+
+.support-hub a:hover {
+  color: var(--ink);
+  text-decoration-color: var(--pencil);
+}
+
+.support-hub a[aria-current] {
+  color: var(--ink);
+  text-decoration-color: var(--pencil);
+  text-decoration-thickness: 2px;
+}
+
+.support-hub a:focus-visible {
+  outline: 2px solid var(--pencil-ink);
+  outline-offset: 3px;
+}
+
+/* The page ends where the guide could not help: the contact form. */
+.support-next {
+  margin-block-end: var(--space-2xl);
 }
 
 /* ---- from the former studio-unification-2026.css ---- */
@@ -750,9 +772,6 @@ html
   transition: none !important;
 }
 
-
-
-
 /* The guide keeps instruction search and feature discovery easy to distinguish. */
 #main .help-overview-nav {
   position: static;
@@ -950,10 +969,7 @@ html:lang(ja)
   font-weight: 400;
   line-height: 1.85;
 }
-html:lang(ja)
-  body[data-i18n-title="meta.help.title"]
-  .help-feature-intro
-  h3 {
+html:lang(ja) body[data-i18n-title="meta.help.title"] .help-feature-intro h3 {
   font-weight: 800;
   line-height: 1.45;
 }
@@ -968,9 +984,10 @@ html:lang(ja)
   }
 }
 
-
 /* A few existing Help labels and one synchronized answer need glyphs that
    the Japanese display fonts do not include. Keep those strings intact. */
-html:lang(ja) body[data-i18n-title="meta.help.title"] [data-i18n="help.entry81.title"] {
+html:lang(ja)
+  body[data-i18n-title="meta.help.title"]
+  [data-i18n="help.entry81.title"] {
   font-family: var(--font-serif) !important;
 }

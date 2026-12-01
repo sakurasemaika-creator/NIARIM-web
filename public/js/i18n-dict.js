@@ -111,7 +111,6 @@
         "描きたいと思ったら今すぐにでも始められる。全フレーム手描きでもキーフレームアニメーションでもあなたのお好みで。納得するまでとことんこだわってあなただけのオリジナル作品をつくろう。完成したら作品広場でみんなにみてもらうことができます。逆に、他の人の作品をみることもできます。つくって、公開して、みつけよう。",
 
       "footer.tagline": "Android向け手描きアニメーション制作アプリ",
-      "footer.product": "アプリ",
       "footer.support": "サポート",
       "footer.legal": "規約・各種表記",
       "footer.privacy": "プライバシーポリシー",
@@ -444,7 +443,6 @@
       "cta.body": "The moment you feel like drawing, you can start. Draw every frame by hand or use keyframe animation, whichever you prefer. Take it as far as you want and make an original work that is all yours. When it’s done, everyone can watch it in the Work Plaza, and you can watch other people’s works too. Make it, publish it, discover it.",
 
       "footer.tagline": "Hand-drawn animation app for Android",
-      "footer.product": "Product",
       "footer.support": "Support",
       "footer.legal": "Legal & Notices",
       "footer.privacy": "Privacy Policy",

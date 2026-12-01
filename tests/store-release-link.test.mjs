@@ -52,8 +52,9 @@ function storeLinks(html) {
   );
 }
 
-// A small stand-in for the DOM the script touches.
-function storefront(html, { lang = "ja", badgeLangs } = {}) {
+// A small stand-in for the DOM the script touches. `intersection` stands in
+// for IntersectionObserver (none: the browser has none).
+function storefront(html, { lang = "ja", badgeLangs, intersection } = {}) {
   const listeners = {};
   const links = storeLinks(html).map(({ opening }) => {
     const link = {
@@ -64,7 +65,7 @@ function storefront(html, { lang = "ja", badgeLangs } = {}) {
       children: [],
       text: { hidden: false },
       hasAttribute: (name) =>
-        name === "data-play-badge" && /\bdata-play-badge\b/.test(opening),
+        new RegExp(`(?:^|\\s)${name}(?=[\\s=]|$)`).test(opening),
       querySelector(selector) {
         assert.equal(selector, ".nr-play-badge-text");
         return this.text;
@@ -108,6 +109,7 @@ function storefront(html, { lang = "ja", badgeLangs } = {}) {
   const window = {};
   runInNewContext(config, { window });
   if (badgeLangs) window.NIARIM_CONFIG.GOOGLE_PLAY_BADGE_LANGS = badgeLangs;
+  if (intersection) window.IntersectionObserver = intersection;
   window.NIARIM_I18N = { translate };
   runInNewContext(script, { document, window, URL });
   const badgeOf = (link) => link.children.find((c) => c.className);
@@ -122,8 +124,10 @@ function storefront(html, { lang = "ja", badgeLangs } = {}) {
 }
 
 test("the store links are real, visible links in the HTML", () => {
-  assert.equal(storeLinks(home).length, 2);
-  assert.equal(storeLinks(premium).length, 1);
+  // The home page has two in the hero and the premium page one; since the
+  // footer carries Google Play on every page, each has one more there.
+  assert.equal(storeLinks(home).length, 3);
+  assert.equal(storeLinks(premium).length, 2);
   for (const html of [home, premium]) {
     for (const { opening, inner } of storeLinks(html)) {
       assert.doesNotMatch(opening, /\bhidden\b/);
@@ -190,7 +194,7 @@ test("every page shows the released state, with no pending copy left", () => {
 test("a language without a listed badge keeps the text link as it is", () => {
   for (const lang of langs) {
     const { links, badgeOf } = storefront(home, { lang, badgeLangs: [] });
-    assert.equal(links.length, 2);
+    assert.equal(links.length, 3);
     for (const link of links) {
       assert.equal(link.hidden, false);
       assert.equal(link.href, listing);
@@ -251,6 +255,61 @@ test("changing the language swaps the badge and ignores the old image", () => {
   view.changeLanguage("ko");
   assert.equal(view.badgeOf(link), undefined, "no Korean badge is listed");
   assert.equal(link.text.hidden, false);
+});
+
+test("every page's footer has the store link, its badge asked for near the viewport", () => {
+  const footers = pages.filter((page) =>
+    read(page).includes('class="site-footer"'),
+  );
+  assert.equal(footers.length, 13);
+  for (const page of footers) {
+    const footer = read(page).match(
+      /<footer class="site-footer">[\s\S]*?<\/footer>/,
+    )[0];
+    const links = storeLinks(footer);
+    assert.equal(links.length, 1, page);
+    assert.match(links[0].opening, /\bdata-play-badge\b/, page);
+    assert.match(links[0].opening, /\bdata-play-badge-lazy\b/, page);
+    assert.match(
+      read(page),
+      /<script\b[^>]*src="\/js\/store-release-link\.js/,
+      page,
+    );
+    // The badge's legal attribution goes with it.
+    assert.match(footer, /data-i18n="refresh\.playBadge\.trademark"/, page);
+  }
+
+  const observed = [];
+  let reveal;
+  class Intersection {
+    constructor(callback) {
+      reveal = (target) => callback([{ target, isIntersecting: true }], this);
+    }
+    observe(target) {
+      observed.push(target);
+    }
+    unobserve(target) {
+      observed.splice(observed.indexOf(target), 1);
+    }
+  }
+  const { links, badgeOf, changeLanguage } = storefront(home, {
+    badgeLangs: langs,
+    intersection: Intersection,
+  });
+  const [hero, download, footer] = links;
+  assert.ok(badgeOf(hero), "the page's own links ask for the badge at once");
+  assert.ok(badgeOf(download));
+  assert.deepEqual(observed, [footer]);
+  assert.equal(badgeOf(footer), undefined, "nothing is asked for yet");
+  changeLanguage("fr");
+  assert.equal(badgeOf(footer), undefined, "nor after a language change");
+  assert.equal(footer.text.hidden, false);
+  reveal(footer);
+  assert.deepEqual(observed, []);
+  const badge = badgeOf(footer);
+  assert.equal(badge.src, "/assets/badges/google-play/fr.webp");
+  badge.listeners.load();
+  assert.equal(footer.text.hidden, true);
 });
 
 test("the store link is Google's badge or a plain site button, not an imitation", () => {

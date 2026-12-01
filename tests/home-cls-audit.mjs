@@ -2,6 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { chromium } from "playwright";
 import { launchOptions } from "./browser-launch.mjs";
+import { withLatestNews } from "../tools/sync-latest-news.mjs";
 
 const baseURL = process.env.AUDIT_BASE_URL || "http://127.0.0.1:8787";
 const outputDir = "artifacts/home-cls";
@@ -11,7 +12,22 @@ const cases = [
   { id: "en-pc-1280", lang: "en", width: 1280, height: 900 },
   { id: "fr-pc-1440", lang: "fr", width: 1440, height: 900 },
   { id: "ja-pc-1440", lang: "ja", width: 1440, height: 900 },
+  // The one-line latest-news strip under the hero, with a sample item in
+  // place of the real newest one (/news/ may have none, and then the strip is
+  // hidden): it is in the HTML from the first byte and must move nothing.
+  { id: "ja-sp-390-news", lang: "ja", width: 390, height: 844, news: true },
+  { id: "en-pc-1440-news", lang: "en", width: 1440, height: 900, news: true },
 ];
+const sampleNews = {
+  id: "news-sample",
+  datetime: "2026-12-01",
+  date: "2026.12.01",
+  titleKey: "news.sample.title",
+  title: {
+    ja: "（見本）お知らせの題名がここに入ります。長い題名は1行に収まるところで省略されます",
+    en: "(Sample) The news title goes here. A long title is cut where the line ends",
+  },
+};
 const slowNetwork = {
   offline: false,
   latency: 150,
@@ -84,6 +100,20 @@ try {
 
         observer.observe({ type: "layout-shift", buffered: true });
       });
+
+      if (testCase.news) {
+        await page.route(
+          (url) => url.pathname === "/" || url.pathname === "/index.html",
+          async (route) => {
+            const response = await route.fetch();
+            const body = withLatestNews(await response.text(), {
+              ...sampleNews,
+              title: sampleNews.title[testCase.lang] || sampleNews.title.en,
+            });
+            await route.fulfill({ response, body });
+          },
+        );
+      }
 
       const client = await context.newCDPSession(page);
       await client.send("Network.enable");
@@ -171,6 +201,18 @@ try {
           heroWordmark: rect(".nr-hero-wordmark"),
           heroLead: rect(".nr-hero-lead"),
           heroShowcase: rect(".nr-hero-showcase"),
+          latestNews: rect(".nr-latest-news:not([hidden])"),
+          latestNewsTitleCut: (() => {
+            const title = document.querySelector(".nr-latest-news-title");
+            return title
+              ? {
+                  oneLine:
+                    title.getBoundingClientRect().height <
+                    parseFloat(getComputedStyle(title).lineHeight) * 1.5,
+                  cut: title.scrollWidth > title.clientWidth,
+                }
+              : null;
+          })(),
           documentWidth: document.documentElement.scrollWidth,
           viewportWidth: document.documentElement.clientWidth,
         };
@@ -201,6 +243,21 @@ try {
           actual: metrics.cls,
           sources: metrics.maxWindow,
         });
+      }
+      if (testCase.news) {
+        const strip = metrics.latestNews;
+        if (
+          !strip ||
+          strip.height > 64 ||
+          !metrics.latestNewsTitleCut?.oneLine
+        ) {
+          issues.push({
+            id: testCase.id,
+            kind: "latest-news-strip",
+            strip,
+            title: metrics.latestNewsTitleCut,
+          });
+        }
       }
       if (metrics.documentWidth > metrics.viewportWidth + 2) {
         issues.push({

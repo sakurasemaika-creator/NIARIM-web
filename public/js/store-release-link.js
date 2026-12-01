@@ -14,6 +14,11 @@
  *
  * The languages are listed rather than probed so that a badge file that has
  * not been added yet does not cost every visitor a failed request.
+ *
+ * A link marked data-play-badge-lazy (the footer's, on every page) asks for
+ * its badge only when it comes within a screen of the viewport. The badge
+ * waits hidden until it has loaded, so loading="lazy" cannot be used: a
+ * hidden image is never in view and would never load.
  */
 (function () {
   "use strict";
@@ -99,12 +104,37 @@
         text: link.querySelector(".nr-play-badge-text"),
         badge: null,
         request: 0,
+        // A lazy badge is not asked for until its link is near the viewport.
+        ready: !(
+          link.hasAttribute("data-play-badge-lazy") &&
+          typeof window.IntersectionObserver === "function"
+        ),
       });
     });
-    entries.forEach(showBadge);
-    document.addEventListener("niarim:langchange", () => {
-      entries.forEach(showBadge);
-    });
+    const waiting = entries.filter((entry) => !entry.ready);
+    if (waiting.length) {
+      const observer = new window.IntersectionObserver(
+        (records) => {
+          records.forEach((record) => {
+            if (!record.isIntersecting) return;
+            const entry = waiting.find((item) => item.link === record.target);
+            if (!entry || entry.ready) return;
+            entry.ready = true;
+            observer.unobserve(entry.link);
+            showBadge(entry);
+          });
+        },
+        { rootMargin: "100% 0px" },
+      );
+      waiting.forEach((entry) => observer.observe(entry.link));
+    }
+    const showReady = () => {
+      entries.forEach((entry) => {
+        if (entry.ready) showBadge(entry);
+      });
+    };
+    showReady();
+    document.addEventListener("niarim:langchange", showReady);
   }
 
   if (document.readyState === "loading") {

@@ -110,8 +110,8 @@
               <a href="/community/" data-i18n="nav.community">作品広場</a>
             </li>
             <li><a href="/premium/" data-i18n="nav.pricing">料金</a></li>
-            <li><a href="/help/" data-i18n="nav.help">使い方ガイド</a></li>
-            <li><a href="/news/" data-i18n="nav.news">お知らせ</a></li>
+            <li><a href="/opals/" data-i18n="nav.opals">オパール</a></li>
+            <li><a href="/help/" data-i18n="nav.support">サポート</a></li>
           </ul>
           <div class="lang-dropdown" data-lang-dropdown data-open="false">
             <button
@@ -274,6 +274,18 @@
             </p>
           </div>
         </div>
+        <!-- latest-news:start (written by tools/sync-latest-news.mjs from the news on /news/; do not edit by hand) -->
+        <div class="nr-wrap nr-latest-news" data-latest-news hidden>
+          <span class="nr-latest-news-label" data-i18n="home.latestNews.label"
+            >最新のお知らせ</span
+          ><a
+            class="nr-latest-news-all"
+            href="/news/"
+            data-i18n="home.latestNews.all"
+            >お知らせ一覧</a
+          >
+        </div>
+        <!-- latest-news:end -->
         <figure class="nr-wrap nr-frames">
           <svg
             class="nr-frames-defs"
@@ -684,7 +696,7 @@
           </div>
         </article>
       </section>
-      
+
       <section class="nr-workspace">
         <div class="nr-wrap nr-workspace-grid">
           <div class="nr-workspace-media">
@@ -1188,18 +1200,37 @@
             <p data-i18n="footer.tagline">
               Android向け手描きアニメーション制作アプリ
             </p>
+            <a
+              class="nr-play-badge-link footer-play-link"
+              href="https://play.google.com/store/apps/details?id=com.niarim.niarim"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-play-store-link
+              data-play-badge
+              data-play-badge-lazy
+              ><span
+                class="nr-play-badge-text"
+                data-i18n="refresh.playBadge.alt"
+                >Google Play で手に入れよう</span
+              ></a
+            >
           </div>
           <div class="footer-col">
-            <h2 data-i18n="footer.product">アプリ</h2>
+            <h2>NIARIM</h2>
             <ul>
               <li><a href="/about/" data-i18n="nav.about">NIARIMとは</a></li>
-              <li><a href="/features/" data-i18n="nav.features">機能紹介</a></li>
               <li>
-                <a href="/premium/" data-i18n="nav.pricing">料金</a>
+                <a href="/features/" data-i18n="nav.features">機能紹介</a>
               </li>
+              <li><a href="/premium/" data-i18n="nav.pricing">料金</a></li>
               <li>
                 <a href="/opals/" data-i18n="nav.coins">オパール・ミッション</a>
               </li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h2 data-i18n="footer.community">コミュニティ</h2>
+            <ul>
               <li>
                 <a href="/community/" data-i18n="nav.community">作品広場</a>
               </li>
@@ -1248,6 +1279,9 @@
             >&copy; NIARIM
             <span data-i18n="footer.rights">All Rights Reserved.</span></span
           >
+          <p class="footer-trademark" data-i18n="refresh.playBadge.trademark">
+            Google Play および Google Play ロゴは Google LLC の商標です。
+          </p>
           <div class="footer-social">
             <a href="#" id="footer-x-icon" aria-label="X"
               ><svg class="ic" aria-hidden="true">
