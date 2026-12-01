@@ -64,6 +64,13 @@ CHUNKED_FAMILIES = {
     "NotoSerifTC": "zh-Hant",
     "NotoSerifKR": "ko",
 }
+
+// Device-font stand-ins can cover narrowly scoped characters that are needed
+// by synchronized Japanese Help text but are absent from the shipped subset.
+// U+63FA (揺) is supplied by local Japanese serif fonts; it is not downloaded.
+SUPPLEMENTAL_LOCAL_FALLBACK_GLYPHS = {
+    "HakkouMinchoCJK": {0x63FA},
+}
 VERTICAL = {"vert", "vrt2", "vkrn", "vpal", "vhal", "vchw", "valt", "vkna"}
 HOME = {"/"}
 LEGAL = {"/privacy/", "/terms/", "/tokushoho/", "/font-licenses/"}
@@ -323,6 +330,21 @@ def split_stand_in(css, family):
         return css
     face = stand_ins[0]
     copies = [RANGE.sub(lambda _: f"unicode-range:{part};", face) for part in parts]
+
+    # Keep the small, documented local-only supplements separate from the
+    # downloaded subset ranges. If the primary subset later gains one of these
+    # characters, do not emit a duplicate range.
+    covered = set()
+    for part in parts:
+        for token in part.split(","):
+            bounds = token.strip().upper().removeprefix("U+").split("-")
+            start = int(bounds[0], 16)
+            end = int(bounds[-1], 16)
+            covered.update(range(start, end + 1))
+    extras = sorted(SUPPLEMENTAL_LOCAL_FALLBACK_GLYPHS.get(family, set()) - covered)
+    if extras:
+        extra_range = ", ".join(f"U+{point:04X}" for point in extras)
+        copies.append(RANGE.sub(lambda _: f"unicode-range:{extra_range};", face))
     return css.replace(face, "\n".join(copies))
 
 
