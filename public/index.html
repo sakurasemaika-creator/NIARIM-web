@@ -992,10 +992,13 @@
           <div class="tp-fill-text">
             <h3 data-i18n="refresh.tool1.title">自動塗り</h3>
             <p data-i18n="top.unique.fill.body">
-              パーツごとに色を決めた自動塗り設定のとおりに、線画の中を塗り分けます。影やハイライトの境目は、パーツごとの自動塗り用線画レイヤーに色の線で描いておきます。線画色を「塗り色と同じ」にすると、境目の線も塗りの色になります。
+              自動塗り設定で、肌・髪・服やその影など、パーツごとの色を先に決めておきます。描く人はパーツごとに専用の自動塗り用線画レイヤーを作り、塗ってほしい範囲をすき間なく線で囲むだけです。色を塗るのはアプリです。タイムラインのメニューから「自動塗り実行」を選ぶと、1つのシーンやプロジェクト全体のフレームが決めた色でまとめて塗られます。
+            </p>
+            <p data-i18n="top.unique.fill.body2">
+              設定でパーツの色を変えてから自動塗りし直すと、すべてのフレームが新しい色で一度に塗り直されます。プロジェクトと自動塗り設定を共有すれば、原画にパーツごとの範囲の線を描く人と、塗り色を決める人で作業を分けられます。
             </p>
             <p class="tp-note" data-i18n="top.unique.fill.note">
-              3の色分けは、アニメの原画でよく使われる分け方の一例です。
+              3は線画色を「塗り色と同じ」にして塗った絵で、影とハイライトの境目の線も塗りと同じ色になっています。4も人が塗ったものではなく、影・ハイライト・二号影の線画色と塗り色を、アニメの原画の塗り分けでよく使われる色にして、自動塗りし直した例です。
             </p>
           </div>
           <ol class="tp-steps">
@@ -1012,24 +1015,45 @@
                 />
                 <figcaption>
                   <span class="tp-step-no">1</span
-                  ><span data-i18n="top.unique.fill.s1">自動塗り設定</span>
+                  ><span data-i18n="top.unique.fill.s1"
+                    >パーツの色を決める</span
+                  >
                 </figcaption>
               </figure>
             </li>
             <li>
               <figure>
                 <img
-                  src="/assets/images/engine/autofill-lineart.webp"
+                  src="/assets/images/engine/autofill-drawn-parts.webp"
                   width="346"
                   height="464"
-                  alt="白黒の線画"
+                  alt="肌・髪・服と、その影やハイライトの範囲を、パーツごとの専用レイヤーに線だけで囲んだ絵"
                   data-i18n-attr="alt:top.unique.fill.s2.alt"
                   loading="lazy"
                   decoding="async"
                 />
                 <figcaption>
                   <span class="tp-step-no">2</span
-                  ><span data-i18n="top.unique.fill.s2">線画</span>
+                  ><span data-i18n="top.unique.fill.s2"
+                    >パーツごとに線を描く</span
+                  >
+                </figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img
+                  src="/assets/images/engine/autofill-colour.webp"
+                  width="346"
+                  height="464"
+                  alt="1の設定の色でアプリが自動塗りした絵"
+                  data-i18n-attr="alt:top.unique.fill.s3.alt"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption>
+                  <span class="tp-step-no">3</span
+                  ><span data-i18n="top.unique.fill.s3">自動塗り実行</span>
                 </figcaption>
               </figure>
             </li>
@@ -1039,14 +1063,16 @@
                   src="/assets/images/engine/autofill-separation.webp"
                   width="346"
                   height="464"
-                  alt="影を青い線と水色、ハイライトを赤い線と黄色、二号影をピンクで塗り分けた線画"
-                  data-i18n-attr="alt:top.unique.fill.s3.alt"
+                  alt="同じ絵を、影は水色の塗りと青い線、ハイライトは黄色の塗りと赤い線、二号影はピンクの塗りと赤紫の線、肌・髪・服は白にして自動塗りし直した絵"
+                  data-i18n-attr="alt:top.unique.fill.s4.alt"
                   loading="lazy"
                   decoding="async"
                 />
                 <figcaption>
-                  <span class="tp-step-no">3</span
-                  ><span data-i18n="top.unique.fill.s3">原画の塗り分け</span>
+                  <span class="tp-step-no">4</span
+                  ><span data-i18n="top.unique.fill.s4"
+                    >色を変えて自動塗りし直す</span
+                  >
                 </figcaption>
               </figure>
               <ul class="tp-legend">
@@ -1057,23 +1083,6 @@
                 <li class="is-deep" data-i18n="top.unique.fill.deep">二号影</li>
               </ul>
             </li>
-            <li>
-              <figure>
-                <img
-                  src="/assets/images/engine/autofill-colour.webp"
-                  width="346"
-                  height="464"
-                  alt="設定どおりに自動で塗った絵"
-                  data-i18n-attr="alt:top.unique.fill.s4.alt"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <figcaption>
-                  <span class="tp-step-no">4</span
-                  ><span data-i18n="refresh.tool1.title">自動塗り</span>
-                </figcaption>
-              </figure>
-            </li>
           </ol>
         </div>
 
@@ -1081,7 +1090,7 @@
           <div class="tp-fill-text">
             <h3 data-i18n="top.unique.share.title">共有（.niashare）</h3>
             <p data-i18n="top.unique.share.body">
-              プロジェクトを.niashareファイルにして、ほかの人や自分のほかの端末に渡せます。受け取った人が開くと、複製が自分のプロジェクト一覧に追加されます。線画を描いた人が渡し、受け取った人が色を塗って渡し返す、という分担ができます。自動塗り設定も.niafillファイルで渡せます。
+              プロジェクトを.niashareファイルにして、ほかの人や自分のほかの端末に渡せます。受け取った人が開くと、複製が自分のプロジェクト一覧に追加されます。パーツごとの線を描いた人が渡し、受け取った人が自動塗り設定の色を決めて自動塗りする、という分担ができます。自動塗り設定も.niafillファイルで渡せます。
             </p>
           </div>
           <ul class="tp-filter-grid tp-screen-grid">
