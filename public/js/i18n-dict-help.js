@@ -12,7 +12,7 @@
       "help.sectionNavLabel": "ページ内ナビゲーション",
       "help.sectionNav.operations": "操作方法を探す",
       "help.sectionNav.features": "機能と画面を見る",
-      "help.operationTitle": "操作方法を調べる",
+      "help.operationTitle": "操作方法",
       "help.operationLead": "ツールの使い方や設定方法を、キーワードやカテゴリから確認できます。",
     },
     "en": {
@@ -24,7 +24,7 @@
       "help.sectionNavLabel": "On this page",
       "help.sectionNav.operations": "Find instructions",
       "help.sectionNav.features": "Explore features and screens",
-      "help.operationTitle": "Find instructions",
+      "help.operationTitle": "Instructions",
       "help.operationLead": "Search by keyword or browse categories to learn how to use tools and settings.",
     },
     "zh-Hans": {
@@ -36,7 +36,7 @@
       "help.sectionNavLabel": "本页导航",
       "help.sectionNav.operations": "查找操作说明",
       "help.sectionNav.features": "查看功能与应用画面",
-      "help.operationTitle": "查找操作说明",
+      "help.operationTitle": "操作说明",
       "help.operationLead": "可通过关键词搜索或浏览分类，了解工具和设置的使用方法。",
     },
     "zh-Hant": {
@@ -48,7 +48,7 @@
       "help.sectionNavLabel": "本頁導覽",
       "help.sectionNav.operations": "查詢操作說明",
       "help.sectionNav.features": "查看功能與應用程式畫面",
-      "help.operationTitle": "查詢操作說明",
+      "help.operationTitle": "操作說明",
       "help.operationLead": "可透過關鍵字搜尋或瀏覽分類，了解工具與設定的使用方式。",
     },
     "ko": {
@@ -60,7 +60,7 @@
       "help.sectionNavLabel": "페이지 내 탐색",
       "help.sectionNav.operations": "사용 방법 찾기",
       "help.sectionNav.features": "기능 및 앱 화면 보기",
-      "help.operationTitle": "사용 방법 찾기",
+      "help.operationTitle": "사용 방법",
       "help.operationLead": "키워드로 검색하거나 카테고리를 살펴보며 도구와 설정의 사용 방법을 확인할 수 있습니다.",
     },
     "fr": {
@@ -72,7 +72,7 @@
       "help.sectionNavLabel": "Sur cette page",
       "help.sectionNav.operations": "Rechercher une aide",
       "help.sectionNav.features": "Voir les fonctions et les écrans",
-      "help.operationTitle": "Rechercher une aide",
+      "help.operationTitle": "Instructions",
       "help.operationLead": "Recherchez un mot-clé ou parcourez les catégories pour apprendre à utiliser les outils et les réglages.",
     },
     "es": {
@@ -84,7 +84,7 @@
       "help.sectionNavLabel": "En esta página",
       "help.sectionNav.operations": "Buscar instrucciones",
       "help.sectionNav.features": "Ver funciones y pantallas",
-      "help.operationTitle": "Buscar instrucciones",
+      "help.operationTitle": "Instrucciones",
       "help.operationLead": "Busca por palabra clave o explora las categorías para aprender a usar las herramientas y los ajustes.",
     }
   };
