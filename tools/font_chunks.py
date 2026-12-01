@@ -69,7 +69,8 @@ CHUNKED_FAMILIES = {
 // by synchronized Japanese Help text but are absent from the shipped subset.
 // U+63FA (揺) is supplied by local Japanese serif fonts; it is not downloaded.
 SUPPLEMENTAL_LOCAL_FALLBACK_GLYPHS = {
-    "HakkouMinchoCJK": {0x63FA},
+    "HakkouMinchoCJK": {0x63FA},  # 「揺」 in synced Help copy
+    "KuramubonCJK": {0x629C},  # 「抜」 in a Help heading
 }
 VERTICAL = {"vert", "vrt2", "vkrn", "vpal", "vhal", "vchw", "valt", "vkna"}
 HOME = {"/"}
