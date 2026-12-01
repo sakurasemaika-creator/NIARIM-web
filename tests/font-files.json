@@ -105,6 +105,18 @@
     "Kuramubon-subset.v5-home.woff2": "4da04c6fe3f952c7bf94ddb3b83b9c4249325d042169ac63fce11681bc3f16de",
     "Kuramubon-subset.v5-pages.woff2": "1bf5100f9494488fbad6bd0f2e827623ab8bd8efdc4fa2278b0ec96f4c8a297c",
     "Kuramubon-subset.v5-legal.woff2": "51ff8d304e33eae28b3ceaf83087e91102ecefc05978e4a6db9c5d6ddf175450",
-    "Kuramubon-subset.v5-rest.woff2": "f4eaf30d617155da6a8c9a4c47d0897daca43fd8255958ca6d666bd421117b48"
+    "Kuramubon-subset.v5-rest.woff2": "f4eaf30d617155da6a8c9a4c47d0897daca43fd8255958ca6d666bd421117b48",
+    "NotoSerifKR-subset.v7-kern.woff2": "fb33d02418626cd5330d53e62e0382b012cac3919d8972f4a9135950991946b0",
+    "NotoSerifKR-subset.v7-home.woff2": "ebf8418dfc018b00d48dc07eb5d653e586b7ab2bea5e37d73392fe33120c8faa",
+    "NotoSerifKR-subset.v7-pages.woff2": "da871be587bdd01f46375e4d2bbff1028e8cc79bd630dc1f5d1ff20eec42357b",
+    "NotoSerifKR-subset.v7-legal.woff2": "da0f2cc0e48860d30317702c262e153d3b566981b0dbc26710e5aa158f21a312",
+    "NotoSerifKR-subset.v7-rest.woff2": "9c412e38f9897d32089c1eb200995e5c6dcb10c3808081a1ee983aeed0f10513",
+    "HakkouMincho-subset.v10-kern.woff2": "8fba91e3104af8cf948bedd5b9dcf2841324c000e855b3a4ea1c8c63fcf8281b",
+    "HakkouMincho-subset.v10-latin.woff2": "16e711edf8ed69ccb37a8b2d9f7d6954956a4c271f390c0d3218ad75b128f671",
+    "HakkouMincho-subset.v10-intl.woff2": "d721a44a9e761d57db7a750ef359d53a12384aa15e52183a8b841a71bd20fb9b",
+    "HakkouMincho-subset.v10-home.woff2": "31317c1acd88af064c31adbf4049a5f1286296860aa0ff8cf10b7cbc02c424af",
+    "HakkouMincho-subset.v10-pages.woff2": "976f90044ea44798ff6b12790822764901f1833a77a3206c8e2439e359f5fa9a",
+    "HakkouMincho-subset.v10-legal.woff2": "36d337fdc0bfec84aebf986cfdd94ad05932d0457c1791dc63712282f92e3c51",
+    "HakkouMincho-subset.v10-rest.woff2": "283ea4a0c8bf3470451fe5cc035ecfcc3087c11f15f301bc1773db06ec1f5a7e"
   }
 }

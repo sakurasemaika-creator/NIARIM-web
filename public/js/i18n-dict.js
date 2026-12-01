@@ -175,7 +175,7 @@
 
       "meta.features.title": "NIARIMのおすすめ機能 | NIARIM",
       "meta.features.description":
-        "カスタムブラシ、自動線画、墨溜まり、混色、自動塗りなど、NIARIMならではの機能を実際の画面と描画結果で紹介します。",
+        "カスタムブラシ、自動線画、墨溜まり、混色、自動塗りなど、NIARIMのおすすめ機能を実際の画面と描画結果で紹介します。",
       "featuresPage.eyebrow": "Features",
       "featuresPage.title": "NIARIMでできること",
       "featuresPage.lead":
@@ -508,7 +508,7 @@
 
       "meta.features.title": "NIARIM Featured Tools | NIARIM",
       "meta.features.description":
-        "Explore NIARIM’s distinctive tools with real app screens and drawing results, including custom brushes, automatic line art, ink pooling, color mixing and auto fill.",
+        "Explore NIARIM’s featured tools with real app screens and drawing results, including custom brushes, automatic line art, ink pooling, color mixing and auto fill.",
       "featuresPage.eyebrow": "Features",
       "featuresPage.title": "What You Can Do with NIARIM",
       "featuresPage.lead":

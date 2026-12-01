@@ -161,7 +161,7 @@
 
     "meta.features.title": "NIARIM 推荐功能 | NIARIM",
     "meta.features.description":
-      "通过实际应用界面和绘制效果，了解 NIARIM 的特色功能，包括自定义画笔、自动线稿、墨色积聚、混色和自动填色。",
+      "通过实际应用界面和绘制效果，了解 NIARIM 的推荐功能，包括自定义画笔、自动线稿、墨色积聚、混色和自动填色。",
     "featuresPage.eyebrow": "Features",
     "featuresPage.title": "NIARIM 能做什么",
     "featuresPage.lead":
@@ -462,7 +462,7 @@
 
     "meta.features.title": "NIARIM 推薦功能 | NIARIM",
     "meta.features.description":
-      "透過實際應用畫面與繪製成果，了解 NIARIM 的特色功能，包括自訂筆刷、自動線稿、墨色堆積、混色與自動上色。",
+      "透過實際應用畫面與繪製成果，了解 NIARIM 的推薦功能，包括自訂筆刷、自動線稿、墨色堆積、混色與自動上色。",
     "featuresPage.eyebrow": "Features",
     "featuresPage.title": "NIARIM 能做什麼",
     "featuresPage.lead":
@@ -772,7 +772,7 @@
 
     "meta.features.title": "NIARIM 추천 기능 | NIARIM",
     "meta.features.description":
-      "실제 앱 화면과 그림 결과를 통해 커스텀 브러시, 자동 선화, 먹 번짐, 혼색, 자동 채색 등 NIARIM만의 기능을 소개합니다.",
+      "실제 앱 화면과 그림 결과를 통해 커스텀 브러시, 자동 선화, 먹 번짐, 혼색, 자동 채색 등 NIARIM의 추천 기능을 소개합니다.",
     "featuresPage.eyebrow": "Features",
     "featuresPage.title": "NIARIM으로 할 수 있는 것",
     "featuresPage.lead":
@@ -1113,7 +1113,7 @@
 
     "meta.features.title": "Fonctions phares de NIARIM | NIARIM",
     "meta.features.description":
-      "Découvrez les outils distinctifs de NIARIM à travers de vrais écrans et des résultats dessinés : pinceaux personnalisés, line art automatique, accumulation d’encre, mélange des couleurs et remplissage automatique.",
+      "Découvrez les fonctions phares de NIARIM à travers de vrais écrans et des résultats dessinés : pinceaux personnalisés, line art automatique, accumulation d’encre, mélange des couleurs et remplissage automatique.",
     "featuresPage.eyebrow": "Features",
     "featuresPage.title": "Ce que vous pouvez faire avec NIARIM",
     "featuresPage.lead":
@@ -1455,7 +1455,7 @@
 
     "meta.features.title": "Funciones destacadas de NIARIM | NIARIM",
     "meta.features.description":
-      "Descubre las herramientas propias de NIARIM con pantallas reales y resultados dibujados: pinceles personalizados, línea limpia automática, acumulación de tinta, mezcla de colores y relleno automático.",
+      "Descubre las funciones destacadas de NIARIM con pantallas reales y resultados dibujados: pinceles personalizados, línea limpia automática, acumulación de tinta, mezcla de colores y relleno automático.",
     "featuresPage.eyebrow": "Features",
     "featuresPage.title": "Qué puedes hacer con NIARIM",
     "featuresPage.lead":
