@@ -12,11 +12,36 @@
     var categories = Array.prototype.slice.call(
       document.querySelectorAll("[data-help-category]"),
     );
-    if (!input || !categories.length) return;
+    var featureSections = Array.prototype.slice.call(
+      document.querySelectorAll("[data-guide-feature]"),
+    );
+    var featureLinks = Array.prototype.slice.call(
+      document.querySelectorAll("[data-guide-feature-link]"),
+    );
+    if (!input || (!categories.length && !featureSections.length)) return;
 
     function apply() {
       var query = input.value.trim().toLowerCase();
       var anyVisible = false;
+
+      featureSections.forEach(function (section) {
+        var match = !query || section.textContent.toLowerCase().indexOf(query) > -1;
+        section.style.display = match ? "" : "none";
+        if (match) anyVisible = true;
+      });
+
+      featureLinks.forEach(function (link) {
+        var id = (link.getAttribute("href") || "").split("#")[1];
+        var target = id && document.getElementById(id);
+        link.style.display = !target || target.style.display !== "none" ? "" : "none";
+      });
+
+      var featureNav = document.querySelector(".guide-feature-nav");
+      if (featureNav) {
+        featureNav.style.display = featureSections.some(function (section) {
+          return section.style.display !== "none";
+        }) ? "" : "none";
+      }
 
       categories.forEach(function (category) {
         var cards = Array.prototype.slice.call(
