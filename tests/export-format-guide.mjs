@@ -16,7 +16,7 @@ try {
         reducedMotion: "reduce",
       });
       try {
-        await page.goto(base + "/features/?lang=" + language + "#export");
+        await page.goto(base + "/help/?lang=" + language + "#export");
         await page.waitForFunction(
           (lang) => document.documentElement.lang === lang,
           language,
