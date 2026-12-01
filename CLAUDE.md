@@ -17,3 +17,10 @@
 - 適用対象は日本語だけ。他の6言語の翻訳はこのスキルで書き換えず、7言語の意味の一致は既存の翻訳確認手順で別に検証する。
 - 利用規約・プライバシーポリシー等の法的文書は、所有者から明示的な変更依頼がない限り対象外。導入を理由に既存文言を一括変更しない。意味・条件・否定・例外・断定の強さを変えず、検査を実行していない場合は実行済みと報告しない。
 - 既存の「NIARIMだけの機能と言い切らない」という文言ルールを引き続き優先する。
+
+## Scrolltide AI Studio skill
+
+For scroll-driven website scenes, scrollytelling, or desktop/mobile checkpoint visual QA, use the
+local `.claude/skills/scrolltide-ai-studio/SKILL.md` and its `project-rules.md`. This is an optional
+technique and QA toolkit: the repository's own design brief, architecture, and user instructions
+remain authoritative. Do not add scroll animation to pages that do not need it.
