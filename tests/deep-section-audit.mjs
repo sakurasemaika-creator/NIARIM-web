@@ -13,7 +13,7 @@ const viewports = [
 ];
 const targets = [
   { route: "/", selector: "main > section", name: "home" },
-  { route: "/features/", selector: ".feature-section[id]", name: "features" },
+  { route: "/help/", selector: ".guide-feature-section[id]", name: "features-in-guide" },
 ];
 
 await fs.mkdir(outDir, { recursive: true });
