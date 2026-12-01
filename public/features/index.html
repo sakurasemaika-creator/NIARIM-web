@@ -450,12 +450,9 @@
           </article>
         </div>
 
-        <article class="tp-bucket-feature" aria-labelledby="tp-bucket-title">
-          <div class="tp-bucket-copy">
-            <p class="tp-bucket-kicker" data-i18n="top.unique.bucket.kicker">
-              塗り範囲だけを補完。線画はそのまま。
-            </p>
-            <h3 id="tp-bucket-title" data-i18n="top.unique.bucket.title">途切れた線をつないで塗る</h3>
+        <section class="tp-filters tp-bucket-feature" aria-labelledby="tp-bucket-title">
+          <div class="tp-fill-text">
+            <h3 id="tp-bucket-title" data-i18n="top.unique.bucket.title">とぎれた線をつないで塗る</h3>
             <p data-i18n="top.unique.bucket.body">
               線のすき間を閉じてから塗るので、線画の描き足しや修正をせずに、塗り範囲だけを整えられます。
             </p>
@@ -468,16 +465,46 @@
             <li data-i18n="top.unique.bucket.corner">直角に交わる線は、角を保って塗り範囲を閉じる</li>
             <li data-i18n="top.unique.bucket.edge">キャンバス端で切れた輪郭も、曲線に沿って塗り止める</li>
           </ul>
+          <div class="tp-bucket-comparison-grid">
+            <section class="tp-bucket-comparison">
+              <h4 class="tp-subhead" data-i18n="top.unique.bucket.case.cshape">C字の輪郭</h4>
+              <div class="tp-bucket-pair">
+                <figure><img src="/assets/images/engine/bucket-join-c-shape-before.webp" width="1495" height="1400" alt="" loading="lazy" decoding="async" /><figcaption data-i18n="top.unique.bucket.before">補完前</figcaption></figure>
+                <figure><img src="/assets/images/engine/bucket-join-c-shape-after.webp" width="1495" height="1400" alt="" loading="lazy" decoding="async" /><figcaption data-i18n="top.unique.bucket.after">補完後</figcaption></figure>
+              </div>
+            </section>
+            <section class="tp-bucket-comparison">
+              <h4 class="tp-subhead" data-i18n="top.unique.bucket.case.face">顔の輪郭</h4>
+              <div class="tp-bucket-pair">
+                <figure><img src="/assets/images/engine/bucket-join-face-contour-before.webp" width="1495" height="1400" alt="" loading="lazy" decoding="async" /><figcaption data-i18n="top.unique.bucket.before">補完前</figcaption></figure>
+                <figure><img src="/assets/images/engine/bucket-join-face-contour-after.webp" width="1495" height="1400" alt="" loading="lazy" decoding="async" /><figcaption data-i18n="top.unique.bucket.after">補完後</figcaption></figure>
+              </div>
+            </section>
+            <section class="tp-bucket-comparison">
+              <h4 class="tp-subhead" data-i18n="top.unique.bucket.case.corner">直角の角</h4>
+              <div class="tp-bucket-pair">
+                <figure><img src="/assets/images/engine/bucket-join-sharp-corners-before.webp" width="1495" height="1400" alt="" loading="lazy" decoding="async" /><figcaption data-i18n="top.unique.bucket.before">補完前</figcaption></figure>
+                <figure><img src="/assets/images/engine/bucket-join-sharp-corners-after.webp" width="1495" height="1400" alt="" loading="lazy" decoding="async" /><figcaption data-i18n="top.unique.bucket.after">補完後</figcaption></figure>
+              </div>
+            </section>
+            <section class="tp-bucket-comparison">
+              <h4 class="tp-subhead" data-i18n="top.unique.bucket.case.edge">キャンバス端で切れた輪郭</h4>
+              <div class="tp-bucket-pair">
+                <figure><img src="/assets/images/engine/bucket-join-canvas-edge-before.webp" width="1495" height="1400" alt="" loading="lazy" decoding="async" /><figcaption data-i18n="top.unique.bucket.before">補完前</figcaption></figure>
+                <figure><img src="/assets/images/engine/bucket-join-canvas-edge-after.webp" width="1495" height="1400" alt="" loading="lazy" decoding="async" /><figcaption data-i18n="top.unique.bucket.after">補完後</figcaption></figure>
+              </div>
+            </section>
+          </div>
           <p class="tp-bucket-scope" data-i18n="top.unique.bucket.scope">
             同じ補完処理は投げ縄塗りの「囲って塗る」と自動塗りにも対応します。選択ツールの「線に吸着」は別の機能です。
           </p>
-        </article>
+        </section>
 
         <div class="tp-fill">
           <div class="tp-fill-text">
             <h3 data-i18n="refresh.tool1.title">自動塗り</h3>
             <p data-i18n="top.unique.fill.body">
-              自動塗り設定で、肌・髪・服やその影など、パーツごとの色を先に決めておきます。描く人はパーツごとに専用の自動塗り用線画レイヤーを作り、塗ってほしい範囲をすき間なく線で囲むだけです。パーツの「途切れた線をつないで塗る」をオンにすると、少し途切れた線も、その向きと曲がりのまま延ばしてつないでから塗ります。色を塗るのはアプリです。タイムラインのメニューから「自動塗り実行」を選ぶと、指定したフレーム範囲や1つのシーン、プロジェクト全体のフレームが決めた色でまとめて塗られます。
+              自動塗り設定で、肌・髪・服やその影など、パーツごとの色を先に決めておきます。描く人はパーツごとに専用の自動塗り用線画レイヤーを作り、塗ってほしい範囲をすき間なく線で囲むだけです。パーツの「とぎれた線をつないで塗る」をオンにすると、少し途切れた線も、その向きと曲がりのまま延ばしてつないでから塗ります。色を塗るのはアプリです。タイムラインのメニューから「自動塗り実行」を選ぶと、指定したフレーム範囲や1つのシーン、プロジェクト全体のフレームが決めた色でまとめて塗られます。
             </p>
             <p data-i18n="top.unique.fill.body2">
               設定でパーツの色を変えてから自動塗りし直すと、すべてのフレームが新しい色で一度に塗り直されます。プロジェクトを共有するときは自動塗り設定も一緒に渡せるので、原画にパーツごとの範囲の線を描く人と塗り色を決める人で、作業を分けて何度でもやり取りできます。色を変えて送り返しても、パーツを割り当て直す必要はありません。
@@ -709,7 +736,53 @@
                 </figcaption>
               </figure>
             </li>
+            <li>
+              <figure>
+                <img src="/assets/images/engine/monitor-size-30.webp" width="400" height="400" alt="" loading="lazy" decoding="async" />
+                <figcaption data-i18n="top.unique.filters.monitor">モニター風</figcaption>
+              </figure>
+            </li>
           </ul>
+          <h4 class="tp-subhead" data-i18n="top.unique.monitor.title">モニター風：各スライダーの違い</h4>
+          <p class="tp-subnote" data-i18n="top.unique.monitor.body">上の「元の絵」を使い、各組では対象のスライダーだけを0・初期値・100に変更しています。ほかの3項目は初期値のままです。</p>
+          <div class="tp-monitor-controls">
+            <section class="tp-monitor-control">
+              <h5 data-i18n="top.unique.monitor.size">画素の大きさ</h5>
+              <p class="tp-subnote" data-i18n="top.unique.monitor.sizeDesc">小さい値ではPCやテレビの細かな画素、大きい値では大型LEDビジョンの丸い粒になります。</p>
+              <div class="tp-monitor-values">
+                <figure><img src="/assets/images/engine/monitor-size-0.webp" width="400" height="400" alt="" loading="lazy" decoding="async" /><figcaption>0</figcaption></figure>
+                <figure><img src="/assets/images/engine/monitor-size-30.webp" width="400" height="400" alt="" loading="lazy" decoding="async" /><figcaption><span data-i18n="top.unique.monitor.default">初期値</span> 30</figcaption></figure>
+                <figure><img src="/assets/images/engine/monitor-size-100.webp" width="400" height="400" alt="" loading="lazy" decoding="async" /><figcaption>100</figcaption></figure>
+              </div>
+            </section>
+            <section class="tp-monitor-control">
+              <h5 data-i18n="top.unique.monitor.distance">見る距離</h5>
+              <p class="tp-subnote" data-i18n="top.unique.monitor.distanceDesc">近いほど画素やRGBの色分かれがくっきりし、遠いほど粒がなじんで明るい所の光が広がります。</p>
+              <div class="tp-monitor-values">
+                <figure><img src="/assets/images/engine/monitor-distance-0.webp" width="400" height="400" alt="" loading="lazy" decoding="async" /><figcaption>0</figcaption></figure>
+                <figure><img src="/assets/images/engine/monitor-distance-35.webp" width="400" height="400" alt="" loading="lazy" decoding="async" /><figcaption><span data-i18n="top.unique.monitor.default">初期値</span> 35</figcaption></figure>
+                <figure><img src="/assets/images/engine/monitor-distance-100.webp" width="400" height="400" alt="" loading="lazy" decoding="async" /><figcaption>100</figcaption></figure>
+              </div>
+            </section>
+            <section class="tp-monitor-control">
+              <h5 data-i18n="top.unique.monitor.glow">光のにじみ</h5>
+              <p class="tp-subnote" data-i18n="top.unique.monitor.glowDesc">明るい部分から周囲へ光が広がる量を変えます。</p>
+              <div class="tp-monitor-values">
+                <figure><img src="/assets/images/engine/monitor-glow-0.webp" width="400" height="400" alt="" loading="lazy" decoding="async" /><figcaption>0</figcaption></figure>
+                <figure><img src="/assets/images/engine/monitor-glow-45.webp" width="400" height="400" alt="" loading="lazy" decoding="async" /><figcaption><span data-i18n="top.unique.monitor.default">初期値</span> 45</figcaption></figure>
+                <figure><img src="/assets/images/engine/monitor-glow-100.webp" width="400" height="400" alt="" loading="lazy" decoding="async" /><figcaption>100</figcaption></figure>
+              </div>
+            </section>
+            <section class="tp-monitor-control">
+              <h5 data-i18n="top.unique.monitor.vignette">周辺減光</h5>
+              <p class="tp-subnote" data-i18n="top.unique.monitor.vignetteDesc">画面の四隅が暗くなる強さを変えます。</p>
+              <div class="tp-monitor-values">
+                <figure><img src="/assets/images/engine/monitor-vignette-0.webp" width="400" height="400" alt="" loading="lazy" decoding="async" /><figcaption>0</figcaption></figure>
+                <figure><img src="/assets/images/engine/monitor-vignette-30.webp" width="400" height="400" alt="" loading="lazy" decoding="async" /><figcaption><span data-i18n="top.unique.monitor.default">初期値</span> 30</figcaption></figure>
+                <figure><img src="/assets/images/engine/monitor-vignette-100.webp" width="400" height="400" alt="" loading="lazy" decoding="async" /><figcaption>100</figcaption></figure>
+              </div>
+            </section>
+          </div>
           <h4 class="tp-subhead" data-i18n="top.unique.dots.title">
             ドット絵：ドット数を指定
           </h4>
