@@ -25,12 +25,18 @@ const pageFiles = pages.filter((path) => {
   }
 });
 // Most public pages load site.css plus their own page stylesheet.
-// The Guide additionally shares features.css because its feature introductions
-// reuse the same app-capture and feature-card presentation.
+// The Guide shares features.css for app captures and feature cards. The
+// curated Features page also shares home.css to retain the exact .tp-* showcase
+// styling after the homepage section was moved there.
 const GUIDE_STYLES = [
   "/css/site.css",
   "/css/pages/features.css",
   "/css/pages/help.css",
+];
+const FEATURE_SHOWCASE_STYLES = [
+  "/css/site.css",
+  "/css/pages/features.css",
+  "/css/pages/home.css",
 ];
 const STANDALONE = {
   "404.html": "/css/pages/404.css",
@@ -48,6 +54,8 @@ for (const path of pageFiles) {
     assert.deepEqual(sheets, [STANDALONE[path]], path);
   } else if (path === "help/index.html") {
     assert.deepEqual(sheets, GUIDE_STYLES, path);
+  } else if (path === "features/index.html") {
+    assert.deepEqual(sheets, FEATURE_SHOWCASE_STYLES, path);
   } else {
     assert.equal(sheets.length, 2, path + ": " + sheets.join(" "));
     assert.equal(sheets[0], "/css/site.css", path + ": site.css comes first");
