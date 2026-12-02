@@ -3566,8 +3566,20 @@ body:has(.capture-viewer[open]) {
   background: var(--pencil-ink);
   color: #fff;
 }
-#main .tp-effect-play-icon {
-  font-size: 0.82em;
+/* The play and pause marks are the sprite's icons (the app's Icons.play_arrow
+   and Icons.pause): the text "▶" is in neither of the site's fonts and was
+   drawn by a device font (tests/heading-font-cmap-audit.mjs). The pause mark
+   shows while the sample plays, as the label reads "Stop". */
+#main :is(.tp-effect-play-icon, .tp-effect-stop-icon) {
+  width: 1.15em;
+  height: 1.15em;
+  flex: none;
+  vertical-align: -0.2em;
+}
+
+#main [data-effect-toggle][aria-pressed="true"] .tp-effect-play-icon,
+#main [data-effect-toggle]:not([aria-pressed="true"]) .tp-effect-stop-icon {
+  display: none;
 }
 @media (max-width: 640px) {
   #main .tp-filter-difference-grid,
