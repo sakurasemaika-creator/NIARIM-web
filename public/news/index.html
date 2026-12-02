@@ -138,19 +138,20 @@
     </header>
 
     <main id="main">
-      <div class="container">
-        <div class="news-header reveal">
+      <div class="container page-sheet">
+        <div class="news-header page-sheet-head">
           <h1 data-i18n="newsPage.title">お知らせ</h1>
           <p data-i18n="newsPage.lead">
             アップデートやメンテナンスなどのお知らせを掲載します。
           </p>
         </div>
 
-        <div class="news-list reveal">
-          <!-- お知らせは新しい順に <article class="news-item" id="news-…"> で足す
-            （<time datetime="YYYY-MM-DD">YYYY.MM.DD</time> と <h2 data-i18n="news.….title">。
-            題名は7言語を i18n-dict.js・i18n-dict-intl.js へ）。足したら news-empty を外し、
-            node tools/sync-latest-news.mjs でトップの「最新のお知らせ」を書き直す。 -->
+        <div class="news-list page-sheet-body">
+          <!-- お知らせは新しい順に article 要素（class="news-item"、id="news-…"）で足す。
+            日付は time 要素（datetime="YYYY-MM-DD"、表示は YYYY.MM.DD）、題名は h2 要素
+            （data-i18n="news.….title"、7言語を i18n-dict.js・i18n-dict-intl.js へ）。
+            足したら news-empty を外し、node tools/sync-latest-news.mjs でトップの
+            「最新のお知らせ」を書き直す。 -->
           <div class="news-empty">
             <p data-i18n="newsPage.empty">
               現在、公開中のお知らせはありません。新しい情報が入り次第、こちらに掲載します。

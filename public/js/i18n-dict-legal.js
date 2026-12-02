@@ -27,6 +27,8 @@
   var DICT = window.NIARIM_I18N_DICT || (window.NIARIM_I18N_DICT = {});
   var LEGAL = {
     ja: {
+      // The label of the article list beside the policy text (read out, not shown).
+      "legal.toc": "目次",
       "legal.notice.privacy":
         "第1条から第9条はNIARIMアプリの正式なプライバシーポリシーと共通の内容です。公式サイトでの情報の取扱いは、最後の節に記載しています。",
       "legal.notice.terms":
@@ -111,6 +113,8 @@
         "1. 本規約の解釈にあたっては、日本法を準拠法とします。\n2. 本アプリに関して紛争が生じた場合には、訴額に応じて開発者の所在地を管轄する地方裁判所または簡易裁判所を第一審の専属的合意管轄裁判所とします。",
     },
     en: {
+      // The label of the article list beside the policy text (read out, not shown).
+      "legal.toc": "Contents",
       "legal.notice.privacy":
         "Articles 1 to 9 are shared with the official Privacy Policy inside the NIARIM app. How this website handles information is described in the last section.",
       "legal.notice.terms":
@@ -201,6 +205,8 @@
         "1. These Terms shall be governed by and construed in accordance with the laws of Japan.\n2. In the event a dispute arises in connection with the App, the district court or summary court having jurisdiction over the developer’s place of business, depending on the amount in dispute, shall have exclusive agreed jurisdiction as the court of first instance.",
     },
     "zh-Hans": {
+      // The label of the article list beside the policy text (read out, not shown).
+      "legal.toc": "目录",
       "legal.notice.privacy": "第1条至第9条与NIARIM应用内的正式隐私政策内容相同。本网站中的信息处理方式记载于最后一节。",
       "legal.notice.terms":
         "本文与NIARIM应用内的正式使用条款内容相同（不含字体/开源许可等信息）。",
@@ -283,6 +289,8 @@
         "1. 本条款的解释适用日本法律。\n2. 若因本应用产生纠纷，根据诉讼标的额，以管辖开发者所在地的地方法院或简易法院作为第一审的专属协议管辖法院。",
     },
     "zh-Hant": {
+      // The label of the article list beside the policy text (read out, not shown).
+      "legal.toc": "目錄",
       "legal.notice.privacy": "第1條至第9條與NIARIM應用程式內的正式隱私權政策內容相同。本網站中之資訊處理方式記載於最後一節。",
       "legal.notice.terms":
         "本文與NIARIM應用程式內的正式使用條款內容相同（不含字型/開源授權等資訊）。",
@@ -365,6 +373,8 @@
         "1. 本條款之解釋以日本法為準據法。\n2. 因本應用程式發生紛爭時，依訴訟標的額，以管轄開發者所在地之地方法院或簡易法院為第一審之專屬合意管轄法院。",
     },
     ko: {
+      // The label of the article list beside the policy text (read out, not shown).
+      "legal.toc": "목차",
       "legal.notice.privacy":
         "제1조부터 제9조는 NIARIM 앱 내 공식 개인정보처리방침과 동일한 내용입니다. 본 사이트에서의 정보 취급은 마지막 항목에 기재되어 있습니다.",
       "legal.notice.terms":
@@ -449,6 +459,8 @@
         "1. 본 약관의 해석에 있어서는 일본법을 준거법으로 합니다.\n2. 본 앱에 관하여 분쟁이 발생한 경우에는, 소송가액에 따라 개발자의 소재지를 관할하는 지방재판소 또는 간이재판소를 제1심의 전속적 합의관할 법원으로 합니다.",
     },
     fr: {
+      // The label of the article list beside the policy text (read out, not shown).
+      "legal.toc": "Sommaire",
       "legal.notice.privacy":
         "Les articles 1 à 9 sont identiques à la politique de confidentialité officielle de l’application NIARIM. Le traitement de l’information par ce site est décrit dans la dernière section.",
       "legal.notice.terms":
@@ -546,6 +558,8 @@
         "1. Les présentes Conditions sont régies et interprétées conformément au droit japonais.\n2. En cas de litige relatif à l’Application, le tribunal de district ou le tribunal sommaire compétent pour le lieu d’établissement du développeur, selon le montant en litige, disposera d’une compétence exclusive convenue en tant que juridiction de première instance.",
     },
     es: {
+      // The label of the article list beside the policy text (read out, not shown).
+      "legal.toc": "Índice",
       "legal.notice.privacy":
         "Los artículos 1 a 9 son los mismos que la política de privacidad oficial dentro de la app NIARIM. El tratamiento de la información en este sitio se describe en la última sección.",
       "legal.notice.terms":

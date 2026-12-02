@@ -279,3 +279,44 @@ UIを新規作成・修正するAIは、実装前後に以下を確認してく�
 ## 15. Current visual direction summary
 
 NIARIM Web is a **warm creative-tool website** built on a tactile paper canvas, crisp white surfaces, quiet hairline borders, restrained depth, expressive app-native typography, and a single coral-pink accent. Motion is purposeful and concentrated around creation itself: drawing, frames, state changes, and meaningful interactions.
+
+## 16. 2026-12 renewal (the owner: 「このHP全体がよりよくなるようにリニューアルしてください」)
+
+The renewal keeps sections 1–15 (paper, ink, red pencil, the app's two
+typefaces, border first) and fixes what made the pages hard to read: text
+too small for its typeface, pictures of every size, and pages that each set
+their own widths.
+
+### 16.1 Type
+
+HakkouMincho draws narrow kana (about 0.59em on average), so the body has to
+be set larger than a gothic face would be.
+
+| Token                | Value                                 | Use                                  |
+| -------------------- | ------------------------------------- | ------------------------------------ |
+| `--fs-body`          | 17px (phones) → 19px (≥ about 1400px) | every paragraph, list and answer     |
+| `--fs-small`         | 15px                                  | notes, form help, table cells        |
+| `--fs-caption`       | 14px                                  | picture names; **the smallest text** |
+| `--fs-page-title`    | 32px → 50px                           | the h1 of every page except home     |
+| `--fs-section-title` | 24px → 36px                           | the h2 that opens a section          |
+
+No text is smaller than 14px (legal fine print included).
+
+### 16.2 Page templates
+
+1. **Landing** (`/`): full-width bands, one idea per band.
+2. **Catalogue** (`/features/`): each tool is a rule, its name, its text and
+   its samples. Samples sit in tiles of one width (`--tp-tile`, 200px on a
+   wide screen), phone screens are `--tp-screen` (256px) wide.
+3. **Sheet** (FAQ, news, privacy, terms, 特定商取引法): from 1024px the page
+   head (title, date, lead, contents) is a sticky margin column on the left
+   (4 of 12 columns) and the text is the right column, like the scene column
+   of a timesheet. Below 1024px the head sits above the text. Markup:
+   `.page-sheet` > `.page-sheet-head` + `.page-sheet-body`.
+4. **Product** (premium, opals, community, about, help, contact): page head,
+   then sections of ruled rows (name | description) that use the full width.
+
+### 16.3 Rhythm
+
+Every page head has the same top space (`--page-head-pad`) and every section
+the same padding (`--section-pad`, 48 → 88px). Pages do not set their own.
