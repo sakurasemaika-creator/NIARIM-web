@@ -134,7 +134,10 @@ for (const [index, img] of result.entries()) {
     issues.push({ index, kind: "capture-frame-size-mismatch", img });
 }
 
-await page.goto(baseURL + "/features/", { waitUntil: "networkidle" });
+// The nine app screens (canvas … widget) were the features page's sections
+// until its 2026-12 rebuild around the tools; they are Help's feature
+// sections now (#drawing … #widget), where the same real captures are placed.
+await page.goto(baseURL + "/help/", { waitUntil: "networkidle" });
 await page.waitForFunction(
   () => typeof window.__niarimInstallRealAppCaptures === "function",
   null,
@@ -227,7 +230,7 @@ const featureFiles = new Set(featureImages.map((img) => img.file));
 baseCaptureNames.forEach((name) => {
   const file = name + ".webp";
   if (!featureFiles.has(file))
-    issues.push({ page: "features", kind: "missing-capture", file });
+    issues.push({ page: "help", kind: "missing-capture", file });
 });
 // The device frames around the captures now share one neutral bezel colour
 // (the palette shows in the captures themselves); before, each frame took
@@ -243,18 +246,18 @@ featureImages.forEach((img, index) => {
     img.frameColor !== expectedFrames[img.frameTheme]
   )
     issues.push({
-      page: "features",
+      page: "help",
       index,
       kind: "capture-frame-theme-mismatch",
       expected: expectedFrames[img.frameTheme],
       img,
     });
   if (img.loading !== "lazy")
-    issues.push({ page: "features", index, kind: "not-lazy", img });
+    issues.push({ page: "help", index, kind: "not-lazy", img });
   const expected = expectedGeometry[img.file];
   if (!expected || img.width !== expected[0] || img.height !== expected[1])
     issues.push({
-      page: "features",
+      page: "help",
       index,
       kind: "wrong-intrinsic-geometry",
       expected,
@@ -266,7 +269,7 @@ featureImages.forEach((img, index) => {
       Math.abs(img.frame.contentHeight - img.renderedHeight) > 1)
   )
     issues.push({
-      page: "features",
+      page: "help",
       index,
       kind: "capture-frame-size-mismatch",
       img,

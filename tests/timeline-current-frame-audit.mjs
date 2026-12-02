@@ -8,10 +8,13 @@ const viewports = [
   { name: "sp390", width: 390, height: 844 },
   { name: "pc", width: 1440, height: 1000 },
 ];
-// The canonical Timeline capture lives in the Animation section. Home may not
-// render that card in every responsive/localized composition, so audit the
-// source-of-truth placement rather than requiring an unrelated Home slot.
-const routes = ["/features/"];
+// The features page rebuilt in 2026-12 shows the tools, not the app's screens,
+// so it has no Animation section any more. The Timeline capture now sits on
+// Home (hero, flow and gallery) and About (the modes). Every rendered one of
+// them is audited; an image a layout hides (no box at all) is skipped, a
+// collapsed one (a box of zero size) still fails.
+const routes = ["/", "/about/"];
+const TIMELINE = '#main img[src*="/assets/images/app-captures/timeline"]';
 const failures = [];
 
 const browser = await chromium.launch(launchOptions());
@@ -38,40 +41,43 @@ for (const viewport of viewports) {
       // The feature image is lazy-loaded. In narrow layouts it can sit far
       // below the fold, so force the canonical Animation capture to load
       // instead of relying on intersection timing.
-      const timelineImage = page
-        .locator(
-          '#animation .real-app-capture img[src*="/assets/images/app-captures/timeline"]',
-        )
-        .first();
-      await timelineImage.waitFor({ state: "attached" });
-      await timelineImage.evaluate((img) => {
-        img.loading = "eager";
-        if (img.complete && img.naturalWidth > 0) return;
-        return new Promise((resolve) => {
-          const done = () => resolve();
-          img.addEventListener("load", done, { once: true });
-          img.addEventListener("error", done, { once: true });
-        });
-      });
+      await page.locator(TIMELINE).first().waitFor({ state: "attached" });
+      await page.evaluate(
+        (selector) =>
+          Promise.all(
+            [...document.querySelectorAll(selector)].map((img) => {
+              img.loading = "eager";
+              if (img.complete && img.naturalWidth > 0) return null;
+              return new Promise((resolve) => {
+                img.addEventListener("load", resolve, { once: true });
+                img.addEventListener("error", resolve, { once: true });
+              });
+            }),
+          ),
+        TIMELINE,
+      );
 
-      const timelines = await page.evaluate(() =>
-        [...document.querySelectorAll("#animation .real-app-capture img")]
-          // The capture in the page's language: timeline-<lang>.webp.
-          .filter((img) =>
-            /\/assets\/images\/app-captures\/timeline(?:-(?:en|es|fr|ko|zh-Hans|zh-Hant))?\./.test(
-              img.currentSrc || img.src,
-            ),
-          )
-          .map((img) => {
-            const rect = img.getBoundingClientRect();
-            return {
-              src: img.currentSrc || img.src,
-              width: rect.width,
-              height: rect.height,
-              naturalWidth: img.naturalWidth,
-              naturalHeight: img.naturalHeight,
-            };
-          }),
+      const timelines = await page.evaluate(
+        (selector) =>
+          [...document.querySelectorAll(selector)]
+            .filter((img) => img.getClientRects().length > 0)
+            // The capture in the page's language: timeline-<lang>.webp.
+            .filter((img) =>
+              /\/assets\/images\/app-captures\/timeline(?:-(?:en|es|fr|ko|zh-Hans|zh-Hant))?\./.test(
+                img.currentSrc || img.src,
+              ),
+            )
+            .map((img) => {
+              const rect = img.getBoundingClientRect();
+              return {
+                src: img.currentSrc || img.src,
+                width: rect.width,
+                height: rect.height,
+                naturalWidth: img.naturalWidth,
+                naturalHeight: img.naturalHeight,
+              };
+            }),
+        TIMELINE,
       );
 
       const id = `${viewport.name}/${language}${route}`;

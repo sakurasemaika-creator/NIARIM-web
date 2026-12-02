@@ -3190,11 +3190,29 @@ body:has(.capture-viewer[open]) {
 }
 
 @media (max-width: 599px) {
+  /* On a phone the thirteen links scroll sideways in one row. The paper fades
+     over the row's right end, so a cut-off link reads as "more this way";
+     the fade lets taps through, and the row ends with the same width of
+     space so the last link can scroll clear of it. */
+  #main .tp-jump {
+    position: relative;
+  }
+  #main .tp-jump::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 8px;
+    width: 32px;
+    background: linear-gradient(to right, transparent, var(--paper));
+    pointer-events: none;
+  }
   #main .tp-jump ul {
     flex-wrap: nowrap;
     overflow-x: auto;
     overscroll-behavior-x: contain;
     padding-bottom: 8px;
+    padding-inline-end: 32px;
     scrollbar-width: thin;
   }
 }

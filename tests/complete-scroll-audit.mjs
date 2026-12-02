@@ -238,7 +238,9 @@ for (const vp of viewports) {
           : 0;
         const candidates = [
           ...document.querySelectorAll(
-            "main h1,main h2,main h3,main h4,main p,main a,main button,main img,main svg,main input,main textarea",
+            // Text also comes as list and table items: the legal notice
+            // (/tokushoho/) is a definition list of dt/dd pairs.
+            "main h1,main h2,main h3,main h4,main p,main a,main button,main img,main svg,main input,main textarea,main dt,main dd,main li,main th,main td,main figcaption",
           ),
         ];
         const visible = candidates.filter((el) => {

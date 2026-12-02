@@ -26,11 +26,18 @@ const targets = [
     name: "home-final-cta",
     selector: "#download, .final-cta .container",
   },
-  { route: "/features/", name: "features-drawing", selector: "#drawing" },
+  // The features page rebuilt in 2026-12 names its sections after the tools
+  // (#tool-brush … #tool-widget); the drawing tools and the theme settings
+  // take the place of the old #drawing and #workspace sections.
+  {
+    route: "/features/",
+    name: "features-drawing",
+    selector: "#tool-brush, #drawing",
+  },
   {
     route: "/features/",
     name: "features-workspace",
-    selector: "#workspace",
+    selector: "#tool-theme, #workspace",
   },
   { route: "/premium/", name: "premium-pricing", selector: ".pricing-grid" },
   {

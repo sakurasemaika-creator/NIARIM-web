@@ -169,27 +169,46 @@ for (const width of widths) {
     });
 
   await page.goto(baseURL + "/features/", { waitUntil: "networkidle" });
+  // The features page's own navigation. Until the 2026-12 renewal it was the
+  // sticky .feature-nav bar; now it is the contents list .tp-jump at the top
+  // of the page (thirteen tools), which is not sticky. Either way, on a phone
+  // the links that do not fit must scroll sideways under a visible cue that
+  // lets taps through, and every link must lead to a section of the page.
   const featureNav = await page.evaluate(() => {
-    const nav = document.querySelector(".feature-nav");
+    const nav = document.querySelector(".feature-nav, .tp-jump");
     if (!nav) return null;
+    const list = nav.matches(".tp-jump") ? nav.querySelector("ul") : nav;
     const cs = getComputedStyle(nav),
       after = getComputedStyle(nav, "::after");
     return {
+      kind: nav.matches(".tp-jump") ? "contents" : "bar",
       position: cs.position,
-      overflowX: cs.overflowX,
+      overflowX: getComputedStyle(list).overflowX,
+      overflows: list.scrollWidth > list.clientWidth + 1,
       fadeContent: after.content,
       fadePointerEvents: after.pointerEvents,
+      deadLinks: [...nav.querySelectorAll('a[href^="#"]')]
+        .map((a) => a.getAttribute("href"))
+        .filter((href) => !document.getElementById(href.slice(1))),
     };
   });
   if (!featureNav) findings.push({ width, kind: "feature-nav-missing" });
   else {
-    if (featureNav.position !== "sticky")
+    if (featureNav.kind === "bar" && featureNav.position !== "sticky")
       findings.push({
         width,
         kind: "feature-nav-not-sticky",
         actual: featureNav.position,
       });
-    if (width <= 640) {
+    if (featureNav.deadLinks.length)
+      findings.push({
+        width,
+        kind: "feature-nav-dead-link",
+        links: featureNav.deadLinks,
+      });
+    // The bar was checked at every phone width; the contents list wraps where
+    // its links fit, so it is checked wherever they do not.
+    if (featureNav.kind === "bar" ? width <= 640 : featureNav.overflows) {
       if (!["auto", "scroll"].includes(featureNav.overflowX))
         findings.push({
           width,

@@ -14,7 +14,13 @@ const viewports = [
 ];
 const targets = [
   { route: "/", selector: "main > section", name: "home" },
-  { route: "/features/", selector: ".feature-section[id]", name: "features" },
+  // The features page rebuilt in 2026-12 is one block per tool
+  // (#tool-brush … #tool-widget) instead of .feature-section blocks.
+  {
+    route: "/features/",
+    selector: '.feature-section[id], #main [id^="tool-"]',
+    name: "features",
+  },
 ];
 
 await fs.mkdir(outDir, { recursive: true });
