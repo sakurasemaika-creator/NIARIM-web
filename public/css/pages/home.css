@@ -3205,7 +3205,6 @@ body:has(.capture-viewer[open]) {
   }
 }
 
-
 /* Recommended-features page: filter scope comparison and pixel-art samples. */
 #main .tp-filter-difference {
   margin-top: clamp(28px, 3.5vw, 40px);
@@ -3306,7 +3305,11 @@ body:has(.capture-viewer[open]) {
 }
 #main .tp-color-swatches code {
   color: var(--ink-2);
-  font: 500 0.72rem / 1.2 ui-monospace, SFMono-Regular, Menlo, monospace;
+  font:
+    500 0.72rem / 1.2 ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    monospace;
 }
 #main .tp-pixel-tone-grid {
   --tp-cols: 3;
@@ -3321,12 +3324,19 @@ body:has(.capture-viewer[open]) {
   image-rendering: pixelated;
 }
 #main .tp-tone-pixel-sample--checker {
-  background-image: conic-gradient(#303851 25%, #f5dce0 0 50%, #303851 0 75%, #f5dce0 0);
+  background-image: conic-gradient(
+    #303851 25%,
+    #f5dce0 0 50%,
+    #303851 0 75%,
+    #f5dce0 0
+  );
   background-size: 16px 16px;
 }
 #main .tp-tone-pixel-sample--grid {
   background-color: #f5dce0;
-  background-image: linear-gradient(#303851 1px, transparent 1px), linear-gradient(90deg, #303851 1px, transparent 1px);
+  background-image:
+    linear-gradient(#303851 1px, transparent 1px),
+    linear-gradient(90deg, #303851 1px, transparent 1px);
   background-size: 8px 8px;
 }
 #main .tp-tone-pixel-sample--scatter {
@@ -3339,18 +3349,29 @@ body:has(.capture-viewer[open]) {
 }
 #main .tp-tone-pixel-sample--diagonal {
   background-color: #f5dce0;
-  background-image: repeating-linear-gradient(45deg, #303851 0 1px, transparent 1px 8px), repeating-linear-gradient(-45deg, #303851 0 1px, transparent 1px 8px);
+  background-image:
+    repeating-linear-gradient(45deg, #303851 0 1px, transparent 1px 8px),
+    repeating-linear-gradient(-45deg, #303851 0 1px, transparent 1px 8px);
   background-size: 16px 16px;
 }
 #main .tp-tone-pixel-sample--dither {
   background-color: #f5dce0;
-  background-image: conic-gradient(#303851 25%, transparent 0 50%, #303851 0 75%, transparent 0);
+  background-image: conic-gradient(
+    #303851 25%,
+    transparent 0 50%,
+    #303851 0 75%,
+    transparent 0
+  );
   background-size: 8px 8px;
 }
 #main .tp-tone-pixel-sample--sand {
   background-color: #f5dce0;
-  background-image: radial-gradient(#303851 1px, transparent 1.2px), radial-gradient(#9a6481 1px, transparent 1.2px);
-  background-position: 0 0, 4px 4px;
+  background-image:
+    radial-gradient(#303851 1px, transparent 1.2px),
+    radial-gradient(#9a6481 1px, transparent 1.2px);
+  background-position:
+    0 0,
+    4px 4px;
   background-size: 8px 8px;
 }
 
@@ -3363,7 +3384,9 @@ body:has(.capture-viewer[open]) {
   padding: 0;
   list-style: none;
 }
-#main .tp-effect-demo-grid > li { min-width: 0; }
+#main .tp-effect-demo-grid > li {
+  min-width: 0;
+}
 #main .tp-effect-demo-grid figure {
   display: grid;
   gap: 8px;
@@ -3395,42 +3418,110 @@ body:has(.capture-viewer[open]) {
 }
 #main .tp-effect-demo--rain .tp-effect-demo__overlay {
   background-image:
-    repeating-linear-gradient(105deg, transparent 0 18px, rgba(235, 245, 255, .72) 19px 20px, transparent 21px 36px),
-    repeating-linear-gradient(105deg, transparent 0 43px, rgba(214, 229, 255, .45) 44px 45px, transparent 46px 69px);
-  background-size: 64px 82px, 108px 126px;
+    repeating-linear-gradient(
+      105deg,
+      transparent 0 18px,
+      rgba(235, 245, 255, 0.72) 19px 20px,
+      transparent 21px 36px
+    ),
+    repeating-linear-gradient(
+      105deg,
+      transparent 0 43px,
+      rgba(214, 229, 255, 0.45) 44px 45px,
+      transparent 46px 69px
+    );
+  background-size:
+    64px 82px,
+    108px 126px;
   transform: translate3d(0, -10%, 0);
 }
 #main .tp-effect-demo--noise .tp-effect-demo__overlay {
   inset: 0;
   background-image:
-    radial-gradient(circle, rgba(255, 255, 255, .78) 0 .75px, transparent 1.1px),
-    radial-gradient(circle, rgba(235, 188, 225, .68) 0 .8px, transparent 1.15px),
-    repeating-linear-gradient(0deg, transparent 0 3px, rgba(255, 255, 255, .13) 4px, transparent 5px);
-  background-size: 13px 17px, 19px 23px, 100% 5px;
-  background-position: 0 0, 7px 9px, 0 0;
+    radial-gradient(
+      circle,
+      rgba(255, 255, 255, 0.78) 0 0.75px,
+      transparent 1.1px
+    ),
+    radial-gradient(
+      circle,
+      rgba(235, 188, 225, 0.68) 0 0.8px,
+      transparent 1.15px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent 0 3px,
+      rgba(255, 255, 255, 0.13) 4px,
+      transparent 5px
+    );
+  background-size:
+    13px 17px,
+    19px 23px,
+    100% 5px;
+  background-position:
+    0 0,
+    7px 9px,
+    0 0;
   mix-blend-mode: screen;
 }
 #main .tp-effect-demo--rain.is-playing .tp-effect-demo__overlay {
-  opacity: .68;
+  opacity: 0.68;
   animation: tp-rain-fall 850ms linear infinite;
 }
 #main .tp-effect-demo--noise.is-playing .tp-effect-demo__overlay {
-  opacity: .64;
-  animation: tp-noise-shift 180ms steps(3, end) infinite, tp-noise-flicker 290ms steps(2, end) infinite;
+  opacity: 0.64;
+  animation:
+    tp-noise-shift 180ms steps(3, end) infinite,
+    tp-noise-flicker 290ms steps(2, end) infinite;
 }
 @keyframes tp-rain-fall {
-  from { background-position: 0 -30px, 18px -70px; transform: translate3d(0, -4%, 0); }
-  to { background-position: 0 150px, 18px 170px; transform: translate3d(-5%, 12%, 0); }
+  from {
+    background-position:
+      0 -30px,
+      18px -70px;
+    transform: translate3d(0, -4%, 0);
+  }
+  to {
+    background-position:
+      0 150px,
+      18px 170px;
+    transform: translate3d(-5%, 12%, 0);
+  }
 }
 @keyframes tp-noise-shift {
-  0% { background-position: 0 0, 7px 9px, 0 0; }
-  33% { background-position: 5px 8px, 1px 3px, 0 2px; }
-  66% { background-position: 2px 3px, 11px 14px, 0 4px; }
-  100% { background-position: 8px 13px, 4px 7px, 0 1px; }
+  0% {
+    background-position:
+      0 0,
+      7px 9px,
+      0 0;
+  }
+  33% {
+    background-position:
+      5px 8px,
+      1px 3px,
+      0 2px;
+  }
+  66% {
+    background-position:
+      2px 3px,
+      11px 14px,
+      0 4px;
+  }
+  100% {
+    background-position:
+      8px 13px,
+      4px 7px,
+      0 1px;
+  }
 }
 @keyframes tp-noise-flicker {
-  0%, 100% { opacity: .4; }
-  50% { opacity: .86; }
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.86;
+  }
 }
 #main .tp-effect-demo-grid figcaption {
   color: var(--ink);
@@ -3463,7 +3554,9 @@ body:has(.capture-viewer[open]) {
   font: 600 var(--fs-small) / 1 var(--font-sans);
   cursor: pointer;
 }
-#main .tp-effect-play:hover { border-color: var(--pencil-ink); }
+#main .tp-effect-play:hover {
+  border-color: var(--pencil-ink);
+}
 #main .tp-effect-play:focus-visible {
   outline: 3px solid var(--pencil);
   outline-offset: 3px;
@@ -3473,26 +3566,38 @@ body:has(.capture-viewer[open]) {
   background: var(--pencil-ink);
   color: #fff;
 }
-#main .tp-effect-play-icon { font-size: .82em; }
+#main .tp-effect-play-icon {
+  font-size: 0.82em;
+}
 @media (max-width: 640px) {
   #main .tp-filter-difference-grid,
   #main .tp-palette-demo,
   #main .tp-effect-demo-grid {
     grid-template-columns: minmax(0, 1fr);
   }
-  #main .tp-palette-demo { max-width: 480px; }
-  #main .tp-color-swatches { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #main .tp-palette-demo {
+    max-width: 480px;
+  }
+  #main .tp-color-swatches {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 @media (max-width: 420px) {
   #main .tp-effect-demo-controls {
     grid-template-columns: minmax(0, 1fr);
     justify-items: start;
   }
-  #main .tp-color-swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #main .tp-color-swatches {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 @media (prefers-reduced-motion: reduce) {
-  #main .tp-effect-demo__overlay { animation: none !important; }
-  #main .tp-effect-play { transition: none; }
+  #main .tp-effect-demo__overlay {
+    animation: none !important;
+  }
+  #main .tp-effect-play {
+    transition: none;
+  }
 }
 
 #main .tp-filter-difference-note {

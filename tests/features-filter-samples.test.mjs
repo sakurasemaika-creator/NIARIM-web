@@ -19,16 +19,22 @@ test("recommended features page has both timeline-only moving filter samples", (
   assert.equal((html.match(/aria-pressed="false"/g) || []).length, 2);
   assert.doesNotMatch(html, /<video\b[^>]*\bautoplay\b/i);
   assert.match(script, /demo\.classList\.toggle\("is-playing", playing\)/);
-  assert.match(script, /button\.setAttribute\("aria-pressed", String\(playing\)\)/);
+  assert.match(
+    script,
+    /button\.setAttribute\("aria-pressed", String\(playing\)\)/,
+  );
 });
 
 test("motion overlays are hidden until a preview is explicitly started", () => {
+  assert.match(css, /\.tp-effect-demo__overlay\s*\{[^}]*opacity:\s*0/s);
   assert.match(
     css,
-    /\.tp-effect-demo__overlay\s*\{[^}]*opacity:\s*0/s,
+    /\.tp-effect-demo--rain\.is-playing \.tp-effect-demo__overlay/,
   );
-  assert.match(css, /\.tp-effect-demo--rain\.is-playing \.tp-effect-demo__overlay/);
-  assert.match(css, /\.tp-effect-demo--noise\.is-playing \.tp-effect-demo__overlay/);
+  assert.match(
+    css,
+    /\.tp-effect-demo--noise\.is-playing \.tp-effect-demo__overlay/,
+  );
   assert.match(css, /@media \(prefers-reduced-motion:\s*reduce\)/);
 });
 
@@ -36,7 +42,15 @@ test("explicit palette sample and pixel-mode tone examples are present", () => {
   assert.match(html, /data-pixel-palette-preview/);
   assert.match(html, /--swatch:#232943/);
   assert.match(html, /--swatch:#fae3b0/);
-  for (const pattern of ["checker", "grid", "scatter", "stripe", "diagonal", "dither", "sand"]) {
+  for (const pattern of [
+    "checker",
+    "grid",
+    "scatter",
+    "stripe",
+    "diagonal",
+    "dither",
+    "sand",
+  ]) {
     assert.match(html, new RegExp(`tp-tone-pixel-sample--${pattern}`));
   }
   assert.match(script, /const palette = \[/);
