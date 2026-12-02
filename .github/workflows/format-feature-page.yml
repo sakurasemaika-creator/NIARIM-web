@@ -9,7 +9,7 @@ on:
       - "public/css/pages/home.css"
       - "public/js/i18n-dict-showcase.js"
       - "public/js/features-filter-samples.js"
-      - "public/assets/images/engine/filter-motion-scene.svg"
+      - "public/assets/images/engine/filter-motion-scene.webp"
       - "tests/features-filter-samples.test.mjs"
 
 permissions:
