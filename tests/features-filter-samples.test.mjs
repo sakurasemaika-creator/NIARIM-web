@@ -7,8 +7,7 @@ const css = readFileSync("public/css/pages/home.css", "utf8");
 const script = readFileSync("public/js/features-filter-samples.js", "utf8");
 const dictionary = readFileSync("public/js/i18n-dict-showcase.js", "utf8");
 const scene = readFileSync(
-  "public/assets/images/engine/filter-motion-scene.svg",
-  "utf8",
+  "public/assets/images/engine/filter-motion-scene.webp",
 );
 
 test("recommended features page has both timeline-only moving filter samples", () => {
@@ -55,7 +54,8 @@ test("explicit palette sample and pixel-mode tone examples are present", () => {
   }
   assert.match(script, /const palette = \[/);
   assert.match(script, /context\.putImageData\(frame, 0, 0\)/);
-  assert.match(scene, /<svg\b/);
+  assert.equal(scene.subarray(0, 4).toString("ascii"), "RIFF");
+  assert.equal(scene.subarray(8, 12).toString("ascii"), "WEBP");
 });
 
 test("all seven site languages have the new filter and pixel-tone labels", () => {
