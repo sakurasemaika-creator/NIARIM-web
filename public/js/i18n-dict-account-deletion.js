@@ -18,6 +18,7 @@
       "accountDeletion.understood": "削除後に復元できないことを確認しました",
       "accountDeletion.delete": "アカウントを完全に削除する",
       "accountDeletion.retry": "やり直す",
+      "accountDeletion.noscript": "本人確認と削除を続けるには、ブラウザでJavaScriptを有効にしてください。",
       "accountDeletion.loading": "本人確認を読み込んでいます。",
       "accountDeletion.verified":
         "本人確認が完了しました。表示されたアカウントを確認してください。",
@@ -48,6 +49,7 @@
         "I understand that deletion can’t be undone",
       "accountDeletion.delete": "Permanently delete my account",
       "accountDeletion.retry": "Start again",
+      "accountDeletion.noscript": "To verify your identity and continue with the deletion, turn on JavaScript in your browser.",
       "accountDeletion.loading": "Loading identity verification…",
       "accountDeletion.verified":
         "Your identity has been verified. Check the account shown above.",
@@ -73,6 +75,7 @@
       "accountDeletion.understood": "我了解删除后无法恢复",
       "accountDeletion.delete": "永久删除我的账号",
       "accountDeletion.retry": "重新开始",
+      "accountDeletion.noscript": "如需继续进行身份验证和删除，请在浏览器中启用 JavaScript。",
       "accountDeletion.loading": "正在加载身份验证…",
       "accountDeletion.verified": "身份验证成功。请核对上方显示的账号。",
       "accountDeletion.pending": "正在删除账号。关闭此页面后，删除仍会继续。",
@@ -94,6 +97,7 @@
       "accountDeletion.understood": "我了解刪除後無法復原",
       "accountDeletion.delete": "永久刪除我的帳號",
       "accountDeletion.retry": "重新開始",
+      "accountDeletion.noscript": "如需繼續進行身分驗證和刪除，請在瀏覽器中啟用 JavaScript。",
       "accountDeletion.loading": "正在載入身分驗證…",
       "accountDeletion.verified": "身分驗證成功。請核對上方顯示的帳號。",
       "accountDeletion.pending": "正在刪除帳號。關閉此頁面後，刪除仍會繼續。",
@@ -118,6 +122,7 @@
       "accountDeletion.understood": "삭제 후 복구할 수 없음을 확인했습니다",
       "accountDeletion.delete": "내 계정 영구 삭제",
       "accountDeletion.retry": "처음부터 다시 시작",
+      "accountDeletion.noscript": "본인 확인과 삭제를 계속하려면 브라우저에서 JavaScript를 켜 주세요.",
       "accountDeletion.loading": "본인 확인을 불러오는 중입니다.",
       "accountDeletion.verified":
         "본인 확인이 완료되었습니다. 위에 표시된 계정을 확인해 주세요.",
@@ -148,6 +153,7 @@
         "Je comprends que la suppression est irréversible",
       "accountDeletion.delete": "Supprimer définitivement mon compte",
       "accountDeletion.retry": "Recommencer",
+      "accountDeletion.noscript": "Pour vérifier votre identité et poursuivre la suppression, activez JavaScript dans votre navigateur.",
       "accountDeletion.loading": "Chargement de la vérification d’identité…",
       "accountDeletion.verified":
         "Votre identité est vérifiée. Vérifiez le compte affiché ci-dessus.",
@@ -178,6 +184,7 @@
         "Entiendo que la eliminación es irreversible",
       "accountDeletion.delete": "Eliminar mi cuenta permanentemente",
       "accountDeletion.retry": "Volver a empezar",
+      "accountDeletion.noscript": "Para verificar tu identidad y continuar con la eliminación, activa JavaScript en tu navegador.",
       "accountDeletion.loading": "Cargando la verificación de identidad…",
       "accountDeletion.verified":
         "Tu identidad se ha verificado. Comprueba la cuenta que aparece arriba.",

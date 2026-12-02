@@ -2605,3 +2605,13 @@ html:lang(ja) body :is(.footer-col h2, .section-title, .feature-title) {
 .account-deletion .legal-body h2 + ul {
   margin-top: var(--space-xs);
 }
+
+/* Without JavaScript the notice is the noscript element's own text (the
+   Worker translates it there; it cannot see into a paragraph inside
+   noscript), so it is laid out as a paragraph of the page. With scripts on,
+   the browser hides noscript whatever this says. */
+.account-deletion noscript {
+  display: block;
+  max-width: var(--measure-text);
+  line-height: 1.85;
+}
