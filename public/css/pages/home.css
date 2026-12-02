@@ -3560,7 +3560,8 @@ body:has(.capture-viewer[open]) {
 }
 #main .tp-effect-play {
   display: inline-flex;
-  min-height: 42px;
+  /* 44px: the smallest tap target of the site (DESIGN.md 12). */
+  min-height: 44px;
   align-items: center;
   justify-content: center;
   gap: 7px;

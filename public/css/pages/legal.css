@@ -361,3 +361,25 @@ html
 .is-fit-scaled {
   transition: none !important;
 }
+
+/* Tap targets of at least 44px (DESIGN.md 12). The support address and the
+   account deletion link of the privacy policy are each alone on a line
+   (17–19px tall); the lines are 44px tall now, the text centred in them. The
+   two addresses of the commerce disclosure are followed by their names on the
+   same line: vertical padding on an inline link widens what can be tapped to
+   44px without moving the line, and the list is spaced so the two targets do
+   not overlap; positioned, the padding is tapped above the next line's block. */
+#main .legal-body p > a:is([href^="mailto:"], [href="/account-deletion/"]) {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+}
+
+#main .legal-facts-mail a {
+  position: relative;
+  padding-block: 0.8em;
+}
+
+#main .legal-body .legal-facts-mail {
+  gap: 1rem;
+}

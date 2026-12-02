@@ -3430,3 +3430,17 @@ a {
 .font-license-access {
   font-size: var(--fs-caption);
 }
+
+/* Tap targets of at least 44px (DESIGN.md 12): the link back to the top page
+   is alone on its line (17–19px tall; the line is 44px tall now, the text
+   centred in it), and "NIARIM" in the footer was 37px wide. */
+.font-license-document a[data-i18n="fontLicenses.homeLink"] {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+}
+
+.font-license-access a {
+  min-width: 44px;
+  justify-content: center;
+}

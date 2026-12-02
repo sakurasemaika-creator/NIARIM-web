@@ -2615,3 +2615,13 @@ html:lang(ja) body :is(.footer-col h2, .section-title, .feature-title) {
   max-width: var(--measure-text);
   line-height: 1.85;
 }
+
+/* The subscriptions link and the privacy policy link are alone on their
+   lines (17–19px tall). Vertical padding on an inline link widens what can be
+   tapped to 44px (DESIGN.md 12) without moving the lines. The
+   link is positioned so the padding is tapped above the next line's
+   block. */
+.account-deletion .legal-body p > a:only-child {
+  position: relative;
+  padding-block: 0.8em;
+}

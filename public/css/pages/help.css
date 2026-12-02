@@ -900,8 +900,10 @@ html
     align-items: baseline;
     justify-content: flex-start;
     gap: 12px;
-    min-height: 40px;
-    padding: 9px 12px 9px 14px;
+    /* 44px: the smallest tap target of the site (DESIGN.md 12); 40px left
+       each category 4px short. */
+    min-height: 44px;
+    padding: 11px 12px 11px 14px;
     border-radius: 0 var(--radius-control, 8px) var(--radius-control, 8px) 0;
     box-shadow: inset 2px 0 0 transparent;
     color: var(--ink-2);

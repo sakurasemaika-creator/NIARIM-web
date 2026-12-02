@@ -850,3 +850,21 @@ html
   padding-block: 0 !important;
   vertical-align: baseline !important;
 }
+
+/* The two addresses are links on their own line, 17–19px tall. Vertical
+   padding on an inline link widens what can be tapped to 44px (DESIGN.md 12)
+   without moving the lines; nothing else can be tapped above or below. The
+   link is positioned so the padding is tapped above the next line's
+   block. */
+#main p > a[href^="mailto:"] {
+  position: relative;
+  padding-block: 0.8em;
+}
+
+/* The consent line is the checkbox's label, so the whole line toggles it:
+   44px tall like every other tap target (it was 36px; the box itself is
+   25px). The row and its centring stay as the first block of this file
+   sets them (a user-requested correction, with !important). */
+#main .contact-form .form-checkbox {
+  min-height: 44px !important;
+}

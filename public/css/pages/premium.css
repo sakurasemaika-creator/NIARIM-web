@@ -971,3 +971,9 @@ html
   color: var(--ink);
   font: 400 var(--fs-body) / 1.8 var(--font-sans);
 }
+
+/* "Free" is a short word: the link was 37px wide on phones. 44px is the
+   smallest tap target of the site (DESIGN.md 12); the word stays left. */
+#main .plan-shortcuts a {
+  min-width: 44px;
+}
