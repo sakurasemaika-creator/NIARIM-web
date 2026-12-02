@@ -237,6 +237,14 @@
 .nr-plaza h2 {
   margin-bottom: 28px;
 }
+.nr-plaza .nr-plaza-note {
+  display: block;
+  max-width: min(475px, var(--measure-text));
+  margin-top: 14px;
+  color: #765b64;
+  font-size: 0.82rem;
+  line-height: 1.75;
+}
 .nr-plaza p:not(.nr-kicker) {
   line-height: 2;
   color: #57444c;
