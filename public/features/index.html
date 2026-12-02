@@ -199,6 +199,11 @@
               >
             </li>
             <li>
+              <a href="#tool-effect-filters" data-i18n="top.unique.effectFilters.title"
+                >演出フィルター</a
+              >
+            </li>
+            <li>
               <a href="#tool-tones" data-i18n="top.unique.tone.title">トーン</a>
             </li>
             <li>
@@ -935,6 +940,25 @@
               </figure>
             </li>
           </ul>
+          <section class="tp-filter-difference" aria-labelledby="tp-filter-difference-title">
+            <h3 id="tp-filter-difference-title" data-i18n="top.unique.filterDifference.title">
+              描画フィルターと演出フィルターの違い
+            </h3>
+            <div class="tp-filter-difference-grid">
+              <article>
+                <h4 data-i18n="top.unique.filterDifference.drawing">描画フィルター</h4>
+                <p data-i18n="top.unique.filterDifference.drawingBody">
+                  選択中のレイヤーを対象に適用し、加工結果を絵に反映します。特定のレイヤーだけをぼかしたり、ドット絵に変換したりするときに使います。
+                </p>
+              </article>
+              <article>
+                <h4 data-i18n="top.unique.filterDifference.effect">演出フィルター</h4>
+                <p data-i18n="top.unique.filterDifference.effectBody">
+                  タイムラインで開始・終了フレームを指定し、フレームの合成結果に非破壊で適用します。元のレイヤーを変えずに、雨や動くノイズなど時間とともに変化する効果も加えられます。
+                </p>
+              </article>
+            </div>
+          </section>
           <h3 class="tp-subhead" data-i18n="top.unique.monitor.title">
             モニター風：各スライダーの違い
           </h3>
@@ -1141,6 +1165,93 @@
               </figure>
             </li>
           </ul>
+          <h3 class="tp-subhead" data-i18n="top.unique.pixelColor.title">
+            ドット絵：色を指定する
+          </h3>
+          <p class="tp-subnote" data-i18n="top.unique.pixelColor.body">
+            「色を指定する」で色を選ぶと、指定した色だけでドット絵に変換できます。下は6色を指定した例です。
+          </p>
+          <div class="tp-palette-demo">
+            <figure class="tp-palette-preview">
+              <canvas width="56" height="37" data-pixel-palette-preview
+                aria-label="指定した6色で変換したドット絵の見本"
+                data-i18n-attr="aria-label:top.unique.pixelColor.alt" hidden></canvas>
+              <img src="/assets/images/engine/filter-motion-scene.svg"
+                width="1024" height="683" alt=""
+                data-pixel-palette-fallback loading="lazy" decoding="async" />
+              <figcaption data-i18n="top.unique.pixelColor.alt">
+                6色を指定して変換したドット絵
+              </figcaption>
+            </figure>
+            <div class="tp-palette-info">
+              <p class="tp-brush-label" data-i18n="top.unique.pixelColor.paletteLabel">
+                この例で指定した色
+              </p>
+              <ul class="tp-color-swatches" aria-label="使用した6色">
+                <li><span style="--swatch:#232943"></span><code>#232943</code></li>
+                <li><span style="--swatch:#55506c"></span><code>#55506C</code></li>
+                <li><span style="--swatch:#9a6481"></span><code>#9A6481</code></li>
+                <li><span style="--swatch:#d48b8f"></span><code>#D48B8F</code></li>
+                <li><span style="--swatch:#f2bf9d"></span><code>#F2BF9D</code></li>
+                <li><span style="--swatch:#fae3b0"></span><code>#FAE3B0</code></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="tp-filters tp-effect-filters" id="tool-effect-filters">
+          <div class="tp-fill-text">
+            <h2 data-i18n="top.unique.effectFilters.title">演出フィルター</h2>
+            <p data-i18n="top.unique.effectFilters.body">
+              タイムラインで適用する範囲を指定し、複数の効果を重ねられます。雨や動くノイズはフレームごとに変化するため、動画として再生すると動きが見えます。下の見本は再生ボタンを押すと動きます。
+            </p>
+          </div>
+          <ul class="tp-effect-demo-grid">
+            <li>
+              <figure>
+                <div class="tp-effect-demo tp-effect-demo--rain" data-effect-demo="rain">
+                  <img src="/assets/images/engine/filter-motion-scene.svg"
+                    width="1024" height="683" alt=""
+                    data-i18n-attr="alt:top.unique.effectFilters.posterAlt"
+                    loading="lazy" decoding="async" />
+                  <span class="tp-effect-demo__overlay" aria-hidden="true"></span>
+                </div>
+                <figcaption data-i18n="top.unique.effectFilters.rain">雨</figcaption>
+              </figure>
+              <div class="tp-effect-demo-controls">
+                <button type="button" class="tp-effect-play" data-effect-toggle aria-pressed="false">
+                  <span aria-hidden="true" class="tp-effect-play-icon">▶</span>
+                  <span data-effect-play-label data-i18n="top.unique.effectFilters.play">再生</span>
+                  <span data-effect-stop-label data-i18n="top.unique.effectFilters.stop" hidden>停止</span>
+                </button>
+                <p data-i18n="top.unique.effectFilters.rainBody">
+                  雨粒の数・速さ・大きさ・風向きを調整できます。
+                </p>
+              </div>
+            </li>
+            <li>
+              <figure>
+                <div class="tp-effect-demo tp-effect-demo--noise" data-effect-demo="noise">
+                  <img src="/assets/images/engine/filter-motion-scene.svg"
+                    width="1024" height="683" alt=""
+                    data-i18n-attr="alt:top.unique.effectFilters.posterAlt"
+                    loading="lazy" decoding="async" />
+                  <span class="tp-effect-demo__overlay" aria-hidden="true"></span>
+                </div>
+                <figcaption data-i18n="top.unique.effectFilters.noise">動くノイズ</figcaption>
+              </figure>
+              <div class="tp-effect-demo-controls">
+                <button type="button" class="tp-effect-play" data-effect-toggle aria-pressed="false">
+                  <span aria-hidden="true" class="tp-effect-play-icon">▶</span>
+                  <span data-effect-play-label data-i18n="top.unique.effectFilters.play">再生</span>
+                  <span data-effect-stop-label data-i18n="top.unique.effectFilters.stop" hidden>停止</span>
+                </button>
+                <p data-i18n="top.unique.effectFilters.noiseBody">
+                  フィルムの粒状感のようなノイズがフレームごとに変化します。
+                </p>
+              </div>
+            </li>
+          </ul>
         </div>
 
         <div class="tp-filters tp-tones" id="tool-tones">
@@ -1196,6 +1307,21 @@
                 </figcaption>
               </figure>
             </li>
+          </ul>
+          <h3 class="tp-subhead" data-i18n="top.unique.tone.pixelTitle">
+            ピクセルモードのトーン
+          </h3>
+          <p class="tp-subnote" data-i18n="top.unique.tone.pixelBody">
+            ピクセルモードに対応したトーンは、半透明の中間を使わず、1px単位で輪郭の立った模様として貼れます。模様の種類によって、市松・格子・散らし・縞・斜め格子・ディザなどを使い分けられます。
+          </p>
+          <ul class="tp-filter-grid tp-tone-grid tp-pixel-tone-grid">
+            <li><figure><div class="tp-tone-pixel-sample tp-tone-pixel-sample--checker" role="img" aria-label="ピクセル市松の模様"></div><figcaption data-i18n="top.unique.tone.pixelChecker">市松（1px）</figcaption></figure></li>
+            <li><figure><div class="tp-tone-pixel-sample tp-tone-pixel-sample--grid" role="img" aria-label="ピクセル格子の模様"></div><figcaption data-i18n="top.unique.tone.pixelGrid">格子（1px）</figcaption></figure></li>
+            <li><figure><div class="tp-tone-pixel-sample tp-tone-pixel-sample--scatter" role="img" aria-label="ピクセル散らしの模様"></div><figcaption data-i18n="top.unique.tone.pixelScatter">散らし（1px）</figcaption></figure></li>
+            <li><figure><div class="tp-tone-pixel-sample tp-tone-pixel-sample--stripe" role="img" aria-label="ピクセル横縞の模様"></div><figcaption data-i18n="top.unique.tone.pixelBorder">横縞（1px）</figcaption></figure></li>
+            <li><figure><div class="tp-tone-pixel-sample tp-tone-pixel-sample--diagonal" role="img" aria-label="ピクセル斜め格子の模様"></div><figcaption data-i18n="top.unique.tone.pixelDiagonal">斜め格子（1px）</figcaption></figure></li>
+            <li><figure><div class="tp-tone-pixel-sample tp-tone-pixel-sample--dither" role="img" aria-label="ピクセルディザの模様"></div><figcaption data-i18n="top.unique.tone.pixelDither">ディザ（4×4）</figcaption></figure></li>
+            <li><figure><div class="tp-tone-pixel-sample tp-tone-pixel-sample--sand" role="img" aria-label="ピクセル砂目の模様"></div><figcaption data-i18n="top.unique.tone.pixelSand">砂目（1px）</figcaption></figure></li>
           </ul>
         </div>
 
@@ -1627,6 +1753,7 @@
     <script src="/js/config-links.js"></script>
     <script src="/js/refresh-2026.js?v=20261109"></script>
     <script src="/js/capture-viewer.js"></script>
+    <script defer src="/js/features-filter-samples.js?v=20261202"></script>
     <script defer src="/js/brand-direction.js?v=20261112"></script>
     <script defer src="/js/store-release-link.js?v=20261119"></script>
   </body>
