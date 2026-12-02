@@ -103,13 +103,26 @@ jobs:
                       method=6,
                   )
 
-          print("Created 8 Bucket Fill comparison images and 12 monitor slider images.")
+          # The whole artwork at the defaults, for the list of filters.
+          overview = monitor_dir / "monitor-overview.png"
+          if not overview.is_file() or overview.stat().st_size == 0:
+              raise SystemExit(f"Missing monitor overview: {overview}")
+          with Image.open(overview) as im:
+              im.convert("RGB").save(
+                  asset_dir / "filter-monitor.webp",
+                  "WEBP",
+                  quality=90,
+                  method=6,
+              )
+
+          print("Created 8 Bucket Fill comparison images, 12 monitor slider images and the monitor overview.")
           PY
 
       - name: Confirm every generated image exists
         run: |
           test "$(find public/assets/images/engine -maxdepth 1 -name 'bucket-join-*.webp' | wc -l)" -eq 8
           test "$(find public/assets/images/engine -maxdepth 1 -name 'monitor-*.webp' | wc -l)" -eq 12
+          test -s public/assets/images/engine/filter-monitor.webp
 
       - name: Commit generated showcase images to dev_branch
         shell: bash
@@ -118,6 +131,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/assets/images/engine/bucket-join-*.webp
           git add public/assets/images/engine/monitor-*.webp
+          git add public/assets/images/engine/filter-monitor.webp
           if git diff --cached --quiet; then
             echo "Generated showcase images are already up to date."
             exit 0
