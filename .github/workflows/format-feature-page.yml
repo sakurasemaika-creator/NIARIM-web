@@ -40,7 +40,6 @@ jobs:
           public/css/pages/home.css
           public/js/i18n-dict-showcase.js
           public/js/features-filter-samples.js
-          public/assets/images/engine/filter-motion-scene.svg
           tests/features-filter-samples.test.mjs
           --write
 
@@ -49,7 +48,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/features/index.html public/css/pages/home.css public/js/i18n-dict-showcase.js public/js/features-filter-samples.js public/assets/images/engine/filter-motion-scene.svg tests/features-filter-samples.test.mjs
+          git add public/features/index.html public/css/pages/home.css public/js/i18n-dict-showcase.js public/js/features-filter-samples.js tests/features-filter-samples.test.mjs
           if git diff --cached --quiet; then
             echo "Feature page and samples are already formatted."
             exit 0
