@@ -139,15 +139,14 @@ for (const lang of opt.langs) {
   });
   const page = await context.newPage();
 
-  // 言語はページのスクリプトが動く前に入れる。goto の後に入れて reload
-  // する方式だと、初回描画が既定言語のまま撮れてしまう。
-  await page.addInitScript((l) => {
-    try {
-      localStorage.setItem("niarim_lang", l);
-    } catch {
-      /* プライベートウィンドウ相当の環境では何もしない */
-    }
-  }, lang);
+  // 言語はページを開く前に入れる。サイトは localStorage ではなく
+  // niarim_lang の Cookie（言語メニューが書く）を読み、Worker はそれで訳した
+  // HTML を返す（静的サーバーでは lang-flag.js が同じ Cookie を読む）。
+  // localStorage に入れていた頃は、どの --lang でもブラウザの言語（英語）で
+  // 撮れていた。
+  await context.addCookies([
+    { name: "niarim_lang", value: lang, url: opt.base },
+  ]);
 
   try {
     await page.goto(opt.base + opt.page, { waitUntil: "networkidle" });

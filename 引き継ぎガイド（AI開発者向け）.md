@@ -194,10 +194,11 @@ node tools/shot.mjs "#drawing .feature-diagram" --measure
 
 **なぜこの撮り方なのか**（他の実装に移植するとき用）:
 
-1. **言語はページのスクリプトが動く前に入れる。**
-   `addInitScript` で `localStorage.setItem("niarim_lang", lang)` を仕込む。
-   `goto` の後に入れて `reload` する方式でも動きますが、初回描画が既定
-   言語のまま撮れる事故が起きます
+1. **言語はページを開く前に入れる。**
+   `context.addCookies` で Cookie の `niarim_lang` を入れる（`?lang=ja` を付けても
+   同じ）。Worker はこの Cookie で訳した HTML を返します。以前は
+   `localStorage` に入れていましたが、サイトは `localStorage` を読まないので、
+   どの言語を指定してもブラウザの言語（英語）で撮れていました
 2. **`networkidle` だけでは足りない。**
    `main.js` はデザインレイヤーのCSSを読み終えてから画面再現図を差し替え、
    `document.fonts.ready` の後に `fitMockScreens()` が縮小率を確定させます。
@@ -553,8 +554,9 @@ node tools/shot.mjs '#workspace [data-mock-screen="theme"]' --vp sp --langs ja,e
 ## 9. 7言語の文言
 
 対応言語は **ja / en / zh-Hans / zh-Hant / ko / fr / es**。URLは全言語共通で、
-`public/js/i18n.js` が実行時にテキストを差し替えます。選んだ言語は
-`localStorage` の `niarim_lang` に保存されます。
+Worker が閲覧者の言語に訳した HTML を返し（`?lang=`・Cookie・`Accept-Language` の順）、
+言語を切り替えると `public/js/i18n.js` が実行時にテキストを差し替えます。選んだ言語は
+Cookie の `niarim_lang` に保存されます（`localStorage` ではない）。
 
 | 属性                   | 効果                                                |
 | ---------------------- | --------------------------------------------------- |
