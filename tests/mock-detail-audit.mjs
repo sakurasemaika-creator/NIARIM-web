@@ -20,8 +20,11 @@ for (const viewport of viewports) {
     const page = await context.newPage();
     for (const route of ["/", "/features/"]) {
       await page.goto(baseURL + route, { waitUntil: "networkidle" });
-      await page.evaluate((lang) => {
-        window.NIARIM_I18N?.applyLang?.(lang, { persist: false });
+      // applyLang fetches another language's page bundle first (i18n.js) and
+      // resolves once the page is translated; waiting a fixed time before reading
+      // the page lost that race on a busy machine ("language-not-applied").
+      await page.evaluate(async (lang) => {
+        await window.NIARIM_I18N?.applyLang?.(lang, { persist: false });
       }, language);
       await page.waitForTimeout(250);
       // Lazily loaded captures load once they are scrolled into view.
