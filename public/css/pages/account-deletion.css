@@ -1201,7 +1201,7 @@ body[data-i18n-title="meta.home.title"] #faq {
 @font-face {
   font-family: "NotoSerifKR";
   font-display: swap;
-  src: url("/assets/fonts/NotoSerifKR-subset.v10-kern.woff2") format("woff2");
+  src: url("/assets/fonts/NotoSerifKR-subset.v11-kern.woff2") format("woff2");
   unicode-range:
     U+2018, U+3002, U+3042, U+304A, U+304D, U+3051, U+3059, U+3063, U+3066,
     U+3068;
@@ -1209,7 +1209,7 @@ body[data-i18n-title="meta.home.title"] #faq {
 @font-face {
   font-family: "NotoSerifKR";
   font-display: swap;
-  src: url("/assets/fonts/NotoSerifKR-subset.v10-home.woff2") format("woff2");
+  src: url("/assets/fonts/NotoSerifKR-subset.v11-home.woff2") format("woff2");
   unicode-range:
     U+AC00-AC01, U+AC04, U+AC19, U+AC1C, U+AC70, U+AC74, U+AC8C, U+ACAC, U+ACB9,
     U+ACBD, U+ACC4, U+ACE0, U+ACF5, U+ACFC, U+AD00, U+AD11, U+AD50, U+AD6C,
@@ -1241,7 +1241,7 @@ body[data-i18n-title="meta.home.title"] #faq {
 @font-face {
   font-family: "NotoSerifKR";
   font-display: swap;
-  src: url("/assets/fonts/NotoSerifKR-subset.v10-pages.woff2") format("woff2");
+  src: url("/assets/fonts/NotoSerifKR-subset.v11-pages.woff2") format("woff2");
   unicode-range:
     U+AC08, U+AC10-AC12, U+AC15-AC16, U+AC2F, U+AC31, U+AC71, U+AC78,
     U+AC80-AC81, U+AC83, U+ACA0, U+ACA8-ACA9, U+ACB0, U+ACE1, U+ACE7-ACE8,
@@ -1263,26 +1263,26 @@ body[data-i18n-title="meta.home.title"] #faq {
     U+BBC0, U+BBF9, U+BC00, U+BC11, U+BC15-BC16, U+BC1D, U+BC30-BC31, U+BC8C,
     U+BC94, U+BC97, U+BCA1, U+BCA8, U+BCBC, U+BCC0, U+BCC4, U+BCCD, U+BCD1,
     U+BCF5, U+BD80-BD81, U+BD84, U+BD93, U+BD99, U+BE14, U+BE48, U+BE57, U+BE59,
-    U+BE5B, U+BE60-BE61, U+BE68, U+BE7C, U+BE80, U+BED7, U+BFB0, U+BFD0, U+C090,
-    U+C0B0, U+C0B4, U+C0BC, U+C0C8, U+C0D8, U+C0E4, U+C11D-C11E, U+C12F, U+C140,
-    U+C14B, U+C18D, U+C1A1, U+C1E0, U+C228, U+C22B, U+C26C, U+C27C-C27D, U+C2AC,
-    U+C2B7, U+C2B9, U+C2EC, U+C2F1, U+C2F8, U+C2FC, U+C300, U+C313, U+C378,
-    U+C4F8, U+C501, U+C52C, U+C545, U+C548-C54A, U+C54C, U+C554, U+C559, U+C561,
-    U+C587, U+C591, U+C595, U+C5B5, U+C5BB-C5BC, U+C5C7-C5C8, U+C5D4, U+C5ED,
-    U+C5F0, U+C5F4, U+C5FD, U+C606, U+C61B, U+C628, U+C62E, U+C637, U+C65C,
-    U+C6B0-C6B1, U+C6B8, U+C6C1, U+C6C3, U+C6CC, U+C6E8, U+C6F9, U+C720, U+C724,
-    U+C728, U+C77D, U+C787, U+C789, U+C78E, U+C794, U+C798, U+C7A0, U+C800-C801,
-    U+C808, U+C810-C811, U+C816, U+C81D, U+C838, U+C871, U+C874, U+C881, U+C885,
-    U+C88B-C88C, U+C900, U+C904, U+C90C, U+C911, U+C988, U+C990, U+C998, U+C99D,
-    U+C9C4, U+C9D0, U+C9D3, U+C9D5, U+C9DC-C9DD, U+C9E7, U+CABD, U+CC28-CC29,
-    U+CC2C, U+CC38, U+CC3D, U+CCA8, U+CD08-CD09, U+CD18, U+CD95, U+CD98, U+CD9C,
-    U+CDA4-CDA5, U+CDA9, U+CDB0, U+CDE8, U+CE20-CE21, U+CE35, U+CE58-CE59,
-    U+CE5C, U+CE60, U+CE69, U+CE6D, U+CE74, U+CE78, U+CE90, U+CEE8, U+CEEC,
-    U+CEF4, U+CEF7, U+CF1C, U+CF54, U+CF58, U+CFE0, U+D074, U+D07C, U+D0B5,
-    U+D0B7, U+D0C4, U+D0D0, U+D0D5, U+D0DD, U+D0EC-D0ED, U+D134, U+D138, U+D140,
-    U+D14D, U+D150, U+D154, U+D1B1, U+D1B5, U+D295, U+D2BC, U+D2C8, U+D300-D301,
-    U+D305, U+D30C, U+D310, U+D31D, U+D329, U+D32C, U+D37C, U+D398, U+D39C,
-    U+D3B4, U+D3C9, U+D3EC-D3ED, U+D3F4, U+D480, U+D48D, U+D508, U+D50C,
+    U+BE5B, U+BE60-BE61, U+BE68, U+BE7C, U+BE80, U+BED7, U+BFB0, U+BFCC, U+BFD0,
+    U+C090, U+C0B0, U+C0B4, U+C0BC, U+C0C8, U+C0D8, U+C0E4, U+C11D-C11E, U+C12F,
+    U+C140, U+C14B, U+C18D, U+C1A1, U+C1E0, U+C228, U+C22B, U+C26C, U+C27C-C27D,
+    U+C2AC, U+C2B7, U+C2B9, U+C2EC, U+C2F1, U+C2F8, U+C2FC, U+C300, U+C313,
+    U+C378, U+C4F8, U+C501, U+C52C, U+C545, U+C548-C54A, U+C54C, U+C554, U+C559,
+    U+C561, U+C587, U+C591, U+C595, U+C5B5, U+C5BB-C5BC, U+C5C7-C5C8, U+C5D4,
+    U+C5ED, U+C5F0, U+C5F4, U+C5FD, U+C606, U+C61B, U+C628, U+C62E, U+C637,
+    U+C65C, U+C6B0-C6B1, U+C6B8, U+C6C1, U+C6C3, U+C6CC, U+C6E8, U+C6F9, U+C720,
+    U+C724, U+C728, U+C77D, U+C787, U+C789, U+C78E, U+C794, U+C798, U+C7A0,
+    U+C800-C801, U+C808, U+C810-C811, U+C816, U+C81D, U+C838, U+C871, U+C874,
+    U+C881, U+C885, U+C88B-C88C, U+C900, U+C904, U+C90C, U+C911, U+C988, U+C990,
+    U+C998, U+C99D, U+C9C4, U+C9D0, U+C9D3, U+C9D5, U+C9DC-C9DD, U+C9E7, U+CABD,
+    U+CC28-CC29, U+CC2C, U+CC38, U+CC3D, U+CCA8, U+CD08-CD09, U+CD18, U+CD95,
+    U+CD98, U+CD9C, U+CDA4-CDA5, U+CDA9, U+CDB0, U+CDE8, U+CE20-CE21, U+CE35,
+    U+CE58-CE59, U+CE5C, U+CE60, U+CE69, U+CE6D, U+CE74, U+CE78, U+CE90, U+CEE8,
+    U+CEEC, U+CEF4, U+CEF7, U+CF1C, U+CF54, U+CF58, U+CFE0, U+D074, U+D07C,
+    U+D0B5, U+D0B7, U+D0C4, U+D0D0, U+D0D5, U+D0DD, U+D0EC-D0ED, U+D134, U+D138,
+    U+D140, U+D14D, U+D150, U+D154, U+D1B1, U+D1B5, U+D295, U+D2BC, U+D2C8,
+    U+D300-D301, U+D305, U+D30C, U+D310, U+D31D, U+D329, U+D32C, U+D37C, U+D398,
+    U+D39C, U+D3B4, U+D3C9, U+D3EC-D3ED, U+D3F4, U+D480, U+D48D, U+D508, U+D50C,
     U+D53C-D53D, U+D540, U+D551, U+D559, U+D568, U+D56D, U+D578, U+D588-D589,
     U+D5A5, U+D5C8, U+D5D8, U+D600, U+D604, U+D611, U+D614, U+D61C, U+D638,
     U+D64D, U+D65C, U+D669, U+D68C-D68D, U+D69F, U+D6C4, U+D6D1, U+D718, U+D720,
@@ -1291,7 +1291,7 @@ body[data-i18n-title="meta.home.title"] #faq {
 @font-face {
   font-family: "NotoSerifKR";
   font-display: swap;
-  src: url("/assets/fonts/NotoSerifKR-subset.v10-legal.woff2") format("woff2");
+  src: url("/assets/fonts/NotoSerifKR-subset.v11-legal.woff2") format("woff2");
   unicode-range:
     U+3010-3011, U+AC1D, U+B150, U+B2DD, U+B78D, U+B7AB, U+B8B0, U+B960, U+C148,
     U+C220, U+C635, U+C775, U+C7C1, U+CC45, U+CCA0, U+CF20, U+CF8C, U+CFC4,
@@ -1300,7 +1300,7 @@ body[data-i18n-title="meta.home.title"] #faq {
 @font-face {
   font-family: "NotoSerifKR";
   font-display: swap;
-  src: url("/assets/fonts/NotoSerifKR-subset.v10-rest.woff2") format("woff2");
+  src: url("/assets/fonts/NotoSerifKR-subset.v11-rest.woff2") format("woff2");
   unicode-range:
     U+2194, U+25A3, U+2713, U+300C-300D, U+3044, U+3046, U+3058, U+306F, U+307E,
     U+3088, U+4E24, U+4E2D, U+4E30, U+4EFD, U+4EFF, U+4F48, U+4F53-4F54, U+5167,
