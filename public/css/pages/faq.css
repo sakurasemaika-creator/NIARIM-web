@@ -584,3 +584,11 @@ html
 .faq-list + .support-next {
   width: min(100%, 980px);
 }
+
+/* ---- 2026-12 renewal ---- */
+/* The questions are separate sheets 12px apart, like the opals accordions
+   (the list was a block, so its gap did nothing and the sheets touched). */
+.faq-list {
+  display: grid;
+  gap: 12px;
+}

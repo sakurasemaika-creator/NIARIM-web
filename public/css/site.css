@@ -5750,3 +5750,11 @@ html body .site-footer::before {
   font-size: var(--fs-section-title);
   line-height: 1.3;
 }
+
+/* Headings are ink on every page: an older layer coloured them a dark red
+   brown (--color-footer-brown, #3b2429) that is not in DESIGN.md, so pages
+   mixed brown and ink titles. Zero specificity: headings that set their own
+   colour (white on dark bands, the footer) keep it. */
+:where(h1, h2, h3, h4) {
+  color: var(--ink);
+}
