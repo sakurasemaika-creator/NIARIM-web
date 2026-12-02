@@ -5758,3 +5758,9 @@ html body .site-footer::before {
 :where(h1, h2, h3, h4) {
   color: var(--ink);
 }
+
+/* "Not solved? Contact us" under the FAQ and the guide reads at the body
+   size (it was 16px under 17–19px text). */
+#main .support-next p {
+  font-size: var(--fs-body);
+}
