@@ -2546,3 +2546,62 @@ html:lang(ja) body :is(.footer-col h2, .section-title, .feature-title) {
   line-height: 1.36;
   text-wrap: pretty;
 }
+
+/* ---- from the former renewal-2026-12.css ---- */
+/* The 2026-12 renewal of site.css (DESIGN.md 16), for this page, which does
+   not load site.css (tests/standalone-renewal-tokens.test.mjs keeps the
+   values the same): the same type sizes, page title and ink headings as
+   every other page. */
+:root {
+  --fs-body: clamp(1.0625rem, 0.28vw + 0.99rem, 1.1875rem);
+  --fs-small: 0.9375rem;
+  --fs-caption: 0.875rem;
+  --fs-page-title: clamp(2rem, 1.45rem + 2.2vw, 3.125rem);
+  --fs-section-title: clamp(1.5rem, 1.15rem + 1.4vw, 2.25rem);
+  --page-head-pad: clamp(40px, 6vw, 88px);
+  --section-pad: clamp(48px, 6vw, 88px);
+}
+
+:where(h1, h2, h3, h4) {
+  color: var(--ink);
+}
+
+.account-deletion .legal-header h1 {
+  font-size: var(--fs-page-title);
+  line-height: 1.2;
+}
+
+.account-deletion .legal-body {
+  padding-top: var(--space-lg);
+  font-size: var(--fs-body);
+}
+
+/* That a deleted account cannot be restored is the one thing to read before
+   signing in, yet it was the smallest line of the page (14px, set like the
+   one-line note of a legal page). It reads at the body size in a ruled box
+   with a red-pencil rule on its left; the words carry the meaning, the rule
+   only draws the eye. */
+.account-deletion .legal-notice {
+  max-width: none;
+  margin-top: 0;
+  padding: 14px 18px;
+  border: 1px solid var(--rule-strong, var(--rule));
+  border-left: 3px solid var(--color-accent-text);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--ink);
+  font-size: var(--fs-body);
+  line-height: 1.7;
+}
+
+/* The status line is empty until there is something to say; its margin
+   left a 24px gap above the privacy link. */
+.account-deletion #delete-status:empty {
+  margin-top: 0;
+}
+
+/* The list belongs to the heading above it: 40px between them read as two
+   separate blocks. */
+.account-deletion .legal-body h2 + ul {
+  margin-top: var(--space-xs);
+}
