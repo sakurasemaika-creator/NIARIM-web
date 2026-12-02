@@ -2250,328 +2250,24 @@
                   </p>
                 </div>
 
-                <!-- settings_service.dart（左手モード）・gesture_settings_screen.dart
-             （ジェスチャー割り当て：実際の既定値=二本指タップ→undo／
-             三本指タップ→redo／二本指スワイプ→フレーム移動／長押し→スポイト）
-             ・workspace_preset_service.dart（ワークスペースプリセットの
-             保存・切替）に基づく概念図。 -->
-                <div class="feature-diagram" aria-hidden="true">
-                  <div class="fd-setting-row">
-                    <span data-i18n="fd.leftHandedMode">左手モード</span>
-                    <span class="fd-toggle is-on"></span>
-                  </div>
-                  <div class="fd-setting-row fd-gesture-map">
-                    <span
-                      ><strong data-i18n="fd.gestureTwoTap"
-                        >二本指タップ</strong
-                      >
-                      → <span data-i18n="fd.gestureUndo">元に戻す</span></span
-                    >
-                  </div>
-                  <div class="fd-setting-row fd-gesture-map">
-                    <span
-                      ><strong data-i18n="fd.gestureThreeTap"
-                        >三本指タップ</strong
-                      >
-                      → <span data-i18n="fd.gestureRedo">やり直す</span></span
-                    >
-                  </div>
-                  <div class="fd-setting-row fd-gesture-map">
-                    <span
-                      ><strong data-i18n="fd.gestureTwoSwipe"
-                        >二本指スワイプ</strong
-                      >
-                      →
-                      <span data-i18n="fd.gestureFrameMove"
-                        >フレーム移動</span
-                      ></span
-                    >
-                  </div>
-                  <div class="fd-setting-row fd-gesture-map">
-                    <span
-                      ><strong data-i18n="fd.gestureLongPress">長押し</strong> →
-                      <span data-i18n="fd.gestureEyedropper"
-                        >スポイト</span
-                      ></span
-                    >
-                  </div>
-                </div>
-                <!-- theme_settings_screen.dart に基づく概念図。「カラーカスタマイズ」
-             の6色（アクセント／文字／パネル背景／メニュー背景／選択／更新マーク）
-             と「テーマ一覧」からなる。色見本にはこの節の配色をそのまま出して
-             いる。更新マーク色だけはアプリ側でどのプリセットも #FFB020 固定。
-             テーマ名はアプリ内では日本語固定だが、ここは説明のための図なので
-             閲覧中の言語で表示する。 -->
                 <div
-                  class="feature-diagram fd-route-screen fd-theme-screen"
-                  data-mock-screen="theme"
+                  class="feature-diagram feature-diagram--real"
                   aria-hidden="true"
+                  data-capture-theme="workspace"
+                  data-capture-accent="#E65F2B"
                 >
-                  <div class="fd-appbar">
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-arrow_back"
-                        ></use>
-                      </svg>
-                    </span>
-                    <strong data-i18n="fd.themeTitle">テーマ・外観</strong>
-                    <span class="fd-spacer"></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-help_outline"
-                        ></use>
-                      </svg>
-                    </span>
-                  </div>
-                  <div class="fd-route-body fd-theme-body">
-                    <strong
-                      class="fd-route-section"
-                      data-i18n="fd.themeColorSection"
-                      >カラーカスタマイズ</strong
-                    >
-                    <div class="fd-theme-color-row">
-                      <span
-                        class="fd-theme-swatch"
-                        style="background: var(--fd-accent)"
-                      ></span>
-                      <span data-i18n="fd.themeAccent">アクセントカラー</span>
-                    </div>
-                    <div class="fd-theme-color-row">
-                      <span
-                        class="fd-theme-swatch"
-                        style="background: var(--fd-ink)"
-                      ></span>
-                      <span data-i18n="fd.themeText">文字色</span>
-                    </div>
-                    <div class="fd-theme-color-row">
-                      <span
-                        class="fd-theme-swatch"
-                        style="background: var(--fd-panel)"
-                      ></span>
-                      <span data-i18n="fd.themePanelBg">パネル背景色</span>
-                    </div>
-                    <div class="fd-theme-color-row">
-                      <span
-                        class="fd-theme-swatch"
-                        style="background: var(--fd-surface)"
-                      ></span>
-                      <span data-i18n="fd.themeMenuBg">メニュー背景色</span>
-                    </div>
-                    <div class="fd-theme-color-row">
-                      <span
-                        class="fd-theme-swatch"
-                        style="background: var(--fd-accent)"
-                      ></span>
-                      <span data-i18n="fd.themeSelection">選択色</span>
-                    </div>
-                    <div class="fd-theme-color-row">
-                      <span
-                        class="fd-theme-swatch"
-                        style="background: #ffb020"
-                      ></span>
-                      <span data-i18n="fd.themeUpdateMark">更新マーク色</span>
-                    </div>
-                    <div class="fd-panel-divider"></div>
-                    <strong
-                      class="fd-route-section"
-                      data-i18n="fd.themePresetSection"
-                      >テーマ一覧</strong
-                    >
-                    <p class="fd-route-hint" data-i18n="fd.themePresetHint">
-                      タップすると、その配色が上のカラーカスタマイズに入ります
-                    </p>
-                    <div class="fd-theme-preset">
-                      <span
-                        class="fd-theme-preset-name"
-                        data-i18n="fd.themePresetRedLight"
-                        >レッド（ライト）</span
-                      >
-                      <span class="fd-spacer"></span>
-                      <span class="fd-theme-star is-on"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-star"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-layer-menu"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-more_vert"
-                          ></use></svg
-                      ></span>
-                      <svg class="ic fd-theme-drag">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-drag_handle"
-                        ></use>
-                      </svg>
-                    </div>
-                    <div class="fd-theme-preset has-menu">
-                      <span
-                        class="fd-theme-preset-name"
-                        data-i18n="fd.themePresetRedDark"
-                        >レッド（ダーク）</span
-                      >
-                      <span class="fd-spacer"></span>
-                      <span class="fd-theme-star"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-star_outline"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-layer-menu"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-more_vert"
-                          ></use></svg
-                      ></span>
-                      <svg class="ic fd-theme-drag">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-drag_handle"
-                        ></use>
-                      </svg>
-                      <div class="fd-theme-menu">
-                        <span
-                          class="fd-theme-menu-item is-lead"
-                          data-i18n="fd.themeMenuEdit"
-                          >編集</span
-                        >
-                        <span
-                          class="fd-theme-menu-item"
-                          data-i18n="fd.themeMenuRename"
-                          >名前変更</span
-                        >
-                        <span
-                          class="fd-theme-menu-item"
-                          data-i18n="fd.themeMenuDuplicate"
-                          >複製</span
-                        >
-                        <span
-                          class="fd-theme-menu-item"
-                          data-i18n="fd.themeMenuExport"
-                          >書き出し (.niatheme)</span
-                        >
-                        <span
-                          class="fd-theme-menu-item is-danger"
-                          data-i18n="fd.themeMenuDelete"
-                          >削除</span
-                        >
-                      </div>
-                    </div>
-                    <div class="fd-theme-preset">
-                      <span
-                        class="fd-theme-preset-name"
-                        data-i18n="fd.themePresetOrangeLight"
-                        >オレンジ（ライト）</span
-                      >
-                      <span class="fd-spacer"></span>
-                      <span class="fd-theme-star"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-star_outline"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-layer-menu"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-more_vert"
-                          ></use></svg
-                      ></span>
-                      <svg class="ic fd-theme-drag">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-drag_handle"
-                        ></use>
-                      </svg>
-                    </div>
-                    <div class="fd-theme-preset">
-                      <span
-                        class="fd-theme-preset-name"
-                        data-i18n="fd.themePresetOrangeDark"
-                        >オレンジ（ダーク）</span
-                      >
-                      <span class="fd-spacer"></span>
-                      <span class="fd-theme-star"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-star_outline"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-layer-menu"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-more_vert"
-                          ></use></svg
-                      ></span>
-                      <svg class="ic fd-theme-drag">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-drag_handle"
-                        ></use>
-                      </svg>
-                    </div>
-                    <div class="fd-theme-preset">
-                      <span
-                        class="fd-theme-preset-name"
-                        data-i18n="fd.themePresetYellowLight"
-                        >イエロー（ライト）</span
-                      >
-                      <span class="fd-spacer"></span>
-                      <span class="fd-theme-star"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-star_outline"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-layer-menu"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-more_vert"
-                          ></use></svg
-                      ></span>
-                      <svg class="ic fd-theme-drag">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-drag_handle"
-                        ></use>
-                      </svg>
-                    </div>
-                    <div class="fd-theme-preset">
-                      <span
-                        class="fd-theme-preset-name"
-                        data-i18n="fd.themePresetYellowDark"
-                        >イエロー（ダーク）</span
-                      >
-                      <span class="fd-spacer"></span>
-                      <span class="fd-theme-star"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-star_outline"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-layer-menu"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-more_vert"
-                          ></use></svg
-                      ></span>
-                      <svg class="ic fd-theme-drag">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-drag_handle"
-                        ></use>
-                      </svg>
-                    </div>
-                    <div class="fd-theme-actions">
-                      <span
-                        class="fd-theme-save-btn"
-                        data-i18n="fd.themeSaveAsNew"
-                        >現在の設定を新しいテーマとして保存</span
-                      >
-                      <span
-                        class="fd-theme-import-btn"
-                        data-i18n="fd.themeImport"
-                        >テーマを読み込む</span
-                      >
-                    </div>
-                  </div>
+                  <picture class="real-app-capture"
+                    ><source
+                      type="image/avif"
+                      srcset="/assets/images/app-captures/workspace.avif" />
+                    <img
+                      src="/assets/images/app-captures/workspace.webp"
+                      alt="NIARIM workspace settings"
+                      width="320"
+                      height="569"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
                 </div>
                 <div class="spec-grid ruled-rows">
                   <div class="spec-item">
@@ -2605,39 +2301,24 @@
                   </p>
                 </div>
 
-                <!-- widget_settings_screen.dart の実構成に基づく概念図。
-             起動画面ウィジェットは「表示するフレーム」だけを選び背景色の
-             指定は無い（作品そのものを表示するため）。作品をつくる／作品広場
-             の2種類だけが「テーマに合わせる／色を選ぶ」のラジオボタンを持つ。
-             背景色は種類ごとに独立して保存される。 -->
-                <div class="feature-diagram fd-widget-grid" aria-hidden="true">
-                  <div class="fd-widget-tile fd-widget-tile--art">
-                    <span class="fd-widget-frame"></span>
-                    <span class="fd-widget-name" data-i18n="fd.widgetLaunch"
-                      >起動画面</span
-                    >
-                    <span class="fd-widget-sub" data-i18n="fd.widgetFrameLabel"
-                      >3枚目のフレーム</span
-                    >
-                  </div>
-                  <div class="fd-widget-tile fd-widget-tile--create">
-                    <span class="fd-widget-name" data-i18n="fd.widgetCreate"
-                      >作品をつくる</span
-                    >
-                    <span class="fd-radio is-active"></span>
-                    <span class="fd-widget-sub" data-i18n="fd.widgetColorTheme"
-                      >テーマに合わせる</span
-                    >
-                  </div>
-                  <div class="fd-widget-tile fd-widget-tile--plaza">
-                    <span class="fd-widget-name" data-i18n="fd.widgetPlaza"
-                      >作品広場</span
-                    >
-                    <span class="fd-radio is-active"></span>
-                    <span class="fd-widget-sub" data-i18n="fd.widgetColorCustom"
-                      >色を選ぶ</span
-                    >
-                  </div>
+                <div
+                  class="feature-diagram feature-diagram--real"
+                  aria-hidden="true"
+                  data-capture-theme="widget"
+                  data-capture-accent="#00796B"
+                >
+                  <picture class="real-app-capture"
+                    ><source
+                      type="image/avif"
+                      srcset="/assets/images/app-captures/widget.avif" />
+                    <img
+                      src="/assets/images/app-captures/widget.webp"
+                      alt="NIARIM widget settings"
+                      width="320"
+                      height="569"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
                 </div>
                 <div class="spec-grid ruled-rows">
                   <div class="spec-item">

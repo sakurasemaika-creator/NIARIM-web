@@ -726,7 +726,11 @@
     var old = section.querySelector(
       ":scope > .feature-diagram, :scope > .feature-pair > .feature-diagram-stack > .feature-diagram",
     );
-    if (old) old.replaceWith(htmlToElement(html));
+    /* A section that already ships its app capture (help: #workspace,
+       #widget) keeps it: a coded mock in its place would be drawn for a
+       moment, until user-request-fixes.js swaps the capture back in. */
+    if (old && !old.classList.contains("feature-diagram--real"))
+      old.replaceWith(htmlToElement(html));
   }
 
   function findScreenshotCard(selector) {
