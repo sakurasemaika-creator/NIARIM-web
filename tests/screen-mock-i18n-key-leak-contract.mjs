@@ -8,7 +8,12 @@ const [i18n, features] = await Promise.all([
 const failures = [];
 
 // Both handlers leave the HTML's own text in place when a key is missing.
-const handlers = i18n.split('querySelectorAll("[data-i18n');
+// The runtime finds the elements with within(root, "[data-i18n]") since the
+// 2026-11-27 lightening (4da17a3), querySelectorAll("[data-i18n]") before;
+// either form is read, the behaviour checked is the same.
+const handlers = i18n.split(
+  /querySelectorAll\("\[data-i18n|within\(root, "\[data-i18n/,
+);
 if (
   !handlers.some(
     (part) => part.startsWith(']")') && /if \(translated !== key\)/.test(part),

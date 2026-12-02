@@ -113,6 +113,10 @@ async function measure(page, route, width, lang) {
         img.closest(".nr-plaza-capture")
       )
         return false;
+      // The guide's auto-fill pair is the same phone canvas before and after
+      // the run (kept on purpose, 8171de6): a comparison, not a screen
+      // that has a PC capture.
+      if (img.closest(".autofill-captures")) return false;
       if (img.getAttribute("src")?.includes("/pc-")) return false;
       if (img.closest(".nr-hero-showcase"))
         return !img.closest(".nr-hero-phone");
