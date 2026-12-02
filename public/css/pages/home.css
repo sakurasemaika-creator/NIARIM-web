@@ -3494,3 +3494,9 @@ body:has(.capture-viewer[open]) {
   #main .tp-effect-demo__overlay { animation: none !important; }
   #main .tp-effect-play { transition: none; }
 }
+
+#main .tp-filter-difference-note {
+  margin: 14px 0 0;
+  color: var(--ink-2);
+  font: 400 var(--fs-small) / 1.7 var(--font-sans);
+}
