@@ -3045,7 +3045,8 @@ html[lang]
   padding: 0 0 6px;
   text-align: center;
   font-family: var(--font-sans);
-  font-size: 0.8rem;
+  /* The smallest text of the site (DESIGN.md 16.1). */
+  font-size: 0.875rem;
 }
 .font-license-access a {
   color: inherit;

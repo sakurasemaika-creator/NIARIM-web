@@ -12,6 +12,7 @@ import {
   PAGE_TRANSLATIONS,
   SEO_I18N,
   SEO_LANGS,
+  STANDALONE_PAGES,
 } from "./generated/seo-i18n.js";
 import {
   DEFAULT_LANG,
@@ -523,6 +524,115 @@ function rewriteSeoHtml(response, request, env, metadata) {
   });
 }
 
+// The not-found page (served for every unknown path, status 404) and the
+// account deletion page are translated here like the other pages, without the
+// SEO markup (canonical, hreflang, structured data, sitemap). Their templates
+// are in Japanese: translated only in the browser, English, French and Spanish
+// visitors saw the Japanese text first and downloaded the Japanese font
+// subsets (about 500KB) for it, and every visitor ran the source scripts with
+// every dictionary instead of the page's bundle in its own language.
+const STANDALONE_PATHS = new Map([
+  ["/404", "404"],
+  ["/404.html", "404"],
+  ["/account-deletion/", "account-deletion"],
+  ["/account-deletion/index.html", "account-deletion"],
+]);
+
+function standaloneMetadata(request, response) {
+  const type = response.headers.get("content-type") || "";
+  if (!type.includes("text/html")) return null;
+  const url = new URL(request.url);
+  let page = STANDALONE_PATHS.get(url.pathname);
+  if (!page && response.status === 404) page = "404";
+  if (!page || !STANDALONE_PAGES[page]) return null;
+  const served = page === "404" ? [200, 404] : [200];
+  if (!served.includes(response.status)) return null;
+  const explicit = explicitLang(url);
+  return {
+    page,
+    lang: explicit || preferredLang(request),
+    negotiated: !explicit,
+  };
+}
+
+function rewriteStandaloneHtml(response, metadata) {
+  const { page, lang } = metadata;
+  const translations = PAGE_TRANSLATIONS[page][lang];
+  const { runtime, titleKey } = STANDALONE_PAGES[page];
+  const served = runtime && servedScript(runtimeScript(page, runtime));
+  const preloads =
+    `<link rel="preload" href="${pageBundleUrl(page, lang)}" as="script">` +
+    (served ? `<link rel="preload" href="${served}" as="script">` : "");
+  let pageBundleInjected = false;
+  const transformed = new HTMLRewriter()
+    .on("html", {
+      element(element) {
+        element.setAttribute("lang", lang);
+        element.setAttribute("data-niarim-locale", lang);
+        if (["en", "fr", "es"].includes(lang)) {
+          element.setAttribute("data-latin-only", "");
+        }
+      },
+      comments(comment) {
+        comment.remove();
+      },
+    })
+    .on("[data-i18n], [data-i18n-html], [data-i18n-attr]", {
+      element(element) {
+        localizeElement(element, translations);
+      },
+    })
+    .on('link[href^="/css/"][href$=".css"]', {
+      element(element) {
+        const href = element.getAttribute("href");
+        if (!href.startsWith("/css/generated/")) {
+          element.setAttribute("href", "/css/generated/" + href.slice(5));
+        }
+      },
+    })
+    .on("title", {
+      text(text) {
+        if (text.lastInTextNode) text.replace(translations[titleKey]);
+        else text.remove();
+      },
+    })
+    .on("script[src]", {
+      element(element) {
+        const src = element.getAttribute("src") || "";
+        if (/^\/js\/i18n-dict(?:-[\w-]+)?\.js(?:[?#].*)?$/.test(src)) {
+          if (!pageBundleInjected) {
+            element.setAttribute("src", pageBundleUrl(page, lang));
+            pageBundleInjected = true;
+          } else {
+            element.remove();
+          }
+          return;
+        }
+        const next = servedScript(runtimeScript(page, src));
+        if (next !== src) element.setAttribute("src", next);
+      },
+    })
+    .on("head", {
+      element(element) {
+        element.append(preloads, { html: true });
+      },
+    })
+    .transform(response);
+  const headers = new Headers(transformed.headers);
+  headers.set("Content-Language", lang);
+  headers.delete("ETag");
+  headers.delete("Last-Modified");
+  if (metadata.negotiated) {
+    headers.append("Vary", "Accept-Language, Cookie");
+    headers.set("Cache-Control", "private, no-store");
+  }
+  return new Response(transformed.body, {
+    status: transformed.status,
+    statusText: transformed.statusText,
+    headers,
+  });
+}
+
 function withSecurityHeaders(response, accountDeletionPage = false) {
   const headers = new Headers(response.headers);
   for (const [key, value] of Object.entries(SECURITY_HEADERS)) {
@@ -620,13 +730,20 @@ export default {
       }
 
       const metadata = pageMetadata(request);
-      const assetRequest = metadata ? new Request(request) : request;
-      if (metadata) {
+      // The HTML is rewritten per language, so the asset's validators do not
+      // describe what the visitor receives.
+      const rewritten = metadata || STANDALONE_PATHS.has(url.pathname);
+      const assetRequest = rewritten ? new Request(request) : request;
+      if (rewritten) {
         assetRequest.headers.delete("If-None-Match");
         assetRequest.headers.delete("If-Modified-Since");
       }
       const assetResponse = await env.ASSETS.fetch(assetRequest);
-      const seoResponse = rewriteSeoHtml(assetResponse, request, env, metadata);
+      const standaloneInfo =
+        !metadata && standaloneMetadata(request, assetResponse);
+      const seoResponse = standaloneInfo
+        ? rewriteStandaloneHtml(assetResponse, standaloneInfo)
+        : rewriteSeoHtml(assetResponse, request, env, metadata);
       const secured = withSecurityHeaders(
         seoResponse,
         /^\/account-deletion\/(?:index\.html)?$/.test(url.pathname),

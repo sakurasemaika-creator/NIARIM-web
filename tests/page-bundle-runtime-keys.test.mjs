@@ -36,6 +36,9 @@ test("every page bundle names the menu button in each language", () => {
     .map((file) => file.slice("i18n-".length, -".js".length));
   assert.ok(pages.length >= 13, `only ${pages.length} bundles`);
   for (const page of pages) {
+    // The account deletion page is a single form without the site header,
+    // so it has no menu button to name.
+    if (page === "account-deletion") continue;
     const dict = bundleOf(page);
     for (const key of ["common.menuOpen", "common.menuClose"]) {
       const ja = dict.ja?.[key];
