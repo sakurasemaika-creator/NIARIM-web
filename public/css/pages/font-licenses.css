@@ -3350,6 +3350,14 @@ html
 
 /* ---- from the former line-break.css ---- */
 /* ---- 単語の途中での改行を防ぐ ---- */
+/* Japanese breaks between phrases (auto-phrase) where the browser supports
+   it (Chromium). Safari and Firefox do not: they dropped the declaration, so
+   the text inherited the body's keep-all and Japanese broke only at spaces
+   and punctuation (measured: lines about 74% full on average, half of them
+   under 80%). They now break between characters, with line-break: strict
+   keeping small kana, 「ー」 and closing punctuation off the start of a line,
+   as Japanese text is set. Latin words and numbers such as ¥5,500 never break
+   inside either way. */
 h1,
 h2,
 h3,
@@ -3364,8 +3372,36 @@ label,
 .btn,
 .eyebrow,
 a {
-  word-break: auto-phrase !important;
+  word-break: normal !important;
   line-break: strict;
+}
+
+@supports (word-break: auto-phrase) {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  li,
+  dt,
+  dd,
+  label,
+  .btn,
+  .eyebrow,
+  a {
+    word-break: auto-phrase !important;
+  }
+}
+
+/* Without auto-phrase, buttons and the menu keep their short Japanese labels
+   whole, as auto-phrase does (overflow-wrap still breaks a label that cannot
+   fit). */
+@supports not (word-break: auto-phrase) {
+  :root:lang(ja) :is(.btn, .nr-btn, .main-nav a, .nr-text-link) {
+    word-break: keep-all !important;
+  }
 }
 
 :root:lang(ko) h1,

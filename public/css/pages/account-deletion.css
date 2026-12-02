@@ -2662,3 +2662,24 @@ html:lang(ja) body :is(.footer-col h2, .section-title, .feature-title) {
 :root:is(:lang(zh-Hans), :lang(zh-Hant)) :is(.btn, .main-nav a) {
   word-break: keep-all !important;
 }
+
+/* Japanese: this page has no line-break layer, so its text kept the body's
+   keep-all and broke only at spaces and punctuation in every browser. It
+   breaks between phrases (auto-phrase) where supported, as on the other
+   pages, and elsewhere between characters with line-break: strict (small
+   kana, 「ー」 and closing punctuation never start a line). Buttons keep
+   their short labels whole. Korean keeps keep-all (breaks between words). */
+:root:lang(ja) :is(h1, h2, p, li, label, a) {
+  word-break: normal;
+  line-break: strict;
+}
+
+@supports (word-break: auto-phrase) {
+  :root:lang(ja) :is(h1, h2, p, li, label, a) {
+    word-break: auto-phrase;
+  }
+}
+
+:root:lang(ja) .btn {
+  word-break: keep-all;
+}
