@@ -275,9 +275,12 @@
 /* ---- from the former pages/about.css ---- */
 /* ==========================================================================
    NIARIM about.css - NIARIMとはページ専用スタイル
-   （philosophy / spec-grid 等の基本レイアウトは home.css / features.css を再利用）
+   The page head (.about-hero) is drawn by site.css; the sections use the
+   Product template at the end of this file.
    ========================================================================== */
 
+/* The page head itself is drawn by site.css (these lines lose to it except
+   for the lead's whole-word wrapping, kept as it was). */
 .about-hero {
   padding-block: var(--space-2xl) var(--space-xl);
   text-align: center;
@@ -296,172 +299,150 @@
   word-break: normal;
 }
 
-.about-name h2 {
-  font-size: var(--fs-h3);
-  margin-bottom: var(--space-lg);
-}
-
-.about-name-formula {
+/* The name, written out: NEAR + RIM = NIARIM, each word with its meaning
+   under it. It was a lone white card centred in the column; it is now the
+   page's one large piece of type, the full width of the content under the
+   question, with the answer set larger in the text column below it. */
+#main .about-name-formula {
   display: flex;
-  align-items: baseline;
-  justify-content: center;
   flex-wrap: wrap;
-  gap: 0.6rem;
-  margin-bottom: var(--space-lg);
+  align-items: baseline;
+  gap: 0.15em 0.32em;
+  margin: 0;
   font-family: var(--font-serif);
+  font-size: clamp(2.25rem, 0.6rem + 5.6vw, 5.75rem);
+  line-height: 1.05;
 }
 
-.about-name-group {
+#main .about-name-group {
   display: inline-flex;
   align-items: baseline;
-  gap: 0.6rem;
+  gap: 0.32em;
 }
-/* Each word of the name with its meaning underneath (NEAR = near,
-   RIM = edge, boundary), so the body below reads from the formula. */
-.about-name-term {
+
+#main .about-name-term {
   display: inline-flex;
   flex-direction: column;
   align-items: center;
-  gap: 2px;
+  gap: 0.04em;
 }
 
-.about-name-gloss {
-  color: var(--ink-2);
-  font: 400 0.875rem / 1.4 var(--font-sans);
+#main .about-name-word {
+  color: var(--ink);
+  font-weight: 700;
   letter-spacing: 0.02em;
+}
+
+#main .about-name-gloss {
+  color: var(--ink-2);
+  font: 400 clamp(0.9375rem, 0.7rem + 0.6vw, 1.25rem) / 1.4 var(--font-sans);
+  letter-spacing: 0.04em;
   white-space: nowrap;
 }
 
-.about-name-word {
-  font-size: var(--fs-h3);
-  font-weight: 700;
-  color: var(--color-ink);
-  letter-spacing: 0.04em;
-}
-
-.about-name-plus,
-.about-name-equals {
-  font-size: var(--fs-h3);
+#main .about-name-plus,
+#main .about-name-equals {
   /* gray-300 は白地でほぼ見えず、式の記号だけが消えて見えていた。 */
   color: var(--color-gray-500);
+  font-weight: 400;
 }
 
-.about-name-result {
-  font-size: var(--fs-h2);
+/* 「NEAR + RIM = NIARIM」の結論部分。--color-accent(#ff5c7a)では紙の地に
+   対して3:1をわずかに下回るため、ピンクを保った濃い色を使う。 */
+#main .about-name-result {
+  color: var(--color-accent-dark);
   font-weight: 700;
-  color: var(--color-brand);
   letter-spacing: 0.02em;
 }
 
-.about-name p {
-  color: var(--color-gray-700);
-  max-width: var(--measure-text);
-  margin-inline: auto;
-  overflow-wrap: normal;
-  word-break: normal;
+#main .prod-head > h2 + .about-name-formula {
+  margin-top: clamp(28px, 4vw, 48px);
 }
 
-.about-not-supported h2 {
-  font-size: var(--fs-h3);
-  margin-bottom: var(--space-sm);
+#main .prod-head > .about-name-formula + p {
+  margin-top: clamp(24px, 3vw, 40px);
 }
 
-.about-not-supported p {
-  color: var(--color-gray-700);
-  max-width: var(--measure-text);
-  overflow-wrap: normal;
-  word-break: normal;
+#main .prod-head > p.about-name-body {
+  max-width: 28em;
+  color: var(--ink);
+  font-size: clamp(1.125rem, 0.95rem + 0.55vw, 1.4375rem);
+  line-height: 1.75;
 }
 
-.about-cta h2 {
-  font-size: var(--fs-h2);
+@media (min-width: 1024px) {
+  #main .prod-head.about-name-head > h2 {
+    grid-row: 1;
+  }
+
+  #main .about-name-head > .about-name-formula {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    align-self: start;
+    max-width: none;
+  }
+
+  #main .about-name-head > .about-name-body {
+    grid-row: 3;
+  }
 }
 
-.about-cta p {
-  margin-top: var(--space-sm);
-  color: rgba(255, 255, 255, 0.72);
+/* The two modes, each as the app draws it on a phone and in PC mode (the
+   site shows a phone screen next to its PC screen, tests/modern-width-
+   visual-audit.mjs). The two screens of a pair are one height: their columns
+   share the row in the ratio of their widths at that height (640:1138 and
+   1440:900), at most 220px high. */
+#main .about-mode {
+  --mode-gap: clamp(10px, 1.6vw, 20px);
+  width: 100%;
+  max-width: calc(220px * (640 / 1138 + 1440 / 900) + var(--mode-gap));
+  margin: 0;
 }
 
-.about-cta .btn {
-  margin-top: var(--space-lg);
-}
-/* 「NEAR + RIM = NIARIM」の結論部分。大きな文字とはいえ
-   --color-accent(#ff5c7a)では白背景に対し2.8:1で、大きな文字に必要な
-   3:1をわずかに下回るため、コントラスト確保用の濃色を使う。
-   以前はHTML側のstyle属性で色を指定していたが、CSPでstyle属性を
-   減らす方針とあわせてCSSへ移した。 */
-.about-name-result {
-  /* --color-accent-strong now points at the accent itself; the darker
-     accent keeps the pink and reaches 3:1 for this large text. */
-  color: var(--color-accent-dark);
-}
-/* "What you can do in NIARIM" is a short pointer to the home page's
-   featured tools and the Features page, where each feature has one home. */
-.section-head.about-pointer {
-  max-width: calc(72 * var(--measure-ch));
+#main .about-mode-duo {
+  display: grid;
+  /* 640/1138 and 1440/900: the widths of the two screens at one height
+     (fr cannot be calculated). */
+  grid-template-columns: minmax(0, 0.5624fr) minmax(0, 1.6fr);
+  gap: var(--mode-gap);
+  align-items: end;
 }
 
-.section-head.about-pointer p {
-  margin-top: var(--space-sm);
-}
-
-.section-head.about-pointer .about-pointer-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 var(--space-lg);
-  margin-top: var(--space-sm);
-}
-
-.section-head.about-pointer .about-pointer-links .nr-text-link {
-  margin-top: 0;
-}
-/* ---- Paper and ink (2026-11 redesign): one paper ground, sections split
-   by a hairline rule, white only for sheets, no tinted bands, no dark
-   gradient panel, no pink icon boxes. Scoped under #main so the older
-   site-wide layers cannot override it. */
-#main .section-tint {
-  border-top: 1px solid var(--rule);
-  background: var(--paper);
-}
-
-#main :is(.about-name, .about-not-supported) {
+#main .about-mode-duo img {
+  display: block;
+  width: 100%;
+  height: auto;
   border: 1px solid var(--rule);
-  border-radius: var(--radius-sheet);
-  background: var(--sheet);
-  box-shadow: none;
-}
-/* The closing call (about, plaza, FAQ) is the page's last section: its rule
-   is the section boundary and one section padding leads to the heading, as
-   between the other sections. It had kept the 96px padding of the dark box it
-   used to be on top of the section's own, so the paper above and below it
-   was about twice the gap between the other sections. */
-#main .section:has(> .container > .about-cta) {
-  padding-top: 0;
+  border-radius: clamp(8px, 1vw, 12px);
+  box-shadow: 0 14px 32px rgba(40, 36, 44, 0.1);
 }
 
-#main .about-cta {
-  padding: clamp(4.25rem, 7vw, 6.75rem) var(--space-xl) 0;
-  border: 0;
-  border-top: 1px solid var(--rule);
-  border-radius: 0;
-  background: var(--paper);
-  color: var(--ink);
-  box-shadow: none;
-}
-
-#main .about-cta h2 {
-  color: var(--ink);
-}
-
-#main .about-cta p {
-  max-width: var(--measure-text);
-  margin-inline: auto;
+#main .about-mode figcaption {
+  margin-top: 14px;
   color: var(--ink-2);
+  font: 400 var(--fs-caption) / 1.4 var(--font-sans);
+  text-align: center;
 }
 
-/* ---- from the former brand-direction-2026.css ---- */
-body main :is(.about-name) {
-  border-color: var(--nr-rule);
+/* "What you can do in NIARIM" points to the Features page and the guide:
+   two boxes under the text, one column each from 1024px. */
+#main .prod-head > .about-pointer-links {
+  display: grid;
+  gap: 12px;
+  max-width: none;
+  margin-top: clamp(24px, 3vw, 36px);
+}
+
+@media (min-width: 600px) {
+  #main .prod-head > .about-pointer-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  #main .prod-head > .about-pointer-links {
+    column-gap: var(--prod-gap);
+  }
 }
 
 /* ---- from the former screen-mock-accuracy-base.css ---- */
@@ -665,4 +646,296 @@ html
    測り直しが走って倍率が付いたり消えたりする。倍率の適用だけは即時に。 */
 .is-fit-scaled {
   transition: none !important;
+}
+
+/* ---- from the former renewal-2026-12.css ---- */
+/* Product template (2026-12 renewal, DESIGN.md 16.2; the owner, 2026-12-02:
+   「プロが作ったようなデザインで今どき感があればよい」). The same block is in
+   about.css and community.css; it can move to site.css when more pages use
+   it.
+   - The page is laid on three columns with one gap (--prod-gap). From
+     1024px a section opens with its heading in the first column and its text
+     from the second; a list of three is the three columns, a list of two
+     takes the second and third, pictures and links sit under the text. So
+     everything starts on one of three vertical lines.
+   - The section's rule is a hairline the width of the content at the
+     section's top edge, halfway between two sections (one --section-pad
+     above and below it). The page head closes with its own rule, so the
+     first section draws none.
+   - Pictures: phone screens are --prod-screen wide (the size of the phone
+     screens on the Features page), on a white stage.
+   - One dark panel per page (.prod-island) for the statement that matters
+     most. */
+#main .prod-section {
+  --prod-gap: clamp(32px, 4.6vw, 72px);
+  --prod-col: calc((100% - 2 * var(--prod-gap)) / 3);
+  --prod-screen: 256px;
+  --prod-name: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  background: linear-gradient(var(--rule), var(--rule)) 50% 0 /
+    min(100% - var(--container-padding) * 2, var(--container-width)) 1px
+    no-repeat;
+}
+
+@media (max-width: 640px) {
+  /* The container is 2.25rem narrower than the page there (site.css). */
+  #main .prod-section {
+    background-size: min(100% - 2.25rem, var(--container-width)) 1px;
+  }
+}
+
+#main .container:has(> .about-hero) + .prod-section {
+  background-image: none;
+}
+
+/* Heading and what it says. */
+#main .prod-head {
+  max-width: none;
+  margin: 0;
+  text-align: start;
+}
+
+#main .prod-head > h2 {
+  max-width: 20em;
+  margin: 0;
+  color: var(--ink);
+  font-size: var(--fs-section-title);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+#main .prod-head > :not(h2) {
+  max-width: var(--measure-text);
+  margin: 0;
+}
+
+#main .prod-head > h2 + * {
+  margin-top: clamp(16px, 2vw, 24px);
+}
+
+#main .prod-head > :not(h2) + :not(h2) {
+  margin-top: 0.9em;
+}
+
+#main .prod-head > p {
+  color: var(--ink-2);
+  font-size: var(--fs-body);
+  line-height: 1.9;
+}
+
+#main .prod-head > .prod-action {
+  margin-top: clamp(24px, 3vw, 36px);
+}
+
+@media (min-width: 1024px) {
+  #main .prod-head {
+    display: grid;
+    grid-template-columns: minmax(0, var(--prod-col)) minmax(0, 1fr);
+    column-gap: var(--prod-gap);
+    align-items: start;
+  }
+
+  #main .prod-head > h2 {
+    grid-column: 1;
+    grid-row: 1 / span 8;
+    max-width: none;
+  }
+
+  #main .prod-head > :not(h2) {
+    grid-column: 2;
+  }
+
+  /* The first line of the text stands on the heading's first line. */
+  #main .prod-head > h2,
+  #main .prod-head > h2 + * {
+    align-self: baseline;
+  }
+
+  #main .prod-head > h2 + * {
+    margin-top: 0;
+  }
+}
+
+/* Lists: one item a row on phones and tablets, the three columns from
+   1024px (a list of two starts in the second column, under the text). */
+#main .prod-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin-top: clamp(32px, 4vw, 56px);
+}
+
+#main .prod-item {
+  min-width: 0;
+  padding-block: clamp(20px, 2.4vw, 28px);
+  border-top: 1px solid var(--rule);
+}
+
+#main .prod-item:last-child {
+  padding-bottom: 0;
+}
+
+#main .prod-item > :is(h2, h3) {
+  margin: 0;
+  color: var(--ink);
+  font-size: var(--prod-name);
+  line-height: 1.5;
+}
+
+#main .prod-item > p {
+  max-width: var(--measure-text);
+  margin: 10px 0 0;
+  color: var(--ink-2);
+  font-size: var(--fs-body);
+  line-height: 1.85;
+}
+
+/* The number of an item, written like a frame number in red pencil. */
+#main .prod-num {
+  display: block;
+  margin-bottom: clamp(10px, 1.4vw, 18px);
+  color: var(--pencil-ink);
+  font: 400 clamp(1.5rem, 1rem + 1.4vw, 2.25rem) / 1 var(--font-serif);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+@media (min-width: 1024px) {
+  #main .prod-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: var(--prod-gap);
+  }
+
+  #main .prod-item {
+    padding: clamp(24px, 2.4vw, 32px) 0 0;
+    border-top: 2px solid var(--ink);
+  }
+
+  #main .prod-grid--offset > :first-child {
+    grid-column-start: 2;
+  }
+}
+
+/* A stage for app screens: white, the large-panel radius. From 1024px it
+   sits under the text. */
+#main .prod-stage {
+  display: grid;
+  justify-items: center;
+  align-items: start;
+  gap: clamp(28px, 4vw, 48px);
+  margin-top: clamp(32px, 4vw, 56px);
+  padding: clamp(24px, 4vw, 56px) clamp(16px, 3vw, 48px);
+  border: 1px solid var(--rule);
+  border-radius: 24px;
+  background: var(--sheet);
+}
+
+@media (min-width: 1024px) {
+  #main .prod-stage {
+    margin-left: calc(var(--prod-col) + var(--prod-gap));
+  }
+}
+
+#main .prod-screen {
+  min-width: 0;
+  margin: 0;
+}
+
+#main .prod-screen img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: clamp(12px, 1.6vw, 20px);
+  box-shadow: 0 18px 40px rgba(40, 36, 44, 0.12);
+}
+
+#main .prod-screen figcaption {
+  margin-top: 14px;
+  color: var(--ink-2);
+  font: 400 var(--fs-caption) / 1.4 var(--font-sans);
+  text-align: center;
+}
+
+/* Links that are a destination: a whole box to press, with a chevron. */
+#main .prod-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 72px;
+  padding: 18px 22px;
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-sheet);
+  background: var(--sheet);
+  color: var(--ink);
+  font: 400 clamp(1rem, 0.9rem + 0.4vw, 1.1875rem) / 1.4 var(--font-serif);
+  text-decoration: none;
+  transition:
+    border-color var(--duration-fast) var(--ease-out),
+    transform var(--duration-fast) var(--ease-out);
+}
+
+#main .prod-link::after {
+  content: "";
+  flex: none;
+  width: 9px;
+  height: 9px;
+  margin-right: 4px;
+  border-top: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+
+#main .prod-link:hover {
+  border-color: var(--ink);
+  transform: translateY(-2px);
+}
+
+#main .prod-link:focus-visible {
+  outline: 2px solid var(--pencil-ink);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #main .prod-link {
+    transition: none;
+  }
+
+  #main .prod-link:hover {
+    transform: none;
+  }
+}
+
+/* The dark panel. */
+#main .prod-island {
+  padding: clamp(32px, 5vw, 80px) clamp(20px, 4.6vw, 72px);
+  border-radius: 24px;
+  background: var(--color-black);
+  color: #fff;
+}
+
+#main .prod-island :is(h2, h3) {
+  color: #fff;
+}
+
+#main .prod-island p {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+#main .prod-island .prod-item {
+  border-top-color: rgba(255, 255, 255, 0.24);
+}
+
+@media (min-width: 1024px) {
+  #main .prod-island .prod-item {
+    border-top-color: rgba(255, 255, 255, 0.72);
+  }
+}
+
+/* A statement set larger than the text. */
+#main .prod-head > p.prod-statement {
+  max-width: 30em;
+  color: inherit;
+  font-size: clamp(1.25rem, 0.95rem + 1.1vw, 1.875rem);
+  line-height: 1.65;
 }

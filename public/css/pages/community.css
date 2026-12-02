@@ -214,11 +214,8 @@
 }
 
 /* ---- from the former pages/about.css ---- */
-/* ==========================================================================
-   NIARIM about.css - NIARIMとはページ専用スタイル
-   （philosophy / spec-grid 等の基本レイアウトは home.css / features.css を再利用）
-   ========================================================================== */
-
+/* The page head itself is drawn by site.css (these lines lose to it except
+   for the lead's whole-word wrapping, kept as it was). */
 .about-hero {
   padding-block: var(--space-2xl) var(--space-xl);
   text-align: center;
@@ -237,90 +234,80 @@
   word-break: normal;
 }
 
-.about-cta h2 {
-  font-size: var(--fs-h2);
-}
-
-.about-cta p {
-  margin-top: var(--space-sm);
-  color: rgba(255, 255, 255, 0.72);
-}
-
-.about-cta .btn {
-  margin-top: var(--space-lg);
-}
-/* The closing call (about, plaza, FAQ) is the page's last section: its rule
-   is the section boundary and one section padding leads to the heading, as
-   between the other sections. It had kept the 96px padding of the dark box it
-   used to be on top of the section's own, so the paper above and below it
-   was about twice the gap between the other sections. */
-#main .section:has(> .container > .about-cta) {
-  padding-top: 0;
-}
-
-#main .about-cta {
-  padding: clamp(4.25rem, 7vw, 6.75rem) var(--space-xl) 0;
-  border: 0;
-  border-top: 1px solid var(--rule);
-  border-radius: 0;
-  background: var(--paper);
-  color: var(--ink);
-  box-shadow: none;
-}
-
-#main .about-cta h2 {
-  color: var(--ink);
-}
-
-#main .about-cta p {
-  max-width: var(--measure-text);
-  margin-inline: auto;
-  color: var(--ink-2);
-}
-
 /* ---- from the former pages/community.css ---- */
 /* ==========================================================================
    NIARIM community.css - 作品広場ページ専用スタイル
    Paper and ink (2026-11 redesign): one paper ground, white sheets with a
    hairline rule, ink text. The brand pink marks the current tab and the
    ranks. Colours come only from the tokens in variables.css.
+   The sections use the Product template at the end of this file.
    ========================================================================== */
-/* ---- What the plaza is: ruled rows, no floating shadows ---- */
-#main .feature-narrative {
-  margin-top: var(--space-lg);
+/* ---- The plaza: what you can see | the live works ----
+   From 1024px the three lines about the plaza are the first column and the
+   live works the second and third, so the works start on the first screen
+   beside what they are (they used to follow the lines across the full
+   width, below the fold). The works sit in one white panel with their
+   period tabs, set apart from the text as the live part of the page.
+   Narrower, the panel follows the lines. */
+@media (min-width: 1024px) {
+  #main .plaza-split {
+    display: grid;
+    grid-template-columns: minmax(0, var(--prod-col)) minmax(0, 1fr);
+    column-gap: var(--prod-gap);
+    align-items: start;
+  }
 }
 
-#main .feature-narrative-block {
-  padding: 18px 0;
-  border: 0;
+#main .plaza-intro-block {
+  padding-block: clamp(18px, 2vw, 24px);
   border-top: 1px solid var(--rule);
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
 }
 
-#main .feature-narrative-block:last-child {
-  border-bottom: 1px solid var(--rule);
-}
-/* Right under the page title's rule, the first row needs no second rule. */
-#main .about-hero + * .feature-narrative,
-#main .container:has(> .about-hero) + .container .feature-narrative {
-  margin-top: 0;
-}
-
-#main
-  .container:has(> .about-hero)
-  + .container
-  .feature-narrative-block:first-child {
+#main .plaza-intro-block:first-child {
+  padding-top: 0;
   border-top: 0;
 }
+
+#main .plaza-intro-block:last-child {
+  padding-bottom: 0;
+}
+
+#main .plaza-intro-block h2 {
+  margin: 0;
+  color: var(--ink);
+  font-size: var(--prod-name);
+  line-height: 1.5;
+}
+
+#main .plaza-intro-block p {
+  max-width: var(--measure-text);
+  margin: 6px 0 0;
+  color: var(--ink-2);
+  font-size: var(--fs-body);
+  line-height: 1.85;
+}
+
+#main .plaza-feed {
+  --plaza-pad: clamp(16px, 2.6vw, 32px);
+  min-width: 0;
+  padding: var(--plaza-pad);
+  border: 1px solid var(--rule);
+  border-radius: 24px;
+  background: var(--sheet);
+}
+
+@media (max-width: 1023px) {
+  #main .plaza-feed {
+    margin-top: clamp(32px, 5vw, 48px);
+  }
+}
+
 /* ---- Feed tabs ---- */
 .community-tabs {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
   justify-content: center;
-  margin-top: var(--space-xl);
 }
 
 .community-tabs button {
@@ -348,16 +335,17 @@
 }
 
 .community-ranking-note {
-  margin-top: var(--space-sm);
+  margin-top: 14px;
   color: var(--ink-2);
   font-size: var(--fs-small);
+  line-height: 1.7;
 }
 /* ---- Feed ---- */
 .community-gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
   gap: var(--space-md);
-  margin-top: var(--space-xl);
+  margin-top: clamp(20px, 2.4vw, 28px);
 }
 /* Live community cards are rendered from the same public API as NIARIM.
    Never style skeleton/mock cards to look like real published works. */
@@ -374,23 +362,27 @@
   min-height: 0;
 }
 
+/* Inside the panel the message is on the paper colour (a white box in the
+   white panel would be a sheet on a sheet). */
 .community-gallery[data-community-gallery] .community-live-message {
   grid-column: 1/-1;
   margin: 0;
-  padding: 48px max(24px, calc((100% - var(--measure-text)) / 2));
-  border: 1px solid var(--rule);
+  padding: clamp(32px, 5vw, 56px)
+    max(20px, calc((100% - var(--measure-text)) / 2));
+  border: 0;
   border-radius: var(--radius-sheet);
-  background: var(--sheet);
+  background: var(--paper);
   color: var(--ink-2);
+  font-size: var(--fs-body);
   line-height: 1.9;
   text-align: center;
 }
 
 .community-playback-message {
-  margin: 0 0 var(--space-sm);
+  margin: 14px 0 0;
   color: var(--ink-2);
+  font-size: var(--fs-small);
   line-height: 1.6;
-  text-align: center;
 }
 
 .community-card {
@@ -468,7 +460,7 @@
 
 .community-card .meta {
   min-width: 0;
-  padding: var(--space-sm) var(--space-md);
+  padding: 14px 16px 16px;
 }
 
 .community-card .meta h3 {
@@ -488,6 +480,7 @@
   overflow-wrap: anywhere;
 }
 
+/* The counts are the smallest text on the page: 14px (they were 12.6px). */
 .community-gallery[data-community-gallery]
   .community-card
   .meta
@@ -497,7 +490,7 @@
   gap: 3px 10px;
   margin-top: 7px;
   color: var(--ink-2);
-  font-size: 0.79rem;
+  font-size: var(--fs-caption);
   font-variant-numeric: tabular-nums;
 }
 /* Non-interactive tombstone preserves original rank in an already fetched
@@ -533,15 +526,18 @@
   font-weight: 600;
 }
 @media (max-width: 600px) {
+  /* The row of tabs runs to the panel's edges (it ran to the screen's
+     edges with the page gutter, which is not --container-padding there:
+     the row went up to 6px past the screen). */
   .community-tabs {
     flex-wrap: nowrap;
     justify-content: flex-start;
-    margin-inline: calc(-1 * var(--container-padding));
-    padding-inline: var(--container-padding);
+    margin-inline: calc(-1 * var(--plaza-pad, 1.125rem));
+    padding-inline: var(--plaza-pad, 1.125rem);
     padding-bottom: 0.2rem;
     overflow-x: auto;
     overscroll-behavior-inline: contain;
-    scroll-padding-inline: var(--container-padding);
+    scroll-padding-inline: var(--plaza-pad, 1.125rem);
     scrollbar-width: none;
   }
 
@@ -556,10 +552,6 @@
   .community-gallery {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: var(--space-sm);
-  }
-
-  .community-card .thumb {
-    font-size: 0.75rem;
   }
 
   .community-card .rank-badge {
@@ -587,23 +579,49 @@
     padding-inline: 0.85rem;
   }
 }
-/* The tabs follow the three lines above them directly (there was a 186px
-   band of empty paper between the list's last rule and the tabs). */
-#main > .container:has(+ .community-feed-section) > .feature-narrative {
-  margin-bottom: 0;
+
+/* ---- The plaza in the app: the screen | what it does ----
+   The app's plaza screen (a capture, its works are samples and say so) in
+   the first column, staying in view while its functions are read in the
+   second and third. */
+#main .plaza-app {
+  display: grid;
+  gap: clamp(32px, 5vw, 48px);
+  margin-top: clamp(32px, 4vw, 56px);
 }
 
-#main .community-feed-section {
-  padding-top: var(--space-lg);
+#main .plaza-capture {
+  justify-self: center;
+  width: min(100%, var(--prod-screen));
 }
 
-#main .community-feed-section .community-tabs {
-  margin-top: 0;
+#main .plaza-app-list > .prod-item:first-child {
+  padding-top: 0;
+  border-top: 0;
 }
-/* A section that is only a list of short blocks starts and ends with the
-   section's own padding (the list's 40px margins added to it). */
-#main .section > .container > .feature-narrative {
-  margin-block: 0;
+
+@media (min-width: 1024px) {
+  #main .plaza-app {
+    grid-template-columns: minmax(0, var(--prod-col)) minmax(0, 1fr);
+    column-gap: var(--prod-gap);
+    align-items: start;
+  }
+
+  #main .plaza-capture {
+    position: sticky;
+    top: calc(var(--header-height, 72px) + 32px);
+    justify-self: start;
+  }
+
+  #main .plaza-app-list > .prod-item {
+    padding-block: clamp(20px, 2.2vw, 28px);
+    border-top: 1px solid var(--rule);
+  }
+
+  #main .plaza-app-list > .prod-item:first-child {
+    padding-top: 0;
+    border-top: 0;
+  }
 }
 
 /* ---- from the former niarim-game-site.css ---- */
@@ -719,10 +737,6 @@ html[lang] body [data-community-gallery] .community-card .meta :is(h3, p) {
     transparent
   );
   pointer-events: none;
-}
-/* Community: keep the explanatory copy connected to the ranking it introduces. */
-section.section:has(.community-tabs) {
-  padding-top: clamp(2.5rem, 4vw, 4rem);
 }
 @media (max-width: 640px) {
   /* Keep the persistent shortcut useful without covering small-screen content. */
@@ -883,4 +897,296 @@ html
   .community-tabs button {
     flex: 0 0 auto;
   }
+}
+
+/* ---- from the former renewal-2026-12.css ---- */
+/* Product template (2026-12 renewal, DESIGN.md 16.2; the owner, 2026-12-02:
+   「プロが作ったようなデザインで今どき感があればよい」). The same block is in
+   about.css and community.css; it can move to site.css when more pages use
+   it.
+   - The page is laid on three columns with one gap (--prod-gap). From
+     1024px a section opens with its heading in the first column and its text
+     from the second; a list of three is the three columns, a list of two
+     takes the second and third, pictures and links sit under the text. So
+     everything starts on one of three vertical lines.
+   - The section's rule is a hairline the width of the content at the
+     section's top edge, halfway between two sections (one --section-pad
+     above and below it). The page head closes with its own rule, so the
+     first section draws none.
+   - Pictures: phone screens are --prod-screen wide (the size of the phone
+     screens on the Features page), on a white stage.
+   - One dark panel per page (.prod-island) for the statement that matters
+     most. */
+#main .prod-section {
+  --prod-gap: clamp(32px, 4.6vw, 72px);
+  --prod-col: calc((100% - 2 * var(--prod-gap)) / 3);
+  --prod-screen: 256px;
+  --prod-name: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  background: linear-gradient(var(--rule), var(--rule)) 50% 0 /
+    min(100% - var(--container-padding) * 2, var(--container-width)) 1px
+    no-repeat;
+}
+
+@media (max-width: 640px) {
+  /* The container is 2.25rem narrower than the page there (site.css). */
+  #main .prod-section {
+    background-size: min(100% - 2.25rem, var(--container-width)) 1px;
+  }
+}
+
+#main .container:has(> .about-hero) + .prod-section {
+  background-image: none;
+}
+
+/* Heading and what it says. */
+#main .prod-head {
+  max-width: none;
+  margin: 0;
+  text-align: start;
+}
+
+#main .prod-head > h2 {
+  max-width: 20em;
+  margin: 0;
+  color: var(--ink);
+  font-size: var(--fs-section-title);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+#main .prod-head > :not(h2) {
+  max-width: var(--measure-text);
+  margin: 0;
+}
+
+#main .prod-head > h2 + * {
+  margin-top: clamp(16px, 2vw, 24px);
+}
+
+#main .prod-head > :not(h2) + :not(h2) {
+  margin-top: 0.9em;
+}
+
+#main .prod-head > p {
+  color: var(--ink-2);
+  font-size: var(--fs-body);
+  line-height: 1.9;
+}
+
+#main .prod-head > .prod-action {
+  margin-top: clamp(24px, 3vw, 36px);
+}
+
+@media (min-width: 1024px) {
+  #main .prod-head {
+    display: grid;
+    grid-template-columns: minmax(0, var(--prod-col)) minmax(0, 1fr);
+    column-gap: var(--prod-gap);
+    align-items: start;
+  }
+
+  #main .prod-head > h2 {
+    grid-column: 1;
+    grid-row: 1 / span 8;
+    max-width: none;
+  }
+
+  #main .prod-head > :not(h2) {
+    grid-column: 2;
+  }
+
+  /* The first line of the text stands on the heading's first line. */
+  #main .prod-head > h2,
+  #main .prod-head > h2 + * {
+    align-self: baseline;
+  }
+
+  #main .prod-head > h2 + * {
+    margin-top: 0;
+  }
+}
+
+/* Lists: one item a row on phones and tablets, the three columns from
+   1024px (a list of two starts in the second column, under the text). */
+#main .prod-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin-top: clamp(32px, 4vw, 56px);
+}
+
+#main .prod-item {
+  min-width: 0;
+  padding-block: clamp(20px, 2.4vw, 28px);
+  border-top: 1px solid var(--rule);
+}
+
+#main .prod-item:last-child {
+  padding-bottom: 0;
+}
+
+#main .prod-item > :is(h2, h3) {
+  margin: 0;
+  color: var(--ink);
+  font-size: var(--prod-name);
+  line-height: 1.5;
+}
+
+#main .prod-item > p {
+  max-width: var(--measure-text);
+  margin: 10px 0 0;
+  color: var(--ink-2);
+  font-size: var(--fs-body);
+  line-height: 1.85;
+}
+
+/* The number of an item, written like a frame number in red pencil. */
+#main .prod-num {
+  display: block;
+  margin-bottom: clamp(10px, 1.4vw, 18px);
+  color: var(--pencil-ink);
+  font: 400 clamp(1.5rem, 1rem + 1.4vw, 2.25rem) / 1 var(--font-serif);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+@media (min-width: 1024px) {
+  #main .prod-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: var(--prod-gap);
+  }
+
+  #main .prod-item {
+    padding: clamp(24px, 2.4vw, 32px) 0 0;
+    border-top: 2px solid var(--ink);
+  }
+
+  #main .prod-grid--offset > :first-child {
+    grid-column-start: 2;
+  }
+}
+
+/* A stage for app screens: white, the large-panel radius. From 1024px it
+   sits under the text. */
+#main .prod-stage {
+  display: grid;
+  justify-items: center;
+  align-items: start;
+  gap: clamp(28px, 4vw, 48px);
+  margin-top: clamp(32px, 4vw, 56px);
+  padding: clamp(24px, 4vw, 56px) clamp(16px, 3vw, 48px);
+  border: 1px solid var(--rule);
+  border-radius: 24px;
+  background: var(--sheet);
+}
+
+@media (min-width: 1024px) {
+  #main .prod-stage {
+    margin-left: calc(var(--prod-col) + var(--prod-gap));
+  }
+}
+
+#main .prod-screen {
+  min-width: 0;
+  margin: 0;
+}
+
+#main .prod-screen img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: clamp(12px, 1.6vw, 20px);
+  box-shadow: 0 18px 40px rgba(40, 36, 44, 0.12);
+}
+
+#main .prod-screen figcaption {
+  margin-top: 14px;
+  color: var(--ink-2);
+  font: 400 var(--fs-caption) / 1.4 var(--font-sans);
+  text-align: center;
+}
+
+/* Links that are a destination: a whole box to press, with a chevron. */
+#main .prod-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 72px;
+  padding: 18px 22px;
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-sheet);
+  background: var(--sheet);
+  color: var(--ink);
+  font: 400 clamp(1rem, 0.9rem + 0.4vw, 1.1875rem) / 1.4 var(--font-serif);
+  text-decoration: none;
+  transition:
+    border-color var(--duration-fast) var(--ease-out),
+    transform var(--duration-fast) var(--ease-out);
+}
+
+#main .prod-link::after {
+  content: "";
+  flex: none;
+  width: 9px;
+  height: 9px;
+  margin-right: 4px;
+  border-top: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+
+#main .prod-link:hover {
+  border-color: var(--ink);
+  transform: translateY(-2px);
+}
+
+#main .prod-link:focus-visible {
+  outline: 2px solid var(--pencil-ink);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #main .prod-link {
+    transition: none;
+  }
+
+  #main .prod-link:hover {
+    transform: none;
+  }
+}
+
+/* The dark panel. */
+#main .prod-island {
+  padding: clamp(32px, 5vw, 80px) clamp(20px, 4.6vw, 72px);
+  border-radius: 24px;
+  background: var(--color-black);
+  color: #fff;
+}
+
+#main .prod-island :is(h2, h3) {
+  color: #fff;
+}
+
+#main .prod-island p {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+#main .prod-island .prod-item {
+  border-top-color: rgba(255, 255, 255, 0.24);
+}
+
+@media (min-width: 1024px) {
+  #main .prod-island .prod-item {
+    border-top-color: rgba(255, 255, 255, 0.72);
+  }
+}
+
+/* A statement set larger than the text. */
+#main .prod-head > p.prod-statement {
+  max-width: 30em;
+  color: inherit;
+  font-size: clamp(1.25rem, 0.95rem + 1.1vw, 1.875rem);
+  line-height: 1.65;
 }

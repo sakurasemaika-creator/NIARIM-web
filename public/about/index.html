@@ -147,9 +147,13 @@
         </div>
       </div>
 
-      <section class="section">
+      <!-- Product template (DESIGN.md 16.2): the page is laid on three
+           columns. A section opens with a rule, its heading in the first
+           column and its text from the second; lists, pictures and links
+           take the columns below it. -->
+      <section class="section prod-section about-name-section">
         <div class="container">
-          <div class="about-name reveal">
+          <div class="section-head prod-head about-name-head reveal">
             <h2 data-i18n="about.name.title">NIARIMってどんな意味？</h2>
             <!-- 「＝」と「NIARIM」は1つの塊にしておく。折り返しの位置が
                  その間に来ると、狭い画面で「NEAR + RIM =」で行が終わり、
@@ -179,16 +183,16 @@
                 <span class="about-name-result">NIARIM</span>
               </span>
             </div>
-            <p data-i18n="about.name.body">
+            <p class="about-name-body" data-i18n="about.name.body">
               アニメ制作をもっと身近に。クリエイターと視聴者の境界を曖昧に。誰でもいつでも、つくる人にもみる人にもなれる。
             </p>
           </div>
         </div>
       </section>
 
-      <section class="section">
+      <section class="section prod-section">
         <div class="container">
-          <div class="about-not-supported reveal">
+          <div class="section-head prod-head reveal">
             <h2 data-i18n="about.modes.title">
               キャンバスモードとタイムラインモード
             </h2>
@@ -196,18 +200,85 @@
               NIARIMは、描くための「キャンバスモード」と、動かすための「タイムラインモード」に分かれています。お絵描きアプリと動画編集アプリを行き来する必要はありません。絵を描いて、そのまま動かして、音を合わせて仕上げる。制作の流れを一つのアプリにまとめています。
             </p>
           </div>
+          <!-- Each mode as the app draws it on a phone and in PC mode (the
+               site shows a phone screen next to its PC screen). -->
+          <div class="prod-stage about-modes reveal">
+            <figure class="about-mode">
+              <div class="nr-duo about-mode-duo">
+                <picture
+                  ><source
+                    type="image/avif"
+                    srcset="/assets/images/app-captures/canvas-v4.avif" />
+                  <img
+                    src="/assets/images/app-captures/canvas-v4.webp"
+                    alt=""
+                    width="640"
+                    height="1138"
+                    loading="lazy"
+                    decoding="async"
+                /></picture>
+                <picture
+                  ><source
+                    type="image/avif"
+                    srcset="/assets/images/app-captures/pc-canvas-v4.avif" />
+                  <img
+                    src="/assets/images/app-captures/pc-canvas-v4.webp"
+                    alt=""
+                    width="1440"
+                    height="900"
+                    loading="lazy"
+                    decoding="async"
+                /></picture>
+              </div>
+              <figcaption data-i18n="refresh.screen.canvas">
+                キャンバス
+              </figcaption>
+            </figure>
+            <figure class="about-mode">
+              <div class="nr-duo about-mode-duo">
+                <picture
+                  ><source
+                    type="image/avif"
+                    srcset="/assets/images/app-captures/timeline.avif" />
+                  <img
+                    src="/assets/images/app-captures/timeline.webp"
+                    alt=""
+                    width="640"
+                    height="1138"
+                    loading="lazy"
+                    decoding="async"
+                /></picture>
+                <picture
+                  ><source
+                    type="image/avif"
+                    srcset="/assets/images/app-captures/pc-timeline.avif" />
+                  <img
+                    src="/assets/images/app-captures/pc-timeline.webp"
+                    alt=""
+                    width="1440"
+                    height="900"
+                    loading="lazy"
+                    decoding="async"
+                /></picture>
+              </div>
+              <figcaption data-i18n="refresh.screen.timeline">
+                タイムライン
+              </figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 
-      <section class="section section-tint">
+      <section class="section prod-section">
         <div class="container">
-          <div class="section-head reveal">
+          <div class="section-head prod-head reveal">
             <h2 data-i18n="about.philosophy.title">
               NIARIMが大切にしていること
             </h2>
           </div>
-          <div class="intro-grid ruled-rows">
-            <div class="intro-card reveal">
+          <div class="prod-grid">
+            <div class="prod-item reveal">
+              <span class="prod-num" aria-hidden="true">01</span>
               <h3 data-i18n="about.philosophy.item1.title">
                 誰でも手軽に、アニメをつくれる。
               </h3>
@@ -215,7 +286,8 @@
                 専門的な知識や特別な道具は必要ありません。スマートフォン一つで、誰もがクリエイターに。NIARIMが目指すのは、そんな世界です。
               </p>
             </div>
-            <div class="intro-card reveal" data-reveal-delay="80">
+            <div class="prod-item reveal" data-reveal-delay="80">
+              <span class="prod-num" aria-hidden="true">02</span>
               <h3 data-i18n="about.philosophy.item2.title">
                 アプリの軽量化への取り組み
               </h3>
@@ -223,7 +295,8 @@
                 アニメーション制作はフレーム数やレイヤー数が増えるほどデータが重くなりがちです。NIARIMでは、共通レイヤーやキャッシュ管理、容量削減機能に加え、パフォーマンス設定で画質プリセットや各項目を端末に合わせて調整できるようにするなど、端末への負荷を抑えるための工夫を重ねて開発しています。特別な機材がなくても、本格的な制作を始められます。
               </p>
             </div>
-            <div class="intro-card reveal" data-reveal-delay="160">
+            <div class="prod-item reveal" data-reveal-delay="160">
+              <span class="prod-num" aria-hidden="true">03</span>
               <h3 data-i18n="about.philosophy.item3.title">
                 作品づくりに必要な編集機能
               </h3>
@@ -235,16 +308,16 @@
         </div>
       </section>
 
-      <section class="section">
+      <section class="section prod-section">
         <div class="container">
-          <div class="section-head reveal">
+          <div class="section-head prod-head reveal">
             <h2 data-i18n="about.device.title">対応環境</h2>
             <p data-i18n="about.device.lead">
               スマートフォン単体はもちろん、外部機器を接続した本格的な制作環境にも対応しています。
             </p>
           </div>
-          <div class="spec-grid ruled-rows reveal">
-            <div class="spec-item">
+          <div class="prod-grid prod-grid--offset">
+            <div class="prod-item reveal">
               <h3 data-i18n="about.device.item2.title">
                 板タブ・液晶タブレット接続
               </h3>
@@ -252,7 +325,7 @@
                 外部の板タブレット・液晶タブレットを接続して、より本格的な作画環境で制作できます。
               </p>
             </div>
-            <div class="spec-item">
+            <div class="prod-item reveal">
               <h3 data-i18n="about.device.item3.title">
                 Galaxy DeXモード・Sペン
               </h3>
@@ -264,21 +337,21 @@
         </div>
       </section>
 
-      <section class="section section-tint" data-about-unique-section>
+      <section class="section prod-section" data-about-unique-section>
         <div class="container">
-          <div class="section-head about-pointer reveal" data-about-unique>
+          <div class="section-head prod-head reveal" data-about-unique>
             <h2 data-i18n="about.unique.title">NIARIMでできること</h2>
             <p data-i18n="about.unique.pointer">
               主な機能は、機能ページで実際の画面と描いた結果を見せながら紹介しています。使い方は使い方ガイドで確認できます。
             </p>
             <p class="about-pointer-links">
               <a
-                class="nr-text-link"
+                class="prod-link"
                 href="/features/#recommended-features"
                 data-i18n="about.unique.linkHome"
                 >おすすめ機能を見る</a
               >
-              <a class="nr-text-link" href="/help/" data-i18n="about.cta.link"
+              <a class="prod-link" href="/help/" data-i18n="about.cta.link"
                 >使い方ガイドを見る</a
               >
             </p>
@@ -286,20 +359,22 @@
         </div>
       </section>
 
-      <section class="section">
+      <section class="section prod-section about-ai-section">
         <div class="container">
-          <div class="about-not-supported reveal">
-            <h2 data-i18n="about.aiStance.title">生成AIについて</h2>
-            <p data-i18n="about.aiStance.body">
-              本アプリには生成AI機能は実装していません。
-            </p>
+          <div class="prod-island reveal">
+            <div class="prod-head">
+              <h2 data-i18n="about.aiStance.title">生成AIについて</h2>
+              <p class="prod-statement" data-i18n="about.aiStance.body">
+                本アプリには生成AI機能は実装していません。
+              </p>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="section">
+      <section class="section prod-section">
         <div class="container">
-          <div class="about-cta reveal">
+          <div class="section-head prod-head about-close reveal">
             <h2 data-i18n="about.cta.title">
               使い方をもっと詳しく知りたい方へ
             </h2>
@@ -309,9 +384,11 @@
             <p data-i18n="about.cta.tips">
               アプリの中の「活用Tips」では、実践的な使い方のコツをキーワードで検索しながら読めます。
             </p>
-            <a class="btn btn-accent" href="/help/" data-i18n="about.cta.link"
-              >使い方ガイドを見る</a
-            >
+            <p class="prod-action">
+              <a class="btn btn-accent" href="/help/" data-i18n="about.cta.link"
+                >使い方ガイドを見る</a
+              >
+            </p>
           </div>
         </div>
       </section>

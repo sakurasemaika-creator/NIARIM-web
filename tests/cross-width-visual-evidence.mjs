@@ -43,7 +43,13 @@ const targets = [
     name: "help-category",
     selector: "[data-help-category]",
   },
-  { route: "/about/", name: "about-name", selector: ".about-name" },
+  // The name section of About: a card until the 2026-12 renewal, now the
+  // section's heading block with the large NEAR + RIM = NIARIM formula.
+  {
+    route: "/about/",
+    name: "about-name",
+    selector: ".about-name-head, .about-name",
+  },
   { route: "/contact/", name: "contact-panel", selector: ".contact-panel" },
 ];
 

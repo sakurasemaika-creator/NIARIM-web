@@ -155,116 +155,122 @@
         </div>
       </div>
 
-      <div class="container">
-        <div class="feature-narrative">
-          <div class="feature-narrative-block">
-            <h2 data-i18n="narrative.community.1.heading">
-              公開された作品を見る
-            </h2>
-            <p data-i18n="narrative.community.1.body">
-              NIARIMでつくられた作品を、誰でも気軽にみられる場所です。ログインしなくても作品を閲覧できます。
-            </p>
-          </div>
-          <div class="feature-narrative-block">
-            <h2 data-i18n="narrative.community.2.heading">
-              新しく投稿された作品
-            </h2>
-            <p data-i18n="narrative.community.2.body">
-              投稿されたばかりの作品を新着順でチェック。まだ知られていない作品の中から、あなた好みの作品が見つかるかもしれません。
-            </p>
-          </div>
-          <div class="feature-narrative-block">
-            <h2 data-i18n="narrative.community.3.heading">
-              NIARIMのブックマークランキング
-            </h2>
-            <p data-i18n="narrative.community.3.body">
-              ブックマークの多い作品を、デイリー・週間・月間・年間・累計のランキングで見られます。
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <section class="section community-feed-section">
+      <!-- Product template (DESIGN.md 16.2). The first section is the plaza
+           itself: what you can see on the left (4 of 12 columns), the live
+           works on the right (8 of 12), framed by the period tabs. Below
+           1024px the works follow the three lines. -->
+      <section class="section prod-section community-feed-section">
         <div class="container">
-          <div class="community-tabs reveal">
-            <button
-              type="button"
-              class="is-active"
-              data-community-tab="latest"
-              data-i18n="communityPage.tabs.latest"
-            >
-              新着
-            </button>
-            <button
-              type="button"
-              data-community-tab="daily"
-              data-i18n="communityPage.tabs.daily"
-            >
-              デイリー
-            </button>
-            <button
-              type="button"
-              data-community-tab="weekly"
-              data-i18n="communityPage.tabs.weekly"
-            >
-              週間
-            </button>
-            <button
-              type="button"
-              data-community-tab="monthly"
-              data-i18n="communityPage.tabs.monthly"
-            >
-              月間
-            </button>
-            <button
-              type="button"
-              data-community-tab="yearly"
-              data-i18n="communityPage.tabs.yearly"
-            >
-              年間
-            </button>
-            <button
-              type="button"
-              data-community-tab="overall"
-              data-i18n="communityPage.tabs.overall"
-            >
-              累計
-            </button>
-          </div>
-          <p
-            class="community-ranking-note reveal"
-            data-i18n="communityPage.ranking.note"
-          >
-            NIARIMアプリと同じ公開データを使い、累計・日間・週間・月間・年間のブックマークランキングを表示します。
-          </p>
+          <div class="plaza-split">
+            <div class="plaza-intro">
+              <div class="plaza-intro-block">
+                <h2 data-i18n="narrative.community.1.heading">
+                  公開された作品を見る
+                </h2>
+                <p data-i18n="narrative.community.1.body">
+                  NIARIMでつくられた作品を、誰でも気軽にみられる場所です。ログインしなくても作品を閲覧できます。
+                </p>
+              </div>
+              <div class="plaza-intro-block">
+                <h2 data-i18n="narrative.community.2.heading">
+                  新しく投稿された作品
+                </h2>
+                <p data-i18n="narrative.community.2.body">
+                  投稿されたばかりの作品を新着順でチェック。まだ知られていない作品の中から、あなた好みの作品が見つかるかもしれません。
+                </p>
+              </div>
+              <div class="plaza-intro-block">
+                <h2 data-i18n="narrative.community.3.heading">
+                  NIARIMのブックマークランキング
+                </h2>
+                <p data-i18n="narrative.community.3.body">
+                  ブックマークの多い作品を、デイリー・週間・月間・年間・累計のランキングで見られます。
+                </p>
+              </div>
+            </div>
 
-          <div
-            class="community-gallery"
-            data-community-gallery
-            aria-live="polite"
-            aria-busy="true"
-          >
-            <p
-              class="community-live-message"
-              data-community-message
-              data-i18n="communityLive.loading"
-            >
-              作品を読み込んでいます。
-            </p>
+            <div class="plaza-feed">
+              <div class="community-tabs reveal">
+                <button
+                  type="button"
+                  class="is-active"
+                  data-community-tab="latest"
+                  data-i18n="communityPage.tabs.latest"
+                >
+                  新着
+                </button>
+                <button
+                  type="button"
+                  data-community-tab="daily"
+                  data-i18n="communityPage.tabs.daily"
+                >
+                  デイリー
+                </button>
+                <button
+                  type="button"
+                  data-community-tab="weekly"
+                  data-i18n="communityPage.tabs.weekly"
+                >
+                  週間
+                </button>
+                <button
+                  type="button"
+                  data-community-tab="monthly"
+                  data-i18n="communityPage.tabs.monthly"
+                >
+                  月間
+                </button>
+                <button
+                  type="button"
+                  data-community-tab="yearly"
+                  data-i18n="communityPage.tabs.yearly"
+                >
+                  年間
+                </button>
+                <button
+                  type="button"
+                  data-community-tab="overall"
+                  data-i18n="communityPage.tabs.overall"
+                >
+                  累計
+                </button>
+              </div>
+              <p
+                class="community-ranking-note reveal"
+                data-i18n="communityPage.ranking.note"
+              >
+                NIARIMアプリと同じ公開データを使い、累計・日間・週間・月間・年間のブックマークランキングを表示します。
+              </p>
+
+              <div
+                class="community-gallery"
+                data-community-gallery
+                aria-live="polite"
+                aria-busy="true"
+              >
+                <p
+                  class="community-live-message"
+                  data-community-message
+                  data-i18n="communityLive.loading"
+                >
+                  作品を読み込んでいます。
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="section">
+      <section class="section prod-section">
         <div class="container">
-          <div class="section-head reveal">
+          <div class="section-head prod-head reveal">
             <h2 data-i18n="communityPage.search.title">探し方はいろいろ</h2>
             <p data-i18n="communityPage.search.lead">
               新着やランキングだけでなく、キーワード・タグ・作者からも作品を探せます。
             </p>
           </div>
-          <div class="intro-grid ruled-rows">
-            <div class="intro-card reveal">
+          <div class="prod-grid">
+            <div class="prod-item reveal">
               <h3 data-i18n="communityPage.search.keyword.title">
                 キーワードで探す
               </h3>
@@ -272,13 +278,13 @@
                 気になる言葉で検索すれば、関連する作品を探せます。
               </p>
             </div>
-            <div class="intro-card reveal" data-reveal-delay="80">
+            <div class="prod-item reveal" data-reveal-delay="80">
               <h3 data-i18n="communityPage.search.tag.title">タグから探す</h3>
               <p data-i18n="communityPage.search.tag.body">
                 好きなジャンルや興味のあるテーマのタグから作品を探せます。流行のコンテンツを追ったり、好きなジャンルを掘り下げたりできます。
               </p>
             </div>
-            <div class="intro-card reveal" data-reveal-delay="160">
+            <div class="prod-item reveal" data-reveal-delay="160">
               <h3 data-i18n="communityPage.search.author.title">
                 作者から探す
               </h3>
@@ -290,9 +296,9 @@
         </div>
       </section>
 
-      <section class="section">
+      <section class="section prod-section">
         <div class="container">
-          <div class="section-head reveal">
+          <div class="section-head prod-head reveal">
             <h2 data-i18n="communityPage.advanced.title">
               作品広場の便利な機能
             </h2>
@@ -300,85 +306,107 @@
               みんなでタグを育てたり、動画を流したまま画面を移動したり、スキマ時間にサクサク見たり。作品広場をもっと楽しむための工夫です。
             </p>
           </div>
-          <div class="community-rows ruled-rows">
-            <div class="community-row reveal">
-              <h3 data-i18n="communityPage.advanced.tags.title">
-                みんなでそだてるタグ
-              </h3>
-              <p data-i18n="communityPage.advanced.tags.body">
-                タグは投稿者だけでなく誰でも追加・削除できます。投稿者は大事なタグをロックして、ほかの人が削除できないようにすることも可能です。タグをタップすれば、そのタグを持つ作品だけに絞り込んで探せます。
-              </p>
-            </div>
-            <div class="community-row reveal">
-              <h3 data-i18n="communityPage.advanced.follow.title">
-                フォローとリポスト
-              </h3>
-              <p data-i18n="communityPage.advanced.follow.body">
-                気に入った作者は「フォロー」できます。「フォロー中」タブに切り替えると、その作者の新着だけをまとめて追いかけられます。他の人の作品は「リポスト」で紹介でき、フォロー中の作者が誰かの作品をリポストすると、その作品も「○○さんがリポスト」と表示されて「フォロー中」タブに並びます。フォロー中のユーザー、フォロワー、ブックマークした作品の一覧は、本人だけが閲覧できます。他のユーザーには、フォロー数とフォロワー数だけを表示します。フォロー、ブックマークまたはリポストを行っても、相手にその操作を知らせる個別通知は送信されません。
-              </p>
-            </div>
-            <div class="community-row reveal">
-              <h3 data-i18n="communityPage.advanced.preview.title">
-                フローティングプレビュー・作品詳細
-              </h3>
-              <p data-i18n="communityPage.advanced.preview.body">
-                作品カードをタップしても、いきなり別の画面に切り替わりません。画面の隅に小さなプレビューウィンドウが表示され、動画を再生したままほかの画面を見て回れます。ドラッグで移動、リサイズも自由。「詳細へ」をタップすると、投稿日・投稿者・タグ・ブックマーク数などをまとめた作品詳細画面を確認できます。
-              </p>
-            </div>
-            <div class="community-row reveal">
-              <h3 data-i18n="communityPage.advanced.shorts.title">
-                縦画面モード
-              </h3>
-              <p data-i18n="communityPage.advanced.shorts.body">
-                作品一覧は「総合」「縦画面のみ」「横画面のみ」で絞り込めます。「縦画面のみ」に絞って作品をタップすると、その作品から全画面の縦スクロール再生になり、上へスクロールすると前の作品、下へスクロールすると次の作品に移ります。
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="container">
-          <div class="feature-narrative">
-            <div class="feature-narrative-block">
-              <h3 data-i18n="narrative.community.7.heading">作品投稿の方法</h3>
-              <p data-i18n="narrative.community.7.body">
-                完成した作品は、「作品広場」に投稿できます。自分の作品を誰かにみてもらう。誰かが気に入ってブックマークしてくれるかもしれませんし、ランキングに入るかもしれません。無料会員は1日1作品まで。プレミアムなら1日3作品まで投稿できます。作品をつくったら、次は誰かに届けてみましょう。
-              </p>
-            </div>
-            <div class="feature-narrative-block">
-              <h3 data-i18n="narrative.community.8.heading">
-                Googleアカウントでログイン
-              </h3>
-              <p data-i18n="narrative.community.8.body">
-                NIARIM独自の会員登録は必要ありません。作品の投稿とブックマークは、Googleアカウントでログインすると利用できます。作品をみるだけならログイン不要です。
-              </p>
-            </div>
-            <div class="feature-narrative-block">
-              <h3 data-i18n="narrative.community.9.heading">
-                作品を通じた交流
-              </h3>
-              <p data-i18n="narrative.community.9.body">
-                誰かの作品をみて、新しいアイデアが生まれる。つくった作品を公開して、また誰かがそれをみる。「自分もつくってみたい」そんな気持ちが、次の作品につながっていきます。あなたの作品が、誰かのお気に入りになる。そして、その作品をみた誰かが、また新しい作品をつくる。
-              </p>
+          <div class="plaza-app">
+            <figure class="prod-screen plaza-capture nr-plaza-capture reveal">
+              <img
+                class="nr-plaza-capture-image"
+                src="/assets/images/app-captures/plaza-v7-ja.webp"
+                width="360"
+                height="760"
+                loading="lazy"
+                decoding="async"
+                alt="見本の作品が並んだ作品広場。新着の作品カードと、絞り込み・並べ替え・ブックマークの操作"
+                data-i18n-attr="src:img.plaza|alt:refresh.gallery.altWorkPlaza"
+              />
+              <figcaption data-i18n="refresh.plaza.sampleNote">
+                画面の作品は見本です
+              </figcaption>
+            </figure>
+            <div class="plaza-app-list">
+              <div class="prod-item reveal">
+                <h3 data-i18n="communityPage.advanced.tags.title">
+                  みんなでそだてるタグ
+                </h3>
+                <p data-i18n="communityPage.advanced.tags.body">
+                  タグは投稿者だけでなく誰でも追加・削除できます。投稿者は大事なタグをロックして、ほかの人が削除できないようにすることも可能です。タグをタップすれば、そのタグを持つ作品だけに絞り込んで探せます。
+                </p>
+              </div>
+              <div class="prod-item reveal">
+                <h3 data-i18n="communityPage.advanced.follow.title">
+                  フォローとリポスト
+                </h3>
+                <p data-i18n="communityPage.advanced.follow.body">
+                  気に入った作者は「フォロー」できます。「フォロー中」タブに切り替えると、その作者の新着だけをまとめて追いかけられます。他の人の作品は「リポスト」で紹介でき、フォロー中の作者が誰かの作品をリポストすると、その作品も「○○さんがリポスト」と表示されて「フォロー中」タブに並びます。フォロー中のユーザー、フォロワー、ブックマークした作品の一覧は、本人だけが閲覧できます。他のユーザーには、フォロー数とフォロワー数だけを表示します。フォロー、ブックマークまたはリポストを行っても、相手にその操作を知らせる個別通知は送信されません。
+                </p>
+              </div>
+              <div class="prod-item reveal">
+                <h3 data-i18n="communityPage.advanced.preview.title">
+                  フローティングプレビュー・作品詳細
+                </h3>
+                <p data-i18n="communityPage.advanced.preview.body">
+                  作品カードをタップしても、いきなり別の画面に切り替わりません。画面の隅に小さなプレビューウィンドウが表示され、動画を再生したままほかの画面を見て回れます。ドラッグで移動、リサイズも自由。「詳細へ」をタップすると、投稿日・投稿者・タグ・ブックマーク数などをまとめた作品詳細画面を確認できます。
+                </p>
+              </div>
+              <div class="prod-item reveal">
+                <h3 data-i18n="communityPage.advanced.shorts.title">
+                  縦画面モード
+                </h3>
+                <p data-i18n="communityPage.advanced.shorts.body">
+                  作品一覧は「総合」「縦画面のみ」「横画面のみ」で絞り込めます。「縦画面のみ」に絞って作品をタップすると、その作品から全画面の縦スクロール再生になり、上へスクロールすると前の作品、下へスクロールすると次の作品に移ります。
+                </p>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section">
+      <!-- Posting, signing in and what follows, in the page's one dark
+           panel: the closing invitation is its heading and the download
+           button sits under it. (The three items were h3 under no h2 of
+           their own, and the invitation was a separate centred block.) -->
+      <section class="section prod-section">
         <div class="container">
-          <div class="about-cta reveal">
-            <h2 data-i18n="communityPage.cta.title">作品広場で公開しよう</h2>
-            <p data-i18n="communityPage.cta.body">
-              NIARIMでアニメを制作して、作品広場に投稿してみませんか？
-            </p>
-            <a
-              class="btn btn-accent"
-              href="/#download"
-              data-i18n="communityPage.cta.link"
-              >アプリをダウンロード</a
-            >
+          <div class="prod-island reveal">
+            <div class="prod-head">
+              <h2 data-i18n="communityPage.cta.title">作品広場で公開しよう</h2>
+              <p data-i18n="communityPage.cta.body">
+                NIARIMでアニメを制作して、作品広場に投稿してみませんか？
+              </p>
+              <p class="prod-action">
+                <a
+                  class="btn btn-accent"
+                  href="/#download"
+                  data-i18n="communityPage.cta.link"
+                  >アプリをダウンロード</a
+                >
+              </p>
+            </div>
+            <div class="prod-grid">
+              <div class="prod-item">
+                <h3 data-i18n="narrative.community.7.heading">
+                  作品投稿の方法
+                </h3>
+                <p data-i18n="narrative.community.7.body">
+                  完成した作品は、「作品広場」に投稿できます。自分の作品を誰かにみてもらう。誰かが気に入ってブックマークしてくれるかもしれませんし、ランキングに入るかもしれません。無料会員は1日1作品まで。プレミアムなら1日3作品まで投稿できます。作品をつくったら、次は誰かに届けてみましょう。
+                </p>
+              </div>
+              <div class="prod-item">
+                <h3 data-i18n="narrative.community.8.heading">
+                  Googleアカウントでログイン
+                </h3>
+                <p data-i18n="narrative.community.8.body">
+                  NIARIM独自の会員登録は必要ありません。作品の投稿とブックマークは、Googleアカウントでログインすると利用できます。作品をみるだけならログイン不要です。
+                </p>
+              </div>
+              <div class="prod-item">
+                <h3 data-i18n="narrative.community.9.heading">
+                  作品を通じた交流
+                </h3>
+                <p data-i18n="narrative.community.9.body">
+                  誰かの作品をみて、新しいアイデアが生まれる。つくった作品を公開して、また誰かがそれをみる。「自分もつくってみたい」そんな気持ちが、次の作品につながっていきます。あなたの作品が、誰かのお気に入りになる。そして、その作品をみた誰かが、また新しい作品をつくる。
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -503,6 +531,7 @@
     <script src="/js/i18n-dict.js"></script>
     <script src="/js/i18n-dict-intl.js"></script>
     <script src="/js/i18n-dict-nav-extra.js"></script>
+    <script src="/js/i18n-dict-showcase.js"></script>
     <script src="/js/i18n-dict-community.js"></script>
     <script src="/js/i18n-dict-narrative.js"></script>
     <script src="/js/i18n-dict-refresh-2026.js?v=20261112-visitor"></script>
