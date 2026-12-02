@@ -2625,3 +2625,40 @@ html:lang(ja) body :is(.footer-col h2, .section-title, .feature-title) {
   position: relative;
   padding-block: 0.8em;
 }
+
+/* Chinese: a line may break between any two characters, as Chinese text is
+   set, with line-break: strict keeping closing punctuation (。，、）) off
+   the start of a line. This page gave every element the body's keep-all,
+   so Chinese broke only at spaces and punctuation (a list item ended after
+   「投稿、」 with a third of the line empty). Latin words and numbers still
+   never break inside. Buttons keep their short labels whole where they
+   fit. */
+:root:is(:lang(zh-Hans), :lang(zh-Hant)) body,
+:root:is(:lang(zh-Hans), :lang(zh-Hant))
+  :is(
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    p,
+    li,
+    dt,
+    dd,
+    label,
+    .eyebrow,
+    a,
+    td,
+    th,
+    figcaption,
+    summary,
+    blockquote
+  ) {
+  word-break: normal !important;
+  line-break: strict;
+}
+
+:root:is(:lang(zh-Hans), :lang(zh-Hant)) :is(.btn, .main-nav a) {
+  word-break: keep-all !important;
+}
