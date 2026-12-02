@@ -1628,38 +1628,47 @@ html
   border-radius: 0;
   background: transparent;
 }
+/* The three cases the joins keep (round, square, cut by the canvas edge):
+   a short list under the explanation, at the size of the text. */
 .tp-bucket-callouts {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px 24px;
-  margin: 16px 0 0;
+  gap: 4px;
+  margin: 12px 0 0;
   padding-left: 1.2em;
   color: var(--ink-2);
-  font-size: 0.875rem;
-  line-height: 1.7;
+  font: 400 var(--fs-body) / 1.75 var(--font-sans);
+  list-style: disc outside;
 }
+.tp-bucket-callouts li {
+  display: list-item;
+}
+/* The four before / after pairs, two pairs a row, each picture one tile
+   (--tp-tile, home.css) wide at most. */
 .tp-bucket-comparison-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(22px, 3vw, 34px);
+  grid-template-columns: repeat(2, minmax(0, max-content));
+  gap: 28px clamp(24px, 3vw, 40px);
   margin-top: 24px;
 }
 .tp-bucket-comparison {
   min-width: 0;
 }
-.tp-bucket-comparison .tp-subhead {
+/* The name of each case labels its pair, a step below the section's own
+   subheadings. */
+#main .tp-bucket-comparison .tp-subhead {
   margin-top: 0;
   margin-bottom: 10px;
+  font-size: 1.0625rem;
 }
 .tp-bucket-pair {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
+  grid-template-columns: repeat(2, minmax(0, var(--tp-tile)));
+  gap: 12px;
 }
 .tp-bucket-pair figure {
   display: grid;
   grid-template-rows: minmax(0, 1fr) auto;
-  gap: 7px;
+  gap: 8px;
   min-width: 0;
   margin: 0;
 }
@@ -1668,24 +1677,27 @@ html
   width: 100%;
   height: auto;
   border: 1px solid var(--rule);
-  border-radius: 12px;
+  border-radius: var(--radius-sheet);
   background: var(--sheet);
 }
 .tp-bucket-pair figcaption {
   color: var(--ink-2);
-  font: 400 0.78rem / 1.5 var(--font-sans);
+  font: 400 var(--fs-small) / 1.5 var(--font-sans);
   text-align: center;
 }
 .tp-bucket-scope {
   margin: 16px 0 0;
   color: var(--ink-2);
-  font-size: 0.82rem;
+  font-size: var(--fs-small);
   line-height: 1.75;
 }
+/* The monitor filter's two sliders: side by side on a wide screen, one
+   under the other below 1200 px (side by side on a tablet, their pictures
+   were about half a tile). */
 .tp-monitor-controls {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 30px clamp(20px, 3vw, 36px);
+  grid-template-columns: repeat(2, minmax(0, max-content));
+  gap: 30px clamp(24px, 3vw, 40px);
   margin-top: 22px;
 }
 .tp-monitor-control {
@@ -1699,18 +1711,18 @@ html
   font: 600 1rem / 1.4 var(--font-sans);
 }
 .tp-monitor-control > .tp-subnote {
-  min-height: 3em;
+  min-height: 3.7em;
   margin: 0 0 12px;
 }
 .tp-monitor-values {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 9px;
+  grid-template-columns: repeat(3, minmax(0, var(--tp-tile)));
+  gap: 12px;
 }
 .tp-monitor-values figure {
   display: grid;
   grid-template-rows: minmax(0, 1fr) auto;
-  gap: 6px;
+  gap: 8px;
   min-width: 0;
   margin: 0;
 }
@@ -1719,25 +1731,29 @@ html
   width: 100%;
   height: auto;
   border: 1px solid var(--rule);
-  border-radius: 10px;
+  border-radius: var(--radius-sheet);
   background: var(--sheet);
 }
 .tp-monitor-values figcaption {
   color: var(--ink-2);
-  font: 400 0.78rem / 1.4 var(--font-sans);
+  font: 400 var(--fs-small) / 1.5 var(--font-sans);
   text-align: center;
 }
-@media (max-width: 760px) {
-  .tp-bucket-callouts {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 6px;
+@media (max-width: 1199px) {
+  .tp-monitor-controls {
+    grid-template-columns: minmax(0, max-content);
   }
+  .tp-monitor-control > .tp-subnote {
+    min-height: 0;
+  }
+}
+@media (max-width: 599px) {
   .tp-bucket-comparison-grid,
   .tp-monitor-controls {
     grid-template-columns: minmax(0, 1fr);
   }
-  .tp-monitor-control > .tp-subnote {
-    min-height: 0;
+  .tp-bucket-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 

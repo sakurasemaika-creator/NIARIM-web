@@ -2001,6 +2001,23 @@ body:has(.capture-viewer[open]) {
   --capture-accent: var(--ink);
 }
 /* ---- NIARIM-only features, each shown with the engine's real output ---- */
+/* One scale for the whole page (2026-12-02, the owner: the pictures were all
+   different sizes and too large for the small text beside them). Every
+   sample is laid in tiles of one width, --tp-tile: square samples are one
+   tile square, the 3:4 ones one tile wide, the 3:2 colour-mixing samples one
+   and a half tiles wide (the height of a square tile), and every phone
+   screen is --tp-screen wide. A grid never stretches its tiles past that
+   width: on a wide screen it ends where its tiles end, on a narrower one the
+   tiles share the column. The name of each tool is one step below the page
+   title. The descriptions keep the full width of the column (the owner,
+   2026-12-01). */
+#main .tp-unique {
+  --tp-tile: 200px;
+  --tp-gap: 16px;
+  --tp-screen: 256px;
+  --tp-cols: 4;
+}
+
 #main .tp-head {
   max-width: 44em;
   margin: 0 0 clamp(28px, 4vw, 48px);
@@ -2017,8 +2034,21 @@ body:has(.capture-viewer[open]) {
   color: var(--ink-2);
   font: 400 var(--fs-body) / 1.8 var(--font-sans);
 }
+/* Every tool starts the same way: a rule, the same space above it, then its
+   name. The two short ones (auto line art, ink pooling) share a row on
+   screens wide enough for both. */
+#main .tp-unique-list > *,
+#main :is(.tp-fill, .tp-filters) {
+  margin-top: clamp(48px, 6vw, 80px);
+  padding-top: clamp(28px, 3.4vw, 40px);
+  border-top: 1px solid var(--rule);
+}
 
-#main .tp-unique-list {
+#main .tp-unique-list > :first-child {
+  margin-top: 0;
+}
+
+#main .tp-feature-row {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(48px, 6vw, 80px) clamp(24px, 3.4vw, 48px);
@@ -2029,97 +2059,99 @@ body:has(.capture-viewer[open]) {
 #main .tp-feature {
   display: grid;
   grid-template-rows: auto 1fr auto;
-  margin: 0;
 }
 
 #main .tp-feature--wide {
   grid-template-rows: auto auto auto;
 }
 
-#main .tp-feature h2 {
+#main :is(.tp-feature, .tp-fill-text) h2 {
   margin: 0;
   color: var(--ink);
-  font: 400 1.125rem / 1.4 var(--font-serif);
+  font: 400 clamp(1.3rem, 1rem + 1vw, 1.75rem) / 1.35 var(--font-serif);
 }
 
-#main .tp-feature p {
+#main :is(.tp-feature, .tp-fill-text) > p {
   max-width: none;
-  margin: 10px 0 0;
+  margin: 12px 0 0;
   color: var(--ink-2);
   font: 400 var(--fs-body) / 1.85 var(--font-sans);
 }
 
-#main .tp-figure {
-  display: flex;
-  height: clamp(220px, 24vw, 320px);
-  align-items: center;
-  justify-content: center;
-  margin: 20px 0 0;
-  padding: 16px;
-  overflow: hidden;
-  border: 1px solid var(--rule);
-  border-radius: var(--radius-sheet);
-  background: var(--sheet);
+#main .tp-fill-text {
+  max-width: none;
 }
 
-#main .tp-figure img {
-  display: block;
-  max-width: 100%;
-  max-height: 100%;
-  width: auto;
-  height: auto;
+#main .tp-fill-text > .tp-note {
+  font-size: var(--fs-small);
+  line-height: 1.75;
 }
 
-#main .tp-pair {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
+#main .tp-subhead {
+  margin: clamp(32px, 4vw, 44px) 0 0;
+  color: var(--ink);
+  font: 400 clamp(1.0625rem, 0.95rem + 0.45vw, 1.25rem) / 1.4 var(--font-serif);
 }
-/* Before / after: two equal panels side by side, each with its own name
+
+#main .tp-subnote {
+  max-width: none;
+  margin: 8px 0 0;
+  color: var(--ink-2);
+  font: 400 var(--fs-body) / 1.85 var(--font-sans);
+}
+
+#main .tp-subnote + .tp-filter-grid {
+  margin-top: 16px;
+}
+/* Before / after: two tiles side by side, each with its own name
    underneath, so the two can be compared at a glance. */
+#main .tp-figure.tp-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, var(--tp-tile)));
+  align-items: end;
+  gap: var(--tp-gap);
+  margin: 24px 0 0;
+}
+
 #main
   :is(.tp-pair, .tp-brush-items, .tp-mix-sheet, .tp-steps, .tp-filter-grid)
   figure {
   display: grid;
-  gap: 6px;
+  gap: 8px;
   min-width: 0;
   min-height: 0;
   margin: 0;
-}
-
-#main .tp-pair figure {
-  height: 100%;
-  grid-template-rows: minmax(0, 1fr) auto;
-  justify-items: center;
-}
-
-#main .tp-pair img {
-  align-self: center;
-  max-height: 100%;
-  object-fit: contain;
 }
 
 #main
   :is(.tp-pair, .tp-brush-items, .tp-mix-sheet, .tp-steps, .tp-filter-grid)
   figcaption {
   color: var(--ink-2);
-  font: 400 0.8125rem / 1.5 var(--font-sans);
+  font: 400 var(--fs-small) / 1.5 var(--font-sans);
   text-align: center;
   text-wrap: balance;
 }
-
-/* Custom brushes: one sheet, three labelled groups (the fold types of the
-   ribbon brush, the hair presets, pixel mode off and on). */
-#main .tp-feature--wide {
-  grid-column: 1 / -1;
+/* The samples' tiles: white paper, a hairline, the sheet radius. */
+#main :is(.tp-pair, .tp-mix-sheet, .tp-steps, .tp-filter-grid) img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sheet);
+  background: var(--sheet);
 }
 
+/* Custom brushes: one sheet, three labelled groups (the fold types of the
+   ribbon brush, the hair presets, pixel mode off and on). The sheet is as
+   wide as the four fold types, not the whole column. */
 #main .tp-brush-sheet {
-  margin-top: 24px;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 32px clamp(24px, 4vw, 64px);
-  padding: 24px clamp(16px, 2.6vw, 36px) 20px;
+  gap: 32px clamp(24px, 4vw, 48px);
+  width: fit-content;
+  max-width: 100%;
+  margin-top: 24px;
+  padding: 24px clamp(16px, 2.6vw, 32px) 20px;
   border: 1px solid var(--rule);
   border-radius: var(--radius-sheet);
   background: var(--sheet);
@@ -2138,33 +2170,29 @@ body:has(.capture-viewer[open]) {
   padding-bottom: 8px;
   border-bottom: 1px solid var(--rule);
   color: var(--ink);
-  font: 400 0.875rem / 1.4 var(--font-sans);
+  font: 400 0.9375rem / 1.4 var(--font-sans);
 }
 
 #main .tp-brush-items {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, var(--tp-tile)));
   align-items: end;
   gap: 16px 24px;
 }
 
 #main .tp-brush-group--fold .tp-brush-items {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, var(--tp-tile)));
 }
 /* Every picture sits in a box of the same height, so the names below line
    up across the groups. */
 #main .tp-brush-items figure {
-  --brush-box: 250px;
-  display: grid;
+  --brush-box: var(--tp-tile);
   grid-template-rows: var(--brush-box) auto;
   justify-items: center;
-  gap: 8px;
-  min-width: 0;
-  margin: 0;
 }
 
 #main .tp-brush-group--fold figure {
-  --brush-box: 300px;
+  --brush-box: calc(var(--tp-tile) * 1.2);
 }
 
 #main .tp-brush-items img {
@@ -2175,27 +2203,22 @@ body:has(.capture-viewer[open]) {
   height: auto;
   max-height: var(--brush-box);
 }
+/* The hearts are 32 px canvases shown at a whole multiple of their size,
+   nearest neighbour, so every pixel stays square. */
+#main .tp-brush-group--pixel img {
+  width: 160px;
+  max-width: none;
+  height: 160px;
+  image-rendering: pixelated;
+}
 /* Colour mixing: the three mixing modes side by side, drawn with the same
    brush; under the watercolour one, the same picture after the Watercolour
    Edge draw filter, with its explanation beside it. */
 #main .tp-mix-sheet {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 28px clamp(16px, 2vw, 24px);
+  grid-template-columns: repeat(3, minmax(0, calc(var(--tp-tile) * 1.5)));
+  gap: 28px var(--tp-gap);
   margin-top: 24px;
-}
-
-#main .tp-mix-sheet figure {
-  gap: 8px;
-}
-
-#main .tp-mix-sheet img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border: 1px solid var(--rule);
-  border-radius: var(--radius-sheet);
-  background: var(--sheet);
 }
 
 #main .tp-mix-edge-text {
@@ -2210,14 +2233,6 @@ body:has(.capture-viewer[open]) {
 
 #main .tp-mix-edge {
   grid-column: 3;
-}
-/* The hearts are 32 px canvases shown at a whole multiple of their size,
-   nearest neighbour, so every pixel stays square. */
-#main .tp-brush-group--pixel img {
-  width: 192px;
-  max-width: none;
-  height: 192px;
-  image-rendering: pixelated;
 }
 
 /* Pixel art is shipped at its real size, one image pixel per dot, and
@@ -2243,19 +2258,6 @@ body:has(.capture-viewer[open]) {
 #main .tp-pixel-grid figure {
   justify-items: center;
 }
-
-#main .tp-filter-grid.tp-dots-grid {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px 12px;
-  max-width: 800px;
-}
-
-@media (min-width: 600px) {
-  #main .tp-filter-grid.tp-dither-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    max-width: 800px;
-  }
-}
 @container (min-width: 96px) {
   #main .tp-filter-grid.tp-dots-grid img {
     width: 96px;
@@ -2271,11 +2273,6 @@ body:has(.capture-viewer[open]) {
     width: 192px;
   }
 }
-@container (min-width: 240px) {
-  #main .tp-filter-grid.tp-dots-grid img {
-    width: 240px;
-  }
-}
 @container (min-width: 160px) {
   #main .tp-filter-grid.tp-dither-grid img {
     width: 160px;
@@ -2286,47 +2283,15 @@ body:has(.capture-viewer[open]) {
     width: 240px;
   }
 }
-/* Auto fill, in the order it is used: each part's colour in the settings,
-   each part drawn on its own layer, the run, and the same layers run again
-   with other colours. */
-#main :is(.tp-fill, .tp-filters) {
-  margin-top: clamp(48px, 6vw, 80px);
-  padding-top: clamp(28px, 3.4vw, 40px);
-  border-top: 1px solid var(--rule);
-}
-
-#main .tp-fill-text {
-  max-width: none;
-}
-
-#main .tp-fill-text h2 {
-  margin: 0;
-  color: var(--ink);
-  font: 400 1.125rem / 1.4 var(--font-serif);
-}
-
-#main .tp-fill-text p {
-  max-width: none;
-  margin: 10px 0 0;
-  color: var(--ink-2);
-  font: 400 var(--fs-body) / 1.85 var(--font-sans);
-}
-
-#main .tp-fill-text .tp-note {
-  font-size: var(--fs-small);
-  line-height: 1.7;
-}
-
+/* The sample grids: as many columns as the set needs, each at most one
+   tile wide. */
 #main :is(.tp-steps, .tp-filter-grid) {
   display: grid;
-  gap: 16px;
+  grid-template-columns: repeat(var(--tp-cols), minmax(0, var(--tp-tile)));
+  gap: var(--tp-gap);
   margin: 24px 0 0;
   padding: 0;
   list-style: none;
-}
-
-#main .tp-steps {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
 #main .tp-steps > li,
@@ -2335,16 +2300,19 @@ body:has(.capture-viewer[open]) {
   margin: 0;
 }
 
-#main :is(.tp-steps, .tp-filter-grid) img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border: 1px solid var(--rule);
-  border-radius: var(--radius-sheet);
-  background: var(--sheet);
+#main :is(.tp-tone-grid, .tp-dots-grid) {
+  --tp-cols: 3;
 }
-/* The first step is a phone screen: the same width as the drawings, its
-   top part shown so that the parts and their colours read. */
+/* The dithering samples are landscape (4:3): like the colour-mixing ones,
+   a tile and a half wide, so they take the next whole enlargement. */
+#main .tp-filter-grid.tp-dither-grid {
+  grid-template-columns: repeat(3, minmax(0, calc(var(--tp-tile) * 1.5)));
+}
+/* Auto fill, in the order it is used: each part's colour in the settings,
+   each part drawn on its own layer, the run, and the same layers run again
+   with other colours. The first step is a phone screen: the same width as
+   the drawings, its top part shown so that the parts and their colours
+   read. */
 #main .tp-step-capture img {
   aspect-ratio: 346 / 464;
   object-fit: cover;
@@ -2361,7 +2329,7 @@ body:has(.capture-viewer[open]) {
 /* Step numbers in red pencil, like the frame numbers above. */
 #main .tp-step-no {
   color: var(--pencil-ink);
-  font: 400 0.8125rem / 1 var(--font-serif);
+  font: 400 var(--fs-small) / 1 var(--font-serif);
   font-variant-numeric: tabular-nums;
 }
 /* The colour marks of step 3: each name beside the line and fill colour
@@ -2374,7 +2342,7 @@ body:has(.capture-viewer[open]) {
   padding: 0;
   list-style: none;
   color: var(--ink-2);
-  font: 400 0.8125rem / 1.5 var(--font-sans);
+  font: 400 var(--fs-small) / 1.5 var(--font-sans);
 }
 
 #main .tp-legend li {
@@ -2406,51 +2374,29 @@ body:has(.capture-viewer[open]) {
   border-color: #d23bae;
   background: #f6b5e2;
 }
-/* Share and save tree: a real capture beside its text. */
-/* App screens (phone captures) laid on the sheet one after another, at a
-   width where the app's labels can be read. */
+/* App screens (phone captures): all one width, --tp-screen. */
 #main .tp-filter-grid.tp-screen-grid {
-  grid-template-columns: repeat(auto-fill, minmax(0, 340px));
-  max-width: none;
+  grid-template-columns: repeat(auto-fill, var(--tp-screen));
 }
-@media (min-width: 1180px) {
-  /* Saving and sharing: on a wide screen the text sits beside the phone
-   captures, so the row is used across its width (the captures alone filled
-   a little over half of it). Narrower screens stack them. */
-  #main :is(.tp-save, .tp-share) {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: start;
-    column-gap: clamp(40px, 4vw, 72px);
-  }
 
-  #main :is(.tp-save, .tp-share) .tp-fill-text {
-    max-width: 30em;
-  }
-
-  #main :is(.tp-save, .tp-share) .tp-filter-grid.tp-screen-grid {
-    grid-template-columns: repeat(auto-fill, 340px);
-    margin-top: 0;
-  }
-
-  #main .tp-save .tp-filter-grid.tp-screen-grid {
-    grid-template-columns: repeat(2, 340px);
-  }
-  /* One capture: it stays next to its text. */
-  #main .tp-share {
-    grid-template-columns: minmax(0, 30em) auto;
-    justify-content: start;
-  }
+#main :is(.tp-screen-grid, .tp-theme-grid) img {
+  border-radius: 10px;
+}
+/* The same screen in four themes and the colour settings, in one row. */
+#main .tp-theme-grid {
+  --tp-cols: 5;
 }
 /* Home screen widgets: the pictures the app makes, at their own size
    (150 px tiles with a 10 px shadow margin), grouped by how the colour is
-   chosen. */
+   chosen. The sheet is as wide as the pictures. */
 #main .tp-widget-sheet {
   display: flex;
   flex-wrap: wrap;
-  gap: 28px clamp(24px, 4vw, 64px);
+  gap: 28px clamp(24px, 4vw, 48px);
+  width: fit-content;
+  max-width: 100%;
   margin-top: 24px;
-  padding: 24px clamp(16px, 2.6vw, 36px);
+  padding: 24px clamp(16px, 2.6vw, 32px);
   border: 1px solid var(--rule);
   border-radius: var(--radius-sheet);
   background: var(--sheet);
@@ -2471,43 +2417,6 @@ body:has(.capture-viewer[open]) {
 
 #main .tp-widget-items img.is-wide {
   width: 320px;
-}
-/* The same screen in four themes and the colour settings, in one row. */
-#main .tp-filter-grid.tp-theme-grid {
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  max-width: none;
-}
-
-#main .tp-screen-grid img,
-#main .tp-theme-grid img {
-  border-radius: 10px;
-}
-
-#main .tp-subhead {
-  margin: 36px 0 0;
-  color: var(--ink);
-  font: 400 1rem / 1.4 var(--font-serif);
-}
-
-#main .tp-subnote {
-  max-width: none;
-  margin: 8px 0 0;
-  color: var(--ink-2);
-  font: 400 var(--fs-body) / 1.85 var(--font-sans);
-}
-
-#main .tp-subnote + .tp-filter-grid {
-  margin-top: 16px;
-}
-
-#main .tp-tone-grid {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  max-width: 760px;
-}
-
-#main .tp-filter-grid {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  max-width: 1000px;
 }
 
 /* A wide timeline capture: the whole picture always fits the column, so
@@ -2586,49 +2495,104 @@ body:has(.capture-viewer[open]) {
   max-width: min(52em, var(--measure-text));
   margin-top: 4px;
   color: var(--ink-2);
-  font: 400 0.875rem / 1.7 var(--font-sans);
+  font: 400 var(--fs-small) / 1.75 var(--font-sans);
 }
-@media (max-width: 1023px) {
-  #main .tp-unique-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+@media (min-width: 1100px) {
+  /* Saving and sharing: on a wide screen the phone screens stand beside
+     their text instead of under it, so a tall screen does not leave the
+     row empty beside a short text. The text takes the rest of the row. */
+  #main :is(.tp-save, .tp-share) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) max-content;
+    align-items: start;
+    column-gap: clamp(40px, 4vw, 64px);
   }
 
+  #main :is(.tp-save, .tp-share) .tp-filter-grid.tp-screen-grid {
+    grid-template-columns: repeat(auto-fill, var(--tp-screen));
+    margin-top: 0;
+  }
+
+  #main .tp-save .tp-filter-grid.tp-screen-grid {
+    grid-template-columns: repeat(2, var(--tp-screen));
+  }
+
+  #main .tp-share .tp-filter-grid.tp-screen-grid {
+    grid-template-columns: var(--tp-screen);
+  }
+}
+@media (max-width: 1023px) {
   #main .tp-brush-sheet {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  #main .tp-filter-grid.tp-theme-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  #main .tp-steps {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  #main .tp-theme-grid {
+    --tp-cols: 3;
   }
 }
 @media (max-width: 599px) {
-  #main .tp-unique-list {
-    grid-template-columns: minmax(0, 1fr);
+  /* Phones: every set in two columns (the monitor's three values stay in a
+     row), the tiles a little closer together. */
+  #main .tp-unique {
+    --tp-gap: 12px;
+    --tp-cols: 2;
   }
 
+  #main :is(.tp-tone-grid, .tp-dots-grid, .tp-theme-grid) {
+    --tp-cols: 2;
+  }
+
+  #main .tp-filter-grid.tp-dither-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #main .tp-feature-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  #main .tp-feature-row > * + * {
+    margin-top: clamp(48px, 6vw, 80px);
+    padding-top: clamp(28px, 3.4vw, 40px);
+    border-top: 1px solid var(--rule);
+  }
+
+  #main .tp-figure.tp-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  /* The three mixing modes and the Watercolour Edge picture in two rows of
+     two, its explanation under them. */
   #main .tp-mix-sheet {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 20px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+      "digital oil"
+      "water edge"
+      "text text";
+    gap: 20px var(--tp-gap);
   }
 
-  #main :is(.tp-mix-edge-text, .tp-mix-edge) {
-    grid-column: auto;
+  #main .tp-mix-sheet > figure:nth-of-type(1) {
+    grid-area: digital;
   }
 
-  #main .tp-mix-edge-text {
-    margin-top: 12px;
+  #main .tp-mix-sheet > figure:nth-of-type(2) {
+    grid-area: oil;
   }
 
-  #main .tp-figure {
-    height: 240px;
+  #main .tp-mix-sheet > figure:nth-of-type(3) {
+    grid-area: water;
+  }
+
+  #main .tp-mix-sheet > .tp-mix-edge {
+    grid-area: edge;
+  }
+
+  #main .tp-mix-sheet > .tp-mix-edge-text {
+    grid-area: text;
   }
 
   #main .tp-brush-sheet {
-    grid-template-columns: minmax(0, 1fr);
+    width: auto;
     padding: 16px 14px;
   }
 
@@ -2636,9 +2600,16 @@ body:has(.capture-viewer[open]) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  #main .tp-brush-items figure,
+  #main .tp-brush-items {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #main .tp-brush-items figure {
+    --brush-box: 160px;
+  }
+
   #main .tp-brush-group--fold figure {
-    --brush-box: 220px;
+    --brush-box: 180px;
   }
 
   #main .tp-brush-group--pixel img {
@@ -2646,16 +2617,12 @@ body:has(.capture-viewer[open]) {
     height: 128px;
   }
 
-  #main .tp-filter-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
   #main .tp-filter-grid.tp-screen-grid {
-    grid-template-columns: minmax(0, 360px);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  #main .tp-filter-grid.tp-theme-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  #main .tp-widget-sheet {
+    width: auto;
   }
 
   #main .tp-widget-items img {

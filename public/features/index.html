@@ -312,74 +312,76 @@
               </div>
             </div>
           </article>
-          <article class="tp-feature">
-            <h2 data-i18n="top.unique.lineart.title">自動線画</h2>
-            <p data-i18n="top.unique.lineart.body">
-              ラフから、形を保ったまま整った線画を作ります。近くに並んだ線は、1本にまとめずに別の線として残します。
-            </p>
-            <div class="tp-figure tp-pair">
-              <figure>
-                <img
-                  src="/assets/images/engine/lineart-rough.webp"
-                  width="346"
-                  height="464"
-                  alt=""
-                  loading="lazy"
-                  decoding="async"
-                />
-                <figcaption data-i18n="top.unique.lineart.before">
-                  ラフ
-                </figcaption>
-              </figure>
-              <figure>
-                <img
-                  src="/assets/images/engine/lineart-clean.webp"
-                  width="346"
-                  height="464"
-                  alt=""
-                  loading="lazy"
-                  decoding="async"
-                />
-                <figcaption data-i18n="top.unique.lineart.title">
-                  自動線画
-                </figcaption>
-              </figure>
-            </div>
-          </article>
-          <article class="tp-feature">
-            <h2 data-i18n="top.unique.ink.title">墨溜まり</h2>
-            <p data-i18n="top.unique.ink.body">
-              線の角や交わる所に、インクが溜まったような太りを付けます。どの角度までの角に付けるかを選べます。
-            </p>
-            <div class="tp-figure tp-pair">
-              <figure>
-                <img
-                  src="/assets/images/engine/ink-star-before.webp"
-                  width="400"
-                  height="380"
-                  alt=""
-                  loading="lazy"
-                  decoding="async"
-                />
-                <figcaption data-i18n="top.unique.ink.before">
-                  元の線
-                </figcaption>
-              </figure>
-              <figure>
-                <img
-                  src="/assets/images/engine/ink-star-after.webp"
-                  width="400"
-                  height="380"
-                  alt=""
-                  loading="lazy"
-                  decoding="async"
-                />
-                <figcaption data-i18n="top.unique.ink.title">
-                  墨溜まり
-                </figcaption>
-              </figure>
-            </div>
-          </article>
+          <div class="tp-feature-row">
+            <article class="tp-feature">
+              <h2 data-i18n="top.unique.lineart.title">自動線画</h2>
+              <p data-i18n="top.unique.lineart.body">
+                ラフから、形を保ったまま整った線画を作ります。近くに並んだ線は、1本にまとめずに別の線として残します。
+              </p>
+              <div class="tp-figure tp-pair">
+                <figure>
+                  <img
+                    src="/assets/images/engine/lineart-rough.webp"
+                    width="346"
+                    height="464"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <figcaption data-i18n="top.unique.lineart.before">
+                    ラフ
+                  </figcaption>
+                </figure>
+                <figure>
+                  <img
+                    src="/assets/images/engine/lineart-clean.webp"
+                    width="346"
+                    height="464"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <figcaption data-i18n="top.unique.lineart.title">
+                    自動線画
+                  </figcaption>
+                </figure>
+              </div>
+            </article>
+            <article class="tp-feature">
+              <h2 data-i18n="top.unique.ink.title">墨溜まり</h2>
+              <p data-i18n="top.unique.ink.body">
+                線の角や交わる所に、インクが溜まったような太りを付けます。どの角度までの角に付けるかを選べます。
+              </p>
+              <div class="tp-figure tp-pair">
+                <figure>
+                  <img
+                    src="/assets/images/engine/ink-star-before.webp"
+                    width="400"
+                    height="380"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <figcaption data-i18n="top.unique.ink.before">
+                    元の線
+                  </figcaption>
+                </figure>
+                <figure>
+                  <img
+                    src="/assets/images/engine/ink-star-after.webp"
+                    width="400"
+                    height="380"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <figcaption data-i18n="top.unique.ink.title">
+                    墨溜まり
+                  </figcaption>
+                </figure>
+              </div>
+            </article>
+          </div>
           <article class="tp-feature tp-feature--wide tp-mix">
             <h2 data-i18n="top.unique.mix.title">混色</h2>
             <p data-i18n="top.unique.mix.body">
@@ -1206,7 +1208,7 @@
           </div>
           <!-- The app's screens at 360 px ×3. The 360/720 px copies (same
                quality) are for screens that need fewer pixels; each picture
-               is at most 360 px wide (vw−36 below 397 px). -->
+               is 256 px wide (--tp-screen), two to a row on phones. -->
           <ul class="tp-filter-grid tp-screen-grid">
             <li>
               <figure>
@@ -1216,7 +1218,7 @@
                     /assets/images/engine/save-tree-branches-ja-720w.webp  720w,
                     /assets/images/engine/save-tree-branches-ja.webp      1080w
                   "
-                  sizes="(min-width: 397px) 360px, calc(100vw - 36px)"
+                  sizes="(min-width: 600px) 256px, calc(50vw - 22px)"
                   src="/assets/images/engine/save-tree-branches-ja.webp"
                   width="1080"
                   height="1539"
@@ -1238,7 +1240,7 @@
                     /assets/images/engine/save-slots-ja-720w.webp  720w,
                     /assets/images/engine/save-slots-ja.webp      1080w
                   "
-                  sizes="(min-width: 397px) 360px, calc(100vw - 36px)"
+                  sizes="(min-width: 600px) 256px, calc(50vw - 22px)"
                   src="/assets/images/engine/save-slots-ja.webp"
                   width="1080"
                   height="1539"
