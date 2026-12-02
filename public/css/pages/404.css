@@ -2637,26 +2637,13 @@ button,
   }
 }
 @media (min-width: 901px) {
-  /* Desktop header: preserve the airy composition while avoiding undersized,
-   low-authority navigation text on wide canvases. */
-  /* Desktop navigation only: from 1024px to 1180px the menu is the drawer,
-   whose links are 1.1rem (common-base.css); this rule used to shrink them to
-   12.5px there. */
+  /* Desktop header row (below 901px the menu is the drawer, whose links keep
+     their own size): 13px at 901px, where the row starts, growing to 14px
+     from 1024px in every language, as in site.css (26eb2242). This page does
+     not load site.css and kept 12.8px. */
   .main-nav > ul > li > a {
-    font-size: 0.78rem;
+    font-size: clamp(0.8125rem, 0.813vw + 0.355rem, 0.875rem);
     letter-spacing: 0.01em;
-  }
-  /* Japanese, Korean and Chinese labels are compact, so they grow with the
-     viewport: 12.5px at 1181px (the row must fit one line there), 13.8px at
-     1440px, 14px from 1475px. Kuramubon's Latin letters are already wide and
-     the French and Spanish rows are long, so Latin languages stay at 12.5px
-     (at 13.8px the Spanish row folded even at 1920px). */
-  html:is(:lang(ja), :lang(ko), :lang(zh-Hans), :lang(zh-Hant))
-    .main-nav
-    > ul
-    > li
-    > a {
-    font-size: clamp(0.78rem, 0.6vw + 0.32rem, 0.875rem);
   }
 }
 
