@@ -15,7 +15,16 @@ test("recommended features page has both timeline-only moving filter samples", (
   assert.match(html, /data-effect-demo="rain"/);
   assert.match(html, /data-effect-demo="noise"/);
   assert.equal((html.match(/data-effect-toggle/g) || []).length, 2);
-  assert.equal((html.match(/aria-pressed="false"/g) || []).length, 2);
+  // Both toggles start stopped. Only these two buttons are counted: the
+  // page has other pressed-state buttons (the wide capture's zoom).
+  assert.equal(
+    (
+      html.match(
+        /<button\b[^>]*\bdata-effect-toggle\b[^>]*aria-pressed="false"/g,
+      ) || []
+    ).length,
+    2,
+  );
   assert.doesNotMatch(html, /<video\b[^>]*\bautoplay\b/i);
   assert.match(script, /demo\.classList\.toggle\("is-playing", playing\)/);
   assert.match(
@@ -39,8 +48,9 @@ test("motion overlays are hidden until a preview is explicitly started", () => {
 
 test("explicit palette sample and pixel-mode tone examples are present", () => {
   assert.match(html, /data-pixel-palette-preview/);
-  assert.match(html, /--swatch:#232943/);
-  assert.match(html, /--swatch:#fae3b0/);
+  // The formatting workflow writes the style attribute as "--swatch: #…".
+  assert.match(html, /--swatch:\s*#232943/i);
+  assert.match(html, /--swatch:\s*#fae3b0/i);
   for (const pattern of [
     "checker",
     "grid",
