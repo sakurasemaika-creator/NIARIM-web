@@ -304,9 +304,15 @@ No text is smaller than 14px (legal fine print included).
 
 ### 16.2 Page templates
 
-1. **Landing** (`/`): full-width bands, one idea per band.
-2. **Catalogue** (`/features/`): each tool is a rule, its name, its text and
-   its samples. Samples sit in tiles of one width (`--tp-tile`, 200px on a
+1. **Landing** (`/`): full-width bands, one idea per band — the hero, the
+   bouncing-ball frames, the flow as three cards (screens on top, a numbered
+   title and text below), the tools as a grid of tiles of their real output
+   that link to `/features/#tool-…`, the PC mode as a dark band, the plaza,
+   the app screens (three a row; one sideways row on phones), the price,
+   the closing call.
+2. **Catalogue** (`/features/`): a chip per tool under the title (one row
+   that scrolls sideways on phones), then each tool is a rule, its name, its
+   text and its samples. Samples sit in tiles of one width (`--tp-tile`, 200px on a
    wide screen), phone screens are `--tp-screen` (256px) wide.
 3. **Sheet** (FAQ, news, privacy, terms, 特定商取引法): from 1024px the page
    head (title, date, lead, contents) is a sticky margin column on the left

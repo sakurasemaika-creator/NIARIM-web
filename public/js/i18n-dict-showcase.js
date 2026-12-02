@@ -137,6 +137,8 @@
     "top.unique.bucket.edge": "キャンバス端で切れた輪郭も、曲線に沿って塗り止める",
     "top.unique.bucket.scope": "同じ補完処理は投げ縄塗りの「囲って塗る」と自動塗りにも対応します。選択ツールの「線に吸着」は別の機能です。",
     "top.unique.title": "NIARIMのおすすめ機能",
+    // The label of the list of tools under the page title (read out, not shown).
+    "features.toc": "目次",
     "top.unique.lead": "下の例では、アプリの実際の画面・描画結果を紹介します。",
     "top.unique.lineart.title": "自動線画",
     "top.unique.lineart.body": "ラフから、形を保ったまま整った線画を作ります。近くに並んだ線は、1本にまとめずに別の線として残します。",
@@ -304,6 +306,8 @@
     "top.unique.bucket.edge": "Contours cut off by the canvas edge can close along their curve",
     "top.unique.bucket.scope": "The same joining is available in Lasso Fill’s “Fill enclosed area” mode and AutoFill. Selection’s “Snap to lines” is a separate feature.",
     "top.unique.title": "Featured tools in NIARIM",
+    // The label of the list of tools under the page title (read out, not shown).
+    "features.toc": "Contents",
     "top.unique.lead": "The examples below show actual app screens and drawing results.",
     "top.unique.lineart.title": "Auto line art",
     "top.unique.lineart.body": "Turns a rough sketch into clean line art that keeps its shapes. Lines that run close together stay separate instead of merging into one.",
@@ -471,6 +475,8 @@
     "top.unique.bucket.edge": "被画布边缘截断的轮廓也能沿曲线闭合",
     "top.unique.bucket.scope": "同样的补全处理也适用于套索填充的「填充封闭区域」和自动填充。「线条吸附」是选择工具的另一项功能。",
     "top.unique.title": "NIARIM 的推荐功能",
+    // The label of the list of tools under the page title (read out, not shown).
+    "features.toc": "目录",
     "top.unique.lead": "以下示例展示应用的实际界面和绘制结果。",
     "top.unique.lineart.title": "自动线稿",
     "top.unique.lineart.body": "从草图生成保持形状的整洁线稿。靠得很近的线不会合成一条，会分开保留。",
@@ -638,6 +644,8 @@
     "top.unique.bucket.edge": "被畫布邊緣截斷的輪廓也能沿曲線閉合",
     "top.unique.bucket.scope": "相同的補全處理也適用於套索填色的「填滿封閉區域」和自動填色。「線條吸附」則是選取工具的另一項功能。",
     "top.unique.title": "NIARIM 的推薦功能",
+    // The label of the list of tools under the page title (read out, not shown).
+    "features.toc": "目錄",
     "top.unique.lead": "以下範例展示應用程式的實際畫面與繪製結果。",
     "top.unique.lineart.title": "自動線稿",
     "top.unique.lineart.body": "從草圖產生保持形狀的整潔線稿。靠得很近的線不會合成一條，會分開保留。",
@@ -805,6 +813,8 @@
     "top.unique.bucket.edge": "캔버스 가장자리에서 잘린 윤곽도 곡선을 따라 닫습니다",
     "top.unique.bucket.scope": "같은 보완 처리는 올가미 채우기의 '닫힌 영역 채우기'와 자동 채우기에서도 사용할 수 있습니다. 선택 도구의 '선에 맞추기'와는 별개의 기능입니다.",
     "top.unique.title": "NIARIM의 추천 기능",
+    // The label of the list of tools under the page title (read out, not shown).
+    "features.toc": "목차",
     "top.unique.lead": "아래 예시에서는 앱의 실제 화면과 그리기 결과를 소개합니다.",
     "top.unique.lineart.title": "자동 선화",
     "top.unique.lineart.body": "러프에서 형태를 유지한 깔끔한 선화를 만듭니다. 가까이 나란히 있는 선은 하나로 합치지 않고 따로 남깁니다.",
@@ -972,6 +982,8 @@
     "top.unique.bucket.edge": "Les contours coupés par le bord du canevas se referment en suivant leur courbe",
     "top.unique.bucket.scope": "La même liaison est disponible dans le mode « Remplir la zone fermée » du remplissage au lasso et dans le remplissage automatique. L’option « Accrocher aux traits » de la sélection est différente.",
     "top.unique.title": "Fonctions phares de NIARIM",
+    // The label of the list of tools under the page title (read out, not shown).
+    "features.toc": "Sommaire",
     "top.unique.lead": "Les exemples ci-dessous montrent les écrans réels de l’application et les résultats du dessin.",
     "top.unique.lineart.title": "Encrage automatique",
     "top.unique.lineart.body": "Transforme une esquisse en encrage net qui garde les formes. Les traits proches restent séparés au lieu de se fondre en un seul.",
@@ -1139,6 +1151,8 @@
     "top.unique.bucket.edge": "Los contornos cortados por el borde del lienzo se cierran siguiendo la curva",
     "top.unique.bucket.scope": "La misma unión está disponible en el modo «Rellenar área cerrada» del relleno con lazo y en el relleno automático. «Ajustar a líneas» de la selección es una función distinta.",
     "top.unique.title": "Funciones destacadas de NIARIM",
+    // The label of the list of tools under the page title (read out, not shown).
+    "features.toc": "Índice",
     "top.unique.lead": "Los ejemplos siguientes muestran pantallas reales de la aplicación y resultados de dibujo.",
     "top.unique.lineart.title": "Entintado automático",
     "top.unique.lineart.body": "Convierte un boceto en un entintado limpio que conserva las formas. Las líneas cercanas siguen separadas en vez de fundirse en una.",

@@ -595,110 +595,235 @@
           </figcaption>
         </figure>
       </section>
-      <section
-        class="nr-statement nr-wrap"
-        aria-labelledby="nr-statement-title"
-      >
-        <span class="tp-index" aria-hidden="true">01</span>
-        <h2 id="nr-statement-title" data-i18n-html="refresh.story.title">
-          NIARIMでアニメを作る流れ
-        </h2>
-        <p data-i18n="refresh.story.lead">
-          ブラシとレイヤーで絵を描き、フレームを重ねて動きを付けます。BGMや効果音を入れたら、動画として書き出します。
-        </p>
-      </section>
-      <section class="nr-story nr-wrap">
-        <article class="nr-story-card nr-story-draw">
-          <div class="nr-story-media">
-            <figure class="nr-shot" data-capture="layers">
-              <picture
-                ><source
-                  type="image/avif"
-                  srcset="/assets/images/app-captures/layers.avif" />
-                <img
-                  src="/assets/images/app-captures/layers.webp"
-                  alt="NIARIM レイヤーパネル"
-                  data-i18n-attr="alt:refresh.screen.layers"
-                  width="320"
-                  height="569"
-                  loading="lazy"
-                  decoding="async"
-              /></picture>
-            </figure>
-          </div>
-          <div class="nr-story-copy">
-            <span class="nr-step">01</span>
-            <h3 data-i18n="refresh.draw.title">線画と色塗り</h3>
-            <p data-i18n="refresh.draw.body">
-              線画と色はレイヤーを分けて描けます。ブラシは太さや不透明度、筆圧の効き方まで調整できます。
-            </p>
-            <a href="/help/#drawing" data-i18n="refresh.draw.link"
-              >描画ツールを詳しく</a
-            >
-          </div>
-        </article>
-        <article class="nr-story-card nr-story-move">
-          <div class="nr-story-media">
-            <figure class="nr-shot" data-capture="timeline">
-              <picture
-                ><source
-                  type="image/avif"
-                  srcset="/assets/images/app-captures/timeline.avif" />
-                <img
-                  src="/assets/images/app-captures/timeline.webp"
-                  alt="NIARIM タイムライン"
-                  data-i18n-attr="alt:refresh.screen.timeline"
-                  width="320"
-                  height="569"
-                  loading="lazy"
-                  decoding="async"
-              /></picture>
-            </figure>
-          </div>
-          <div class="nr-story-copy">
-            <span class="nr-step">02</span>
-            <h3 data-i18n="refresh.move.title">フレームとタイムライン</h3>
-            <p data-i18n="refresh.move.body">
-              オニオンスキンで前後のフレームを透かして見ながら描けます。タイムラインでは再生して動きを確かめ、キーフレームや音声も同じ画面で編集できます。
-            </p>
-            <a href="/help/#animation" data-i18n="refresh.move.link"
-              >アニメーション機能を詳しく</a
-            >
-          </div>
-        </article>
-        <article class="nr-story-card nr-story-share">
-          <div class="nr-story-media">
-            <figure class="nr-shot" data-capture="export">
-              <picture
-                ><source
-                  type="image/avif"
-                  srcset="/assets/images/app-captures/export.avif" />
-                <img
-                  src="/assets/images/app-captures/export.webp"
-                  alt="NIARIM 書き出し画面"
-                  data-i18n-attr="alt:refresh.screen.export"
-                  width="320"
-                  height="569"
-                  loading="lazy"
-                  decoding="async"
-              /></picture>
-            </figure>
-          </div>
-          <div class="nr-story-copy">
-            <span class="nr-step">03</span>
-            <h3 data-i18n="refresh.share.title">音声と書き出し</h3>
-            <p data-i18n="refresh.share.body">
-              BGMや効果音を入れて、MP4やGIFなどの形式で書き出せます。完成した作品は作品広場に投稿できます。
-            </p>
-            <a href="/help/#export" data-i18n="refresh.share.link"
-              >書き出しについて詳しく</a
-            >
-          </div>
-        </article>
+      <section class="nr-flow nr-wrap" aria-labelledby="nr-statement-title">
+        <header class="nr-head">
+          <span class="tp-index" aria-hidden="true">01</span>
+          <h2 id="nr-statement-title" data-i18n-html="refresh.story.title">
+            NIARIMでアニメを作る流れ
+          </h2>
+          <p data-i18n="refresh.story.lead">
+            ブラシとレイヤーで絵を描き、フレームを重ねて動きを付けます。BGMや効果音を入れたら、動画として書き出します。
+          </p>
+        </header>
+        <ol class="nr-flow-steps">
+          <li class="nr-flow-step">
+            <div class="nr-flow-media">
+              <figure class="nr-shot" data-capture="layers">
+                <picture
+                  ><source
+                    type="image/avif"
+                    srcset="/assets/images/app-captures/layers.avif" />
+                  <img
+                    src="/assets/images/app-captures/layers.webp"
+                    alt="NIARIM レイヤーパネル"
+                    data-i18n-attr="alt:refresh.screen.layers"
+                    width="320"
+                    height="569"
+                    loading="lazy"
+                    decoding="async"
+                /></picture>
+              </figure>
+            </div>
+            <div class="nr-flow-copy">
+              <span class="nr-flow-no" aria-hidden="true">1</span>
+              <h3 data-i18n="refresh.draw.title">線画と色塗り</h3>
+              <p data-i18n="refresh.draw.body">
+                線画と色はレイヤーを分けて描けます。ブラシは太さや不透明度、筆圧の効き方まで調整できます。
+              </p>
+              <a
+                class="nr-text-link"
+                href="/help/#drawing"
+                data-i18n="refresh.draw.link"
+                >描画ツールを詳しく</a
+              >
+            </div>
+          </li>
+          <li class="nr-flow-step">
+            <div class="nr-flow-media">
+              <figure class="nr-shot" data-capture="timeline">
+                <picture
+                  ><source
+                    type="image/avif"
+                    srcset="/assets/images/app-captures/timeline.avif" />
+                  <img
+                    src="/assets/images/app-captures/timeline.webp"
+                    alt="NIARIM タイムライン"
+                    data-i18n-attr="alt:refresh.screen.timeline"
+                    width="320"
+                    height="569"
+                    loading="lazy"
+                    decoding="async"
+                /></picture>
+              </figure>
+            </div>
+            <div class="nr-flow-copy">
+              <span class="nr-flow-no" aria-hidden="true">2</span>
+              <h3 data-i18n="refresh.move.title">フレームとタイムライン</h3>
+              <p data-i18n="refresh.move.body">
+                オニオンスキンで前後のフレームを透かして見ながら描けます。タイムラインでは再生して動きを確かめ、キーフレームや音声も同じ画面で編集できます。
+              </p>
+              <a
+                class="nr-text-link"
+                href="/help/#animation"
+                data-i18n="refresh.move.link"
+                >アニメーション機能を詳しく</a
+              >
+            </div>
+          </li>
+          <li class="nr-flow-step">
+            <div class="nr-flow-media">
+              <figure class="nr-shot" data-capture="export">
+                <picture
+                  ><source
+                    type="image/avif"
+                    srcset="/assets/images/app-captures/export.avif" />
+                  <img
+                    src="/assets/images/app-captures/export.webp"
+                    alt="NIARIM 書き出し画面"
+                    data-i18n-attr="alt:refresh.screen.export"
+                    width="320"
+                    height="569"
+                    loading="lazy"
+                    decoding="async"
+                /></picture>
+              </figure>
+            </div>
+            <div class="nr-flow-copy">
+              <span class="nr-flow-no" aria-hidden="true">3</span>
+              <h3 data-i18n="refresh.share.title">音声と書き出し</h3>
+              <p data-i18n="refresh.share.body">
+                BGMや効果音を入れて、MP4やGIFなどの形式で書き出せます。完成した作品は作品広場に投稿できます。
+              </p>
+              <a
+                class="nr-text-link"
+                href="/help/#export"
+                data-i18n="refresh.share.link"
+                >書き出しについて詳しく</a
+              >
+            </div>
+          </li>
+        </ol>
       </section>
 
-      <section class="nr-workspace">
+      <section class="nr-tools nr-wrap" aria-labelledby="nr-tools-title">
+        <header class="nr-head nr-head--split">
+          <div>
+            <span class="tp-index" aria-hidden="true">02</span>
+            <h2 id="nr-tools-title" data-i18n="top.unique.title">
+              NIARIMのおすすめ機能
+            </h2>
+          </div>
+          <a
+            class="nr-text-link"
+            href="/features/"
+            data-i18n="refresh.action.explore"
+            >機能を見る</a
+          >
+        </header>
+        <ul class="nr-bento">
+          <li class="nr-bento-tile nr-bento-tile--tall">
+            <a href="/features/#tool-brush">
+              <span class="nr-bento-art"
+                ><img
+                  src="/assets/images/engine/ribbon-red-v2-wave-top.webp"
+                  width="312"
+                  height="562"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <span class="nr-bento-name" data-i18n="top.unique.brush.title"
+                >ブラシカスタム</span
+              >
+            </a>
+          </li>
+          <li class="nr-bento-tile nr-bento-tile--wide">
+            <a href="/features/#tool-mixing">
+              <span class="nr-bento-art"
+                ><img
+                  src="/assets/images/engine/mixing-oil-v3.webp"
+                  width="600"
+                  height="400"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <span class="nr-bento-name" data-i18n="top.unique.mix.title"
+                >混色</span
+              >
+            </a>
+          </li>
+          <li class="nr-bento-tile nr-bento-tile--tall">
+            <a href="/features/#tool-autofill">
+              <span class="nr-bento-art"
+                ><img
+                  src="/assets/images/engine/autofill-colour.webp"
+                  width="346"
+                  height="464"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <span class="nr-bento-name" data-i18n="refresh.tool1.title"
+                >自動塗り</span
+              >
+            </a>
+          </li>
+          <li class="nr-bento-tile">
+            <a href="/features/#tool-filters">
+              <span class="nr-bento-art"
+                ><img
+                  src="/assets/images/engine/filter-retro-anime.webp"
+                  width="400"
+                  height="400"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <span class="nr-bento-name" data-i18n="top.unique.filters.title"
+                >描画フィルター</span
+              >
+            </a>
+          </li>
+          <li class="nr-bento-tile">
+            <a href="/features/#tool-tones">
+              <span class="nr-bento-art"
+                ><img
+                  src="/assets/images/engine/tone-halftone-v2.webp"
+                  width="346"
+                  height="464"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+              /></span>
+              <span class="nr-bento-name" data-i18n="top.unique.tone.title"
+                >トーン</span
+              >
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="nr-workspace" aria-labelledby="nr-workspace-title">
         <div class="nr-wrap nr-workspace-grid">
+          <div class="nr-workspace-copy">
+            <span class="tp-index" aria-hidden="true">03</span>
+            <h2
+              id="nr-workspace-title"
+              data-i18n-html="refresh.workspace.title"
+            >
+              1つのアプリをスマホとPCモードで使えます
+            </h2>
+            <p data-i18n="refresh.workspace.body">
+              スマホでは画面下のツールバーで操作します。画面の広い端末ではPCモードになり、複数のパネルを同時に表示できます。左利きモードと外観テーマも設定できます。
+            </p>
+            <a
+              class="nr-text-link"
+              href="/help/#workspace"
+              data-i18n="refresh.workspace.link"
+              >制作環境を詳しく見る</a
+            >
+          </div>
           <div class="nr-workspace-media">
             <figure class="nr-shot" data-capture="workspace">
               <picture
@@ -731,27 +856,13 @@
               /></picture>
             </figure>
           </div>
-          <div class="nr-workspace-copy">
-            <span class="tp-index" aria-hidden="true">02</span>
-            <h2 data-i18n-html="refresh.workspace.title">
-              1つのアプリをスマホとPCモードで使えます
-            </h2>
-            <p data-i18n="refresh.workspace.body">
-              スマホでは画面下のツールバーで操作します。画面の広い端末ではPCモードになり、複数のパネルを同時に表示できます。左利きモードと外観テーマも設定できます。
-            </p>
-            <a
-              class="nr-text-link"
-              href="/help/#workspace"
-              data-i18n="refresh.workspace.link"
-              >制作環境を詳しく見る</a
-            >
-          </div>
         </div>
       </section>
+
       <section class="nr-plaza" id="nr-community">
         <div class="nr-wrap nr-plaza-grid">
           <div>
-            <span class="tp-index" aria-hidden="true">03</span>
+            <span class="tp-index" aria-hidden="true">04</span>
             <h2 data-i18n-html="refresh.plaza.title">
               自分の作品も、ほかの人の作品も。
             </h2>
@@ -792,7 +903,7 @@
       <section class="nr-gallery nr-wrap" id="nr-gallery">
         <div class="nr-section-header">
           <div>
-            <span class="tp-index" aria-hidden="true">04</span>
+            <span class="tp-index" aria-hidden="true">05</span>
             <h2 data-i18n="refresh.gallery.title">
               スマホ版・PCモード版のアプリ画面
             </h2>
@@ -1017,7 +1128,7 @@
       <section class="nr-pricing">
         <div class="nr-wrap nr-pricing-grid">
           <div>
-            <span class="tp-index" aria-hidden="true">05</span>
+            <span class="tp-index" aria-hidden="true">06</span>
             <h2 data-i18n="refresh.price.title">基本の制作機能は無料です</h2>
             <p data-i18n="refresh.price.body">
               描画、アニメーション、音入れ、書き出し。作品づくりの基本は無料で。もっと自由に仕上げたい人にはプレミアムも。

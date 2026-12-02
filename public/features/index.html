@@ -156,8 +156,73 @@
             下の絵は、アプリの描画エンジンで描いた実際の結果と、アプリの実際の画面です。
           </p>
         </header>
+        <nav
+          class="tp-jump"
+          aria-label="目次"
+          data-i18n-attr="aria-label:features.toc"
+        >
+          <ul>
+            <li>
+              <a href="#tool-brush" data-i18n="top.unique.brush.title"
+                >ブラシカスタム</a
+              >
+            </li>
+            <li>
+              <a href="#tool-lineart" data-i18n="top.unique.lineart.title"
+                >自動線画</a
+              >
+            </li>
+            <li>
+              <a href="#tool-ink" data-i18n="top.unique.ink.title">墨溜まり</a>
+            </li>
+            <li>
+              <a href="#tool-mixing" data-i18n="top.unique.mix.title">混色</a>
+            </li>
+            <li>
+              <a href="#tool-bucket" data-i18n="top.unique.bucket.title"
+                >とぎれた線をつないで塗る</a
+              >
+            </li>
+            <li>
+              <a href="#tool-autofill" data-i18n="refresh.tool1.title"
+                >自動塗り</a
+              >
+            </li>
+            <li>
+              <a href="#tool-share" data-i18n="top.unique.share.title"
+                >共有（.niashare）</a
+              >
+            </li>
+            <li>
+              <a href="#tool-filters" data-i18n="top.unique.filters.title"
+                >描画フィルター</a
+              >
+            </li>
+            <li>
+              <a href="#tool-tones" data-i18n="top.unique.tone.title">トーン</a>
+            </li>
+            <li>
+              <a href="#tool-speech" data-i18n="top.unique.speech.title"
+                >読み上げとタイムスタンプ</a
+              >
+            </li>
+            <li>
+              <a href="#tool-save" data-i18n="top.unique.save.title">保存</a>
+            </li>
+            <li>
+              <a href="#tool-theme" data-i18n="top.unique.theme.title"
+                >テーマ・外観</a
+              >
+            </li>
+            <li>
+              <a href="#tool-widget" data-i18n="top.unique.widget.title"
+                >ホーム画面ウィジェット</a
+              >
+            </li>
+          </ul>
+        </nav>
         <div class="tp-unique-list">
-          <article class="tp-feature tp-feature--wide">
+          <article class="tp-feature tp-feature--wide" id="tool-brush">
             <h2 data-i18n="top.unique.brush.title">ブラシカスタム</h2>
             <p data-i18n="top.unique.brush.body">
               ブラシは、縁取り・折り畳みモード・筆圧・入り抜き・混色・ドット絵モードなどを組み合わせて、自分好みに作れます。折り畳みモードをオンにすると、線が曲がる所で折り返し、折り目の線と縁取りが付きます。折り畳みタイプは5つで、ウェーブ俯瞰は先に描いた側を、ウェーブ煽りは後に描いた側を手前にし、右巻き・左巻きは描く向きの右・左へ巻き込みます（もう1つは三日月カール。上の例は赤いリボンのブラシ）。前髪・三日月カールヘアなど、髪の毛を描くためのブラシもプリセットとして入っています。ドット絵モードをオンにすると、アンチエイリアスの無い、1ピクセルずつくっきりした線になります。
@@ -313,7 +378,7 @@
             </div>
           </article>
           <div class="tp-feature-row">
-            <article class="tp-feature">
+            <article class="tp-feature" id="tool-lineart">
               <h2 data-i18n="top.unique.lineart.title">自動線画</h2>
               <p data-i18n="top.unique.lineart.body">
                 ラフから、形を保ったまま整った線画を作ります。近くに並んだ線は、1本にまとめずに別の線として残します。
@@ -347,7 +412,7 @@
                 </figure>
               </div>
             </article>
-            <article class="tp-feature">
+            <article class="tp-feature" id="tool-ink">
               <h2 data-i18n="top.unique.ink.title">墨溜まり</h2>
               <p data-i18n="top.unique.ink.body">
                 線の角や交わる所に、インクが溜まったような太りを付けます。どの角度までの角に付けるかを選べます。
@@ -382,7 +447,7 @@
               </div>
             </article>
           </div>
-          <article class="tp-feature tp-feature--wide tp-mix">
+          <article class="tp-feature tp-feature--wide tp-mix" id="tool-mixing">
             <h2 data-i18n="top.unique.mix.title">混色</h2>
             <p data-i18n="top.unique.mix.body">
               ブラシの混色モードで、下の色との混ざり方を選べます。油彩風混色は不透明な絵の具のように下の色を覆い、その色を拾って引きずった所で混ざります。水彩風混色は透明な色で塗り、ほかの色と重なる所では色水のようにやわらかくにじんで混ざります。どれだけ透けるか、どこまで広がるかは、ブラシの水分量で変わります。混ざる所では、黄色の上の青は緑に、赤の上の青は紫になり、明るさが急に変わりません。下の3枚は同じ色と同じ線で、混色モードを変えて描いたものです。
@@ -453,6 +518,7 @@
         </div>
 
         <section
+          id="tool-bucket"
           class="tp-filters tp-bucket-feature"
           aria-labelledby="tp-bucket-title"
         >
@@ -617,7 +683,7 @@
           </p>
         </section>
 
-        <div class="tp-fill">
+        <div class="tp-fill" id="tool-autofill">
           <div class="tp-fill-text">
             <h2 data-i18n="refresh.tool1.title">自動塗り</h2>
             <p data-i18n="top.unique.fill.body">
@@ -715,7 +781,7 @@
           </ol>
         </div>
 
-        <div class="tp-filters tp-share">
+        <div class="tp-filters tp-share" id="tool-share">
           <div class="tp-fill-text">
             <h2 data-i18n="top.unique.share.title">共有（.niashare）</h2>
             <p data-i18n="top.unique.share.body">
@@ -739,7 +805,7 @@
           </ul>
         </div>
 
-        <div class="tp-filters">
+        <div class="tp-filters" id="tool-filters">
           <div class="tp-fill-text">
             <h2 data-i18n="top.unique.filters.title">描画フィルター</h2>
             <p data-i18n="top.unique.filters.body">
@@ -1077,7 +1143,7 @@
           </ul>
         </div>
 
-        <div class="tp-filters tp-tones">
+        <div class="tp-filters tp-tones" id="tool-tones">
           <div class="tp-fill-text">
             <h2 data-i18n="top.unique.tone.title">トーン</h2>
             <p data-i18n="top.unique.tone.body">
@@ -1133,7 +1199,7 @@
           </ul>
         </div>
 
-        <div class="tp-filters tp-speech">
+        <div class="tp-filters tp-speech" id="tool-speech">
           <div class="tp-fill-text">
             <h2 data-i18n="top.unique.speech.title">
               読み上げとタイムスタンプ
@@ -1199,7 +1265,7 @@
           </figure>
         </div>
 
-        <div class="tp-filters tp-save">
+        <div class="tp-filters tp-save" id="tool-save">
           <div class="tp-fill-text">
             <h2 data-i18n="top.unique.save.title">保存</h2>
             <p data-i18n="top.unique.save.body">
@@ -1257,7 +1323,7 @@
           </ul>
         </div>
 
-        <div class="tp-filters tp-theme">
+        <div class="tp-filters tp-theme" id="tool-theme">
           <div class="tp-fill-text">
             <h2 data-i18n="top.unique.theme.title">テーマ・外観</h2>
             <p data-i18n="top.unique.theme.body">
@@ -1348,7 +1414,7 @@
           </ul>
         </div>
 
-        <div class="tp-filters tp-widgets">
+        <div class="tp-filters tp-widgets" id="tool-widget">
           <div class="tp-fill-text">
             <h2 data-i18n="top.unique.widget.title">ホーム画面ウィジェット</h2>
             <p data-i18n="top.unique.widget.body">
