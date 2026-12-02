@@ -319,8 +319,20 @@ No text is smaller than 14px (legal fine print included).
    (4 of 12 columns) and the text is the right column, like the scene column
    of a timesheet. Below 1024px the head sits above the text. Markup:
    `.page-sheet` > `.page-sheet-head` + `.page-sheet-body`.
-4. **Product** (premium, opals, community, about, help, contact): page head,
-   then sections of ruled rows (name | description) that use the full width.
+4. **Product** (about, community): one three-column grid. From 1024px each
+   section's heading sits in column 1 and its text from column 2; a list of
+   three becomes three columns under a 2px ink rule, a list of two takes
+   columns 2–3. Each page has one dark panel (#17161c) for the statement
+   that matters most. Below 1024px everything stacks.
+5. **Pricing** (premium, opals): the title and lead on the left, a ruled
+   "page menu" (one link a row) on the right from 1024px. Premium compares
+   Free and Premium side by side from 1200px with the prices on one line;
+   the opals table scrolls sideways inside its own frame with the benefit
+   names kept in view.
+6. **Help centre** (help, contact): from 1024px the search and the numbered
+   categories (help) or the introduction (contact) are a sticky left column
+   and the content is the right column; below it they stack. Every phone +
+   PC capture pair shares one height.
 
 ### 16.3 Rhythm
 
