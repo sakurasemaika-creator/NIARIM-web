@@ -43,13 +43,13 @@
         "「作品をつくる」「作品広場」の2種類は、背景色をアプリのテーマに合わせるか、好きな色を自分で決めるかを選べます。色は種類ごとに独立しているので、3種を並べて置いても一目で見分けられます。",
       "featuresPage.widget.item1.title": "起動画面ウィジェット",
       "featuresPage.widget.item1.body":
-        "選んだ作品のフレーム1枚を表示します。タップするとNIARIMが起動します。",
+        "タップするとNIARIMが起動します。見た目は、アプリのテーマの色・選んだ色・好きな作品のフレーム1枚から選べます。",
       "featuresPage.widget.item2.title": "作品をつくるウィジェット",
       "featuresPage.widget.item2.body":
-        "タップすると「新規プロジェクト」画面が開きます。背景色はテーマ追従か、指定した色かを選べます。",
+        "タップすると「新規プロジェクト」画面が開きます。見た目は、アプリのテーマの色・選んだ色・好きな作品のフレーム1枚から選べます。",
       "featuresPage.widget.item3.title": "作品広場ウィジェット",
       "featuresPage.widget.item3.body":
-        "タップすると「作品広場」が開きます。背景色はテーマ追従か、指定した色かを選べます。",
+        "タップすると「作品広場」が開きます。見た目は、アプリのテーマの色・選んだ色・好きな作品のフレーム1枚から選べます。",
       "featuresPage.widget.item4.title": "静止画で表示",
       "featuresPage.widget.item4.body":
         "ホーム画面ウィジェットは動画を再生できないため、選んだ作品の1コマを静止画として表示します。ウィジェットの追加自体はホーム画面の長押しから行ってください。",
@@ -77,13 +77,13 @@
         'For the "Create an Animation" and "Work Plaza" widgets the background can either follow the app theme or use any color you choose. Colors are kept separately per widget, so all three can sit side by side and still be told apart at a glance.',
       "featuresPage.widget.item1.title": "Launch screen widget",
       "featuresPage.widget.item1.body":
-        "Shows one frame from the work you pick. Tapping it opens NIARIM.",
+        "Tapping it opens NIARIM. Its look can follow the app theme, use colors you pick, or show a frame from one of your works.",
       "featuresPage.widget.item2.title": "Create an Animation widget",
       "featuresPage.widget.item2.body":
-        'Tapping it opens the "New Project" screen. The background either follows the theme or uses a color you choose.',
+        "Tapping it opens the “New Project” screen. Its look can follow the app theme, use colors you pick, or show a frame from one of your works.",
       "featuresPage.widget.item3.title": "Work Plaza widget",
       "featuresPage.widget.item3.body":
-        "Tapping it opens the Work Plaza. The background either follows the theme or uses a color you choose.",
+        "Tapping it opens the Work Plaza. Its look can follow the app theme, use colors you pick, or show a frame from one of your works.",
       "featuresPage.widget.item4.title": "Shown as a still image",
       "featuresPage.widget.item4.body":
         "Home screen widgets cannot play video, so a single frame of the chosen work is shown as a still image. Adding the widget itself is done by long-pressing your home screen.",
@@ -109,13 +109,13 @@
         "“创作”与“作品广场”两种小组件，背景色可以跟随应用主题，也可以自由指定喜欢的颜色。颜色按种类独立保存，因此三种并排摆放也能一眼分辨。",
       "featuresPage.widget.item1.title": "启动页小组件",
       "featuresPage.widget.item1.body":
-        "显示所选作品的一帧画面。点按即可打开 NIARIM。",
+        "点按即可打开 NIARIM。外观可以跟随应用主题、使用自选颜色，或显示所选作品的一帧画面。",
       "featuresPage.widget.item2.title": "创作小组件",
       "featuresPage.widget.item2.body":
-        "点按即可打开“新建项目”界面。背景色可跟随主题或使用指定颜色。",
+        "点按即可打开“新建项目”界面。外观可以跟随应用主题、使用自选颜色，或显示所选作品的一帧画面。",
       "featuresPage.widget.item3.title": "作品广场小组件",
       "featuresPage.widget.item3.body":
-        "点按即可打开“作品广场”。背景色可跟随主题或使用指定颜色。",
+        "点按即可打开“作品广场”。外观可以跟随应用主题、使用自选颜色，或显示所选作品的一帧画面。",
       "featuresPage.widget.item4.title": "以静止图像显示",
       "featuresPage.widget.item4.body":
         "主屏幕小组件无法播放视频，因此以静止图像显示所选作品的一帧。添加小组件本身请长按主屏幕进行。",
@@ -141,13 +141,13 @@
         "「創作」與「作品廣場」兩種小工具，背景色可以跟隨應用程式主題，也可以自由指定喜歡的顏色。顏色依種類獨立保存，因此三種並排擺放也能一眼分辨。",
       "featuresPage.widget.item1.title": "啟動頁小工具",
       "featuresPage.widget.item1.body":
-        "顯示所選作品的一格畫面。點按即可開啟 NIARIM。",
+        "點按即可開啟 NIARIM。外觀可以跟隨應用程式主題、使用自選顏色，或顯示所選作品的一格畫面。",
       "featuresPage.widget.item2.title": "創作小工具",
       "featuresPage.widget.item2.body":
-        "點按即可開啟「新增專案」畫面。背景色可跟隨主題或使用指定顏色。",
+        "點按即可開啟「新增專案」畫面。外觀可以跟隨應用程式主題、使用自選顏色，或顯示所選作品的一格畫面。",
       "featuresPage.widget.item3.title": "作品廣場小工具",
       "featuresPage.widget.item3.body":
-        "點按即可開啟「作品廣場」。背景色可跟隨主題或使用指定顏色。",
+        "點按即可開啟「作品廣場」。外觀可以跟隨應用程式主題、使用自選顏色，或顯示所選作品的一格畫面。",
       "featuresPage.widget.item4.title": "以靜止影像顯示",
       "featuresPage.widget.item4.body":
         "主畫面小工具無法播放影片，因此以靜止影像顯示所選作品的一格畫面。新增小工具本身請長按主畫面進行。",
@@ -174,13 +174,13 @@
         "“작품 만들기”와 “작품 광장” 두 종류는 배경색을 앱 테마에 맞추거나 원하는 색을 직접 정할 수 있습니다. 색은 종류별로 따로 저장되므로 세 가지를 나란히 두어도 한눈에 구별됩니다.",
       "featuresPage.widget.item1.title": "시작 화면 위젯",
       "featuresPage.widget.item1.body":
-        "선택한 작품의 한 컷을 표시합니다. 누르면 NIARIM이 실행됩니다.",
+        "누르면 NIARIM이 실행됩니다. 모양은 앱 테마에 맞추기, 직접 고른 색, 좋아하는 작품의 한 컷 중에서 고를 수 있습니다.",
       "featuresPage.widget.item2.title": "작품 만들기 위젯",
       "featuresPage.widget.item2.body":
-        "누르면 “새 프로젝트” 화면이 열립니다. 배경색은 테마 연동 또는 지정한 색 중에서 선택합니다.",
+        "누르면 “새 프로젝트” 화면이 열립니다. 모양은 앱 테마에 맞추기, 직접 고른 색, 좋아하는 작품의 한 컷 중에서 고를 수 있습니다.",
       "featuresPage.widget.item3.title": "작품 광장 위젯",
       "featuresPage.widget.item3.body":
-        "누르면 “작품 광장”이 열립니다. 배경색은 테마 연동 또는 지정한 색 중에서 선택합니다.",
+        "누르면 “작품 광장”이 열립니다. 모양은 앱 테마에 맞추기, 직접 고른 색, 좋아하는 작품의 한 컷 중에서 고를 수 있습니다.",
       "featuresPage.widget.item4.title": "정지 화상으로 표시",
       "featuresPage.widget.item4.body":
         "홈 화면 위젯은 동영상을 재생할 수 없으므로, 선택한 작품의 한 컷을 정지 화상으로 표시합니다. 위젯 추가 자체는 홈 화면을 길게 눌러 진행해 주세요.",
@@ -208,13 +208,13 @@
         "Pour les widgets « Créer une animation » et « Place des œuvres », le fond suit le thème de l’application ou prend la couleur de votre choix. Les couleurs sont mémorisées séparément pour chaque type : les trois peuvent voisiner et rester reconnaissables d’un coup d’œil.",
       "featuresPage.widget.item1.title": "Widget d’écran de démarrage",
       "featuresPage.widget.item1.body":
-        "Affiche une image de l’œuvre que vous choisissez. Un appui ouvre NIARIM.",
+        "Un appui ouvre NIARIM. Son apparence peut suivre le thème de l’application, utiliser les couleurs de votre choix ou afficher une image d’une de vos œuvres.",
       "featuresPage.widget.item2.title": "Widget « Créer une animation »",
       "featuresPage.widget.item2.body":
-        "Un appui ouvre l’écran « Nouveau projet ». Le fond suit le thème ou utilise la couleur que vous choisissez.",
+        "Un appui ouvre l’écran « Nouveau projet ». Son apparence peut suivre le thème de l’application, utiliser les couleurs de votre choix ou afficher une image d’une de vos œuvres.",
       "featuresPage.widget.item3.title": "Widget « Place des œuvres »",
       "featuresPage.widget.item3.body":
-        "Un appui ouvre la Place des œuvres. Le fond suit le thème ou utilise la couleur que vous choisissez.",
+        "Un appui ouvre la Place des œuvres. Son apparence peut suivre le thème de l’application, utiliser les couleurs de votre choix ou afficher une image d’une de vos œuvres.",
       "featuresPage.widget.item4.title": "Affiché en image fixe",
       "featuresPage.widget.item4.body":
         "Les widgets de l’écran d’accueil ne peuvent pas lire de vidéo : une image de l’œuvre choisie est affichée en fixe. L’ajout du widget lui-même se fait par un appui long sur l’écran d’accueil.",
@@ -242,13 +242,13 @@
         "En los widgets «Crear una animación» y «Plaza de Obras» el fondo puede seguir el tema de la aplicación o tomar el color que prefieras. Los colores se guardan por separado para cada tipo, así que los tres pueden convivir y distinguirse de un vistazo.",
       "featuresPage.widget.item1.title": "Widget de arranque",
       "featuresPage.widget.item1.body":
-        "Muestra un fotograma de la obra que elijas. Al tocarlo se abre NIARIM.",
+        "Al tocarlo se abre NIARIM. Su aspecto puede seguir el tema de la app, usar los colores que elijas o mostrar un fotograma de una de tus obras.",
       "featuresPage.widget.item2.title": "Widget «Crear una animación»",
       "featuresPage.widget.item2.body":
-        "Al tocarlo se abre la pantalla «Nuevo proyecto». El fondo sigue el tema o usa el color que elijas.",
+        "Al tocarlo se abre la pantalla «Nuevo proyecto». Su aspecto puede seguir el tema de la app, usar los colores que elijas o mostrar un fotograma de una de tus obras.",
       "featuresPage.widget.item3.title": "Widget «Plaza de Obras»",
       "featuresPage.widget.item3.body":
-        "Al tocarlo se abre la Plaza de Obras. El fondo sigue el tema o usa el color que elijas.",
+        "Al tocarlo se abre la Plaza de Obras. Su aspecto puede seguir el tema de la app, usar los colores que elijas o mostrar un fotograma de una de tus obras.",
       "featuresPage.widget.item4.title": "Se muestra como imagen fija",
       "featuresPage.widget.item4.body":
         "Los widgets de la pantalla de inicio no pueden reproducir vídeo, así que se muestra un fotograma de la obra como imagen fija. El widget se añade manteniendo pulsada la pantalla de inicio.",
