@@ -5718,8 +5718,11 @@ html body .site-footer::before {
     list-style: none;
   }
 
+  /* Each link is a 44px target (the audit's minimum; they were 34.5px). */
   #main .sheet-toc a {
-    display: block;
+    display: flex;
+    min-height: 44px;
+    align-items: center;
     padding: 6px 0;
     color: var(--ink-2);
     font: 400 var(--fs-small) / 1.5 var(--font-sans);
