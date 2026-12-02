@@ -3395,3 +3395,33 @@ a {
   word-break: keep-all !important;
   overflow-wrap: break-word;
 }
+
+/* ---- 2026-12 renewal (DESIGN.md 16) ---- */
+/* This page does not load site.css, so it takes the renewal's sizes here:
+   the title at the size of the other pages' titles, room above each
+   heading (they touched the paragraph before), and nothing under 14px (the
+   licence texts were 13px, the link to the accessibility note 12.8px). */
+.font-license-document {
+  margin-block: clamp(40px, 6vw, 88px);
+}
+
+.font-license-document h1 {
+  font-size: clamp(2rem, 1.45rem + 2.2vw, 3.125rem);
+  line-height: 1.2;
+}
+
+.font-license-document h2 {
+  margin: clamp(2.25rem, 4vw, 3rem) 0 0.75rem;
+}
+
+.font-license-document > p {
+  font-size: clamp(1.0625rem, 0.28vw + 0.99rem, 1.1875rem);
+}
+
+.font-license-document pre {
+  font-size: 0.875rem;
+}
+
+.font-license-access {
+  font-size: 0.875rem;
+}
