@@ -139,6 +139,21 @@
       apply();
       input.focus();
     }
+    // From 1024px the search field stays in the sidebar while the text
+    // scrolls. A search typed far down the page shortens the text to its
+    // results, which would then be above the window: bring their top back
+    // under the header.
+    var content = document.querySelector(".help-content");
+    var sidebar = document.querySelector(".help-sidebar");
+    function showResults() {
+      if (!content || !sidebar || !input.value.trim()) return;
+      if (getComputedStyle(sidebar).position !== "sticky") return;
+      var header = document.querySelector(".site-header");
+      var offset = (header ? header.getBoundingClientRect().bottom : 0) + 24;
+      var top = content.getBoundingClientRect().top;
+      if (top < offset) window.scrollBy(0, top - offset);
+    }
+
     if (clear) clear.addEventListener("click", clearSearch);
     input.addEventListener("keydown", function (event) {
       if (event.key === "Escape" && !event.isComposing && input.value) {
@@ -146,7 +161,10 @@
         clearSearch();
       }
     });
-    input.addEventListener("input", apply);
+    input.addEventListener("input", function () {
+      apply();
+      showResults();
+    });
     if (input.value) apply();
     // Category navigation leaves the search results and opens the full section.
     // Restore its content before native/smooth anchor scrolling measures it.

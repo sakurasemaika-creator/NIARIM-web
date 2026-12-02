@@ -772,216 +772,454 @@ html
   transition: none !important;
 }
 
-/* The guide keeps instruction search and feature discovery easy to distinguish. */
-#main .help-overview-nav {
-  position: static;
-  inset: auto;
-  margin: 0 auto var(--space-xl);
-  justify-content: center;
-}
+/* ---- The guide, 2026-12 renewal (DESIGN.md section 16; the owner,
+   2026-12-02: 「このHP全体がよりよくなるようにリニューアルしてください」
+   「プロが作ったようなデザインで今どき感があればよい」). A help centre
+   layout: from 1024px the search and the twelve categories are a sidebar
+   that stays beside the text while it scrolls (the current category marked
+   in the red pencil), and the text is one column of a readable measure.
+   Below 1024px the search and the category bar sit above the text as
+   before, the bar sticky under the header.
+   It replaces the earlier tail of this file, which set the feature
+   introductions in a two-column grid whose left column stayed empty beside
+   the pictures, sized the phone and PC captures to different heights, drew
+   three rules (rows, introduction, accordion) with empty bands between
+   them, made each introduction's title (40px) larger than its category's
+   (38px), set the instruction titles at 16px under 19px answers, and ran
+   the answers across the full 1220px. It also carried Japanese gothic font
+   rules that never applied (site.css sets the faces with !important). ---- */
+
+/* The search and the categories on narrow screens: the section title size,
+   the field at the body size, less empty paper around them. */
 #main .help-operation-heading {
-  margin: 0 0 var(--space-md);
+  margin: 0;
+  padding-top: clamp(32px, 4vw, 56px);
 }
 #main .help-operation-heading h2 {
-  font-size: var(--fs-h2);
+  margin: 0;
+  font-size: var(--fs-section-title);
+  line-height: 1.3;
 }
 #main .help-operation-heading p {
-  margin-top: var(--space-xs);
-  color: var(--color-text-muted);
+  max-width: 40em;
+  margin: 8px 0 0;
+  color: var(--ink-2);
+  font-size: var(--fs-body);
+  line-height: 1.85;
 }
+#main .help-search-panel {
+  max-width: 560px;
+  margin: clamp(20px, 2.4vw, 28px) 0 clamp(20px, 2.4vw, 28px);
+}
+#main .help-search input {
+  min-height: 56px;
+  padding-block: 0.7rem;
+  font-size: var(--fs-body);
+}
+#main .help-category-nav {
+  margin-bottom: 0;
+}
+/* The sidebar box only groups its parts on wide screens; below 1024px its
+   parts belong to the page, so the category bar stays sticky over the
+   whole text, not only over the sidebar. */
+#main .help-sidebar {
+  display: contents;
+}
+#main .help-content {
+  min-width: 0;
+  container-type: inline-size;
+}
+
+@media (min-width: 1024px) {
+  #main .help-layout {
+    display: grid;
+    grid-template-columns: clamp(220px, 19vw, 264px) minmax(0, 1fr);
+    column-gap: clamp(40px, 5vw, 80px);
+    align-items: start;
+    padding-top: clamp(40px, 4vw, 56px);
+  }
+  #main .help-sidebar {
+    position: sticky;
+    top: calc(var(--header-height, 68px) + 24px);
+    display: block;
+    max-height: calc(100vh - var(--header-height, 68px) - 48px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 0 4px 24px 0;
+    scrollbar-width: thin;
+  }
+  #main .help-sidebar .help-operation-heading {
+    padding-top: 0;
+  }
+  #main .help-sidebar .help-operation-heading h2 {
+    font-size: 1.375rem;
+    line-height: 1.4;
+  }
+  #main .help-sidebar .help-operation-heading p {
+    margin-top: 8px;
+    font-size: var(--fs-small);
+    line-height: 1.75;
+  }
+  #main .help-sidebar .help-search-panel {
+    max-width: none;
+    margin: 20px 0 24px;
+  }
+  #main .help-sidebar .help-search input {
+    min-height: 48px;
+    padding-block: 0.55rem;
+    font-size: 1.0625rem;
+  }
+  #main .help-sidebar .help-search-status > span:not(:empty):not([hidden]),
+  #main .help-sidebar .help-no-results-links {
+    padding-inline: 0;
+  }
+  /* The categories as a numbered list (the same numbers as the headings
+     of the text), the current one in ink with a red-pencil bar. */
+  #main .help-sidebar .feature-nav.help-category-nav {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 0;
+    margin: 0;
+    padding: 12px 0 0;
+    overflow: visible;
+    border: 0;
+    border-top: 1px solid var(--rule);
+    background: transparent;
+    counter-reset: help-category;
+  }
+  #main .help-sidebar .feature-nav.help-category-nav::before,
+  #main .help-sidebar .feature-nav.help-category-nav::after {
+    content: none;
+  }
+  #main .help-sidebar .help-category-nav a {
+    counter-increment: help-category;
+    display: flex;
+    align-items: baseline;
+    justify-content: flex-start;
+    gap: 12px;
+    min-height: 40px;
+    padding: 9px 12px 9px 14px;
+    border-radius: 0 var(--radius-control, 8px) var(--radius-control, 8px) 0;
+    box-shadow: inset 2px 0 0 transparent;
+    color: var(--ink-2);
+    font: 400 var(--fs-small) / 1.45 var(--font-serif);
+    text-align: left;
+    white-space: normal;
+  }
+  #main .help-sidebar .help-category-nav a::before {
+    content: counter(help-category, decimal-leading-zero) / "";
+    flex: 0 0 auto;
+    min-width: 1.5em;
+    color: var(--ink-2);
+    font: 400 0.875rem / 1 var(--font-serif);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.04em;
+  }
+  #main .help-sidebar .help-category-nav a:hover {
+    background: color-mix(in srgb, var(--ink) 4%, transparent);
+    color: var(--ink);
+  }
+  #main .help-sidebar .help-category-nav a.is-active {
+    background: transparent;
+    box-shadow: inset 2px 0 0 var(--pencil);
+    color: var(--ink);
+  }
+  #main .help-sidebar .help-category-nav a.is-active::before {
+    color: var(--pencil-ink);
+  }
+  #main .help-sidebar .help-category-nav a:focus-visible {
+    outline: 2px solid var(--pencil-ink);
+    outline-offset: -2px;
+  }
+  /* The text column starts level with the sidebar. */
+  #main .help-content > [data-help-category]:first-child {
+    padding-top: 0;
+  }
+}
+
+/* Categories: one rhythm. A category ends with the bottom rule of its last
+   list and the next one starts one section padding below it, with its
+   red-pencil number and its title at the site's section-title size (there
+   was a second rule and a second band of paper between them). */
+#main .feature-section[data-help-category] {
+  display: block;
+  width: 100%;
+  padding-block: var(--section-pad) 0;
+  border: 0;
+}
+#main .feature-section[data-help-category] .feature-section-head {
+  margin: 0 0 clamp(24px, 3vw, 40px);
+}
+/* Each category keeps its own number while a search lists the matching
+   categories first (the numbers counted the order on the page, so the
+   first result became 01 while the sidebar still said 03). */
+#main #help-tool {
+  counter-set: feature-section 1;
+}
+#main #help-brush {
+  counter-set: feature-section 2;
+}
+#main #help-penInput {
+  counter-set: feature-section 3;
+}
+#main #help-drawing {
+  counter-set: feature-section 4;
+}
+#main #help-layer {
+  counter-set: feature-section 5;
+}
+#main #help-animation {
+  counter-set: feature-section 6;
+}
+#main #help-save {
+  counter-set: feature-section 7;
+}
+#main #help-projectManagement {
+  counter-set: feature-section 8;
+}
+#main #help-export {
+  counter-set: feature-section 9;
+}
+#main #help-community {
+  counter-set: feature-section 10;
+}
+#main #help-premium {
+  counter-set: feature-section 11;
+}
+#main #help-settings {
+  counter-set: feature-section 12;
+}
+#main .feature-section[data-help-category] .feature-section-head h2 {
+  font-size: var(--fs-section-title);
+}
+
+/* A feature introduction: its title and one-line lead, the phone and PC
+   captures of that screen, then the ruled rows of what the screen does.
+   Its title sits one step below the category title. */
 #main .help-feature-intro {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(460px, 55%);
-  column-gap: clamp(28px, 4vw, 56px);
-  row-gap: var(--space-md);
+  /* One picture size for the whole guide: the two captures of a pair have
+     the same height, so the phone (320:569) and the PC (1440:900) screens
+     stand on one line. Their widths follow from that height. */
+  --help-shot-h: 224px;
+  --help-shot-gap: 12px;
+  display: block;
   width: 100%;
   min-width: 0;
-  margin-block: 0 var(--space-xl);
-  padding-bottom: var(--space-xl);
-  border-bottom: 1px solid var(--color-border);
+  margin: 0 0 clamp(40px, 5vw, 64px);
+  padding: 0;
+  border: 0;
 }
 #main .help-feature-intro-head {
-  grid-column: 1 / -1;
   margin: 0;
 }
 #main .help-feature-intro-head h3 {
   margin: 0;
-  font-size: var(--fs-h2);
-  line-height: 1.4;
+  font-size: clamp(1.3125rem, 1.05rem + 0.7vw, 1.75rem);
+  line-height: 1.35;
 }
 #main .help-feature-intro-head .help-feature-intro-lead {
   display: block;
-  margin-top: var(--space-xs);
-  color: var(--color-text-muted);
-}
-#main .help-feature-intro > .feature-narrative {
-  grid-column: 1;
-  width: 100%;
-  min-width: 0;
-  max-width: none;
+  max-width: 34em;
+  margin: 10px 0 0;
+  color: var(--ink-2);
+  font-size: var(--fs-body);
+  line-height: 1.85;
 }
 #main .help-feature-intro .nr-feature-duo {
-  grid-column: 2;
-  grid-row: 2;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
-  width: 100%;
-  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1000fr) minmax(0, 2845fr);
+  gap: var(--help-shot-gap);
+  align-items: start;
+  justify-content: start;
+  width: min(100%, calc(var(--help-shot-h) * 2.1624 + var(--help-shot-gap)));
+  margin: clamp(20px, 2.4vw, 28px) 0 0;
 }
 #main .help-feature-intro .nr-feature-duo > .feature-diagram--real {
-  width: min(40%, 220px) !important;
+  width: 100% !important;
+  height: auto !important;
+  margin: 0;
   flex: none !important;
 }
-#main .help-feature-intro .nr-feature-duo > .feature-diagram--pc {
-  width: min(55%, 315px) !important;
-  flex: none !important;
-  aspect-ratio: 1440 / 900 !important;
+#main
+  .help-feature-intro
+  .nr-feature-duo
+  > .feature-diagram--real:not(.feature-diagram--pc) {
+  aspect-ratio: 320 / 569 !important;
 }
+#main .help-feature-intro .nr-feature-duo > .feature-diagram--pc,
 #main .help-feature-intro .nr-feature-duo > .feature-diagram--pc picture,
 #main .help-feature-intro .nr-feature-duo > .feature-diagram--pc img {
   aspect-ratio: 1440 / 900 !important;
   object-fit: cover !important;
 }
-[data-help-category] .help-feature-intro .spec-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
-  gap: var(--space-md);
-  grid-column: 1 / -1;
+#main .help-feature-intro .nr-feature-duo > .feature-diagram--real picture,
+#main .help-feature-intro .nr-feature-duo > .feature-diagram--real img {
   width: 100%;
-  min-width: 0;
-  margin-top: var(--space-md);
-  padding: 0;
-  border: 0;
+  height: 100%;
 }
-[data-help-category] .help-feature-intro .spec-item {
-  width: auto;
-  min-width: 0;
-  padding: var(--space-md);
-  border: 1px solid var(--rule);
-  border-radius: var(--radius-md);
-  background: transparent;
-}
-[data-help-category] .help-feature-intro .spec-item h3 {
-  position: static;
-  margin: 0 0 var(--space-xs);
-  padding: 0;
-  font-size: 1rem;
-  line-height: 1.5;
-}
-[data-help-category] .help-feature-intro .spec-item h3::after {
-  content: none;
-}
-[data-help-category] .help-feature-intro .spec-item p {
-  width: 100%;
+/* Auto fill's before and after (layers): two phone captures at the same
+   height as the pairs, each named under it. */
+#main .help-feature-intro > .autofill-captures {
+  grid-template-columns: repeat(
+    2,
+    minmax(0, calc(var(--help-shot-h) * 0.5624))
+  );
+  gap: 16px clamp(12px, 2vw, 24px);
   max-width: none;
+  margin: clamp(20px, 2.4vw, 28px) 0 0;
+}
+#main .help-feature-intro > .autofill-captures figcaption {
+  font-size: var(--fs-caption);
+}
+/* A wide text column: the title and lead on the left, the pair on the
+   right at the top of the introduction, the rows across below. */
+@container (min-width: 820px) {
+  #main .help-feature-intro {
+    display: grid;
+    grid-template-columns:
+      minmax(0, 1fr)
+      calc(var(--help-shot-h) * 2.1624 + var(--help-shot-gap));
+    column-gap: clamp(32px, 4vw, 56px);
+    align-items: start;
+  }
+  #main .help-feature-intro-head {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  #main .help-feature-intro .nr-feature-duo {
+    grid-column: 2;
+    grid-row: 1;
+    width: 100%;
+    margin: 0;
+  }
+  /* Layers also shows auto fill before and after: the four captures stand
+     on one line under the title, the pair still on the right. */
+  #main .help-feature-intro > .autofill-captures {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  #main .help-feature-intro:has(> .autofill-captures) > .nr-feature-duo {
+    grid-row: 2;
+    margin-top: clamp(20px, 2.4vw, 28px);
+  }
+  #main .help-feature-intro > .ruled-rows {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+  #main .help-feature-intro > .autofill-captures ~ .ruled-rows {
+    grid-row: 3;
+  }
+}
+
+/* The rows of what a screen does use the width of the page: the name in a
+   narrow column, the text beside it at the body size. */
+#main [data-help-category] .help-feature-intro > .ruled-rows {
+  width: 100%;
+  min-width: 0;
+  margin: clamp(28px, 3vw, 40px) 0 0;
+  padding: 0;
+}
+#main [data-help-category] .help-feature-intro > .ruled-rows > .spec-item {
+  width: auto;
+  padding: 20px 0;
+  border-radius: 0;
+}
+@media (min-width: 761px) {
+  #main [data-help-category] .help-feature-intro > .ruled-rows > .spec-item {
+    grid-template-columns: minmax(0, min(15em, 30%)) minmax(0, 1fr);
+    column-gap: clamp(24px, 3vw, 48px);
+  }
+}
+#main [data-help-category] .help-feature-intro > .ruled-rows > .spec-item h3 {
+  position: static;
   margin: 0;
   padding: 0;
-  line-height: 1.8;
+  font-size: 1.125rem;
+  line-height: 1.55;
 }
-[data-help-category] > .spec-grid {
+#main
+  [data-help-category]
+  .help-feature-intro
+  > .ruled-rows
+  > .spec-item
+  h3::after {
+  content: none;
+}
+#main
+  [data-help-category]
+  .help-feature-intro
+  > .ruled-rows
+  > .spec-item
+  > :not(h3) {
+  max-width: 42em;
+}
+#main [data-help-category] .help-feature-intro > .ruled-rows > .spec-item p {
+  width: auto;
+  margin: 0;
+  padding: 0;
+  color: var(--ink-2);
+  font-size: var(--fs-body);
+  line-height: 1.85;
+}
+
+/* The instructions: one ruled list per category. The titles are a step
+   above the answers' body size and start on the page's left edge (they
+   were 16px, set in 4px). */
+#main [data-help-category] > .spec-grid {
   width: 100%;
   min-width: 0;
 }
-[data-help-category] > .spec-grid > .spec-item {
+#main [data-help-category] > .spec-grid > .spec-item {
   width: 100%;
   min-width: 0;
   flex: 0 0 auto;
   box-sizing: border-box;
 }
-[data-help-category] > .spec-grid > .spec-item p {
+#main [data-help-category] > .spec-grid > .spec-item h3 {
+  padding: 15px 3.25rem 15px 0;
+  font-size: 1.125rem;
+  line-height: 1.55;
+}
+#main [data-help-category] > .spec-grid > .spec-item h3::after {
+  right: 0.25rem;
+}
+#main [data-help-category] > .spec-grid > .spec-item p {
   width: 100%;
   max-width: none;
   box-sizing: border-box;
-  padding: 0.1rem 0.25rem 1.25rem;
+  padding: 0 3.25rem 24px 0;
+  color: var(--ink-2);
+  font-size: var(--fs-body);
+  line-height: 1.9;
 }
-@media (min-width: 900px) {
-  html body #main .feature-section[data-help-category] {
-    display: block;
-    width: 100%;
+@media (max-width: 640px) {
+  #main [data-help-category] > .spec-grid > .spec-item h3 {
+    padding-block: 14px;
+    padding-right: 2.75rem;
+    font-size: 1.0625rem;
   }
-  html body #main .feature-section[data-help-category] > .feature-section-head,
-  html body #main .feature-section[data-help-category] > .help-feature-intro,
-  html body #main .feature-section[data-help-category] > .spec-grid {
-    width: 100%;
-    min-width: 0;
-    grid-column: auto;
-    grid-row: auto;
-  }
-}
-@media (max-width: 1150px) {
-  #main .help-feature-intro {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  #main .help-feature-intro-head,
-  #main .help-feature-intro > .feature-narrative,
-  #main .help-feature-intro .nr-feature-duo,
-  #main .help-feature-intro > .spec-grid {
-    grid-column: 1;
-    grid-row: auto;
-  }
-  #main .help-feature-intro .nr-feature-duo {
-    max-width: 680px;
-    margin-inline: auto;
+  #main [data-help-category] > .spec-grid > .spec-item p {
+    padding-right: 0;
   }
 }
-@media (max-width: 740px) {
-  #main .help-overview-nav {
-    justify-content: flex-start;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-  }
-  #main .help-feature-intro {
-    row-gap: var(--space-sm);
-    padding-bottom: var(--space-lg);
-  }
-  #main .help-feature-intro .nr-feature-duo {
-    gap: 12px;
-  }
-  #main .help-feature-intro .nr-feature-duo > .feature-diagram--real {
-    width: min(40%, 160px) !important;
-  }
-  #main .help-feature-intro .nr-feature-duo > .feature-diagram--pc {
-    width: min(55%, 235px) !important;
-  }
+
+/* The guide ends with the way to the contact form, one section padding
+   below the last list (at the top of the text when a search finds
+   nothing), its sentence at the body size. */
+#main .support-next {
+  margin-block: var(--section-pad);
 }
-html:lang(ja)
-  body[data-i18n-title="meta.help.title"]
-  .help-feature-intro
-  :is(h2, h3, p) {
-  font-family:
-    "Noto Sans CJK JP", "Noto Sans JP", "Hiragino Kaku Gothic ProN",
-    "Yu Gothic", "Meiryo", sans-serif;
-  font-synthesis: none;
+#main
+  .help-content:not(:has(> [data-help-category]:not([hidden])))
+  > .support-next {
+  margin-top: 0;
 }
-html:lang(ja)
-  body[data-i18n-title="meta.help.title"]
-  .help-feature-intro
-  .feature-narrative
-  p,
-html:lang(ja)
-  body[data-i18n-title="meta.help.title"]
-  .help-feature-intro
-  .spec-grid
-  p {
-  color: #49454c;
-  font-weight: 400;
-  line-height: 1.85;
-}
-html:lang(ja) body[data-i18n-title="meta.help.title"] .help-feature-intro h3 {
-  font-weight: 800;
-  line-height: 1.45;
-}
-@media (max-width: 740px) {
-  html:lang(ja)
-    body[data-i18n-title="meta.help.title"]
-    .help-feature-intro
-    .feature-narrative
-    p {
-    font-size: 0.92rem;
-    line-height: 1.85;
-  }
+#main .support-next p {
+  font-size: var(--fs-body);
 }
 
 /* A few existing Help labels and one synchronized answer need glyphs that
