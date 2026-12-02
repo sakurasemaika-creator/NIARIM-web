@@ -40,6 +40,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("originals", type=Path, help="directory with original Noto Serif KR, SC and TC .ttf files")
     parser.add_argument("app", type=Path, help="NIARIM checkout with the original application fonts")
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="split every font served in parts again, even when its characters stay the same: "
+        "after the pages were measured again (tools/page-font-chars.json) or the subset options changed",
+    )
     arguments = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     font_dir = root / "public/assets/fonts"
@@ -82,7 +88,8 @@ def main():
             actual.update(previous)
             # A subset that still carries stray contours (font_strays.py) is
             # rebuilt without them even when its characters stay the same.
-            if actual == previous and not strays:
+            forced = arguments.force and family in CHUNKED_FAMILIES
+            if actual == previous and not strays and not forced:
                 print(f"{family}: unchanged ({', '.join(published)})")
                 continue
             version = re.match(r"(.*?)(?:\.v(\d+))?\.woff2$", filename)
@@ -97,6 +104,9 @@ def main():
             # were half of Kuramubon-latin's bytes and drew nothing).
             options.layout_features = [f for f in options.layout_features if f not in VERTICAL] + ["tnum"]
             options.hinting = False
+            # CFF outlines without subroutines compress better in WOFF2
+            # (tools/font_chunks.py says why); the outlines do not change.
+            options.desubroutinize = True
             options.name_IDs = ["*"]
             options.notdef_outline = True
             sub = subset.Subsetter(options=options)

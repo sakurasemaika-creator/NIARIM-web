@@ -185,6 +185,11 @@ def subset_to(src, chars, dst):
     options.notdef_outline = True
     options.notdef_glyph = True
     options.hinting = False
+    # Kuramubon is a CFF font. Its parts kept the source's local subroutines
+    # (about 9,000 in a 220-glyph part), which cost about a quarter of each
+    # part's bytes once compressed; inlined, Brotli in WOFF2 finds the same
+    # repeats. The outlines stay exactly the same (verify() compares them).
+    options.desubroutinize = True
     options.legacy_kern = True
     options.drop_tables = []
     options.recalc_bounds = False

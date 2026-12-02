@@ -687,6 +687,24 @@ npx prettier --write public/css/common.css     # 生成物を整形する
 警告して 1.26MB のファイルを作ってしまいます。**基本は必ず付ける。**
 処理には10〜20分かかります。
 
+日本語・中国語・韓国語の書体（`HakkouMinchoCJK`・`KuramubonCJK`・`NotoSerifSC/TC/KR`）は
+ページごとの部分（home・pages・legal・rest など、`tools/font_chunks.py`）に分けて配信して
+います。ページの文が変わると、どのページがどの字を描くかの測定（`tools/page-font-chars.json`）が
+古くなり、新しい字が rest（白光明朝で150KB）などの大きな部分に入って、そのページで余分に
+読まれます（2026-12-02、利用規約の1024px以上で「資」「免」の2字のために150KBを読んでいた）。
+ページの文を大きく変えたら、測り直してから分け直してください。
+
+```bash
+# 配信サーバーを立てたうえで
+node tools/measure-page-font-chars.mjs      # 全ページ・7言語を測る（10〜20分）
+python3 tools/build-locale-fonts.py <Noto Serif KR/SC/TCの原本のフォルダ> <アプリのチェックアウト> --force
+npx prettier --write public/css/site.css public/css/pages/404.css public/css/pages/account-deletion.css public/css/pages/font-licenses.css
+```
+
+`--force` は字が変わっていなくても分け直します（新しい版の名前になる）。くらむぼん（CFF）は
+サブルーチンを展開して書き出します（`options.desubroutinize`。展開しないと元のフォントの
+サブルーチンが残り、圧縮後で約25%重かった。輪郭は1点も変わらない）。
+
 ### 10.3 収録される文字の集め方（間違えた実例）
 
 `site_chars()` が集める対象:

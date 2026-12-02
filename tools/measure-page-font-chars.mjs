@@ -118,11 +118,26 @@ function collect(families) {
 }
 
 const { base } = await requireServer();
-const browser = await chromium.launch(launchOptions());
+let browser = await chromium.launch(launchOptions());
 const result = Object.fromEntries(MEASURED_FAMILIES.map((f) => [f, {}]));
 // One page in one language. A page whose files did not all arrive (a dev
 // server restarting) is measured again, so a gap never shrinks a part.
 async function measure(page, lang) {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await measureOnce(page, lang);
+    } catch (error) {
+      // A tab that crashed (the machine ran short of memory) is measured
+      // again, in a new browser if that one went down with it.
+      if (attempt === 5) throw error;
+      if (!browser.isConnected())
+        browser = await chromium.launch(launchOptions());
+      await new Promise((resolve) => setTimeout(resolve, 10000));
+    }
+  }
+}
+
+async function measureOnce(page, lang) {
   for (let attempt = 1; ; attempt++) {
     const tab = await browser.newPage({
       viewport: { width: 390, height: 844 },
@@ -147,7 +162,7 @@ async function measure(page, lang) {
       response && !failed && shown === lang
         ? await tab.evaluate(collect, MEASURED_FAMILIES)
         : null;
-    await tab.close();
+    await tab.close().catch(() => {});
     if (used) return used;
     if (attempt === 5) throw new Error(`${page} ${lang} did not load`);
     await new Promise((resolve) => setTimeout(resolve, 10000));
