@@ -153,17 +153,20 @@
           <a class="btn btn-accent" href="/#download" data-i18n="coins.getApp"
             >アプリをダウンロード</a
           >
+          <nav class="coins-shortcuts" aria-labelledby="coins-toc-label">
+            <p
+              class="page-toc-label"
+              id="coins-toc-label"
+              data-i18n="coins.pageNavigation"
+            >
+              ページ内メニュー
+            </p>
+            <a href="#earning" data-i18n="coins.earn">オパールを集める</a>
+            <a href="#missions" data-i18n="coins.missions">ミッション</a>
+            <a href="#benefits" data-i18n="coins.benefits">オパールの使い方</a>
+          </nav>
         </div>
       </section>
-      <nav
-        class="container coins-shortcuts"
-        aria-label="ページ内メニュー"
-        data-i18n-attr="aria-label:coins.pageNavigation"
-      >
-        <a href="#earning" data-i18n="coins.earn">オパールを集める</a
-        ><a href="#missions" data-i18n="coins.missions">ミッション</a
-        ><a href="#benefits" data-i18n="coins.benefits">オパールの使い方</a>
-      </nav>
 
       <section class="section" id="earning">
         <div class="container">
@@ -495,18 +498,20 @@
               </p>
             </article>
           </div>
-          <h3 class="coins-list-title" data-i18n="coins.catalog">
-            引き換えに必要なオパール数
-          </h3>
-          <p class="coins-caution" data-i18n="coins.catalogCaution">
-            特典ごとに、利用する期間に応じた必要オパール数をまとめました。
-          </p>
-          <p class="coins-rate-note" data-i18n="coins.rateNote">
-            比較の目安は100オパール＝1円相当。オパールは換金できません。毎日のログインで10オパール、対象のリワード広告1回で10オパール、ミッションからも集められます。
-          </p>
-          <p class="coins-pack-caption" data-i18n="coins.packCaption">
-            コンプリートパックは、制作機能6つと全広告非表示をまとめたものです。どの期間も、単品で全部そろえた場合の半額です。
-          </p>
+          <div class="coins-catalog-head">
+            <h3 class="coins-list-title" data-i18n="coins.catalog">
+              引き換えに必要なオパール数
+            </h3>
+            <p class="coins-catalog-lead" data-i18n="coins.catalogCaution">
+              特典ごとに、利用する期間に応じた必要オパール数をまとめました。
+            </p>
+            <p class="coins-rate-note" data-i18n="coins.rateNote">
+              比較の目安は100オパール＝1円相当。オパールは換金できません。毎日のログインで10オパール、対象のリワード広告1回で10オパール、ミッションからも集められます。
+            </p>
+            <p class="coins-pack-caption" data-i18n="coins.packCaption">
+              コンプリートパックは、制作機能6つと全広告非表示をまとめたものです。どの期間も、単品で全部そろえた場合の半額です。
+            </p>
+          </div>
           <div
             class="coins-scroll"
             role="region"

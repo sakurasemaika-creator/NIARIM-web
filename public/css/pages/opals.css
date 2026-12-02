@@ -63,62 +63,77 @@ table {
   padding-top: 0;
 }
 
-/* ---- from the former pages/premium.css ---- */
-.plan-shortcuts a:is(:hover, :focus-visible) {
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
-}
-
 /* ---- from the former pages/coins.css ---- */
 /*
- * Opals & Missions (/opals/) and the Opal cross-link on /premium/.
- * Paper and ink (2026-11 redesign): one paper ground, white sheets with a
- * hairline rule, ink text, the brand pink only for the primary action and
- * small marks. Colours come only from the tokens in variables.css.
+ * Opals & Missions (/opals/). Paper and ink (2026-11 redesign): one paper
+ * ground, white sheets with a hairline rule, ink text, the brand pink only
+ * for the primary action and small marks. Colours come only from the tokens
+ * in site.css.
+ *
+ * Renewed 2026-12 (DESIGN.md 16, the product template): the head has the
+ * same space and title size as the other pages, every section the same
+ * padding and a rule above it, text is the body size, notes and table cells
+ * the small size (they were 13–15px), and the lists of the "how to use"
+ * section share one left column: the ways to use Opals, the price table's
+ * heading and the pack comparison are rows of name | text. The accordions
+ * are the FAQ's rows. Scoped under #main so the older site-wide layers
+ * cannot override it.
  */
 
-html body .coins-main {
+#main.coins-main {
   background: var(--paper);
   color: var(--ink);
 }
 
-html body .coins-main .section {
-  padding: clamp(56px, 7vw, 96px) 0;
+#main.coins-main .section {
   border-top: 1px solid var(--rule);
   background: var(--paper);
   color: var(--ink);
   scroll-margin-top: 90px;
 }
-/* ---- Hero: the page title on the paper, one pink action. ---- */
-html body .coins-main .coins-hero {
-  padding: clamp(56px, 7vw, 104px) 0 clamp(28px, 4vw, 44px);
+
+/* ---- Head: the page title on the paper, one pink action; the page's
+   contents as a ruled list on the right from 1024px (a row of links below
+   the action on narrower screens). The same head as /premium/. ---- */
+#main .coins-hero {
+  padding-block: var(--page-head-pad) clamp(28px, 4vw, 48px);
   background: var(--paper);
   color: var(--ink);
 }
 
-html body .coins-main .coins-hero h1 {
+#main .coins-hero h1 {
   max-width: 16em;
-  color: var(--ink);
-  font-size: clamp(2rem, 4.4vw, 3.55rem);
-  line-height: 1.38;
+  margin: 0;
 }
 
-html body .coins-main .coins-hero p {
-  max-width: 48em;
-  margin: 20px 0 30px;
+#main .coins-hero p {
+  max-width: 40em;
+  margin: 20px 0 28px;
   color: var(--ink-2);
-  font-family: var(--font-sans);
-  line-height: 1.9;
+  font: 400 var(--fs-body) / 1.85 var(--font-sans);
 }
-/* ---- In-page links: a quiet row of text links under the hero. ---- */
-html body .coins-main .coins-shortcuts {
+
+#main .coins-hero .btn {
+  justify-self: start;
+}
+
+#main .coins-shortcuts {
   display: flex;
   flex-wrap: wrap;
   gap: 0 28px;
-  padding-block: 0 clamp(20px, 3vw, 32px);
+  margin: 20px 0 0;
+  padding: 0;
 }
 
-html body .coins-main .coins-shortcuts a {
+#main .coins-shortcuts .page-toc-label {
+  display: none;
+  max-width: none;
+  margin: 0;
+  color: var(--ink-2);
+  font: 400 var(--fs-small) / 1.5 var(--font-sans);
+}
+
+#main .coins-shortcuts a {
   display: inline-flex;
   min-height: 44px;
   align-items: center;
@@ -127,125 +142,152 @@ html body .coins-main .coins-shortcuts a {
   border-radius: 0;
   background: transparent;
   color: var(--ink);
-  font-size: 0.9375rem;
+  font: 600 var(--fs-small) / 1.4 var(--font-serif);
   text-decoration: underline;
   text-decoration-color: var(--rule-strong);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.35em;
 }
 
-html body .coins-main .coins-shortcuts a:hover {
+#main .coins-shortcuts a:hover {
   color: var(--ink);
   background: transparent;
   text-decoration-color: var(--pencil);
 }
 
-html body .coins-main .coins-shortcuts a:focus-visible {
+#main .coins-shortcuts a:focus-visible {
   outline: 2px solid var(--pencil-ink);
   outline-offset: 3px;
 }
-/* ---- Section text ---- */
-html body .coins-main h2 {
-  margin-bottom: 20px;
-  color: var(--ink);
-  font-size: clamp(1.7rem, 3.4vw, 2.5rem);
-}
 
-html body .coins-main .section > div > p {
-  max-width: min(65em, var(--measure-text));
-  line-height: 1.9;
-}
+@media (min-width: 1024px) {
+  #main .coins-hero .container {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(15rem, 21rem);
+    grid-template-rows: auto auto 1fr;
+    column-gap: clamp(48px, 7vw, 120px);
+    align-items: start;
+  }
 
-html body .coins-main :is(.coins-caution, .coins-detail-note) {
-  color: var(--ink-2);
-  font-family: var(--font-sans);
-  font-size: 0.94rem;
-  line-height: 1.85;
-}
+  #main .coins-hero .container > :not(.coins-shortcuts) {
+    grid-column: 1;
+  }
 
-html body .coins-main .coins-detail-note {
-  margin-top: 14px;
-}
-/* ---- Sheets: earning cards and the three ways to use Opals ---- */
-html body .coins-main :is(.coins-cards, .coins-choice-grid) {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-  margin: 30px 0;
-}
+  #main .coins-hero .coins-shortcuts {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 0;
+    margin: 0;
+  }
 
-html body .coins-main .coins-cards--two {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
+  #main .coins-shortcuts .page-toc-label {
+    display: block;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--rule-strong);
+  }
 
-html body .coins-main :is(.coins-cards, .coins-choice-grid) article {
-  min-width: 0;
-  padding: clamp(20px, 2.5vw, 32px);
-  border: 1px solid var(--rule);
-  border-radius: var(--radius-sheet);
-  background: var(--sheet);
-  box-shadow: none;
-  color: var(--ink);
-}
+  /* One link per row, with a drawn chevron pointing down the page. */
+  #main .coins-shortcuts a {
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 52px;
+    border-bottom: 1px solid var(--rule);
+    font-size: 1.0625rem;
+    text-decoration: none;
+  }
 
-html body .coins-main :is(.coins-cards, .coins-choice-grid) h3 {
-  margin: 0 0 12px;
-  color: var(--ink);
-  font-size: clamp(1.1rem, 1.8vw, 1.45rem);
-  line-height: 1.5;
-}
+  #main .coins-shortcuts a::after {
+    content: "";
+    flex: none;
+    width: 7px;
+    height: 7px;
+    margin: -4px 4px 0 0;
+    border-right: 2px solid var(--ink-2);
+    border-bottom: 2px solid var(--ink-2);
+    transform: rotate(45deg);
+    transition: transform var(--duration-fast) var(--ease-out);
+  }
 
-html body .coins-main :is(.coins-cards, .coins-choice-grid) p {
-  color: var(--ink-2);
-  font-family: var(--font-sans);
-  font-size: 0.94rem;
-  line-height: 1.85;
-}
-@media (max-width: 830px) {
-  html body .coins-main .coins-choice-grid {
-    grid-template-columns: 1fr;
+  #main .coins-shortcuts a:hover {
+    color: var(--pencil-ink);
+  }
+
+  #main .coins-shortcuts a:hover::after {
+    border-color: var(--pencil-ink);
+    transform: translateY(2px) rotate(45deg);
   }
 }
-@media (max-width: 750px) {
-  html body .coins-main :is(.coins-cards, .coins-cards--two) {
-    grid-template-columns: 1fr;
-  }
+
+/* ---- Section text: the title, a lead in the body size, notes in the
+   small size. ---- */
+/* Titles keep the site's heading colour (site.css, :where(h1, h2, h3, h4)),
+   as on the other pages. */
+#main.coins-main .section h2 {
+  margin: 0 0 18px;
+  font-size: var(--fs-section-title);
+  line-height: 1.35;
 }
-/* ---- Accordions (native details): white sheets with a hairline rule ---- */
-html body .coins-main .coins-accordion-stack {
+
+#main.coins-main .section > .container > p:not(.coins-caution) {
+  max-width: var(--measure-text);
+  margin: 0;
+  color: var(--ink);
+  font: 400 var(--fs-body) / 1.85 var(--font-sans);
+}
+
+#main.coins-main .section :is(.coins-caution, .coins-detail-note) {
+  max-width: var(--measure-text);
+  margin: 20px 0 0;
+  color: var(--ink-2);
+  font: 400 var(--fs-small) / 1.8 var(--font-sans);
+}
+
+/* The ways to earn and to use Opals are the shared ruled rows (site.css);
+   only the space around them is set here. */
+#main.coins-main .ruled-rows {
+  margin: clamp(28px, 3.5vw, 40px) 0 0;
+}
+
+/* ---- Accordions (native details): the FAQ's rows — a white sheet with a
+   hairline rule, the question in the label face at 1.05rem, the drawn plus
+   and minus, the answer in the body size and the secondary ink. ---- */
+#main .coins-accordion-stack {
   display: grid;
   gap: 12px;
-  margin: 30px 0;
+  margin: clamp(28px, 3.5vw, 40px) 0 0;
 }
 
-html body .coins-main .coins-accordion {
+#main .coins-accordion {
   overflow: hidden;
   border: 1px solid var(--rule);
   border-radius: var(--radius-sheet);
   background: var(--sheet);
 }
 
-html body .coins-main .coins-accordion summary {
+#main .coins-accordion summary {
   display: flex;
+  min-height: 56px;
   align-items: center;
   justify-content: space-between;
-  gap: 14px;
-  /* the same row as the FAQ (polish.css) */
+  gap: var(--space-md);
   padding: clamp(1.1rem, 2vw, 1.4rem) clamp(1.1rem, 3vw, 2rem);
   background: var(--sheet);
   color: var(--ink);
-  font-family: var(--font-display-with-body);
+  font-family: var(--font-serif);
   font-size: 1.05rem;
-  line-height: 1.55;
+  font-weight: 600;
+  line-height: 1.7;
   list-style: none;
   cursor: pointer;
 }
 
-html body .coins-main .coins-accordion summary::-webkit-details-marker {
+#main .coins-accordion summary::-webkit-details-marker {
   display: none;
 }
-/* The FAQ's drawn plus/minus (pages/home.css), not the "＋"/"−" glyphs. */
-html body .coins-main .coins-accordion summary::after {
+
+#main .coins-accordion summary::after {
   content: "";
   flex: 0 0 auto;
   width: 24px;
@@ -255,121 +297,96 @@ html body .coins-main .coins-accordion summary::after {
     linear-gradient(var(--ink-2), var(--ink-2)) center / 2px 14px no-repeat;
 }
 
-html body .coins-main .coins-accordion[open] summary::after {
+#main .coins-accordion[open] summary::after {
   background-size:
     14px 2px,
     0 0;
 }
 
-html body .coins-main .coins-accordion summary:focus-visible {
+#main .coins-accordion summary:focus-visible {
   outline: 2px solid var(--pencil-ink);
   outline-offset: -4px;
 }
 
-html body .coins-main .coins-accordion[open] summary {
-  border-bottom: 1px solid var(--rule);
-}
-
-html body .coins-main .coins-accordion-content {
-  padding: 21px clamp(1.1rem, 3vw, 2rem) 26px;
+#main .coins-accordion-content {
+  padding: 0 clamp(1.1rem, 3vw, 2rem) clamp(1.35rem, 3vw, 1.8rem);
   color: var(--ink);
   font-family: var(--font-sans);
-  line-height: 1.9;
 }
 
-html body .coins-main .coins-accordion-content p {
-  max-width: min(62em, var(--measure-text));
-  line-height: 1.9;
+#main .coins-accordion-content p {
+  max-width: var(--measure-text);
+  margin: 0;
+  color: var(--ink-2);
+  font: 400 var(--fs-body) / 1.85 var(--font-sans);
 }
+
 /* Login days and mission goals: ruled rows inside the sheet, not boxes
    inside the box. */
-html body .coins-main .coins-goals-guide {
-  margin: 18px 0;
+#main .coins-goals-guide {
+  margin: 20px 0 0;
   padding: 18px 0 0;
   border-top: 1px solid var(--rule);
-  color: var(--ink);
-  font-family: var(--font-sans);
 }
 
-html body .coins-main .coins-goals-guide p {
-  color: var(--ink-2);
-  font-family: var(--font-sans);
-  line-height: 1.8;
-}
-
-html body .coins-main .coins-detail-label {
+#main .coins-detail-label {
   display: block;
-  margin-bottom: 10px;
+  margin: 0 0 6px;
   color: var(--ink);
-  font: 700 1.1rem/1.6 var(--font-sans);
+  font: 700 var(--fs-body) / 1.6 var(--font-sans);
 }
 
-html body .coins-main .coins-milestone-grid {
+#main .coins-milestone-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(78px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(6rem, 1fr));
   gap: 8px;
   margin: 18px 0 0;
   padding: 0;
   list-style: none;
 }
 
-html body .coins-main .coins-milestone-grid li {
+#main .coins-milestone-grid li {
   padding: 8px 4px;
   border: 1px solid var(--rule);
   border-radius: var(--radius-control);
   background: var(--sheet);
   color: var(--ink);
-  font: 650 0.9rem/1.5 var(--font-sans);
+  font: 400 var(--fs-small) / 1.5 var(--font-sans);
   font-variant-numeric: tabular-nums;
   text-align: center;
 }
 
-html body .coins-main .coins-mission-detail-list {
+#main .coins-mission-detail-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
-  gap: 0 24px;
-  margin-top: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 0 clamp(24px, 3vw, 40px);
+  margin-top: 20px;
 }
 
-html body .coins-main .coins-goal-group {
+#main .coins-goal-group {
   min-width: 0;
-  padding: 14px 0;
+  padding: 16px 0;
   border-top: 1px solid var(--rule);
 }
 
-html body .coins-main .coins-goal-group strong {
+#main .coins-goal-group strong {
   display: block;
-  margin-bottom: 7px;
+  margin: 0 0 6px;
   color: var(--ink);
-  font: 700 0.95rem/1.7 var(--font-sans);
+  font: 700 var(--fs-body) / 1.6 var(--font-sans);
 }
 
-html body .coins-main .coins-goal-group p {
+#main .coins-goal-group p {
   margin: 0;
   color: var(--ink-2);
-  font: 0.88rem/1.8 var(--font-sans);
+  font: 400 var(--fs-body) / 1.85 var(--font-sans);
   overflow-wrap: anywhere;
 }
 
-html body .coins-main .coins-goal-values {
+#main .coins-goal-values {
   font-variant-numeric: tabular-nums;
-  line-height: 2;
-  overflow-wrap: anywhere;
 }
-@media (max-width: 550px) {
-  html body .coins-main .coins-milestone-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
 
-  html body .coins-main .coins-mission-detail-list {
-    grid-template-columns: 1fr;
-  }
-}
-@media (max-width: 750px) {
-  html body .coins-main .coins-accordion summary {
-    font-size: 1rem;
-  }
-}
 @media (prefers-reduced-motion: reduce) {
   .coins-accordion,
   .coins-accordion * {
@@ -377,134 +394,110 @@ html body .coins-main .coins-goal-values {
     animation: none !important;
   }
 }
+
 /* ---- Unified Opal price and savings table: one scrollable comparison,
-   not two cards. Its notes come first; the sheet itself is below. ---- */
-html body .coins-main .coins-list-title {
-  margin-top: 50px;
-  margin-bottom: 10px;
+   not two cards. Its heading and notes come first, as a row of name | text
+   on the same left column as the ways to use Opals above; the sheet itself
+   is below, the width of the page. ---- */
+#main .coins-catalog-head {
+  margin-top: clamp(48px, 6vw, 72px);
+}
+
+#main .coins-catalog-head .coins-list-title,
+#main .coins-bundle-details h3 {
+  margin: 0;
   color: var(--ink);
-  font-size: clamp(1.4rem, 2.6vw, 2rem);
+  font-size: clamp(1.3rem, 1.1rem + 0.6vw, 1.6rem);
+  line-height: 1.4;
 }
 
-html body .coins-main .coins-rate-note {
-  margin: 12px 0 18px;
+#main .coins-catalog-head > p {
+  max-width: var(--measure-text);
+  margin: 0;
+}
+
+#main .coins-catalog-head > .coins-catalog-lead {
+  margin-top: 12px;
+  color: var(--ink);
+  font: 400 var(--fs-body) / 1.85 var(--font-sans);
+}
+
+#main .coins-catalog-head > :is(.coins-rate-note, .coins-pack-caption) {
+  margin-top: 10px;
   color: var(--ink-2);
-  font: 500 0.9rem/1.85 var(--font-sans);
+  font: 400 var(--fs-small) / 1.8 var(--font-sans);
 }
 
-html body .coins-main .coins-bundle-details {
-  margin-top: 25px;
-  padding: 18px 0 3px;
+/* What the pack is and how it compares, under the table. */
+#main .coins-bundle-details {
+  margin-top: clamp(32px, 4vw, 48px);
+  padding: 22px 0 0;
   border-top: 1px solid var(--rule);
 }
 
-html body .coins-main .coins-bundle-details h3 {
-  margin: 0 0 10px;
+#main .coins-bundle-details p {
+  max-width: var(--measure-text);
+  margin: 12px 0 0;
   color: var(--ink);
-  font-size: clamp(1.1rem, 2.2vw, 1.65rem);
+  font: 400 var(--fs-body) / 1.85 var(--font-sans);
 }
 
-html body .coins-main .coins-bundle-details p {
-  max-width: min(75em, var(--measure-text));
-  font-size: 0.93rem;
-  line-height: 1.8;
+#main .coins-bundle-details .coins-year-versus-month {
+  margin-top: 16px;
 }
 
-html body .coins-main .coins-year-versus-month {
-  margin: 20px 0 12px;
-  color: var(--ink-2);
-  font: 500 0.91rem/1.8 var(--font-sans);
-}
-
-html body .coins-main .coins-year-versus-month strong {
-  display: block;
-  margin-bottom: 3px;
-  color: var(--ink);
-  font-weight: 750;
-}
-
-html body .coins-main .coins-year-versus-month span {
+#main .coins-year-versus-month :is(strong, span) {
   display: block;
 }
-@media (max-width: 750px) {
-  html body .coins-main .coins-bundle-details {
-    margin-top: 18px;
-  }
-}
-/* ---- Closing: premium as the other way, on the paper under a rule ---- */
-html body .coins-main .coins-conversion-panel,
-html body .premium-coin-panel {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 35px;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-}
 
-html body :is(.coins-main .coins-conversion-panel, .premium-coin-panel) h2 {
-  margin: 0 0 15px;
+#main .coins-year-versus-month strong {
+  margin-bottom: 2px;
   color: var(--ink);
-  font-family: var(--font-display-with-body);
-  font-size: clamp(1.5rem, 3vw, 2.4rem);
-  line-height: 1.5;
+  font-weight: 700;
 }
 
-html body :is(.coins-main .coins-conversion-panel, .premium-coin-panel) p {
-  max-width: 52em;
+#main .coins-year-versus-month span {
   color: var(--ink-2);
-  font-family: var(--font-sans);
-  line-height: 1.9;
 }
 
-html body :is(.coins-main .coins-conversion-panel, .premium-coin-panel) .btn {
-  flex: 0 0 auto;
-  text-align: center;
-  white-space: normal;
+#main.coins-main .coins-bundle-details .coins-caution {
+  margin-top: 16px;
 }
-@media (max-width: 830px) {
-  html body .coins-main .coins-conversion-panel,
-  html body .premium-coin-panel {
-    flex-direction: column;
-    align-items: stretch;
+
+/* From the width where the shared ruled rows put the name beside the text
+   (site.css, 761px). */
+@media (min-width: 761px) {
+  #main :is(.coins-catalog-head, .coins-bundle-details) {
+    display: grid;
+    grid-template-columns: minmax(0, 18em) minmax(0, 1fr);
+    column-gap: var(--space-lg);
+    align-items: start;
   }
 
-  html body :is(.coins-main .coins-conversion-panel, .premium-coin-panel) .btn {
-    width: 100%;
+  #main :is(.coins-catalog-head, .coins-bundle-details) > h3 {
+    grid-column: 1;
+    grid-row: 1 / span 4;
+  }
+
+  #main :is(.coins-catalog-head, .coins-bundle-details) > :not(h3) {
+    grid-column: 2;
+  }
+
+  #main
+    :is(.coins-catalog-head, .coins-bundle-details)
+    > :not(h3):first-of-type {
+    margin-top: 0;
   }
 }
-/* The small brand-font subset is completed with the site's licensed body font. */
-html:lang(ja)
-  body
-  .coins-main
-  :is(h1, h2, h3, .coins-accordion summary, .coins-shortcuts a),
-html:lang(ja) body .premium-coin-crosslink h2 {
-  font-family: var(--font-display-with-body), "Yu Mincho", serif !important;
-}
-/* Full benefit names and the period 週 need the licensed body font;
-   Kuramubon display subset does not include 特・典・週. */
-html:lang(ja) body .coins-main [data-i18n="coins.week"],
-html:lang(ja) body .coins-main [data-i18n="coins.compareFull"] {
-  font-family: var(--font-sans) !important;
-}
-/*
- * Price tables (2026-11 redesign): one white ruled sheet on the paper.
- * Ink text, 1px row rules, no zebra or pink rows; every number in the same
- * ink with tabular figures, right-aligned. The unit is named once in the
- * heading above the table ("引き換えに必要なオパール数"), so the unit in each
- * cell is kept for screen readers only. The pack discount is the same in
- * every column, so it is shown once; the complete pack row is marked with a
- * 2px red-pencil rule on its left edge. Scoped under #main so the older
- * element-level rules cannot reach it.
- */
+
+/* The sheet scrolls sideways inside its own frame when the page is too
+   narrow for six columns; the perk names stay in view at the left edge. */
 #main .coins-scroll {
   overflow-x: auto;
-  margin: 0;
+  margin: clamp(24px, 3vw, 32px) 0 0;
   border: 1px solid var(--rule);
   border-radius: var(--radius-sheet);
+  overscroll-behavior-x: contain;
   /* Shadows at the edges say that more columns are off to the side. */
   background:
     linear-gradient(to right, var(--sheet) 30%, transparent) left / 32px 100%
@@ -524,9 +517,18 @@ html:lang(ja) body .coins-main [data-i18n="coins.compareFull"] {
   outline-offset: 3px;
 }
 
+/*
+ * Price tables (2026-11 redesign): one white ruled sheet on the paper.
+ * Ink text, 1px row rules, no zebra or pink rows; every number in the same
+ * ink with tabular figures, right-aligned. The unit is named once in the
+ * heading above the table ("引き換えに必要なオパール数"), so the unit in each
+ * cell is kept for screen readers only. The pack discount is the same in
+ * every column, so it is shown once; the complete pack row is marked with a
+ * 2px red-pencil rule on its left edge.
+ */
 #main .coins-table {
   width: 100%;
-  min-width: 600px;
+  min-width: 44rem;
   margin: 0;
   border: 0;
   border-collapse: collapse;
@@ -536,12 +538,12 @@ html:lang(ja) body .coins-main [data-i18n="coins.compareFull"] {
 }
 
 #main .coins-table :is(th, td) {
-  padding: 13px 16px;
+  padding: 14px 18px;
   border: 0;
   border-bottom: 1px solid var(--rule);
   background: transparent;
   color: var(--ink);
-  font: 400 0.9375rem / 1.45 var(--font-sans);
+  font: 400 var(--fs-small) / 1.5 var(--font-sans);
   letter-spacing: 0;
   text-align: right;
   vertical-align: baseline;
@@ -551,17 +553,20 @@ html:lang(ja) body .coins-main [data-i18n="coins.compareFull"] {
 #main .coins-table thead th {
   border-bottom-color: var(--rule-strong);
   color: var(--ink-2);
-  font: 400 0.8125rem / 1.3 var(--font-serif);
-  letter-spacing: 0.04em;
+  font: 400 var(--fs-small) / 1.4 var(--font-serif);
+  letter-spacing: 0.02em;
 }
 
+/* The perk names: a column that stays at the left edge while the prices
+   scroll, ruled off from them. */
 #main .coins-table :is(thead, tbody) th:first-child {
   position: sticky;
   left: 0;
   z-index: 1;
-  min-width: 10.5em;
-  max-width: 15em;
+  min-width: 11em;
+  max-width: 16em;
   background: var(--sheet);
+  box-shadow: inset -1px 0 0 var(--rule);
   text-align: left;
   white-space: normal;
   /* A perk name that wraps keeps more than one character on its last line
@@ -586,67 +591,159 @@ html:lang(ja) #main .coins-table :is(thead, tbody) th:first-child {
   clip-path: inset(50%);
   white-space: nowrap;
 }
-/* Exchanged one by one: the total the pack is compared with, in the
-   secondary ink (no strike-through: the numbers are real totals). */
-#main .coins-table--priced .coins-price-baseline :is(th, td) {
-  border-top: 1px solid var(--rule-strong);
-  color: var(--ink-2);
-}
+
 /* Numbers stay in the body face (owner font rule); the pack row is set
    apart by size, the label face and the red-pencil rule. */
 #main .coins-table--priced :is(th, td) {
   font-family: var(--font-sans);
 }
 
+/* Exchanged one by one: the total the pack is compared with, in the
+   secondary ink (no strike-through: the numbers are real totals). */
+#main .coins-table--priced .coins-price-baseline :is(th, td) {
+  border-top: 1px solid var(--rule-strong);
+  color: var(--ink-2);
+}
+
+/* The pack's prices are the heavy ink of the table: the label face, which
+   has a heavy weight (the body face has only one). */
+#main .coins-table--priced .coins-bundle-row :is(th, td) {
+  color: var(--ink);
+  font-family: var(--font-serif);
+}
+
+/* The pack is the row the table is about: a faint red-pencil wash under it
+   (the sticky name cell gets the same, opaque, so the prices scroll under
+   it). */
+#main .coins-table--priced .coins-bundle-row td {
+  background: color-mix(in srgb, var(--pencil) 6%, transparent);
+}
+
+#main .coins-table--priced .coins-bundle-row th:first-child {
+  background: color-mix(in srgb, var(--pencil) 6%, var(--sheet));
+}
+
 #main .coins-table--priced .coins-bundle-row td {
   font-size: 1.0625rem;
 }
 
-#main .coins-table--priced .coins-bundle-row th {
-  font-family: var(--font-serif);
-}
-
 #main .coins-table--priced .coins-bundle-row th:first-child {
-  box-shadow: inset 2px 0 0 var(--pencil);
+  box-shadow:
+    inset 2px 0 0 var(--pencil),
+    inset -1px 0 0 var(--rule);
 }
 
-#main .coins-table--priced .coins-price-saving :is(th, td) {
-  color: var(--ink-2);
-}
-@media (max-width: 560px) {
-  #main .coins-table :is(th, td) {
-    padding: 11px 12px;
-    font-size: 0.875rem;
-  }
-}
 /* The pack's discount is the same for every period, so it is said once, in
    the row's own header, where it visibly covers the whole row. */
 #main .coins-table--priced .coins-bundle-row th > span {
   display: block;
 }
-/* The pack's prices are the heavy ink of the table: the label face, which
-   has a heavy weight (the body face has only one). */
-#main .coins-table--priced .coins-bundle-row td {
-  color: var(--ink);
-  font-family: var(--font-serif);
-}
 
 #main .coins-table--priced .coins-pack-tag {
   margin-top: 4px;
   color: var(--pencil-ink);
-  font: 400 0.8125rem / 1.35 var(--font-serif);
+  font: 400 var(--fs-small) / 1.4 var(--font-serif);
   letter-spacing: 0.02em;
 }
+
 /* What the pack saves in each period, written as a difference (−). */
+#main .coins-table--priced .coins-price-saving :is(th, td) {
+  color: var(--ink-2);
+}
+
 #main .coins-table--priced .coins-price-saving td {
   color: var(--pencil-ink);
 }
 
-#main .coins-pack-caption {
-  max-width: min(46em, var(--measure-text));
-  margin: 0 0 14px;
+/* Phones: a narrower name column, so two or three periods are in view
+   next to it (the cells keep the small size; they were 14px). */
+@media (max-width: 600px) {
+  #main .coins-table {
+    min-width: 34rem;
+  }
+
+  #main .coins-table :is(th, td) {
+    padding: 12px;
+  }
+
+  #main .coins-table :is(thead, tbody) th:first-child {
+    min-width: 7.5em;
+    max-width: 9.5em;
+  }
+
+  /* Chinese perk names have no spaces: at 7.5em 「水印」 broke in two, so the
+     column keeps the 10.5em it had (a name breaks between words). */
+  :root:is(:lang(zh-Hans), :lang(zh-Hant))
+    #main
+    .coins-table
+    :is(thead, tbody)
+    th:first-child {
+    min-width: 10.5em;
+    max-width: 10.5em;
+  }
+}
+
+/* The pack's name is one word in every language: the column is as wide as
+   it rather than breaking it (「コンプリートパ/ック」 at 390px). */
+#main .coins-table--priced .coins-bundle-row [data-i18n="coins.b11"] {
+  white-space: nowrap;
+}
+
+/* ---- Closing: premium as the other way, on the paper under a rule ---- */
+#main .coins-conversion-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#main.coins-main .coins-conversion-panel h2 {
+  margin: 0 0 15px;
+  font-family: var(--font-display-with-body);
+  font-size: var(--fs-section-title);
+  line-height: 1.4;
+}
+
+#main .coins-conversion-panel p {
+  max-width: var(--measure-text);
+  margin: 0;
   color: var(--ink-2);
-  font: 400 var(--fs-small) / 1.7 var(--font-sans);
+  font: 400 var(--fs-body) / 1.85 var(--font-sans);
+}
+
+#main .coins-conversion-panel .btn {
+  flex: 0 0 auto;
+  text-align: center;
+  white-space: normal;
+}
+
+@media (max-width: 830px) {
+  #main .coins-conversion-panel {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  #main .coins-conversion-panel .btn {
+    width: 100%;
+  }
+}
+/* The small brand-font subset is completed with the site's licensed body font. */
+html:lang(ja)
+  body
+  .coins-main
+  :is(h1, h2, h3, .coins-accordion summary, .coins-shortcuts a) {
+  font-family: var(--font-display-with-body), "Yu Mincho", serif !important;
+}
+/* Full benefit names and the period 週 need the licensed body font;
+   Kuramubon display subset does not include 特・典・週. */
+html:lang(ja) body .coins-main [data-i18n="coins.week"],
+html:lang(ja) body .coins-main [data-i18n="coins.compareFull"] {
+  font-family: var(--font-sans) !important;
 }
 
 /* ---- from the former screen-mock-accuracy-base.css ---- */

@@ -62,15 +62,6 @@
   word-break: normal;
 }
 
-.about-not-supported h2 {
-  font-size: var(--fs-h3);
-  margin-bottom: var(--space-sm);
-}
-
-.about-not-supported li {
-  max-width: var(--measure-text);
-  text-wrap: pretty;
-}
 /* ---- Paper and ink (2026-11 redesign): one paper ground, sections split
    by a hairline rule, white only for sheets, no tinted bands, no dark
    gradient panel, no pink icon boxes. Scoped under #main so the older
@@ -78,557 +69,6 @@
 #main .section-tint {
   border-top: 1px solid var(--rule);
   background: var(--paper);
-}
-
-#main :is(.about-name, .about-not-supported) {
-  border: 1px solid var(--rule);
-  border-radius: var(--radius-sheet);
-  background: var(--sheet);
-  box-shadow: none;
-}
-/* The closing call (about, plaza, FAQ) is the page's last section: its rule
-   is the section boundary and one section padding leads to the heading, as
-   between the other sections. It had kept the 96px padding of the dark box it
-   used to be on top of the section's own, so the paper above and below it
-   was about twice the gap between the other sections. */
-#main .section:has(> .container > .about-cta) {
-  padding-top: 0;
-}
-
-/* ---- from the former pages/premium.css ---- */
-
-.pricing-grid {
-  display: grid;
-  grid-template-columns: 1fr 1.2fr;
-  gap: var(--space-lg);
-  align-items: stretch;
-}
-
-.pricing-card.is-premium {
-  background: linear-gradient(160deg, var(--color-ink), #2b2950);
-  color: var(--color-white);
-  border: none;
-  box-shadow: var(--shadow-lg);
-}
-
-.pricing-card h3 {
-  font-size: var(--fs-h3);
-}
-/* 金額そのもの（¥5,500）は途中で折り返させたくないが、単位の
-   「／年（税込）」は言語によってかなり長くなる（例: スペイン語の
-   "/año (impuestos incluidos)"、英語の "/month (tax included)"）。
-   以前は行全体を nowrap + flex-shrink:0 にしていたため、単位が縮みも
-   折り返しもできずカードの外へはみ出していた。金額は固定、単位だけ
-   折り返せるようにする。 */
-.pricing-price {
-  margin-top: var(--space-sm);
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.4rem;
-  white-space: normal;
-}
-
-.pricing-price .amount {
-  font-size: 2.2rem;
-  font-weight: 700;
-  font-family: var(--font-serif);
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-
-.pricing-price .unit {
-  font-size: var(--fs-small);
-  min-width: 0;
-  color: var(--color-text-muted);
-  font-family: var(--font-serif);
-  white-space: normal;
-  flex-shrink: 1;
-  margin-left: 0.12rem;
-}
-/* 月額/年額を並べる狭いカラムでは、価格の桁数に応じて縮小する。 */
-.pricing-plan-option .pricing-price .amount {
-  font-size: clamp(1.25rem, 4.6vw, 1.9rem);
-}
-/* 単位は必ず金額の下の行に置く。桁数や言語によって、片方だけ横並び・
-   片方だけ折り返しになり2枚のカードで揃わなかったため、どちらも
-   同じ組み方にする。長い訳語（/año (impuestos incluidos) 等）でも崩れない。 */
-.pricing-plan-option .pricing-price {
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.15rem;
-}
-
-.pricing-plan-option .pricing-price .unit {
-  font-size: 0.875rem;
-  margin-left: 0;
-}
-/* 年額プランの通常価格（月額×12ヶ月分）に取り消し線を引き、
-   実際の価格を大きく強調する。 */
-.pricing-price-compare {
-  display: flex;
-  flex-direction: column;
-  gap: 0.15rem;
-}
-
-.pricing-price-compare .pricing-price {
-  margin-top: 0;
-}
-
-.pricing-card.is-premium .pricing-price .unit {
-  color: rgba(255, 255, 255, 0.66);
-}
-
-.pricing-plan-compare {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.75rem;
-  margin-top: var(--space-md);
-}
-
-.pricing-card .pricing-store-note {
-  margin: var(--space-sm) 0 0;
-  padding: 0.65rem 0.9rem;
-  border-radius: var(--radius-sm);
-  font-size: var(--fs-small);
-  line-height: 1.65;
-}
-
-.pricing-plan-option {
-  position: relative;
-  padding: var(--space-md);
-  border-radius: var(--radius-md);
-  border: 1.5px solid rgba(255, 255, 255, 0.2);
-  min-width: 0;
-}
-
-.pricing-plan-option-label {
-  display: block;
-  font-size: var(--fs-small);
-  font-weight: 600;
-  font-family: var(--font-serif);
-  /* 以前はrgba(255,255,255,0.75)の半透明白だったが、年額プランの
-     強調に使っている金色(#ffd76a)と統一し、不透明度も1にする。 */
-  color: #ffd76a;
-}
-
-.pricing-plan-option-best {
-  border-color: #ffd76a;
-  background: rgba(255, 215, 106, 0.08);
-  box-shadow:
-    0 0 0 1px rgba(255, 215, 106, 0.35),
-    0 12px 32px rgba(255, 159, 92, 0.18);
-}
-
-.pricing-plan-badge {
-  position: absolute;
-  top: -1.3rem;
-  right: var(--space-md);
-  padding: 0.3rem 0.9rem 0.4rem;
-  border-radius: var(--radius-md);
-  /* 金色の背景に濃い文字だと目立ちにくかったため、白地に変更。 */
-  background: var(--color-white);
-  color: var(--color-brand-dark);
-  font-family: var(--font-serif);
-  box-shadow: var(--shadow-md);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  line-height: 1.15;
-  white-space: nowrap;
-}
-
-.pricing-plan-badge-pre {
-  font-size: 0.7rem;
-  font-weight: 600;
-  color: var(--color-text-muted);
-}
-
-.pricing-plan-badge-main {
-  font-size: 1.1rem;
-  font-weight: 800;
-  color: #71420b;
-}
-@media (max-width: 520px) {
-  .pricing-plan-compare {
-    grid-template-columns: 1fr;
-  }
-}
-
-.pricing-list {
-  margin-top: var(--space-lg);
-  display: grid;
-  gap: 0.7rem;
-  font-size: var(--fs-small);
-}
-
-.pricing-list li {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.5rem;
-  /* リストのフェード(.reveal)に加えて、項目を上から順に少しずつ
-     間をおいて表示する(animations.jsのstagger-grid機構を利用)。 */
-  transition:
-    opacity var(--duration-base) var(--ease-out),
-    transform var(--duration-base) var(--ease-out);
-}
-/* The tick is drawn with two borders, like the screen mocks (DESIGN.md,
-   screen-mock-layout-fix.css 24): HakkouMincho's "✓" reads as a root sign
-   (√) at this size. Limits of the free version (ads, the fixed end logo,
-   the 90-second cap) get a dash instead, so they do not read as features. */
-.pricing-list li::before {
-  content: "";
-  flex: none;
-  width: 10px;
-  height: 5px;
-  margin: 0.62em 3px 0 1px;
-  border-left: 2px solid currentColor;
-  border-bottom: 2px solid currentColor;
-  transform: rotate(-45deg);
-  color: var(--color-brand);
-}
-
-.pricing-list li.is-limit::before {
-  height: 0;
-  margin-top: 0.86em;
-  border-left: 0;
-  transform: none;
-  opacity: 0.6;
-}
-
-.pricing-list li > div {
-  display: flex;
-  flex-direction: column;
-  gap: 0.15rem;
-}
-
-.pricing-list li strong {
-  display: block;
-  font-family: var(--font-serif);
-}
-
-.pricing-list li span {
-  display: block;
-  max-width: var(--measure-text);
-  color: var(--color-text-muted);
-}
-/* A plain line (no name above it) reads at the measure; the benefit names
-   above their descriptions keep the card's width. */
-.pricing-list li:not(:has(> div)) {
-  max-width: var(--measure-text);
-}
-
-.pricing-card.is-premium .pricing-list li::before {
-  color: var(--color-sub);
-}
-@media (max-width: 860px) {
-  .pricing-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-.plan-shortcuts {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-start;
-  gap: 0.5rem 0.75rem;
-  margin: 1.5rem 0 0;
-}
-.plan-shortcuts a {
-  display: inline-flex;
-  min-height: 44px;
-  align-items: center;
-  padding: 0.45rem 0.95rem;
-  border: 1px solid currentColor;
-  border-radius: 0.5rem;
-  color: inherit;
-  font: 600 0.9375rem/1.4 var(--font-serif);
-}
-.plan-shortcuts a:is(:hover, :focus-visible) {
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
-}
-#free-plan,
-#premium-plan,
-#premium-start-title,
-#opal-benefits {
-  scroll-margin-block-start: 6rem;
-}
-.pricing-plan-option .pricing-basis {
-  display: grid;
-  gap: 0.1rem;
-  margin-top: 0.75rem;
-  padding-top: 0.6rem;
-  border-top: 1px solid currentColor;
-  font-size: 0.875rem;
-  line-height: 1.5;
-}
-/* How to start Premium: the purchase path in the app, in three steps.
-   It continues the plans above, so it does not open a full section gap. */
-.section.premium-start {
-  padding-top: clamp(32px, 4vw, 56px);
-}
-
-.premium-start h2 {
-  font-size: clamp(1.45rem, 1.2vw + 1.1rem, 1.9rem);
-}
-
-.premium-steps {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(20px, 3vw, 40px);
-  margin-top: var(--space-lg);
-  padding: 0;
-  list-style: none;
-  counter-reset: none;
-}
-
-.premium-steps li {
-  padding-top: 18px;
-  border-top: 1px solid var(--color-border-strong);
-}
-
-.premium-step-no {
-  display: block;
-  margin-bottom: 10px;
-  color: var(--color-accent-text);
-  font: 700 0.8125rem/1 var(--font-serif);
-  letter-spacing: 0.12em;
-  font-variant-numeric: tabular-nums;
-}
-
-.premium-steps p {
-  max-width: min(30em, var(--measure-text));
-  margin: 0;
-  font-size: 0.9375rem;
-  line-height: 1.85;
-  overflow-wrap: normal;
-  word-break: normal;
-}
-
-.premium-renew-note {
-  max-width: min(52em, var(--measure-text));
-  margin-top: var(--space-lg);
-  color: var(--color-gray-700);
-  font-size: var(--fs-small);
-  overflow-wrap: normal;
-  word-break: normal;
-}
-
-.premium-store-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px 20px;
-  margin-top: 14px;
-}
-
-.premium-store-note {
-  margin: 0;
-  color: var(--color-text-muted);
-  font-size: var(--fs-small);
-}
-@media (max-width: 860px) {
-  .premium-steps {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-@media (min-width: 861px) {
-  /* While the long Premium list scrolls by, the short free column stays in
-   view beside it, so the two can be compared line by line. */
-  .pricing-grid > .pricing-card:not(.is-premium) {
-    position: sticky;
-    top: calc(var(--header-height) + 24px);
-    align-self: start;
-  }
-}
-/* ---- Paper and ink (2026-11 redesign). Two white sheets side by side; the
-   premium sheet is told apart by an ink outline, not a dark fill. Its two
-   prices sit in one ruled row (no cards inside the card), the yearly saving
-   is a line of red pencil, and the store note is plain text under a rule.
-   Scoped under #main so the older layers cannot override it. Colours come
-   only from the tokens in variables.css. ---- */
-#main .plan-shortcuts {
-  gap: 0 28px;
-}
-
-#main .plan-shortcuts a {
-  display: inline-flex;
-  min-height: 44px;
-  align-items: center;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  color: var(--ink);
-  text-decoration: underline;
-  text-decoration-color: var(--rule-strong);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.35em;
-}
-
-#main .plan-shortcuts a:hover {
-  background: transparent;
-  color: var(--ink);
-  text-decoration-color: var(--pencil);
-}
-
-#main .pricing-card,
-#main .pricing-card.is-premium {
-  border: 1px solid var(--rule);
-  border-radius: var(--radius-sheet);
-  background: var(--sheet);
-  box-shadow: none;
-  color: var(--ink);
-}
-
-#main .pricing-card.is-premium {
-  border-color: var(--ink);
-}
-
-#main .pricing-card :is(h3, .pricing-price .amount) {
-  color: var(--ink);
-}
-
-#main .pricing-card :is(.pricing-price .unit, .pricing-basis) {
-  color: var(--ink-2);
-}
-
-#main .pricing-card .pricing-plan-compare {
-  gap: 0;
-  border-block: 1px solid var(--rule);
-}
-
-#main .pricing-card .pricing-plan-option,
-#main .pricing-card .pricing-plan-option-best {
-  position: static;
-  display: flex;
-  flex-direction: column;
-  padding: 18px 20px 18px 0;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-  color: var(--ink);
-}
-
-#main .pricing-card .pricing-plan-option + .pricing-plan-option {
-  padding-left: 20px;
-  border-left: 1px solid var(--rule);
-}
-
-#main .pricing-card .pricing-plan-option-label {
-  color: var(--ink-2);
-}
-
-#main
-  .pricing-card
-  .pricing-plan-option
-  > :is(.pricing-price, .pricing-price-compare) {
-  margin-top: 10px;
-}
-
-#main .pricing-card .pricing-price-compare > .pricing-price {
-  margin-top: 0;
-}
-
-#main .pricing-card .pricing-plan-option .pricing-basis {
-  padding-top: 0;
-  border-top: 0;
-}
-
-#main .pricing-card .pricing-plan-badge {
-  display: block;
-  position: static;
-  align-self: flex-start;
-  order: 3;
-  margin: 8px 0 0;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-  color: var(--pencil-ink);
-  font-size: 0.8125rem;
-  text-align: left;
-  transform: none;
-}
-
-#main .pricing-card .pricing-plan-badge > span {
-  display: inline;
-  color: inherit;
-  font: inherit;
-}
-
-#main .pricing-card #premium-store-terms {
-  max-width: var(--measure-text);
-  margin: 0;
-  padding: 12px 0 0;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  color: var(--ink-2);
-}
-
-#main .pricing-card .pricing-list li,
-#main .pricing-card .pricing-list li strong {
-  color: var(--ink);
-}
-
-#main .pricing-card .pricing-list li span {
-  color: var(--ink-2);
-}
-
-#main .pricing-card .pricing-list li::before {
-  color: var(--ink-2);
-}
-
-#main .pricing-card.is-premium .pricing-list li::before {
-  color: var(--pencil-ink);
-}
-
-#main .feature-narrative-block {
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-}
-@media (max-width: 520px) {
-  #main .pricing-card .pricing-plan-compare {
-    grid-template-columns: 1fr;
-  }
-
-  #main .pricing-card .pricing-plan-option + .pricing-plan-option {
-    padding-left: 0;
-    border-top: 1px solid var(--rule);
-    border-left: 0;
-  }
-}
-
-/* ---- from the former refresh-2026.css ---- */
-.nr-notice {
-  padding: 18px 21px;
-  border-left: 4px solid #e4718e;
-  background: #fff7f7;
-  color: #584951;
-  line-height: 1.8;
-  margin: 24px 0;
-}
-/* The free-plan card should hug its content; it must not appear as a largely
-   empty slab merely because the Premium card alongside it is much taller. */
-.pricing-grid {
-  align-items: start;
-}
-.pricing-grid .pricing-card:not(.is-premium) {
-  align-self: start;
-  min-height: 0;
-}
-
-/* ---- from the former brand-direction-2026.css ---- */
-body main .pricing-card {
-  transition: border-color 0.22s ease;
-}
-body main .pricing-card:focus-within {
-  border-color: var(--nr-accent);
 }
 
 /* ---- from the former pages/coins.css ---- */
@@ -648,16 +88,16 @@ html body .premium-coin-panel {
 
 html body :is(.coins-main .coins-conversion-panel, .premium-coin-panel) h2 {
   margin: 0 0 15px;
-  color: var(--ink);
   font-family: var(--font-display-with-body);
-  font-size: clamp(1.5rem, 3vw, 2.4rem);
-  line-height: 1.5;
+  font-size: var(--fs-section-title);
+  line-height: 1.4;
 }
 
 html body :is(.coins-main .coins-conversion-panel, .premium-coin-panel) p {
-  max-width: min(52em, var(--measure-text));
+  max-width: var(--measure-text);
   color: var(--ink-2);
   font-family: var(--font-sans);
+  font-size: var(--fs-body);
   line-height: 1.9;
 }
 
@@ -890,68 +330,645 @@ html
   transition: none !important;
 }
 
-/* ---- from the former polish.css ---- */
-/* ---- Premium: product tier instead of generic pricing cards ---- */
-.pricing-grid {
-  gap: clamp(1rem, 2.8vw, 2rem);
+/* ---- from the former renewal-2026-12.css ---- */
+/* /premium/ in the 2026-12 renewal (DESIGN.md 16, the product template; the
+   owner, 2026-12-02: 「プロが作ったようなデザインで今どき感があればよい」).
+   Not a former file: the marker only keeps this block a layer of its own for
+   tests/css-sections.mjs. It replaces the pricing rules of the former
+   pages/premium.css, polish.css, responsive-foundation.css,
+   refresh-2026.css, brand-direction-2026.css and
+   manual-visual-audit-continuation.css, which had piled up into a dark card,
+   a gold card, then a white one, and set the plan lists in 15px and the
+   prices' notes in 13–14px.
+
+   Text is the body size, notes the small size, nothing under 14px.
+   - Head: the title and lead on the left, the page's contents as a ruled
+     list on the right (a row of links on narrow screens).
+   - Plans: on a wide screen the two plans stand side by side as tiers (free
+     5/14, Premium 9/14). They share their rows (subgrid), so the names, the
+     prices and the first line of each list sit on the same lines across
+     both. Narrower, each plan is one sheet across the page laid out like a
+     ruled row — name and price on the left, what it includes on the right —
+     and on phones everything is one column. */
+
+/* ---- Page head ---- */
+#main .about-hero {
+  text-align: left;
 }
 
-.pricing-card.is-premium {
-  position: relative;
-  overflow: hidden;
-  background:
-    radial-gradient(
-      440px 220px at 90% -5%,
-      rgba(255, 92, 122, 0.22),
-      transparent 66%
-    ),
-    linear-gradient(150deg, #24212a, #302d46 64%, #1d1b25);
-  box-shadow: 0 26px 68px rgba(40, 36, 44, 0.18);
+#main .plan-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 0 28px;
+  margin: 24px 0 0;
+  padding: 0;
 }
 
-.pricing-plan-option {
-  background: rgba(255, 255, 255, 0.035);
+#main .plan-shortcuts .page-toc-label {
+  display: none;
+  max-width: none;
+  margin: 0;
+  color: var(--ink-2);
+  font: 400 var(--fs-small) / 1.5 var(--font-sans);
 }
-/* Premiumの機能名は月額・年額の札と同じ金色の単色、説明は完全な白。
-   （グラデーションで塗った文字は、太さの違う字ごとに色がずれて読みにくく、
-   見た目も飾りに寄るためやめた。） */
-.pricing-card.is-premium .pricing-list li strong {
+
+#main .plan-shortcuts a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  font: 600 var(--fs-small) / 1.4 var(--font-serif);
+  text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.35em;
+}
+
+#main .plan-shortcuts a:hover {
+  color: var(--ink);
+  text-decoration-color: var(--pencil);
+}
+
+@media (min-width: 1024px) {
+  #main .about-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(15rem, 21rem);
+    grid-template-rows: auto 1fr;
+    column-gap: clamp(48px, 7vw, 120px);
+    align-items: start;
+  }
+
+  #main .about-hero > :not(.plan-shortcuts) {
+    grid-column: 1;
+  }
+
+  #main .about-hero > .plan-shortcuts {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 0;
+    margin: 0;
+  }
+
+  #main .plan-shortcuts .page-toc-label {
+    display: block;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--rule-strong);
+  }
+
+  /* One link per row, with a drawn chevron pointing down the page. */
+  #main .plan-shortcuts a {
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 52px;
+    border-bottom: 1px solid var(--rule);
+    font-size: 1.0625rem;
+    text-decoration: none;
+  }
+
+  #main .plan-shortcuts a::after {
+    content: "";
+    flex: none;
+    width: 7px;
+    height: 7px;
+    margin: -4px 4px 0 0;
+    border-right: 2px solid var(--ink-2);
+    border-bottom: 2px solid var(--ink-2);
+    transform: rotate(45deg);
+    transition: transform var(--duration-fast) var(--ease-out);
+  }
+
+  #main .plan-shortcuts a:hover {
+    color: var(--pencil-ink);
+  }
+
+  #main .plan-shortcuts a:hover::after {
+    border-color: var(--pencil-ink);
+    transform: translateY(2px) rotate(45deg);
+  }
+}
+
+#free-plan,
+#premium-plan,
+#premium-start-title,
+#opal-benefits {
+  scroll-margin-block-start: 6rem;
+}
+
+/* ---- Plans ---- */
+#main .premium-compare {
+  --plan-pad: clamp(22px, 3vw, 44px);
+  --plan-head: 17rem;
+  --plan-gap: clamp(28px, 3.5vw, 56px);
+}
+
+#main .premium-compare .pricing-compare-title {
+  margin: 0;
+  font-size: var(--fs-section-title);
+  line-height: 1.35;
+}
+
+#main .pricing-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+  margin-top: clamp(24px, 3vw, 40px);
+}
+
+#main .pricing-card,
+#main .pricing-card.is-premium {
+  position: static;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: 22px;
+  min-width: 0;
+  padding: var(--plan-pad);
+  overflow: visible;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sheet);
+  background: var(--sheet);
+  box-shadow: none;
+  color: var(--ink);
+  transition: border-color 0.22s ease;
+}
+
+/* Premium is told apart by an ink outline, not a dark fill. */
+#main .pricing-card.is-premium {
+  border-color: var(--ink);
+}
+
+/* Reached from the contents (the plan name takes the focus). */
+#main .pricing-card:focus-within {
+  border-color: var(--pencil);
+}
+
+#main .pricing-card-head {
+  display: grid;
+  align-content: start;
+  min-width: 0;
+}
+
+#main .pricing-card h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(1.3rem, 1.1rem + 0.6vw, 1.6rem);
+  line-height: 1.35;
+}
+
+#main .pricing-card .pricing-price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  margin: 0;
+  white-space: normal;
+}
+
+#main .pricing-card-head > .pricing-price {
+  margin-top: 14px;
+}
+
+/* The amount never wraps (¥5,500); the unit below it may (es: "/año
+   (impuestos incluidos)"), so both plans set the unit the same way. */
+#main .pricing-card .pricing-price .amount {
+  color: var(--ink);
+  font: 700 clamp(2rem, 1.4rem + 1.7vw, 3.125rem) / 1.1 var(--font-serif);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+#main .pricing-card .pricing-price .unit {
+  margin: 0;
+  color: var(--ink-2);
+  font: 400 var(--fs-small) / 1.5 var(--font-sans);
+  white-space: normal;
+}
+
+/* Monthly and yearly between rules: one under the other in a narrow column,
+   side by side when there is room for both. */
+#main .pricing-card .pricing-plan-compare {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  margin-top: 16px;
+  border-block: 1px solid var(--rule);
+}
+
+#main .pricing-card .pricing-plan-option,
+#main .pricing-card .pricing-plan-option-best {
+  position: static;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  min-width: 0;
+  padding: 16px 0 18px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--ink);
+}
+
+#main .pricing-card .pricing-plan-option + .pricing-plan-option {
+  border-top: 1px solid var(--rule);
+}
+
+#main .pricing-card .pricing-plan-option-label {
+  display: block;
+  color: var(--ink-2);
+  font: 400 var(--fs-small) / 1.4 var(--font-serif);
+  letter-spacing: 0.02em;
+}
+
+#main .pricing-card .pricing-price-compare {
+  display: grid;
+  gap: 6px;
+}
+
+/* What twelve monthly payments would cost. */
+#main .pricing-card .pricing-basis {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.4em;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--ink-2);
+  font: 400 var(--fs-small) / 1.6 var(--font-sans);
+}
+
+/* The yearly saving: a red-pencil tag (DESIGN.md 7, eyebrow / tag). */
+#main .pricing-card .pricing-plan-badge {
   display: inline-block;
-  width: fit-content;
-  color: #ffd76a;
+  position: static;
+  order: 3;
+  max-width: 100%;
+  margin: 4px 0 0;
+  padding: 4px 12px;
+  border: 0;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--pencil) 11%, var(--sheet));
+  box-shadow: none;
+  color: var(--pencil-ink);
+  font: 400 var(--fs-small) / 1.45 var(--font-serif);
+  text-align: left;
+  white-space: normal;
+  transform: none;
 }
 
-.pricing-card.is-premium .pricing-list li span {
-  color: #fff;
+#main .pricing-card .pricing-plan-badge > span {
+  display: inline;
+  color: inherit;
+  font: inherit;
+}
+
+/* The store's terms: plain text under the prices (it was a pink notice
+   box, .nr-notice). */
+#main .pricing-card #premium-store-terms {
+  max-width: var(--measure-text);
+  margin: 14px 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink-2);
+  font: 400 var(--fs-small) / 1.7 var(--font-sans);
+}
+
+/* What the plan includes: ruled lines in the body size. */
+#main .pricing-card .pricing-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--fs-body);
+}
+
+#main .pricing-card .pricing-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  max-width: none;
+  margin: 0;
+  padding: 14px 0 16px;
+  border-top: 1px solid var(--rule);
+  color: var(--ink);
+  font: 400 var(--fs-body) / 1.75 var(--font-sans);
+  /* the items still fade in one after another (animations.js) */
+  transition:
+    opacity var(--duration-base) var(--ease-out),
+    transform var(--duration-base) var(--ease-out);
+}
+
+/* The tick is drawn with two borders, like the screen mocks: HakkouMincho's
+   "✓" reads as a root sign (√) at this size. Limits of the free version
+   (ads, the fixed end logo, the 90-second cap) get a dash instead, so they
+   do not read as features. */
+#main .pricing-card .pricing-list li::before {
+  content: "";
+  flex: none;
+  width: 11px;
+  height: 6px;
+  margin: 0.62em 2px 0 1px;
+  border-left: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  color: var(--ink-2);
+  transform: rotate(-45deg);
+}
+
+#main .pricing-card .pricing-list li.is-limit::before {
+  height: 0;
+  margin-top: 0.88em;
+  border-left: 0;
+  transform: none;
+  opacity: 0.6;
+}
+
+#main .pricing-card.is-premium .pricing-list li::before {
+  margin-top: 0.52em;
+  color: var(--pencil-ink);
+}
+
+#main .pricing-card .pricing-list li > div {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+#main .pricing-card .pricing-list li strong {
+  display: block;
+  width: auto;
+  color: var(--ink);
+  font: 700 1.0625rem / 1.55 var(--font-serif);
+}
+
+#main .pricing-card .pricing-list li span {
+  display: block;
+  max-width: none;
+  color: var(--ink-2);
+  font: 400 var(--fs-body) / 1.75 var(--font-sans);
   opacity: 1;
 }
 
-/* ---- from the former responsive-foundation.css ---- */
-
-.pricing-card {
-  border-radius: 18px;
+/* The end-mark note under the plans (under the free plan, in the column it
+   leaves free, when the plans stand side by side). */
+#main .premium-compare .feature-narrative {
+  display: block;
+  margin: 0;
 }
-.pricing-card.is-premium {
-  background: var(--niarim-ink);
+
+#main .premium-compare .feature-narrative-block {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
   box-shadow: none;
 }
-.pricing-plan-option {
-  background: rgba(255, 255, 255, 0.055);
-  border-color: rgba(255, 255, 255, 0.12);
+
+#main .premium-compare .feature-narrative-block p {
+  max-width: var(--measure-text);
+  margin: 0;
+  color: var(--ink-2);
+  font: 400 var(--fs-small) / 1.8 var(--font-sans);
 }
 
-/* ---- from the former manual-visual-audit-continuation.css ---- */
-@media (max-width: 520px) {
-  html body .pricing-plan-badge {
-    max-width: calc(100% - (var(--space-md) * 2)) !important;
-    white-space: normal !important;
-    text-align: center !important;
+/* Phones and small tablets: the two prices side by side once both fit. */
+@media (min-width: 560px) and (max-width: 899px) {
+  #main .pricing-card .pricing-plan-compare {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  html
-    body
-    .pricing-plan-badge
-    :is(.pricing-plan-badge-pre, .pricing-plan-badge-main) {
-    max-width: 100% !important;
-    overflow-wrap: anywhere !important;
+
+  #main .pricing-card .pricing-plan-option:first-child {
+    padding-right: 24px;
   }
+
+  #main .pricing-card .pricing-plan-option + .pricing-plan-option {
+    padding-left: 24px;
+    border-top: 0;
+    border-left: 1px solid var(--rule);
+  }
+}
+
+@media (min-width: 700px) and (max-width: 899px) {
+  #main .pricing-card .pricing-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(24px, 2.5vw, 40px);
+  }
+}
+
+/* 900–1199px: each plan is a sheet across the page, name and price on the
+   left, the list on the right; the end-mark note starts at the lists' left
+   edge. */
+@media (min-width: 900px) and (max-width: 1199px) {
+  #main .pricing-card,
+  #main .pricing-card.is-premium {
+    grid-template-columns: minmax(0, var(--plan-head)) minmax(0, 1fr);
+    column-gap: var(--plan-gap);
+    align-items: start;
+  }
+
+  /* The plan's name starts on the line of the first item's text. */
+  #main .pricing-card-head {
+    padding-top: 15px;
+  }
+
+  #main .premium-compare .feature-narrative {
+    padding-left: calc(
+      var(--plan-pad) + var(--plan-head) + var(--plan-gap) + 1px
+    );
+  }
+}
+
+/* From 1200px: the two plans side by side as tiers. The names are one line
+   each and the free price starts on the line of the Premium prices (the
+   space of their labels above it), so the three amounts read across the
+   page; each sheet ends with its own list (the short free one is not
+   stretched into an empty slab next to the long Premium one). */
+@media (min-width: 1200px) {
+  #main .pricing-grid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 9fr);
+    /* the free plan's row is as tall as the free sheet; the rest of the
+       Premium sheet's height goes to the note's row */
+    grid-template-rows: auto 1fr;
+    gap: 24px;
+    align-items: start;
+  }
+
+  #main .pricing-card-head > .pricing-price {
+    margin-top: 16px;
+    padding-top: calc(16px + 1.4 * var(--fs-small) + 6px);
+    border-top: 1px solid var(--rule);
+  }
+
+  #main .pricing-card .pricing-plan-compare {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #main .pricing-card .pricing-plan-option:first-child {
+    padding-right: 28px;
+  }
+
+  #main .pricing-card .pricing-plan-option + .pricing-plan-option {
+    padding-left: 28px;
+    border-top: 0;
+    border-left: 1px solid var(--rule);
+  }
+
+  #main .pricing-card .pricing-list {
+    margin-top: 6px;
+  }
+
+  #main .pricing-card.is-premium .pricing-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(28px, 2.5vw, 40px);
+  }
+
+  #main .pricing-card.is-premium {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  #main .premium-compare .feature-narrative {
+    grid-column: 1;
+    grid-row: 2;
+    padding: 4px var(--plan-pad) 0;
+  }
+}
+
+/* ---- How to start: three numbered steps in the body size (they were
+   15px text in three narrow columns under a 13px number). Side by side from
+   1024px, as the path runs left to right; ruled rows below. Every section
+   has the same padding and is split from the one above by a rule. ---- */
+#main .premium-start {
+  border-top: 1px solid var(--rule);
+}
+
+#main .premium-start h2,
+#main .premium-notes h2 {
+  margin: 0;
+  font-size: var(--fs-section-title);
+  line-height: 1.35;
+}
+
+#main .premium-steps {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  margin: clamp(24px, 3vw, 36px) 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: none;
+}
+
+#main .premium-steps li {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr);
+  column-gap: 12px;
+  align-items: baseline;
+  margin: 0;
+  padding: 20px 0 22px;
+  border-top: 1px solid var(--rule);
+}
+
+#main .premium-steps li:last-child {
+  border-bottom: 1px solid var(--rule);
+}
+
+#main .premium-step-no {
+  display: block;
+  margin: 0;
+  color: var(--pencil-ink);
+  font: 700 clamp(1.5rem, 1.2rem + 0.9vw, 2rem) / 1 var(--font-serif);
+  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+#main .premium-steps p {
+  max-width: var(--measure-text);
+  margin: 0;
+  color: var(--ink);
+  font: 400 var(--fs-body) / 1.85 var(--font-sans);
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+@media (min-width: 1024px) {
+  #main .premium-steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: clamp(28px, 3vw, 48px);
+  }
+
+  #main .premium-steps li,
+  #main .premium-steps li:last-child {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 16px;
+    padding: 22px 0 0;
+    border-top: 2px solid var(--ink);
+    border-bottom: 0;
+  }
+}
+
+#main .premium-renew-note {
+  max-width: var(--measure-text);
+  margin: clamp(24px, 3vw, 36px) 0 0;
+  color: var(--ink-2);
+  font: 400 var(--fs-small) / 1.8 var(--font-sans);
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+#main .premium-store-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  margin-top: 18px;
+}
+
+#main .premium-store-note {
+  max-width: var(--measure-text);
+  margin: 0;
+  color: var(--ink-2);
+  font: 400 var(--fs-small) / 1.7 var(--font-sans);
+}
+
+/* ---- Notes on Premium: ruled lines on the paper (they were a white box
+   with a smaller heading). ---- */
+#main .premium-notes .about-not-supported {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+#main .premium-notes-list {
+  display: grid;
+  gap: 0;
+  margin: clamp(24px, 3vw, 36px) 0 0;
+  padding: 0;
+  list-style: none;
+  border-bottom: 1px solid var(--rule);
+}
+
+#main .premium-notes-list li {
+  display: grid;
+  grid-template-columns: minmax(0, var(--measure-text));
+  max-width: none;
+  margin: 0;
+  padding: 16px 0 18px;
+  border-top: 1px solid var(--rule);
+  color: var(--ink);
+  font: 400 var(--fs-body) / 1.8 var(--font-sans);
 }

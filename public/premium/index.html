@@ -148,7 +148,14 @@
           <p data-i18n="premiumPage.lead">
             無料版でも動画書き出しを含む基本的な制作機能はすべてご利用いただけます。プレミアムプランでは、広告の非表示や仕上げのための追加機能をご利用いただけます。
           </p>
-          <div class="plan-shortcuts">
+          <nav class="plan-shortcuts" aria-labelledby="premium-toc-label">
+            <p
+              class="page-toc-label"
+              id="premium-toc-label"
+              data-i18n="coins.pageNavigation"
+            >
+              ページ内メニュー
+            </p>
             <a href="#free-plan" data-i18n="premiumPage.free.title">無料版</a>
             <a href="#premium-plan" data-i18n="premiumPage.premium.title"
               >プレミアムプラン</a
@@ -159,11 +166,11 @@
             <a href="#opal-benefits" data-i18n="nav.coins"
               >オパール・ミッション</a
             >
-          </div>
+          </nav>
         </div>
       </div>
 
-      <section class="section">
+      <section class="section premium-compare">
         <div class="container">
           <h2
             class="pricing-compare-title"
@@ -171,19 +178,21 @@
           >
             無料版とプレミアムの違い
           </h2>
-          <div class="pricing-grid reveal" style="margin-top: var(--space-xl)">
+          <div class="pricing-grid reveal">
             <div class="pricing-card">
-              <h3
-                id="free-plan"
-                tabindex="-1"
-                data-i18n="premiumPage.free.title"
-              >
-                無料版
-              </h3>
-              <div class="pricing-price">
-                <span class="amount" data-i18n="premiumPage.free.price"
-                  >0円</span
+              <div class="pricing-card-head">
+                <h3
+                  id="free-plan"
+                  tabindex="-1"
+                  data-i18n="premiumPage.free.title"
                 >
+                  無料版
+                </h3>
+                <div class="pricing-price">
+                  <span class="amount" data-i18n="premiumPage.free.price"
+                    >0円</span
+                  >
+                </div>
               </div>
               <ul class="pricing-list">
                 <li data-i18n="premiumPage.free.item1">
@@ -205,93 +214,95 @@
             </div>
 
             <div class="pricing-card is-premium">
-              <h3
-                id="premium-plan"
-                tabindex="-1"
-                data-i18n="premiumPage.premium.title"
-              >
-                プレミアムプラン
-              </h3>
-
-              <div
-                class="pricing-plan-compare"
-                role="group"
-                aria-labelledby="premium-plan"
-                aria-describedby="premium-store-terms"
-              >
-                <div class="pricing-plan-option" data-plan-block="monthly">
-                  <span
-                    class="pricing-plan-option-label"
-                    data-i18n="premiumPage.premium.monthly.label"
-                    >月額プラン</span
-                  >
-                  <div class="pricing-price">
-                    <span
-                      class="amount"
-                      data-i18n="premiumPage.premium.monthly.price"
-                      >550円</span
-                    >
-                    <span
-                      class="unit"
-                      data-i18n="premiumPage.premium.monthly.unit"
-                      >／月（税込）</span
-                    >
-                  </div>
-                </div>
-                <div
-                  class="pricing-plan-option pricing-plan-option-best"
-                  data-plan-block="yearly"
+              <div class="pricing-card-head">
+                <h3
+                  id="premium-plan"
+                  tabindex="-1"
+                  data-i18n="premiumPage.premium.title"
                 >
-                  <span class="pricing-plan-badge">
+                  プレミアムプラン
+                </h3>
+
+                <div
+                  class="pricing-plan-compare"
+                  role="group"
+                  aria-labelledby="premium-plan"
+                  aria-describedby="premium-store-terms"
+                >
+                  <div class="pricing-plan-option" data-plan-block="monthly">
                     <span
-                      class="pricing-plan-badge-pre"
-                      data-i18n="premiumPage.premium.yearly.badge.pre"
-                      >実質</span
+                      class="pricing-plan-option-label"
+                      data-i18n="premiumPage.premium.monthly.label"
+                      >月額プラン</span
                     >
-                    <span
-                      class="pricing-plan-badge-main"
-                      data-i18n="premiumPage.premium.yearly.badge.main"
-                      >2か月分無料</span
-                    >
-                  </span>
-                  <span
-                    class="pricing-plan-option-label"
-                    data-i18n="premiumPage.premium.yearly.label"
-                    >年額プラン</span
-                  >
-                  <div class="pricing-price-compare">
                     <div class="pricing-price">
                       <span
                         class="amount"
-                        data-i18n="premiumPage.premium.yearly.price"
-                        >5,500円</span
+                        data-i18n="premiumPage.premium.monthly.price"
+                        >550円</span
                       >
                       <span
                         class="unit"
-                        data-i18n="premiumPage.premium.yearly.unit"
-                        >／年（税込）</span
-                      >
-                    </div>
-                    <div class="pricing-basis">
-                      <span data-i18n="premiumPage.premium.yearly.basis"
-                        >月払いを12か月続けた場合</span
-                      >
-                      <span data-i18n="premiumPage.premium.yearly.fullPrice"
-                        >6,600円</span
+                        data-i18n="premiumPage.premium.monthly.unit"
+                        >／月（税込）</span
                       >
                     </div>
                   </div>
+                  <div
+                    class="pricing-plan-option pricing-plan-option-best"
+                    data-plan-block="yearly"
+                  >
+                    <span class="pricing-plan-badge">
+                      <span
+                        class="pricing-plan-badge-pre"
+                        data-i18n="premiumPage.premium.yearly.badge.pre"
+                        >実質</span
+                      >
+                      <span
+                        class="pricing-plan-badge-main"
+                        data-i18n="premiumPage.premium.yearly.badge.main"
+                        >2か月分無料</span
+                      >
+                    </span>
+                    <span
+                      class="pricing-plan-option-label"
+                      data-i18n="premiumPage.premium.yearly.label"
+                      >年額プラン</span
+                    >
+                    <div class="pricing-price-compare">
+                      <div class="pricing-price">
+                        <span
+                          class="amount"
+                          data-i18n="premiumPage.premium.yearly.price"
+                          >5,500円</span
+                        >
+                        <span
+                          class="unit"
+                          data-i18n="premiumPage.premium.yearly.unit"
+                          >／年（税込）</span
+                        >
+                      </div>
+                      <div class="pricing-basis">
+                        <span data-i18n="premiumPage.premium.yearly.basis"
+                          >月払いを12か月続けた場合</span
+                        >
+                        <span data-i18n="premiumPage.premium.yearly.fullPrice"
+                          >6,600円</span
+                        >
+                      </div>
+                    </div>
+                  </div>
                 </div>
-              </div>
 
-              <p
-                class="nr-notice pricing-store-note"
-                id="premium-store-terms"
-                data-i18n="premiumPage.priceNote"
-              >
-                料金や購入条件は変更される場合があります。ご購入前にGoogle
-                Playに表示される最新の料金・条件をご確認ください。
-              </p>
+                <p
+                  class="nr-notice pricing-store-note"
+                  id="premium-store-terms"
+                  data-i18n="premiumPage.priceNote"
+                >
+                  料金や購入条件は変更される場合があります。ご購入前にGoogle
+                  Playに表示される最新の料金・条件をご確認ください。
+                </p>
+              </div>
               <ul class="pricing-list">
                 <li>
                   <div>
@@ -368,12 +379,12 @@
                 </li>
               </ul>
             </div>
-          </div>
-          <div class="feature-narrative">
-            <div class="feature-narrative-block">
-              <p data-i18n="narrative.premium.2.body">
-                NIARIMのエンドマークは、MP4・WebM・AVIの本編末尾に付く5秒のロゴです。エンドマーク特典が有効な間は、作品ごとに表示を切り替えられます。期限後も作品の設定は保存されます。GIFには付きません。
-              </p>
+            <div class="feature-narrative">
+              <div class="feature-narrative-block">
+                <p data-i18n="narrative.premium.2.body">
+                  NIARIMのエンドマークは、MP4・WebM・AVIの本編末尾に付く5秒のロゴです。エンドマーク特典が有効な間は、作品ごとに表示を切り替えられます。期限後も作品の設定は保存されます。GIFには付きません。
+                </p>
+              </div>
             </div>
           </div>
         </div>
@@ -434,20 +445,13 @@
         </div>
       </section>
 
-      <section class="section section-tint">
+      <section class="section section-tint premium-notes">
         <div class="container">
           <div class="about-not-supported reveal">
             <h2 data-i18n="premiumPage.faq.title">
               プレミアムプランについてのご注意
             </h2>
-            <ul
-              style="
-                margin-top: var(--space-sm);
-                display: grid;
-                gap: 0.5rem;
-                color: var(--color-gray-700);
-              "
-            >
+            <ul class="premium-notes-list">
               <li data-i18n="premiumPage.faq.item1">
                 無料版でご利用中の基本制作機能が、プレミアム加入によって制限されることはありません。
               </li>
