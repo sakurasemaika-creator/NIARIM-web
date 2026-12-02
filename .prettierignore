@@ -14,3 +14,9 @@ tests/fonts/*-cmap.json
 # Vendored third-party Agent Skills: preserve upstream source files byte-for-byte.
 .claude/skills/yomiyasu/
 .agents/skills/yomiyasu/
+# Also MIT-licensed Agent Skills installed as given: Material Design 3 UI
+# (1b742438) and Scrolltide AI Studio (7a88a6b9, single quotes, 100 columns).
+.claude/skills/material-design-3-ui/
+.agents/skills/material-design-3-ui/
+.claude/skills/scrolltide-ai-studio/
+.agents/skills/scrolltide-ai-studio/

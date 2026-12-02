@@ -8,7 +8,6 @@
 
 - NIARIMだけの機能だと言い切らない（独自・ならでは・唯一・only・unique・独有など）。他のアプリに似た機能があり得るため、「おすすめ機能」のような言い方にする（所有者の依頼、2026-11-24）。「NIARIM独自の会員登録は必要ありません」のように、NIARIMの中の決まりを言うだけの文は対象外。
 
-
 ## 日本語のユーザー向け文章と yomiyasu
 
 - 上流 `nanaism/yomiyasu` の Agent Skill（SKILL.md記載のversion 3.4.1、上流commit `3979c750b5e1fe9892bd47bb354f0fb51d534ff2`）を `.claude/skills/yomiyasu/` と `.agents/skills/yomiyasu/` に導入している。両方の内容を同一に保つ。

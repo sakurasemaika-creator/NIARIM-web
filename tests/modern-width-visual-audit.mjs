@@ -49,6 +49,24 @@ await fs.mkdir(dir, { recursive: true });
 function issue(...parts) {
   issues.push(parts.join(" :: "));
 }
+// /features/ is the featured tools showcase (1698f5bf): each tool is named
+// in an h2 with the engine's real output and the app's real screens as
+// plain images. The SP/PC capture pairs this audit used to wait for (at
+// least 9 .nr-feature-duo[data-paired-capture]) belonged to the former
+// feature catalogue, and their script was removed with it (5d57e9fb).
+async function featuredToolsShown(page) {
+  return page.evaluate(() => {
+    const section = document.querySelector("#recommended-features");
+    const names = [...(section?.querySelectorAll("h2") || [])];
+    return (
+      names.length >= 9 &&
+      names.every((name) => name.textContent.trim()) &&
+      [...section.querySelectorAll("img")].every((img) =>
+        img.getAttribute("src"),
+      )
+    );
+  });
+}
 async function loadPage(page, route) {
   try {
     // Always pin Japanese audit pages to ja; the CI browser defaults to en-US
@@ -243,20 +261,12 @@ try {
     for (const route of pages) {
       await loadPage(page, route);
       if (route === "/features/") {
-        try {
-          await page.waitForFunction(
-            () =>
-              document.querySelectorAll(".nr-feature-duo[data-paired-capture]")
-                .length >= 9,
-            { timeout: 5000 },
-          );
-        } catch (_) {
+        if (!(await featuredToolsShown(page)))
           issue(
             "feature_captures_missing",
             width,
-            "SP/PC pairing was not initialized",
+            "featured tools showcase is missing its tools",
           );
-        }
       }
       await measure(page, route, width, "ja");
       if ((width === 390 || width === 1440) && route !== "/404.html") {
@@ -290,20 +300,12 @@ try {
       const sep = route.includes("?") ? "&" : "?";
       await loadPage(page, route + sep + "lang=" + encodeURIComponent(lang));
       if (route === "/features/") {
-        try {
-          await page.waitForFunction(
-            () =>
-              document.querySelectorAll(".nr-feature-duo[data-paired-capture]")
-                .length >= 9,
-            { timeout: 5000 },
-          );
-        } catch (_) {
+        if (!(await featuredToolsShown(page)))
           issue(
             "feature_captures_missing",
             lang,
-            "SP/PC pairing was not initialized",
+            "featured tools showcase is missing its tools",
           );
-        }
       }
       const current = await page.evaluate(() => document.documentElement.lang);
       if (current !== lang) issue("language", route, lang, current);

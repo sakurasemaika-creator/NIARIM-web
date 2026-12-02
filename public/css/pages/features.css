@@ -1693,7 +1693,7 @@ html
   padding-top: 16px;
   border-top: 1px solid var(--rule);
 }
-.tp-monitor-control h5 {
+.tp-monitor-control h4 {
   margin: 0 0 7px;
   color: var(--ink);
   font: 600 1rem / 1.4 var(--font-sans);
@@ -1741,10 +1741,22 @@ html
   }
 }
 
-
 /* These compact comparison labels use the body face so every locale can
    render the full CJK wording without relying on Kuramubon's limited cmap. */
 .tp-bucket-comparison .tp-subhead,
-.tp-monitor-control h5 {
+.tp-monitor-control h4 {
   font-family: var(--font-sans);
+}
+/* The two monitor labels have been h4 since the showcase moved from the home
+   page (under an h2) to the top of /features/ (under the page's h1); they
+   were h5. The h1–h4 rules of site.css would space their letters, balance
+   their lines and, in Japanese, make them weight 800: they keep the look
+   they had as h5. */
+.tp-monitor-control h4 {
+  letter-spacing: normal;
+  text-wrap: wrap;
+}
+html:lang(ja) body .tp-monitor-control h4 {
+  font-synthesis: initial;
+  font-weight: 600;
 }

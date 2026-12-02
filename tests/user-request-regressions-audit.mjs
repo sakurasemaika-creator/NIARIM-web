@@ -80,8 +80,10 @@ if (/buildCommunityMini|clonePreviewCard|workCard\(/.test(heroShowcase))
     "unused coded app/community preview builders must stay removed",
   );
 // "What you can do in NIARIM" on About is one short section that points to
-// the home page's featured tools and the Features page, where each feature
-// has its one home; it must not grow a second copy of the feature cards.
+// the featured tools and the Help page, where each feature has its one home;
+// it must not grow a second copy of the feature cards. The featured tools
+// moved from the home page to the top of /features/ (6408c30c), and About
+// links them there and to the Help page since 3b3e3254.
 if (
   (about.match(/data-about-unique-section/g) || []).length !== 1 ||
   (about.match(/data-about-unique>/g) || []).length !== 1
@@ -89,13 +91,15 @@ if (
   failures.push(
     "About must keep one consolidated feature section with one heading",
   );
+const aboutUnique =
+  about.match(/data-about-unique-section[\s\S]*?<\/section>/)?.[0] || "";
 if (
-  !about.includes('href="/#tp-unique-title"') ||
-  !about.includes('href="/features/"') ||
+  !aboutUnique.includes('href="/features/#recommended-features"') ||
+  !aboutUnique.includes('href="/help/"') ||
   /data-i18n="about\.unique\.(?:core|item)\d/.test(about)
 )
   failures.push(
-    "About feature section must point to the home featured tools and the Features page instead of repeating feature cards",
+    "About feature section must point to the featured tools on /features/ and the Help page instead of repeating feature cards",
   );
 if (
   !fixJs.includes('shot1: "canvas-v3"') ||

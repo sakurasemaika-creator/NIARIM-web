@@ -32,15 +32,14 @@ for (const width of widths) {
       await new Promise((resolve) => requestAnimationFrame(resolve));
     }
     await Promise.all(
-      images.map(
-        (img) =>
-          img.complete
-            ? Promise.resolve()
-            : new Promise((resolve) => {
-                img.addEventListener("load", resolve, { once: true });
-                img.addEventListener("error", resolve, { once: true });
-                setTimeout(resolve, 7000);
-              }),
+      images.map((img) =>
+        img.complete
+          ? Promise.resolve()
+          : new Promise((resolve) => {
+              img.addEventListener("load", resolve, { once: true });
+              img.addEventListener("error", resolve, { once: true });
+              setTimeout(resolve, 7000);
+            }),
       ),
     );
     window.scrollTo(0, 0);
@@ -84,8 +83,10 @@ for (const width of widths) {
       cardCount: section?.querySelectorAll(".tp-feature").length || 0,
       autoFillSteps: steps,
       images,
-      oldCatalogueSections: document.querySelectorAll(".feature-section").length,
-      oldNarrativeBlocks: document.querySelectorAll(".feature-narrative").length,
+      oldCatalogueSections:
+        document.querySelectorAll(".feature-section").length,
+      oldNarrativeBlocks:
+        document.querySelectorAll(".feature-narrative").length,
       leakedKey: /\b(?:top\.unique|img)\.[a-z][\w.]*/i.test(
         document.body.innerText,
       ),
@@ -111,7 +112,8 @@ for (const width of widths) {
     }
     if (state.heading !== "NIARIMのおすすめ機能")
       fail("heading-mismatch", { heading: state.heading });
-    if (state.number !== "01") fail("section-number-mismatch", { number: state.number });
+    if (state.number !== "01")
+      fail("section-number-mismatch", { number: state.number });
     const narrowDescriptions = state.descriptionCopies.filter(
       (copy) => copy.width < copy.containerWidth * 0.95,
     );
@@ -119,7 +121,8 @@ for (const width of widths) {
       fail("feature-descriptions-do-not-use-full-width", {
         descriptions: narrowDescriptions,
       });
-    if (state.cardCount < 4) fail("feature-cards-missing", { count: state.cardCount });
+    if (state.cardCount < 4)
+      fail("feature-cards-missing", { count: state.cardCount });
     if (state.autoFillSteps.join(",") !== "1,2,3,4")
       fail("auto-fill-step-order", { steps: state.autoFillSteps });
     if (state.images.length < 20)
@@ -140,11 +143,14 @@ for (const width of widths) {
   }
   if (state.leakedKey) fail("translation-key-leaked");
   if (state.mocks) fail("hand-drawn-ui-mock-visible", { count: state.mocks });
-  if (state.overflow > 2) fail("horizontal-overflow", { overflow: state.overflow });
+  if (state.overflow > 2)
+    fail("horizontal-overflow", { overflow: state.overflow });
 
   await context.close();
 }
 
 await browser.close();
-console.log(JSON.stringify({ widths, issues: issues.length, details: issues }, null, 2));
+console.log(
+  JSON.stringify({ widths, issues: issues.length, details: issues }, null, 2),
+);
 if (issues.length) process.exit(1);

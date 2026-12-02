@@ -107,15 +107,14 @@ for (const width of widths) {
       await new Promise((resolve) => requestAnimationFrame(resolve));
     }
     await Promise.all(
-      images.map(
-        (img) =>
-          img.complete
-            ? Promise.resolve()
-            : new Promise((resolve) => {
-                img.addEventListener("load", resolve, { once: true });
-                img.addEventListener("error", resolve, { once: true });
-                setTimeout(resolve, 7000);
-              }),
+      images.map((img) =>
+        img.complete
+          ? Promise.resolve()
+          : new Promise((resolve) => {
+              img.addEventListener("load", resolve, { once: true });
+              img.addEventListener("error", resolve, { once: true });
+              setTimeout(resolve, 7000);
+            }),
       ),
     );
     window.scrollTo(0, 0);

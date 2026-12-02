@@ -102,4 +102,3 @@ test("the Features page bundle carries the moved showcase in all languages", () 
     }
   }
 });
-

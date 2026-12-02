@@ -1902,16 +1902,12 @@ body:has(.capture-viewer[open]) {
 }
 /* Every numbered section heading has the same size and sits on the left,
    like the entries of one sheet (they were 4–5rem, centred in the first one,
-   and the workspace heading broke into four lines at 1440px). */
+   and the workspace heading broke into four lines at 1440px). The featured
+   tools section (.tp-unique) is not in this list: since it moved from the
+   home page to /features/ its title is the page's h1, and its h2s are the
+   names of the tools (#main .tp-feature h2, #main .tp-fill-text h2). */
 #main
-  > :is(
-    .nr-statement,
-    .tp-unique,
-    .nr-workspace,
-    .nr-plaza,
-    .nr-gallery,
-    .nr-pricing
-  )
+  > :is(.nr-statement, .nr-workspace, .nr-plaza, .nr-gallery, .nr-pricing)
   h2 {
   max-width: 30em;
   margin: 0 0 14px;
@@ -2040,7 +2036,7 @@ body:has(.capture-viewer[open]) {
   grid-template-rows: auto auto auto;
 }
 
-#main .tp-feature h3 {
+#main .tp-feature h2 {
   margin: 0;
   color: var(--ink);
   font: 400 1.125rem / 1.4 var(--font-serif);
@@ -2303,7 +2299,7 @@ body:has(.capture-viewer[open]) {
   max-width: none;
 }
 
-#main .tp-fill-text h3 {
+#main .tp-fill-text h2 {
   margin: 0;
   color: var(--ink);
   font: 400 1.125rem / 1.4 var(--font-serif);

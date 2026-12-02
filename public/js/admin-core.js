@@ -268,6 +268,7 @@
     for (
       let count = 0;
       count < (days === undefined ? TARGET_BUSINESS_DAYS : days);
+
     ) {
       day++;
       if (isBusinessDay(day)) count++;

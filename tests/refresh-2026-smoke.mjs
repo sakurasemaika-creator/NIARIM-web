@@ -153,7 +153,8 @@ try {
         log("Brand display font missing", JSON.stringify(fonts));
       if (!fonts.body.includes("HakkouMincho"))
         log("Brand body font missing", JSON.stringify(fonts));
-      // The app is on Google Play: both store links on the home page are
+      // The app is on Google Play: the store links on the home page (the
+      // hero's, the closing section's and, since 6a28ac9e, the footer's) are
       // visible links to the listing, labelled even without the badge image.
       const store = await page
         .locator("[data-play-store-link]")
@@ -170,7 +171,7 @@ try {
           })),
         );
       if (
-        store.length !== 2 ||
+        store.length !== 3 ||
         store.some(
           (link) =>
             !link.visible ||

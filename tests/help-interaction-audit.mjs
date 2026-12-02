@@ -54,14 +54,12 @@ try {
           pressure,
         );
         assert.ok(await visibleTopics.first().locator("p").isVisible());
-        const accordionWidth = await visibleTopics
-          .first()
-          .evaluate((card) => {
-            const paragraph = card.querySelector("p");
-            const cardWidth = card.getBoundingClientRect().width;
-            const paragraphWidth = paragraph.getBoundingClientRect().width;
-            return { cardWidth, paragraphWidth };
-          });
+        const accordionWidth = await visibleTopics.first().evaluate((card) => {
+          const paragraph = card.querySelector("p");
+          const cardWidth = card.getBoundingClientRect().width;
+          const paragraphWidth = paragraph.getBoundingClientRect().width;
+          return { cardWidth, paragraphWidth };
+        });
         assert.ok(
           accordionWidth.paragraphWidth >= accordionWidth.cardWidth * 0.82,
           `${language}/${mode}: accordion answer should use the available width: ${JSON.stringify(accordionWidth)}`,
@@ -196,7 +194,9 @@ try {
         // The standalone overview nav was removed. The feature introduction
         // remains at the top of its Help category, reachable from the category
         // nav; moving there must still clear a no-results search.
-        const featureJump = page.locator('.help-category-nav a[href="#help-tool"]');
+        const featureJump = page.locator(
+          '.help-category-nav a[href="#help-tool"]',
+        );
         if (mode === "sp") await featureJump.tap();
         else await featureJump.press("Enter");
         assert.equal(
