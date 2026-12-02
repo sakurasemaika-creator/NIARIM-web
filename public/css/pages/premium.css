@@ -146,7 +146,6 @@ html:lang(ja) body .premium-coin-crosslink h2 {
 }
 
 :where(
-  .intro-card,
   .spec-item,
   .news-card,
   .help-category,

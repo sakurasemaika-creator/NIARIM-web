@@ -3199,20 +3199,6 @@ h6 {
 }
 
 /* ---- from the former pages/home.css ---- */
-/* ---- Intro (NIARIMとは) ---- */
-.intro-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: var(--space-lg);
-}
-/* クリックできる要素ではないため、ホバーで動く演出は付けない
-   （クリックできると誤認させないため）。 */
-.intro-card {
-  padding: var(--space-lg);
-  background: var(--color-white);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-}
 
 /* ---- from the former pages/features.css ---- */
 
@@ -3285,13 +3271,6 @@ h6 {
   padding: var(--space-2xl) var(--space-xl);
   background: linear-gradient(135deg, var(--color-ink), #2b2950);
   color: var(--color-white);
-}
-
-#main .intro-card {
-  border: 1px solid var(--rule);
-  border-radius: var(--radius-sheet);
-  background: var(--sheet);
-  box-shadow: none;
 }
 
 /* ---- from the former pages/premium.css ---- */
@@ -3377,13 +3356,11 @@ h6 {
 .nr-enhanced .section-head h2 {
   letter-spacing: -0.025em;
 }
-.nr-enhanced :is(.intro-card, .feature-narrative-block) {
+.nr-enhanced .feature-narrative-block {
   border-radius: 13px;
   box-shadow: 0 8px 25px #2c20300a;
 }
-.nr-enhanced .intro-card {
-  border: 1px solid #eee4e8;
-}
+
 .nr-enhanced .section-head {
   margin-bottom: 26px;
 }
@@ -3840,10 +3817,10 @@ body :is(.about-hero, .help-header, .news-header, .legal-header) > p {
 body .legal-header {
   max-width: 760px;
 }
-body main :is(.pricing-card, .faq-item, .intro-card, .contact-panel) {
+body main :is(.pricing-card, .faq-item, .contact-panel) {
   box-shadow: none;
 }
-body main :is(.pricing-card, .faq-item, .intro-card, .contact-panel) {
+body main :is(.pricing-card, .faq-item, .contact-panel) {
   border-color: var(--nr-rule);
 }
 body main :is(.pricing-card, .contact-panel) {
@@ -4422,42 +4399,6 @@ main {
   grid-template-columns: minmax(0, 0.92fr) minmax(440px, 1.08fr);
   gap: clamp(3rem, 7vw, 6.5rem);
 }
-/* ---- Home information cards ---- */
-.intro-grid {
-  gap: 1rem;
-}
-
-.intro-card {
-  position: relative;
-  min-height: 100%;
-  padding: clamp(1.5rem, 2.6vw, 2.35rem);
-  background: rgba(255, 255, 255, 0.86);
-  border-color: var(--color-border);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
-  overflow: hidden;
-}
-
-.intro-card::after {
-  content: "";
-  position: absolute;
-  width: 120px;
-  height: 120px;
-  right: -54px;
-  bottom: -62px;
-  border-radius: 50%;
-  background: radial-gradient(
-    circle,
-    rgba(255, 92, 122, 0.09),
-    transparent 68%
-  );
-  pointer-events: none;
-}
-
-.intro-card .icon {
-  width: 44px;
-  height: 44px;
-  box-shadow: 0 8px 24px rgba(255, 92, 122, 0.18);
-}
 /* ---- Shared page heroes ---- */
 :where(
   .about-hero,
@@ -4673,10 +4614,6 @@ main {
 
   .section-head h2 {
     font-size: clamp(1.85rem, 9vw, 2.55rem);
-  }
-
-  .intro-card {
-    padding: 1.45rem;
   }
 
   .site-footer {
@@ -4950,7 +4887,6 @@ main {
   line-height: 1.03;
 }
 
-.intro-card,
 .spec-item,
 .pricing-card,
 .faq-item,
@@ -4961,13 +4897,11 @@ main {
   border-color: var(--niarim-line);
   border-radius: var(--niarim-radius);
 }
-.intro-card,
 .spec-item,
 .pricing-card,
 .faq-item {
   background: rgba(255, 253, 252, 0.94);
 }
-.intro-card,
 .faq-item {
   box-shadow: 0 10px 28px rgba(59, 36, 41, 0.045);
 }
@@ -4998,16 +4932,9 @@ main {
   padding-block: clamp(3.25rem, 5.5vw, 5rem);
   border-bottom: 1px solid var(--niarim-line);
 }
-.intro-card {
-  position: relative;
-  overflow: hidden;
-}
+
 /* Cards are a hairline and a surface (DESIGN.md 7); the 3px pink edge on
    every card spent the accent on repetition. */
-.intro-card::before {
-  content: none;
-}
-.intro-card::after,
 .pricing-card.is-premium::after {
   content: none;
   display: none;
@@ -5018,7 +4945,7 @@ main {
 .spec-item {
   padding: clamp(1.15rem, 2vw, 1.6rem);
 }
-/* Same as .intro-card: no pink edge on every card. */
+/* No pink edge on every card (DESIGN.md 7). */
 .spec-item::before {
   content: none;
 }
@@ -5053,7 +4980,6 @@ select:focus {
       var(--color-footer-brown) 4%
     );
   }
-  .intro-card,
   .faq-item {
     border-color: color-mix(
       in srgb,

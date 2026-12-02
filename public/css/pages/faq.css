@@ -352,7 +352,6 @@
 }
 
 :where(
-  .intro-card,
   .spec-item,
   .news-card,
   .help-category,

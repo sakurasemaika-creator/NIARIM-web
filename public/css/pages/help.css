@@ -558,7 +558,6 @@ html:lang(ja) body [data-help-card] h3[data-i18n="help.entry19.title"] {
 }
 
 :where(
-  .intro-card,
   .spec-item,
   .news-card,
   .help-category,
