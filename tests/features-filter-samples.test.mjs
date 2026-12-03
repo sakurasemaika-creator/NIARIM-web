@@ -38,10 +38,7 @@ test("unique effect-filter samples are real videos made for manual playback", ()
   }
   assert.doesNotMatch(html, /<video\b[^>]*\bautoplay\b/i);
   assert.equal((html.match(/<video\b[^>]*\bcontrols\b/g) || []).length, 13);
-  assert.equal(
-    (html.match(/<video\b[^>]*\bpreload="none"/g) || []).length,
-    13,
-  );
+  assert.equal((html.match(/<video\b[^>]*\bpreload="none"/g) || []).length, 13);
   assert.match(html, /effects\/sepia\.webp/);
   assert.match(html, /effects\/monochrome\.webp/);
   assert.doesNotMatch(
@@ -70,21 +67,18 @@ test("effect playback uses native controls without CSS-generated effects", () =>
   assert.match(css, /\.tp-effect-demo-grid/);
 });
 
-test(
-  "explicit-colour pixel art uses the same 48x32 source resolution as dithering",
-  () => {
-    assert.match(
-      html,
-      /src="\/assets\/images\/engine\/effects\/dot-color-explicit\.webp"\s+width="48"\s+height="32"/,
-    );
-    assert.doesNotMatch(
-      html,
-      /data-pixel-palette-preview|data-pixel-palette-fallback/,
-    );
-    assert.match(html, /--swatch:\s*#232943/i);
-    assert.match(html, /--swatch:\s*#fae3b0/i);
-  },
-);
+test("explicit-colour pixel art uses the same 48x32 source resolution as dithering", () => {
+  assert.match(
+    html,
+    /src="\/assets\/images\/engine\/effects\/dot-color-explicit\.webp"\s+width="48"\s+height="32"/,
+  );
+  assert.doesNotMatch(
+    html,
+    /data-pixel-palette-preview|data-pixel-palette-fallback/,
+  );
+  assert.match(html, /--swatch:\s*#232943/i);
+  assert.match(html, /--swatch:\s*#fae3b0/i);
+});
 
 test("pixel-mode tone samples are image files, not CSS approximations", () => {
   const patterns = [
@@ -99,9 +93,7 @@ test("pixel-mode tone samples are image files, not CSS approximations", () => {
   for (const pattern of patterns) {
     assert.match(
       html,
-      new RegExp(
-        `src="/assets/images/engine/pixel-tones/${pattern}\\.webp"`,
-      ),
+      new RegExp(`src="/assets/images/engine/pixel-tones/${pattern}\\.webp"`),
     );
   }
   assert.equal((html.match(/class="tp-tone-pixel-image"/g) || []).length, 7);
