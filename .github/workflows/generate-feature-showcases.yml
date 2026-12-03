@@ -7,7 +7,10 @@ on:
       - ".github/workflows/generate-feature-showcases.yml"
       - "public/assets/images/engine/filter-original.webp"
       - "public/features/index.html"
+      - "public/css/pages/home.css"
       - "public/js/features-filter-samples.js"
+      - "public/js/i18n-dict-showcase.js"
+      - "tests/features-filter-samples.test.mjs"
   workflow_dispatch:
 
 permissions:
