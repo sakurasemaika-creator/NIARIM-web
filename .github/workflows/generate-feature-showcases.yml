@@ -18,7 +18,7 @@ permissions:
 
 concurrency:
   group: real-feature-showcase-assets-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   generate:
@@ -62,9 +62,7 @@ jobs:
 
       - name: Install image optimizer and video encoder
         run: |
-          python -m pip install --disable-pip-version-check Pillow
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg
+          python -m pip install --disable-pip-version-check Pillow imageio-ffmpeg
 
       - name: Crop real app canvas captures and convert all comparisons to WebP
         shell: bash
@@ -73,6 +71,7 @@ jobs:
           from pathlib import Path
           import hashlib
           import subprocess
+          import imageio_ffmpeg
           from PIL import Image
 
           asset_dir = Path("public/assets/images/engine")
@@ -163,7 +162,7 @@ jobs:
                   im.save(poster, "WEBP", lossless=True, method=6)
               video = effect_assets / f"{name}.mp4"
               subprocess.run([
-                  "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+                  imageio_ffmpeg.get_ffmpeg_exe(), "-hide_banner", "-loglevel", "error", "-y",
                   "-framerate", "12", "-i", str(folder / "frame-%03d.png"),
                   "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
                   "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(video),
