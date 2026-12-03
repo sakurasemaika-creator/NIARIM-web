@@ -1476,7 +1476,7 @@
       "top.unique.effectFilters.heatHazeBody": "Distort the lower part of the image to create the wavering look of hot air."
     },
     "zh-Hans": {
-      "top.unique.effectFilters.body": "动态示例由NIARIM本体的FilterEngine对原始月光山谷图像实际应用滤镜，再将连续帧合成为视频。复古棕褐色和单色示例为同一引擎生成的静态图像。视频不会自动播放，可使用播放控件查看。",
+      "top.unique.effectFilters.body": "动态示例由NIARIM本体的FilterEngine对原始图片实际应用滤镜，再将连续帧合成为视频。复古棕褐色和单色示例为同一引擎生成的静态图像。视频不会自动播放，可使用播放控件查看。",
       "top.unique.effectFilters.fade": "淡入淡出",
       "top.unique.effectFilters.fadeBody": "指定帧范围，让画面逐渐过渡到指定颜色。",
       "top.unique.effectFilters.sepia": "复古棕褐色",
@@ -1501,7 +1501,7 @@
       "top.unique.effectFilters.heatHazeBody": "让画面下方产生热空气造成的景物波动效果。"
     },
     "zh-Hant": {
-      "top.unique.effectFilters.body": "動態範例由NIARIM本體的FilterEngine對原始月光山谷圖像實際套用濾鏡，再將連續影格合成影片。復古棕褐色和單色範例則是同一引擎產生的靜態圖像。影片不會自動播放，請使用播放控制項觀看。",
+      "top.unique.effectFilters.body": "動態範例由NIARIM本體的FilterEngine對原始圖像實際套用濾鏡，再將連續影格合成影片。復古棕褐色和單色範例則是同一引擎產生的靜態圖像。影片不會自動播放，請使用播放控制項觀看。",
       "top.unique.effectFilters.fade": "淡入淡出",
       "top.unique.effectFilters.fadeBody": "指定影格範圍，讓畫面逐漸過渡到指定顏色。",
       "top.unique.effectFilters.sepia": "復古棕褐色",
