@@ -1605,3 +1605,57 @@
     Object.assign(dict[entry[0]] || (dict[entry[0]] = {}), entry[1]);
   }
 })();
+
+
+// Pixel-mode tone gallery uses the built-in pattern names shown in NIARIM.
+(function () {
+  "use strict";
+  var dict = window.NIARIM_I18N_DICT || (window.NIARIM_I18N_DICT = {});
+  var labels = {
+    ja: {
+      "top.unique.tone.pixelVertical": "縦縞（1px）",
+      "top.unique.tone.pixelDiagonalStripe": "斜め縞（1px）",
+      "top.unique.tone.pixelBrick": "レンガ",
+      "top.unique.tone.pixelDither": "ディザ（8×8・31%）"
+    },
+    en: {
+      "top.unique.tone.pixelVertical": "Vertical stripes (1 px)",
+      "top.unique.tone.pixelDiagonalStripe": "Diagonal stripes (1 px)",
+      "top.unique.tone.pixelBrick": "Brick pattern",
+      "top.unique.tone.pixelDither": "Dither (8×8, 31%)"
+    },
+    "zh-Hans": {
+      "top.unique.tone.pixelVertical": "竖条纹（1px）",
+      "top.unique.tone.pixelDiagonalStripe": "斜条纹（1px）",
+      "top.unique.tone.pixelBrick": "砖块",
+      "top.unique.tone.pixelDither": "抖动（8×8，31%）"
+    },
+    "zh-Hant": {
+      "top.unique.tone.pixelVertical": "直條紋（1px）",
+      "top.unique.tone.pixelDiagonalStripe": "斜向條紋（1px）",
+      "top.unique.tone.pixelBrick": "磚塊",
+      "top.unique.tone.pixelDither": "抖動（8×8，31%）"
+    },
+    ko: {
+      "top.unique.tone.pixelVertical": "세로 줄무늬(1px)",
+      "top.unique.tone.pixelDiagonalStripe": "대각선 줄무늬(1px)",
+      "top.unique.tone.pixelBrick": "벽돌 무늬",
+      "top.unique.tone.pixelDither": "디더링(8×8, 31%)"
+    },
+    fr: {
+      "top.unique.tone.pixelVertical": "Rayures verticales (1 px)",
+      "top.unique.tone.pixelDiagonalStripe": "Rayures diagonales (1 px)",
+      "top.unique.tone.pixelBrick": "Motif brique",
+      "top.unique.tone.pixelDither": "Tramage (8×8, 31 %)"
+    },
+    es: {
+      "top.unique.tone.pixelVertical": "Rayas verticales (1 px)",
+      "top.unique.tone.pixelDiagonalStripe": "Rayas diagonales (1 px)",
+      "top.unique.tone.pixelBrick": "Ladrillos",
+      "top.unique.tone.pixelDither": "Tramado (8×8, 31 %)"
+    }
+  };
+  for (var entry of Object.entries(labels)) {
+    Object.assign(dict[entry[0]] || (dict[entry[0]] = {}), entry[1]);
+  }
+})();
