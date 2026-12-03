@@ -51,6 +51,8 @@ on:
       - "public/js/store-release-link.js"
       - "public/js/capture-viewer.js"
       - "public/js/i18n-dict-showcase.js"
+      - "public/assets/images/engine/effects/**"
+      - "public/assets/images/engine/pixel-tones/**"
       - "public/js/i18n-dict-premium.js"
       - "public/css/pages/premium.css"
       - "public/css/capture-viewer.css"
