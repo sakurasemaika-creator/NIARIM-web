@@ -45,6 +45,8 @@ jobs:
         working-directory: niarim-app
         run: flutter pub get
 
+      # The app capture test excludes the face interior before ToneEngine draws
+      # each pixel-tone sample, so all ten published images share the clean mask.
       - name: Render timeline-only effects with NIARIM FilterEngine and pixel tones with ToneEngine
         working-directory: niarim-app
         run: flutter test test/visual/feature_effect_filter_showcase_capture_test.dart --reporter expanded
