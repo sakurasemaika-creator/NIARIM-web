@@ -67,10 +67,10 @@ test("effect playback uses native controls without CSS-generated effects", () =>
   assert.match(css, /\.tp-effect-demo-grid/);
 });
 
-test("explicit-colour pixel art uses the same 48x32 source resolution as dithering", () => {
+test("explicit-colour pixel art uses the same 80px pixel resolution as dithering", () => {
   assert.match(
     html,
-    /src="\/assets\/images\/engine\/effects\/dot-color-explicit\.webp"\s+width="48"\s+height="32"/,
+    /src="\/assets\/images\/engine\/effects\/dot-color-explicit\.webp"\s+width="80"\s+height="53"/,
   );
   assert.doesNotMatch(
     html,
