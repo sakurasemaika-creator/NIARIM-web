@@ -116,9 +116,14 @@ export async function handleAccountDeletion(request, env, action) {
       method: "POST",
       headers,
       body: JSON.stringify(body),
-      redirect: "error",
+      // Workers では redirect: "error" が無効で fetch 自体が TypeError を
+      // 投げるため、上流が生きていても必ず unavailable になっていた。
+      // manual にし、3xx は上流の失敗として扱う。
+      redirect: "manual",
       signal: AbortSignal.timeout(12_000),
     });
+    if (result.status >= 300 && result.status < 400)
+      return privateResponse(502, { error: "unavailable" });
     const response = await result.json();
     const cookie =
       action === "submit" && result.status === 202

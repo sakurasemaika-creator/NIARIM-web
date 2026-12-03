@@ -11,6 +11,7 @@
     buttons.find((b) => b.classList.contains("is-active"))?.dataset
       .communityTab || "latest";
   let state = { kind: "loading", works: [] };
+  let lastAttemptAt = null;
   let requestCounter = 0;
   let playbackRequest = 0;
   let playbackMessage = null;
@@ -34,6 +35,8 @@
       count: "ブックマーク",
       reposts: "リポスト",
       title: "作品をYouTubeで開く",
+      retry: "もう一度読み込む",
+      updated: "最終確認",
     },
     en: {
       loading: "Loading published works...",
@@ -47,6 +50,8 @@
       count: "Bookmarks",
       reposts: "Reposts",
       title: "Open on YouTube",
+      retry: "Try again",
+      updated: "Last checked",
     },
     "zh-Hans": {
       hidden: "该作品已设为私密。",
@@ -58,6 +63,8 @@
       count: "收藏",
       reposts: "转发",
       title: "在 YouTube 打开",
+      retry: "重新加载",
+      updated: "上次确认",
     },
     "zh-Hant": {
       hidden: "這部作品已設為私人。",
@@ -69,6 +76,8 @@
       count: "書籤",
       reposts: "轉發",
       title: "在 YouTube 開啟",
+      retry: "重新載入",
+      updated: "上次確認",
     },
     ko: {
       hidden: "이 작품은 비공개로 전환되었습니다.",
@@ -82,6 +91,8 @@
       count: "북마크",
       reposts: "리포스트",
       title: "YouTube에서 열기",
+      retry: "다시 불러오기",
+      updated: "마지막 확인",
     },
     fr: {
       hidden: "Cette œuvre n’est plus publique.",
@@ -95,6 +106,8 @@
       count: "Favoris",
       reposts: "Repartages",
       title: "Ouvrir sur YouTube",
+      retry: "Réessayer",
+      updated: "Dernière vérification",
     },
     es: {
       hidden: "Esta obra ya no es pública.",
@@ -108,6 +121,8 @@
       count: "Marcadores",
       reposts: "Republicaciones",
       title: "Abrir en YouTube",
+      retry: "Volver a intentarlo",
+      updated: "Última comprobación",
     },
   };
   const playbackErrors = {
@@ -139,6 +154,31 @@
     const p = document.createElement("p");
     p.className = "community-live-message";
     p.textContent = copy()[kind] || copy().error;
+    if (kind === "error") {
+      // No silent dead end: let the visitor retry in place and see when
+      // the feed was last attempted, instead of only reloading the page.
+      const actions = document.createElement("span");
+      actions.className = "community-live-actions";
+      const retry = document.createElement("button");
+      retry.type = "button";
+      retry.className = "community-retry";
+      retry.textContent = copy().retry;
+      retry.addEventListener("click", () => select(current));
+      actions.append(retry);
+      if (lastAttemptAt) {
+        const updated = document.createElement("span");
+        updated.className = "community-live-updated";
+        updated.textContent =
+          copy().updated +
+          " " +
+          lastAttemptAt.toLocaleTimeString(
+            document.documentElement.lang || "ja",
+            { hour: "2-digit", minute: "2-digit" },
+          );
+        actions.append(updated);
+      }
+      p.append(actions);
+    }
     clear();
     gallery.append(p);
   }
@@ -286,6 +326,7 @@
     });
     const thisRequest = ++requestCounter;
     state = { kind: "loading", works: [] };
+    lastAttemptAt = new Date();
     render();
     fetch("/api/community?view=" + encodeURIComponent(view), {
       headers: { accept: "application/json" },

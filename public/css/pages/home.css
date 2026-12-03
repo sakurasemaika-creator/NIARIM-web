@@ -241,8 +241,11 @@
   display: block;
   max-width: min(475px, var(--measure-text));
   margin-top: 14px;
-  color: #765b64;
-  font-size: 0.82rem;
+  /* Same ink as the section body (was a pale mauve that read as grey
+     small print on the cream): the login note must be as readable as the
+     paragraph above it. */
+  color: #57444c;
+  font-size: 0.875rem;
   line-height: 1.75;
 }
 .nr-plaza p:not(.nr-kicker) {
@@ -703,8 +706,13 @@ html:lang(zh-Hant) .nr-main :is(h1, h2, h3) {
   width: 225px !important;
   max-width: 95%;
 }
+/* The device labels ("SMARTPHONE" / "PC / DEX") are shown in the gallery:
+   without them the wide, mostly-white PC capture read as a blank picture
+   next to the phone shot. */
 .nr-gallery-visual .nr-duo > .nr-device-label {
-  display: none;
+  display: block;
+  flex-basis: 100%;
+  text-align: center;
 }
 @media (max-width: 740px) {
   .nr-story-media .nr-duo > .nr-shot:not(.nr-shot--pc) {
@@ -1185,32 +1193,35 @@ html:lang(ja)
 }
 
 /* ---- from the former capture-viewer.css ---- */
+/* The "enlarge" button is a row of its own at the bottom of the card,
+   below the picture and the caption: as an overlay pill it covered the
+   capture it was meant to enlarge. */
 .nr-gallery-visual {
   position: relative;
 }
 .capture-open {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  width: 100%;
-  height: 100%;
   display: flex;
-  align-items: flex-end;
-  justify-content: flex-end;
-  padding: 0.5rem;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0.75rem 1rem;
   border: 0;
-  color: #fff;
+  border-top: 1px solid #e6dddc;
+  color: #29242d;
   background: transparent;
-  cursor: zoom-in;
+  cursor: pointer;
 }
 .capture-open > span {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.35rem;
+  min-height: 44px;
   background: #29242d;
   border: 1px solid #fff;
-  padding: 0.3rem 0.7rem;
+  padding: 0.3rem 1.1rem;
   border-radius: 2rem;
+  color: #fff;
   font: 600 0.875rem/1.4 var(--font-serif);
 }
 .capture-open .ic {
@@ -1222,7 +1233,7 @@ html:lang(ja)
 }
 .capture-open:focus-visible {
   outline: 3px solid #772c4c;
-  outline-offset: -4px;
+  outline-offset: 2px;
 }
 body:has(.capture-viewer[open]) {
   overflow: hidden;
@@ -3393,6 +3404,25 @@ body:has(.capture-viewer[open]) {
 }
 #main .tp-effect-video {
   cursor: pointer;
+}
+/* Duration badge (every sample is 2 seconds, verified from the mp4
+   headers): with preload="none" the native bar reads 0:00 until the first
+   play, so the length is stated up front. It shares the video's grid cell
+   and sits just above the control bar, and never intercepts taps. */
+#main .tp-effect-duration {
+  grid-row: 1;
+  grid-column: 1;
+  justify-self: end;
+  align-self: end;
+  z-index: 1;
+  margin: 0 10px 48px 0;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(23, 22, 28, 0.78);
+  color: #fff;
+  font: 600 0.75rem / 1.5 var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
 }
 #main .tp-effect-demo-grid figcaption {
   color: var(--ink);

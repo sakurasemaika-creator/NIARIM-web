@@ -520,9 +520,9 @@ table {
 /*
  * Price tables (2026-11 redesign): one white ruled sheet on the paper.
  * Ink text, 1px row rules, no zebra or pink rows; every number in the same
- * ink with tabular figures, right-aligned. The unit is named once in the
- * heading above the table ("引き換えに必要なオパール数"), so the unit in each
- * cell is kept for screen readers only. The pack discount is the same in
+ * ink with tabular figures, right-aligned. The unit ("オパール") is named
+ * in the heading above the table and shown small next to each number, so a
+ * cell never reads as a bare number. The pack discount is the same in
  * every column, so it is shown once; the complete pack row is marked with a
  * 2px red-pencil rule on its left edge.
  */
@@ -551,10 +551,20 @@ table {
 }
 
 #main .coins-table thead th {
+  position: sticky;
+  top: var(--header-height);
+  z-index: 2;
+  background: var(--sheet);
   border-bottom-color: var(--rule-strong);
   color: var(--ink-2);
   font: 400 var(--fs-small) / 1.4 var(--font-serif);
   letter-spacing: 0.02em;
+}
+
+/* The corner cell is both a column header and a row header: it must stay
+   above the sticky row headers and the sticky column headers. */
+#main .coins-table thead th:first-child {
+  z-index: 3;
 }
 
 /* The perk names: a column that stays at the left edge while the prices
@@ -583,12 +593,21 @@ html:lang(ja) #main .coins-table :is(thead, tbody) th:first-child {
   border-bottom: 0;
 }
 
-#main :is(.coins-unit, .coins-caption-a11y) {
+#main .coins-caption-a11y {
   position: absolute;
   width: 1px;
   height: 1px;
   overflow: hidden;
   clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* The unit is shown small next to each number (not screen-reader-only):
+   a cell with only a number gave no hint of what the number counted. */
+#main .coins-unit {
+  margin-left: 0.25em;
+  color: var(--ink-2);
+  font-size: 0.85em;
   white-space: nowrap;
 }
 

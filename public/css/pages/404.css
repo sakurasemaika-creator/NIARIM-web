@@ -2492,16 +2492,16 @@ button,
 }
 
 .error-page > div::before {
-  top: -1px;
-  left: -1px;
+  top: 0;
+  left: 0;
   border-top: 3px solid var(--color-accent);
   border-left: 3px solid var(--color-accent);
   border-radius: 24px 0 0;
 }
 
 .error-page > div::after {
-  right: -1px;
-  bottom: -1px;
+  right: 0;
+  bottom: 0;
   border-right: 3px solid var(--color-accent);
   border-bottom: 3px solid var(--color-accent);
   border-radius: 0 0 24px;
@@ -3026,23 +3026,137 @@ html[lang]
   ) {
   font-family: var(--font-sans) !important;
 }
-.font-license-access {
-  width: min(100% - 32px, 1216px);
-  margin: 0 auto;
-  padding: 0 0 6px;
-  text-align: center;
-  font-family: var(--font-sans);
-  /* The smallest text of the site (DESIGN.md 16.1). */
-  font-size: 0.875rem;
+/* ---- The normal site footer (same markup as every other page) ---- */
+/* The 404 page is a standalone bundle (one stylesheet by contract), so the
+   footer rules live here too. Keep them in sync with site.css. */
+.site-footer {
+  background: var(--color-ink);
+  color: var(--color-text-on-dark);
+  padding-block: var(--space-2xl) var(--space-lg);
 }
-.font-license-access a {
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  /* A 44px touch target (the padding above made room for it). */
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr repeat(4, minmax(0, 1fr));
+  gap: var(--space-xl);
+  padding-bottom: var(--space-xl);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-brand .brand {
+  color: var(--color-white);
+  margin-bottom: var(--space-sm);
+}
+
+.footer-brand .brand-title {
+  filter: brightness(0) invert(1);
+}
+
+.footer-brand p {
+  color: rgba(255, 255, 255, 0.66);
+  font-size: var(--fs-small);
+  max-width: 24em;
+  overflow-wrap: normal;
+  word-break: normal;
+  text-wrap: balance;
+}
+
+.footer-col h2 {
+  font-family: var(--font-sans);
+  font-size: var(--fs-small);
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.62);
+  margin-bottom: var(--space-sm);
+  letter-spacing: 0.06em;
+}
+
+.footer-col ul {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.footer-col a {
+  font-size: var(--fs-small);
+  color: rgba(255, 255, 255, 0.86);
+  transition: color var(--duration-fast) var(--ease-out);
+}
+
+.footer-col a:hover {
+  color: var(--color-sub);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  padding-top: var(--space-lg);
+  font-size: var(--fs-small);
+  color: rgba(255, 255, 255, 0.66);
+}
+
+.footer-social {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.footer-brand .footer-play-link {
+  margin-top: var(--space-md);
+}
+
+.footer-brand .footer-play-link .nr-play-badge {
+  height: 52px;
+}
+
+.footer-bottom .footer-trademark {
+  flex-basis: 100%;
+  order: 3;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.66);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
+.footer-social a {
+  width: 40px;
+  height: 40px;
   display: inline-flex;
   align-items: center;
-  min-height: 44px;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  transition: background var(--duration-fast) var(--ease-out);
+}
+
+.footer-social a:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.footer-social .ic {
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+}
+
+@media (max-width: 1023px) {
+  .footer-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 780px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
 }
 
 /* ---- from the former brand-direction-2026.css ---- */
@@ -4383,4 +4497,11 @@ a {
 
 :root:is(:lang(zh-Hans), :lang(zh-Hant)) :is(.btn, .main-nav a) {
   word-break: keep-all !important;
+}
+
+/* The 404 footer uses the readable face for its headings, like every
+   other page: the decorative face is hard to read at small sizes. This
+   must come last to win over the earlier !important font layer. */
+html body :is(.footer-col h2, .footer-col h3) {
+  font-family: var(--font-sans) !important;
 }

@@ -343,6 +343,36 @@
   text-align: center;
 }
 
+/* Error state: a retry button and the last attempt time, so a failed feed
+   is not a dead end that only a full page reload can escape. */
+.community-live-message .community-live-actions {
+  display: block;
+  margin-top: 18px;
+}
+
+.community-live-message .community-retry {
+  min-height: 44px;
+  padding: 0.55rem 1.4rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius-control);
+  background: var(--sheet);
+  color: var(--ink);
+  font: 600 var(--fs-small) / 1.5 var(--font-sans);
+  cursor: pointer;
+}
+
+.community-live-message .community-retry:hover {
+  border-color: var(--ink);
+}
+
+.community-live-message .community-live-updated {
+  display: block;
+  margin-top: 12px;
+  color: var(--ink-2);
+  font-size: var(--fs-small);
+  line-height: 1.6;
+}
+
 .community-playback-message {
   margin: 14px 0 0;
   color: var(--ink-2);

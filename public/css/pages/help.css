@@ -1073,6 +1073,14 @@ html
   max-width: none;
   margin: clamp(20px, 2.4vw, 28px) 0 0;
 }
+/* While a capture is still loading, its reserved box is a toned panel,
+   not a blank white card: the images carry width/height so the space is
+   reserved, but with a white background the wait read as an empty card. */
+#main .help-feature-intro > .autofill-captures figure img,
+#main .help-feature-intro .feature-diagram--real picture,
+#main .help-feature-intro .feature-diagram--real img {
+  background: var(--color-bg-tint);
+}
 #main .help-feature-intro > .autofill-captures figcaption {
   font-size: var(--fs-caption);
 }

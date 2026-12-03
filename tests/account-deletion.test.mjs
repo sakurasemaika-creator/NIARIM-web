@@ -100,7 +100,10 @@ test("the Worker forwards only verified-flow fields and drops the nonce after en
   assert.equal(url.href, "https://api.example.invalid/account-deletion/submit");
   assert.equal(init.headers.Authorization, "Bearer credential");
   assert.deepEqual(JSON.parse(init.body), { nonce, confirm: true });
-  assert.equal(init.redirect, "error");
+  // Workers rejects redirect: "error" (fetch throws before any network
+  // request), so the Worker must ask for "manual" and treat 3xx as a
+  // failure itself.
+  assert.equal(init.redirect, "manual");
 });
 
 test("following an opaque receipt does not forward Google identity or a cookie", async () => {

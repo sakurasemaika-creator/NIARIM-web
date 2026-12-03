@@ -108,16 +108,21 @@ export async function handleCommunityFeed(request, env, fetchPublic = fetch) {
     return json({ error: "invalid_upstream" }, 503);
   let response;
   try {
+    // Workers では redirect: "error" が無効で、fetch 自体が TypeError を
+    // 投げる（"error won't be implemented ... use manual"）。そのため
+    // 上流が生きていても必ず upstream_unavailable になっていた。
+    // manual にし、3xx は上流の失敗として扱う。
     response = await fetchPublic(endpoint.toString(), {
       method: "GET",
       headers: { accept: "application/json" },
-      redirect: "error",
+      redirect: "manual",
       signal: AbortSignal.timeout(checkingPlayback ? 10000 : 7000),
     });
   } catch (_) {
     return json({ error: "upstream_unavailable" }, 502);
   }
-  if (!response.ok) return json({ error: "upstream_unavailable" }, 502);
+  if (!response.ok || (response.status >= 300 && response.status < 400))
+    return json({ error: "upstream_unavailable" }, 502);
   try {
     const payload = await response.json();
     if (checkingPlayback) {

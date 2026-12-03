@@ -1742,7 +1742,10 @@ h4 {
   font-weight: 600;
   line-height: 1.35;
   letter-spacing: 0.01em;
-  text-wrap: balance;
+  /* pretty, not balance: balance split short headings into near-equal
+     lines and left a single phrase ("NIARIMの") alone on the first line
+     in narrow columns. pretty breaks at phrase boundaries instead. */
+  text-wrap: pretty;
 }
 
 p {
@@ -2013,9 +2016,14 @@ p {
   transform: rotate(-45deg);
 }
 @media (max-width: 900px) {
+  /* Language switch sits at the top of the drawer, not buried after the
+     links and the download button, so it is visible without scrolling. */
   .lang-dropdown {
-    order: 3;
-    margin-top: var(--space-sm);
+    order: -1;
+    margin-top: 0;
+    margin-bottom: var(--space-sm);
+    padding-bottom: var(--space-sm);
+    border-bottom: 1px solid var(--rule);
   }
 
   .lang-menu {
@@ -2260,12 +2268,15 @@ p {
   position: relative;
 }
 /* ---- Reveal animation hooks（animations.jsが操作） ---- */
+/* Start at 0.6 opacity (not 0) and finish in 0.2s: headings, tabs and
+   prices must stay readable from the first paint instead of sitting in
+   pale grey for most of a 760ms fade. */
 .reveal {
-  opacity: 0;
+  opacity: 0.6;
   transform: translateY(24px);
   transition:
-    opacity var(--duration-slow) var(--ease-out),
-    transform var(--duration-slow) var(--ease-out);
+    opacity 0.2s var(--ease-out),
+    transform 0.2s var(--ease-out);
 }
 
 .reveal.is-visible {
@@ -2274,10 +2285,12 @@ p {
 }
 /* .reveal内の見出しは、ブロック全体のフェード＋スライドに加えて
    左から右へワイプするような見え方にする（clip-pathで開いていく）。
-   ディセンダー(g/y等)が欠けないよう下側は少し余裕を持たせる。 */
+   ディセンダー(g/y等)が欠けないよう下側は少し余裕を持たせる。
+   開始時は右端30%だけを隠す：完全に隠すと遷移直後に見出しが読めない
+   ため、0.2sの短いワイプに留める。 */
 .reveal h2 {
-  clip-path: inset(0 100% -0.2em 0);
-  transition: clip-path var(--duration-slow) var(--ease-out) 0.12s;
+  clip-path: inset(0 30% -0.2em 0);
+  transition: clip-path 0.2s var(--ease-out);
 }
 
 .reveal.is-visible h2 {
@@ -2534,7 +2547,7 @@ p {
    定義し、ここでは初期状態のopacity/transformのみを設定する。
    全ページ共通で使うため features.css ではなく common.css に置く。 */
 .stagger-grid > * {
-  opacity: 0;
+  opacity: 0.6;
   transform: translateY(14px);
 }
 
@@ -2605,8 +2618,12 @@ p {
   background: color-mix(in srgb, var(--color-accent) 26%, white);
 }
 
-:where(h1, h2, h3) {
+:where(h1) {
   text-wrap: balance;
+}
+
+:where(h2, h3) {
+  text-wrap: pretty;
 }
 @media (hover: hover) and (pointer: fine) {
   /* Navigation: a short drawn underline communicates location/intent without
@@ -3986,13 +4003,18 @@ html:lang(ja)
     scroll-behavior: auto !important;
   }
 }
-/* Japanese headings are balanced, not "pretty": Chrome's pretty wrapping
-   still left one phrase alone on the last line of short headings at phone
-   widths (「NIARIMでできる／こと」, 「無料版とプレミアムの／違い」). */
+/* Japanese headings: h1 stays balanced, but h2–h6 use "pretty".
+   Balance split short headings into near-equal lines and left a single
+   phrase alone on the first line in narrow columns (「NIARIMの」／
+   「ブックマークランキング」); pretty breaks at phrase boundaries
+   instead (「NIARIMのブックマーク」／「ランキング」). */
 html:lang(ja) body main :is(h1, h2, h3, h4, h5, h6),
 html:lang(ja) body :is(.footer-col h2, .section-title, .feature-title) {
   letter-spacing: 0.018em !important;
   line-height: 1.36;
+  text-wrap: pretty;
+}
+html:lang(ja) body main h1 {
   text-wrap: balance;
 }
 html body .site-header :is(a, button) {
@@ -4757,6 +4779,10 @@ main {
 :where(h1, h2, h3, h4) {
   color: var(--color-footer-brown);
   letter-spacing: -0.018em;
+  text-wrap: pretty;
+}
+
+:where(h1) {
   text-wrap: balance;
 }
 
@@ -5757,4 +5783,23 @@ html body .site-footer::before {
    size (it was 16px under 17–19px text). */
 #main .support-next p {
   font-size: var(--fs-body);
+}
+
+/* Decorative face (Kuramubon) is kept for large display headings only.
+   Card, footer and table headings use the readable face (HakkouMincho):
+   at small sizes the distressed strokes made 「ン／ソ」「全」「の」 hard
+   to tell apart. !important and a higher-specificity selector are needed
+   to win over the earlier !important font layers. */
+html
+  body
+  :is(
+    .nr-gallery-meta h3,
+    .community-card .meta h3,
+    .feature-title,
+    .footer-col h2,
+    .footer-col h3,
+    #main .coins-table thead th,
+    #main .coins-table tbody th
+  ) {
+  font-family: var(--font-sans) !important;
 }

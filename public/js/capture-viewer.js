@@ -62,14 +62,16 @@
 
     for (const card of gallery.querySelectorAll(".nr-gallery-item")) {
       const heading = card.querySelector("h3");
-      const visual = card.querySelector(".nr-gallery-visual");
       const name = card.querySelector("[data-capture]").dataset.capture;
       const button = template.content.firstElementChild.cloneNode(true);
       const label = button.querySelector("[data-i18n]");
       heading.id = "capture-name-" + name;
       label.id = "capture-action-" + name;
       button.setAttribute("aria-labelledby", label.id + " " + heading.id);
-      visual.append(button);
+      // The button sits below the picture (a row of its own at the bottom
+      // of the card), not as a pill over the picture: the overlay covered
+      // the capture it was meant to enlarge.
+      card.append(button);
       button.addEventListener("click", () => {
         trigger = button;
         currentDevice = window.matchMedia("(max-width: 740px)").matches

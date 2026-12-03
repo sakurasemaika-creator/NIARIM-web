@@ -50,6 +50,19 @@
   padding-block: var(--space-xl) var(--space-lg);
 }
 
+/* The list is short (one article so far): pin the footer to the bottom
+   of the viewport instead of leaving a blank gap under it. */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+body > main {
+  flex: 1 0 auto;
+}
+
 .news-header h1 {
   font-size: var(--fs-h1);
 }
