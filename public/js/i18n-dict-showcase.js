@@ -1451,7 +1451,7 @@
       "top.unique.effectFilters.heatHazeBody": "画面の下側に、熱で景色が揺らぐような効果を加えます。"
     },
     en: {
-      "top.unique.effectFilters.body": "These samples were rendered by NIARIM's FilterEngine from the original artwork, then assembled from its consecutive output frames. Videos do not autoplay; use each player's controls to watch.",
+      "top.unique.effectFilters.body": "These samples were rendered by NIARIM’s FilterEngine from the original artwork, then assembled from its consecutive output frames. Videos do not autoplay; use each player's controls to watch.",
       "top.unique.effectFilters.fade": "Fade",
       "top.unique.effectFilters.fadeBody": "Set a frame range and gradually blend the image into the selected colour.",
       "top.unique.effectFilters.sepia": "Sepia",
