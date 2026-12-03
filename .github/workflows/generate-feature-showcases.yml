@@ -170,15 +170,17 @@ jobs:
               with Image.open(source) as im:
                   im.save(effect_assets / f"{name}.webp", "WEBP", lossless=True, method=6)
 
-          # The explicit-colour pixel-art output is rendered at the same
-          # 48 x 32 source resolution as the neighbouring dithering examples.
+          # FilterEngine processes the original 480x320 scene with 6px
+          # pixel cells. Publish it at 80px wide, matching the adjacent
+          # dither sample's effective pixel resolution.
           pixel_source = effect_source / "dot-color-explicit.png"
           if not pixel_source.is_file() or pixel_source.stat().st_size == 0:
               raise SystemExit(f"Missing explicit-palette FilterEngine sample: {pixel_source}")
           with Image.open(pixel_source) as im:
-              if im.size != (48, 32):
-                  raise SystemExit(f"Expected 48x32 explicit-palette sample, got {im.size}")
-              im.save(effect_assets / "dot-color-explicit.webp", "WEBP", lossless=True, method=6)
+              if im.size != (480, 320):
+                  raise SystemExit(f"Expected 480x320 FilterEngine output, got {im.size}")
+              pixel_image = im.resize((80, 53), Image.Resampling.NEAREST)
+              pixel_image.save(effect_assets / "dot-color-explicit.webp", "WEBP", lossless=True, method=6)
 
           # Pixel-mode tone images all use the shared app line-art sample and
           # the app's ToneEngine, with actual built-in 1-bit tone textures.
@@ -197,7 +199,7 @@ jobs:
 
           print(
               "Created 8 Bucket Fill comparisons, 12 monitor comparisons, "
-              "13 FilterEngine MP4 clips, 2 FilterEngine stills, one 48x32 "
+              "13 FilterEngine MP4 clips, 2 FilterEngine stills, one 80x53 "
               "explicit-palette pixel sample, and 7 ToneEngine pixel-tone images."
           )
           PY
