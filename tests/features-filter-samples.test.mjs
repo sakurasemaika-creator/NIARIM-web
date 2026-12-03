@@ -41,16 +41,28 @@ test("unique effect-filter samples are real videos made for manual playback", ()
   assert.equal((html.match(/<video\b[^>]*\bpreload="none"/g) || []).length, 13);
   assert.match(html, /effects\/sepia\.webp/);
   assert.match(html, /effects\/monochrome\.webp/);
-  assert.doesNotMatch(html, /data-effect-toggle|data-effect-demo|tp-effect-demo__overlay/);
+  assert.doesNotMatch(
+    html,
+    /data-effect-toggle|data-effect-demo|tp-effect-demo__overlay/,
+  );
 });
 
 test("effect playback uses native controls without CSS-generated effects", () => {
-  assert.match(script, /querySelectorAll\("#tool-effect-filters \.tp-effect-video"\)/);
+  assert.match(
+    script,
+    /querySelectorAll\("#tool-effect-filters \.tp-effect-video"\)/,
+  );
   assert.match(script, /video\.addEventListener\("play"/);
   assert.match(script, /other\.pause\(\)/);
   assert.match(script, /video\.pause\(\)/);
-  assert.doesNotMatch(script, /classList\.toggle|requestAnimationFrame|canvas|getContext/);
-  assert.doesNotMatch(css, /tp-effect-demo__overlay|tp-rain-fall|tp-noise-shift|@keyframes tp-/);
+  assert.doesNotMatch(
+    script,
+    /classList\.toggle|requestAnimationFrame|canvas|getContext/,
+  );
+  assert.doesNotMatch(
+    css,
+    /tp-effect-demo__overlay|tp-rain-fall|tp-noise-shift|@keyframes tp-/,
+  );
   assert.match(css, /\.tp-effect-video/);
   assert.match(css, /\.tp-effect-demo-grid/);
 });
@@ -60,13 +72,24 @@ test("explicit-colour pixel art uses the same 48x32 source resolution as ditheri
     html,
     /src="\/assets\/images\/engine\/effects\/dot-color-explicit\.webp"\s+width="48"\s+height="32"/,
   );
-  assert.doesNotMatch(html, /data-pixel-palette-preview|data-pixel-palette-fallback/);
+  assert.doesNotMatch(
+    html,
+    /data-pixel-palette-preview|data-pixel-palette-fallback/,
+  );
   assert.match(html, /--swatch:\s*#232943/i);
   assert.match(html, /--swatch:\s*#fae3b0/i);
 });
 
 test("pixel-mode tone samples are image files, not CSS approximations", () => {
-  const patterns = ["checker", "grid", "scatter", "stripe", "diagonal", "dither", "sand"];
+  const patterns = [
+    "checker",
+    "grid",
+    "scatter",
+    "stripe",
+    "diagonal",
+    "dither",
+    "sand",
+  ];
   for (const pattern of patterns) {
     assert.match(
       html,
@@ -80,7 +103,10 @@ test("pixel-mode tone samples are image files, not CSS approximations", () => {
 
 test("all seven languages describe the app-rendered effect samples", () => {
   for (const language of ["ja", "en", "zh-Hans", "zh-Hant", "ko", "fr", "es"]) {
-    assert.match(dictionary, new RegExp(`(?:^|\\n)\\s*${language}:|"${language}":`));
+    assert.match(
+      dictionary,
+      new RegExp(`(?:^|\\n)\\s*${language}:|"${language}":`),
+    );
   }
   for (const key of [
     "top.unique.effectFilters.body",
