@@ -16,6 +16,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: real-feature-showcase-assets-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -222,6 +226,8 @@ jobs:
             exit 0
           fi
           git commit -m "Add FilterEngine effect videos and pixel tone samples"
+          git fetch origin dev_branch
+          git rebase origin/dev_branch
           git push origin HEAD:dev_branch
 
       - name: Upload source PNGs and optimized WebP comparisons
