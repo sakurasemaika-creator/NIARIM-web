@@ -198,7 +198,8 @@ jobs:
               with Image.open(source) as im:
                   if im.size != (48, 48):
                       raise SystemExit(f"Expected 48x48 ToneEngine sample for {name}, got {im.size}")
-              im.save(pixel_tone_assets / f"{name}-48-v1.webp", "WEBP", lossless=True, method=6)
+                  im.load()
+                  im.save(pixel_tone_assets / f"{name}-48-v1.webp", "WEBP", lossless=True, method=6)
               pixel_tone_hashes.add(hashlib.sha256(source.read_bytes()).hexdigest())
           if len(pixel_tone_hashes) != len(pixel_tone_names):
               raise SystemExit("Pixel-mode ToneEngine samples are not all distinct")
