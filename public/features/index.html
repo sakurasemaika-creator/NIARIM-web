@@ -1243,7 +1243,13 @@
           <div class="tp-fill-text">
             <h2 data-i18n="top.unique.effectFilters.title">演出フィルター</h2>
             <p data-i18n="top.unique.effectFilters.body">
-              動画はアプリに付属する元画像にNIARIM本体のFilterEngineを適用して生成した連続フレームをつないだものです。セピアとモノクロは同じエンジンで生成した静止画です。動画は自動再生せず、再生ボタンを押して確認できます。
+              動画はNIARIM本体のFilterEngineで「月明りの谷」に演出フィルターを適用し、生成した連続フレームをつないだものです。自動再生はせず、各動画の再生ボタンから確認できます。
+            </p>
+            <p
+              class="tp-effect-color-adjustment"
+              data-i18n="top.unique.effectFilters.colorAdjustmentBody"
+            >
+              色調調整（彩度・明度・コントラスト）、トーンカーブ、レベル補正など、画面全体の色や明暗を調整する演出フィルターもあります。フレーム範囲を指定して適用できます。
             </p>
           </div>
           <ul class="tp-effect-demo-grid">
@@ -1325,32 +1331,7 @@
                 data-i18n="top.unique.effectFilters.fogBody"
               ></p>
             </li>
-            <li>
-              <figure>
-                <video
-                  class="tp-effect-video"
-                  controls
-                  loop
-                  playsinline
-                  preload="none"
-                  poster="/assets/images/engine/effects/noise-filmGrain.webp"
-                  aria-label="演出フィルターのnoise-filmGrainサンプル"
-                  data-i18n-attr="aria-label:top.unique.effectFilters.noiseFilmGrain"
-                >
-                  <source
-                    src="/assets/images/engine/effects/noise-filmGrain.mp4"
-                    type="video/mp4"
-                  />
-                </video>
-                <figcaption data-i18n="top.unique.effectFilters.noiseFilmGrain">
-                  動くノイズ：フィルムグレイン
-                </figcaption>
-              </figure>
-              <p
-                class="tp-effect-description"
-                data-i18n="top.unique.effectFilters.noiseBody"
-              ></p>
-            </li>
+
             <li>
               <figure>
                 <video
@@ -1379,34 +1360,7 @@
                 data-i18n="top.unique.effectFilters.noiseBody"
               ></p>
             </li>
-            <li>
-              <figure>
-                <video
-                  class="tp-effect-video"
-                  controls
-                  loop
-                  playsinline
-                  preload="none"
-                  poster="/assets/images/engine/effects/noise-colorNoise.webp"
-                  aria-label="演出フィルターのnoise-colorNoiseサンプル"
-                  data-i18n-attr="aria-label:top.unique.effectFilters.noiseColorNoise"
-                >
-                  <source
-                    src="/assets/images/engine/effects/noise-colorNoise.mp4"
-                    type="video/mp4"
-                  />
-                </video>
-                <figcaption
-                  data-i18n="top.unique.effectFilters.noiseColorNoise"
-                >
-                  動くノイズ：カラーノイズ
-                </figcaption>
-              </figure>
-              <p
-                class="tp-effect-description"
-                data-i18n="top.unique.effectFilters.noiseBody"
-              ></p>
-            </li>
+
             <li>
               <figure>
                 <video
@@ -1589,48 +1543,8 @@
                 data-i18n="top.unique.effectFilters.heatHazeBody"
               ></p>
             </li>
-            <li>
-              <figure>
-                <img
-                  class="tp-effect-still"
-                  src="/assets/images/engine/effects/sepia.webp"
-                  width="480"
-                  height="320"
-                  alt="演出フィルターのsepiaサンプル"
-                  data-i18n-attr="alt:top.unique.effectFilters.sepia"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <figcaption data-i18n="top.unique.effectFilters.sepia">
-                  セピア
-                </figcaption>
-              </figure>
-              <p
-                class="tp-effect-description"
-                data-i18n="top.unique.effectFilters.sepiaBody"
-              ></p>
-            </li>
-            <li>
-              <figure>
-                <img
-                  class="tp-effect-still"
-                  src="/assets/images/engine/effects/monochrome.webp"
-                  width="480"
-                  height="320"
-                  alt="演出フィルターのmonochromeサンプル"
-                  data-i18n-attr="alt:top.unique.effectFilters.monochrome"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <figcaption data-i18n="top.unique.effectFilters.monochrome">
-                  モノクロ
-                </figcaption>
-              </figure>
-              <p
-                class="tp-effect-description"
-                data-i18n="top.unique.effectFilters.monochromeBody"
-              ></p>
-            </li>
+
+
           </ul>
         </div>
 
