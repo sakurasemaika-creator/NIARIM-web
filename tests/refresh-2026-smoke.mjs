@@ -503,6 +503,9 @@ try {
       ),
       imageCount: images.length,
       failedImages: images.filter((image) => image.naturalWidth <= 0).length,
+      failedImageSources: images
+        .filter((image) => image.naturalWidth <= 0)
+        .map((image) => image.currentSrc || image.src),
       oldCatalogue: document.querySelectorAll(".feature-section").length,
       overflow: document.documentElement.scrollWidth - innerWidth,
     };
