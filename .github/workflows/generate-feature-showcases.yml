@@ -71,6 +71,7 @@ jobs:
         run: |
           python - <<'PY'
           from pathlib import Path
+          import hashlib
           import subprocess
           from PIL import Image
 
@@ -182,12 +183,13 @@ jobs:
               pixel_image = im.resize((80, 53), Image.Resampling.NEAREST)
               pixel_image.save(effect_assets / "dot-color-explicit.webp", "WEBP", lossless=True, method=6)
 
-          # Pixel-mode tone images all use the shared app line-art sample and
-          # the app's ToneEngine, with actual built-in 1-bit tone textures.
+          # Pixel-mode tone images use the same line-art sample as the halftone
+          # and crosshatch examples. ToneEngine generates each built-in pattern.
           pixel_tone_source = Path("niarim-app/build/feature-tone-captures")
           pixel_tone_assets = asset_dir / "pixel-tones"
           pixel_tone_assets.mkdir(parents=True, exist_ok=True)
           pixel_tone_names = ["checker", "grid", "scatter", "stripe", "diagonal", "dither", "sand"]
+          pixel_tone_hashes = set()
           for name in pixel_tone_names:
               source = pixel_tone_source / f"pixel-tone-{name}.png"
               if not source.is_file() or source.stat().st_size == 0:
@@ -196,6 +198,9 @@ jobs:
                   if im.size != (346, 464):
                       raise SystemExit(f"Unexpected pixel tone dimensions for {name}: {im.size}")
                   im.save(pixel_tone_assets / f"{name}.webp", "WEBP", lossless=True, method=6)
+              pixel_tone_hashes.add(hashlib.sha256(source.read_bytes()).hexdigest())
+          if len(pixel_tone_hashes) != len(pixel_tone_names):
+              raise SystemExit("Pixel-mode ToneEngine samples are not all distinct")
 
           print(
               "Created 8 Bucket Fill comparisons, 12 monitor comparisons, "
