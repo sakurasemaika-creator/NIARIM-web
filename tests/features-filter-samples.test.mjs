@@ -78,10 +78,10 @@ test("effect playback uses native controls without CSS-generated effects", () =>
   assert.match(css, /\.tp-effect-demo-grid/);
 });
 
-test("explicit-colour pixel art uses the dot-count source aspect and 80px resolution", () => {
+test("explicit-colour pixel art uses the dot-count source and exactly 48x48 pixels", () => {
   assert.match(
     html,
-    /src="\/assets\/images\/engine\/effects\/dot-color-explicit\.webp"\s+width="80"\s+height="80"/,
+    /src="\/assets\/images\/engine\/effects\/dot-color-explicit\.webp"\s+width="48"\s+height="48"/,
   );
   assert.doesNotMatch(
     html,
@@ -89,6 +89,26 @@ test("explicit-colour pixel art uses the dot-count source aspect and 80px resolu
   );
   assert.match(html, /--swatch:\s*#232943/i);
   assert.match(html, /--swatch:\s*#fae3b0/i);
+});
+
+test("dot-count and specified-colour samples are one paired pixel-art group", () => {
+  assert.match(html, /class="tp-dot-options"/);
+  assert.match(html, /class="tp-dot-option tp-dot-option--count"/);
+  assert.match(html, /class="tp-dot-option tp-dot-option--palette"/);
+  assert.doesNotMatch(html, /ドット絵：色を指定する/);
+  assert.match(html, /class="tp-palette-demo tp-palette-demo--pixel"/);
+  assert.match(css, /\.tp-dot-options\s*\{/);
+  assert.match(css, /\.tp-palette-demo--pixel/);
+});
+
+test("filter overview and difference appear before the drawing-filter section", () => {
+  const overview = html.indexOf('id="tool-filter-overview"');
+  const difference = html.indexOf('id="tp-filter-difference-title"');
+  const drawing = html.indexOf('id="tool-filters"');
+  assert.ok(overview >= 0 && difference > overview && drawing > difference);
+  assert.match(html, /data-i18n="top\.unique\.filterOverview\.body"/);
+  assert.match(dictionary, /"top\.unique\.filterOverview\.title"/);
+  assert.match(dictionary, /"top\.unique\.filterOverview\.body"/);
 });
 
 test("pixel-mode tone samples are image files, not CSS approximations", () => {
@@ -123,6 +143,12 @@ test("all seven languages describe the app-rendered effect samples", () => {
     );
   }
   for (const key of [
+    "top.unique.filterOverview.title",
+    "top.unique.filterOverview.body",
+    "top.unique.dots.body",
+    "top.unique.pixelColor.title",
+    "top.unique.pixelColor.body",
+    "top.unique.pixelColor.alt",
     "top.unique.effectFilters.body",
     "top.unique.effectFilters.fade",
     "top.unique.effectFilters.colorAdjustmentBody",
