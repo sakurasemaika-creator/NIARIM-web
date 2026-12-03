@@ -3414,3 +3414,67 @@ body:has(.capture-viewer[open]) {
   color: var(--ink-2);
   font: 400 var(--fs-small) / 1.7 var(--font-sans);
 }
+
+
+/* Dot-count and explicit-palette modes are two choices within one pixel-art
+   group. Keep them side by side on wider screens, and stack on phones. */
+#main .tp-dot-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(24px, 3vw, 40px);
+  margin-top: clamp(24px, 3vw, 36px);
+}
+#main .tp-dot-option {
+  min-width: 0;
+}
+#main .tp-dot-option > .tp-subhead {
+  margin-top: 0;
+}
+#main .tp-dot-option .tp-dots-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+#main .tp-palette-demo--pixel {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(12px, 2vw, 22px);
+  max-width: none;
+}
+#main .tp-palette-demo--pixel .tp-palette-preview img {
+  aspect-ratio: 1;
+  width: 100%;
+  max-width: 192px;
+  margin-inline: auto;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+#main .tp-filter-overview {
+  margin-top: clamp(40px, 5vw, 64px);
+}
+#main .tp-filter-overview > .tp-fill-text > p {
+  max-width: 48em;
+}
+@media (max-width: 640px) {
+  #main .tp-dot-options {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+  #main .tp-palette-demo--pixel {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    max-width: 480px;
+  }
+  #main .tp-palette-demo--pixel .tp-color-swatches {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 420px) {
+  #main .tp-palette-demo--pixel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #main .tp-palette-demo--pixel .tp-palette-preview img {
+    max-width: 180px;
+  }
+  #main .tp-palette-demo--pixel .tp-color-swatches {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
