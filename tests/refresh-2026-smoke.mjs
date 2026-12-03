@@ -505,8 +505,17 @@ try {
           .filter(Boolean).length
       : 0;
     const faceEdgeDots = [
-      [12, 15], [35, 15], [12, 17], [12, 18], [13, 18], [35, 18],
-      [13, 19], [14, 19], [34, 19], [14, 20], [15, 20],
+      [12, 15],
+      [35, 15],
+      [12, 17],
+      [12, 18],
+      [13, 18],
+      [35, 18],
+      [13, 19],
+      [14, 19],
+      [34, 19],
+      [14, 20],
+      [15, 20],
     ];
     const faceToneLeaks = pixelToneImages.flatMap((image) => {
       if (image.naturalWidth !== 48 || image.naturalHeight !== 48) {
