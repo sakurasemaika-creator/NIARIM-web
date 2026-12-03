@@ -495,15 +495,13 @@ try {
     const section = document.querySelector("#recommended-features");
     const images = [...(section?.querySelectorAll("img") || [])];
     const pixelToneGrid = section?.querySelector(".tp-pixel-tone-grid");
-    const pixelToneImages = [
-      ...(pixelToneGrid?.querySelectorAll("img") || []),
-    ];
+    const pixelToneImages = [...(pixelToneGrid?.querySelectorAll("img") || [])];
     const pixelColorImage = section?.querySelector(
       ".tp-palette-demo--pixel .tp-palette-preview img",
     );
     const pixelToneColumns = pixelToneGrid
-      ? getComputedStyle(pixelToneGrid)
-          .gridTemplateColumns.split(" ")
+      ? getComputedStyle(pixelToneGrid).gridTemplateColumns
+          .split(" ")
           .filter(Boolean).length
       : 0;
     return {
