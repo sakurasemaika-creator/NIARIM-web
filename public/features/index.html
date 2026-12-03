@@ -194,7 +194,9 @@
               >
             </li>
             <li>
-              <a href="#tool-filter-overview" data-i18n="top.unique.filterOverview.title"
+              <a
+                href="#tool-filter-overview"
+                data-i18n="top.unique.filterOverview.title"
                 >フィルター</a
               >
             </li>
@@ -817,7 +819,7 @@
           </ul>
         </div>
 
-                <section class="tp-filter-overview" id="tool-filter-overview">
+        <section class="tp-filter-overview" id="tool-filter-overview">
           <div class="tp-fill-text">
             <h2 data-i18n="top.unique.filterOverview.title">フィルター</h2>
             <p data-i18n="top.unique.filterOverview.body">
@@ -861,7 +863,7 @@
           </section>
         </section>
 
-<div class="tp-filters" id="tool-filters">
+        <div class="tp-filters" id="tool-filters">
           <div class="tp-fill-text">
             <h2 data-i18n="top.unique.filters.title">描画フィルター</h2>
             <p data-i18n="top.unique.filters.body">
@@ -1087,121 +1089,127 @@
               </div>
             </section>
           </div>
-        <div class="tp-dot-options">
-          <section class="tp-dot-option tp-dot-option--count">
-          <h3 class="tp-subhead" data-i18n="top.unique.dots.title">
-            ドット絵：ドット数を指定
-          </h3>
-          <p class="tp-subnote" data-i18n="top.unique.dots.body">
-            ドット数を指定すると、キャンバスの解像度に関係なく、横と縦のドット数を自由に決められます。下は同じ絵を横48ドットと横24ドットにしたものです（色は元のまま）。
-          </p>
-          <ul class="tp-filter-grid tp-pixel-grid tp-dots-grid">
-            <li>
-              <figure>
-                <img
-                  src="/assets/images/engine/filter-original.webp"
-                  width="400"
-                  height="400"
-                  alt=""
-                  loading="lazy"
-                  decoding="async"
-                />
-                <figcaption data-i18n="top.unique.filters.original">
-                  元の絵
-                </figcaption>
-              </figure>
-            </li>
-            <li>
-              <figure>
-                <img
-                  class="is-pixel"
-                  src="/assets/images/engine/pixel-dots-48-v2.webp"
-                  width="48"
-                  height="48"
-                  alt=""
-                  loading="lazy"
-                  decoding="async"
-                />
-                <figcaption data-i18n="top.unique.dots.d48">
-                  横48×縦48ドット
-                </figcaption>
-              </figure>
-            </li>
-            <li>
-              <figure>
-                <img
-                  class="is-pixel"
-                  src="/assets/images/engine/pixel-dots-24-v2.webp"
-                  width="24"
-                  height="24"
-                  alt=""
-                  loading="lazy"
-                  decoding="async"
-                />
-                <figcaption data-i18n="top.unique.dots.d24">
-                  横24×縦24ドット
-                </figcaption>
-              </figure>
-            </li>
-          </ul>
-          </section>
-          <section class="tp-dot-option tp-dot-option--palette">
-          <h3 class="tp-subhead" data-i18n="top.unique.pixelColor.title">
-            色を指定
-          </h3>
-          <p class="tp-subnote" data-i18n="top.unique.pixelColor.body">
-            「色を指定する」で色を選ぶと、指定した色だけでドット絵に変換できます。下は6色を指定した例です。
-          </p>
-          <div class="tp-palette-demo">
-            <figure class="tp-palette-preview">
-              <img
-                src="/assets/images/engine/effects/dot-color-explicit.webp"
-                width="48"
-                height="48"
-                alt="指定した6色で変換したドット絵の見本"
-                data-i18n-attr="alt:top.unique.pixelColor.alt"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption data-i18n="top.unique.pixelColor.alt">
-                6色を指定して変換したドット絵
-              </figcaption>
-            </figure>
-            <div class="tp-palette-info">
-              <p
-                class="tp-brush-label"
-                data-i18n="top.unique.pixelColor.paletteLabel"
-              >
-                この例で指定した色
+          <div class="tp-dot-options">
+            <section class="tp-dot-option tp-dot-option--count">
+              <h3 class="tp-subhead" data-i18n="top.unique.dots.title">
+                ドット絵：ドット数を指定
+              </h3>
+              <p class="tp-subnote" data-i18n="top.unique.dots.body">
+                ドット数を指定すると、キャンバスの解像度に関係なく、横と縦のドット数を自由に決められます。下は同じ絵を横48ドットと横24ドットにしたものです（色は元のまま）。
               </p>
-              <ul
-                class="tp-color-swatches"
-                aria-label="使用した6色"
-                data-i18n-attr="aria-label:top.unique.pixelColor.paletteLabel"
-              >
+              <ul class="tp-filter-grid tp-pixel-grid tp-dots-grid">
                 <li>
-                  <span style="--swatch: #232943"></span><code>#232943</code>
+                  <figure>
+                    <img
+                      src="/assets/images/engine/filter-original.webp"
+                      width="400"
+                      height="400"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption data-i18n="top.unique.filters.original">
+                      元の絵
+                    </figcaption>
+                  </figure>
                 </li>
                 <li>
-                  <span style="--swatch: #55506c"></span><code>#55506C</code>
+                  <figure>
+                    <img
+                      class="is-pixel"
+                      src="/assets/images/engine/pixel-dots-48-v2.webp"
+                      width="48"
+                      height="48"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption data-i18n="top.unique.dots.d48">
+                      横48×縦48ドット
+                    </figcaption>
+                  </figure>
                 </li>
                 <li>
-                  <span style="--swatch: #9a6481"></span><code>#9A6481</code>
-                </li>
-                <li>
-                  <span style="--swatch: #d48b8f"></span><code>#D48B8F</code>
-                </li>
-                <li>
-                  <span style="--swatch: #f2bf9d"></span><code>#F2BF9D</code>
-                </li>
-                <li>
-                  <span style="--swatch: #fae3b0"></span><code>#FAE3B0</code>
+                  <figure>
+                    <img
+                      class="is-pixel"
+                      src="/assets/images/engine/pixel-dots-24-v2.webp"
+                      width="24"
+                      height="24"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <figcaption data-i18n="top.unique.dots.d24">
+                      横24×縦24ドット
+                    </figcaption>
+                  </figure>
                 </li>
               </ul>
-            </div>
+            </section>
+            <section class="tp-dot-option tp-dot-option--palette">
+              <h3 class="tp-subhead" data-i18n="top.unique.pixelColor.title">
+                色を指定
+              </h3>
+              <p class="tp-subnote" data-i18n="top.unique.pixelColor.body">
+                「色を指定する」で色を選ぶと、指定した色だけでドット絵に変換できます。下は6色を指定した例です。
+              </p>
+              <div class="tp-palette-demo">
+                <figure class="tp-palette-preview">
+                  <img
+                    src="/assets/images/engine/effects/dot-color-explicit.webp"
+                    width="48"
+                    height="48"
+                    alt="指定した6色で変換したドット絵の見本"
+                    data-i18n-attr="alt:top.unique.pixelColor.alt"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <figcaption data-i18n="top.unique.pixelColor.alt">
+                    6色を指定して変換したドット絵
+                  </figcaption>
+                </figure>
+                <div class="tp-palette-info">
+                  <p
+                    class="tp-brush-label"
+                    data-i18n="top.unique.pixelColor.paletteLabel"
+                  >
+                    この例で指定した色
+                  </p>
+                  <ul
+                    class="tp-color-swatches"
+                    aria-label="使用した6色"
+                    data-i18n-attr="aria-label:top.unique.pixelColor.paletteLabel"
+                  >
+                    <li>
+                      <span style="--swatch: #232943"></span
+                      ><code>#232943</code>
+                    </li>
+                    <li>
+                      <span style="--swatch: #55506c"></span
+                      ><code>#55506C</code>
+                    </li>
+                    <li>
+                      <span style="--swatch: #9a6481"></span
+                      ><code>#9A6481</code>
+                    </li>
+                    <li>
+                      <span style="--swatch: #d48b8f"></span
+                      ><code>#D48B8F</code>
+                    </li>
+                    <li>
+                      <span style="--swatch: #f2bf9d"></span
+                      ><code>#F2BF9D</code>
+                    </li>
+                    <li>
+                      <span style="--swatch: #fae3b0"></span
+                      ><code>#FAE3B0</code>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </section>
           </div>
-          </section>
-        </div>
           <h3 class="tp-subhead" data-i18n="top.unique.dither.title">
             ドット絵：配色方式とディザリング
           </h3>
@@ -1257,7 +1265,6 @@
               </figure>
             </li>
           </ul>
-
         </div>
 
         <div class="tp-filters tp-effect-filters" id="tool-effect-filters">
