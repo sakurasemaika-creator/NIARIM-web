@@ -170,17 +170,16 @@ jobs:
               if not video.is_file() or video.stat().st_size == 0:
                   raise SystemExit(f"Missing MP4 output: {video}")
 
-          # FilterEngine processes the same source artwork as the dot-count
-          # samples at 384x384 with 8px cells. Downsampling each 8px cell once
-          # produces exactly 48x48 pixels, matching the dot-count example.
+          # The Flutter test already captures one pixel per dot directly
+          # from the production FilterEngine output. Do not resize or redraw it
+          # here: the published image must be exactly the app's 48x48 result.
           pixel_source = effect_source / "dot-color-explicit.png"
           if not pixel_source.is_file() or pixel_source.stat().st_size == 0:
               raise SystemExit(f"Missing explicit-palette FilterEngine sample: {pixel_source}")
           with Image.open(pixel_source) as im:
-              if im.size != (384, 384):
-                  raise SystemExit(f"Expected 384x384 FilterEngine output, got {im.size}")
-              pixel_image = im.resize((48, 48), Image.Resampling.NEAREST)
-              pixel_image.save(effect_assets / "dot-color-explicit.webp", "WEBP", lossless=True, method=6)
+              if im.size != (48, 48):
+                  raise SystemExit(f"Expected 48x48 FilterEngine output, got {im.size}")
+              im.save(effect_assets / "dot-color-explicit-48-v1.webp", "WEBP", lossless=True, method=6)
 
           # Pixel-mode tone images use the same line-art sample as the halftone
           # and crosshatch examples. ToneEngine generates each built-in pattern.
@@ -197,9 +196,9 @@ jobs:
               if not source.is_file() or source.stat().st_size == 0:
                   raise SystemExit(f"Missing ToneEngine sample: {source}")
               with Image.open(source) as im:
-                  if im.size != (346, 464):
-                      raise SystemExit(f"Unexpected pixel tone dimensions for {name}: {im.size}")
-                  im.save(pixel_tone_assets / f"{name}.webp", "WEBP", lossless=True, method=6)
+                  if im.size != (48, 48):
+                  raise SystemExit(f"Expected 48x48 ToneEngine sample for {name}, got {im.size}")
+              im.save(pixel_tone_assets / f"{name}-48-v1.webp", "WEBP", lossless=True, method=6)
               pixel_tone_hashes.add(hashlib.sha256(source.read_bytes()).hexdigest())
           if len(pixel_tone_hashes) != len(pixel_tone_names):
               raise SystemExit("Pixel-mode ToneEngine samples are not all distinct")
