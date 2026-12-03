@@ -257,7 +257,7 @@ p {
   --shadow-lg: 0 24px 70px rgba(30, 26, 34, 0.14);
   --shadow-glow: 0 10px 42px rgba(255, 92, 122, 0.24);
   --grad-brand: linear-gradient(120deg, var(--color-accent) 0%, #ffad66 100%);
-  --grad-ink: linear-gradient(160deg, #25222b 0%, #302d48 58%, #1b1928 100%);
+  --grad-ink: linear-gradient(160deg, #25222b 0%, #28242c 58%, #1b1928 100%);
   --grad-gold: linear-gradient(120deg, #ffd76a 0%, #ff9f5c 100%);
   --header-height: 72px;
 }
@@ -3119,8 +3119,8 @@ html[lang]
 }
 
 .footer-social a {
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   display: inline-flex;
   align-items: center;
   justify-content: center;

@@ -235,7 +235,7 @@ p {
   --shadow-lg: 0 24px 70px rgba(30, 26, 34, 0.14);
   --shadow-glow: 0 10px 42px rgba(255, 92, 122, 0.24);
   --grad-brand: linear-gradient(120deg, var(--color-accent) 0%, #ffad66 100%);
-  --grad-ink: linear-gradient(160deg, #25222b 0%, #302d48 58%, #1b1928 100%);
+  --grad-ink: linear-gradient(160deg, #25222b 0%, #28242c 58%, #1b1928 100%);
   --grad-gold: linear-gradient(120deg, #ffd76a 0%, #ff9f5c 100%);
   --header-height: 72px;
 }
@@ -2399,6 +2399,13 @@ p {
 .footer-brand .footer-play-link .nr-play-badge {
   height: 52px;
 }
+/* In the footer the brand column is narrow, so the fallback text wrapped
+   onto two lines at 243px. Keep it on one line with tighter side padding;
+   the hero's badge keeps its own size. */
+.footer-brand .footer-play-link .nr-play-badge-text {
+  white-space: nowrap;
+  padding-inline: 20px;
+}
 /* The badge's legal attribution (Google Play badge guidelines), on a line of
    its own under the copyright and the social links. */
 .footer-bottom .footer-trademark {
@@ -3286,7 +3293,7 @@ h6 {
   text-align: center;
   border-radius: var(--radius-lg);
   padding: var(--space-2xl) var(--space-xl);
-  background: linear-gradient(135deg, var(--color-ink), #2b2950);
+  background: var(--color-ink);
   color: var(--color-white);
 }
 
@@ -4520,13 +4527,15 @@ main {
 .about-cta {
   position: relative;
   overflow: hidden;
+  /* Flat warm ink with the pink glow kept: the indigo gradient underneath
+     read as generic purple-blue AI decoration. */
   background:
     radial-gradient(
       480px 220px at 15% 0%,
       rgba(255, 92, 122, 0.18),
       transparent 70%
     ),
-    linear-gradient(145deg, #24212a, #322f42 62%, #201e29);
+    var(--color-ink);
   box-shadow: 0 28px 70px rgba(40, 36, 44, 0.15);
 }
 /* ---- FAQ / news / help generic refinement ---- */

@@ -35,7 +35,7 @@ test("unique effect-filter samples are real videos made for manual playback", ()
     );
     assert.match(
       html,
-      new RegExp(`poster="/assets/images/engine/effects/${name}\\.webp"`),
+      new RegExp(`data-poster="/assets/images/engine/effects/${name}\\.webp"`),
     );
   }
   assert.doesNotMatch(html, /<video\b[^>]*\bautoplay\b/i);

@@ -977,3 +977,11 @@ html
 #main .plan-shortcuts a {
   min-width: 44px;
 }
+
+/* The closing crosslink holds only ~140px of content, but the 720px
+   content-visibility placeholder (site.css) stretched the section to 875px
+   at 1280x900, leaving a ~580px empty band before the footer until it
+   rendered. 160px still covers the stacked mobile panel. */
+.premium-coin-crosslink {
+  contain-intrinsic-size: auto 160px;
+}

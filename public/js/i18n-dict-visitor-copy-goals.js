@@ -40,7 +40,7 @@
     "refresh.share.title": "音声と書き出し",
     "refresh.expression.title": "編集に使える機能",
     "refresh.price.title": "基本の制作機能は無料です",
-    "refresh.launch.title": "NIARIMで次の物語を作ろう！"
+    "refresh.launch.title": "Google PlayでNIARIMを"
   },
   "en": {
     "coins.title": "Use Premium features with the Opals you collect",

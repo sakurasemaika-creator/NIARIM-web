@@ -21,7 +21,7 @@
       "about.eyebrow": "About NIARIM",
       "about.title": "NIARIMとは",
       "about.lead":
-        "誰でも手軽にアニメがつくれる。誰もがクリエイターに。NIARIMは、老若男女誰もが手軽にアニメーション制作を楽しめる手描きアニメーション制作アプリです。直感的な操作性へのこだわりと、本格的な作り込みの自由度を両立させています。",
+        "NIARIMは、手描きアニメーション制作アプリです。絵を描くのが好きな人も、はじめてアニメをつくる人も、スマホひとつで作品をつくれます。操作は直感的に、作り込みはとことん。描く楽しさと、仕上げる自由度の両方を大切にしています。",
       "about.name.eyebrow": "The Name",
       "about.name.title": "NIARIMってどんな意味？",
       "about.name.body":
@@ -31,9 +31,9 @@
         "NIARIMは、描くための「キャンバスモード」と、動かすための「タイムラインモード」に分かれています。お絵描きアプリと動画編集アプリを行き来する必要はありません。絵を描いて、そのまま動かして、音を合わせて仕上げる。制作の流れを一つのアプリにまとめています。",
       "about.philosophy.eyebrow": "Philosophy",
       "about.philosophy.title": "NIARIMが大切にしていること",
-      "about.philosophy.item1.title": "誰でも手軽に、アニメをつくれる。",
+      "about.philosophy.item1.title": "スマホひとつで、アニメをつくれる。",
       "about.philosophy.item1.body":
-        "専門的な知識や特別な道具は必要ありません。スマートフォン一つで、誰もがクリエイターに。NIARIMが目指すのは、そんな世界です。",
+        "専門的な知識や特別な道具は必要ありません。スマートフォン一つあれば、描くことから書き出しまで、ひととおりの作業ができます。",
       "about.philosophy.item2.title": "アプリの軽量化への取り組み",
       "about.philosophy.item2.body":
         "アニメーション制作はフレーム数やレイヤー数が増えるほどデータが重くなりがちです。NIARIMでは、共通レイヤーやキャッシュ管理、容量削減機能に加え、パフォーマンス設定で画質プリセットや各項目を端末に合わせて調整できるようにするなど、端末への負荷を抑えるための工夫を重ねて開発しています。特別な機材がなくても、本格的な制作を始められます。",
@@ -70,7 +70,7 @@
       "about.eyebrow": "About NIARIM",
       "about.title": "About NIARIM",
       "about.lead":
-        "Anyone can make animation, easily. Anyone can become a creator. NIARIM is a hand-drawn animation app built for people of every age to enjoy making animation easily. We’ve focused on intuitive, approachable controls while also offering plenty of creative freedom to dig into the details.",
+        "NIARIM is a hand-drawn animation app. Whether you love drawing or are making your first animation, you can make something on just a smartphone. The controls stay intuitive while the tools go deep — the fun of drawing, and the freedom to finish a piece properly.",
       "about.name.eyebrow": "The Name",
       "about.name.title": "What does “NIARIM” mean?",
       "about.name.body":
@@ -80,9 +80,9 @@
         "NIARIM is split into a “Canvas Mode” for drawing and a “Timeline Mode” for bringing it to motion. There’s no need to bounce between a drawing app and a video editor. Draw a picture, animate it right away, and finish it off in sync with sound — the whole workflow lives in one app.",
       "about.philosophy.eyebrow": "Philosophy",
       "about.philosophy.title": "What NIARIM values",
-      "about.philosophy.item1.title": "Anyone can make animation with ease.",
+      "about.philosophy.item1.title": "Make animation with just a smartphone.",
       "about.philosophy.item1.body":
-        "No specialized knowledge or special tools required. Just a smartphone — and anyone can become a creator. That’s the world NIARIM is building toward.",
+        "No specialized knowledge or special tools required. With just a smartphone you can go from drawing to export.",
       "about.philosophy.item2.title": "Working to keep the app lightweight",
       "about.philosophy.item2.body":
         "Animation work tends to get heavier as frame and layer counts grow. Alongside common layers, cache management, and storage-reduction tools, we’ve also added performance settings that let you choose a quality preset — or tune individual settings — to match your device, all as part of easing the load it carries. You don’t need any special equipment to start creating seriously.",
@@ -121,7 +121,7 @@
       "about.eyebrow": "About NIARIM",
       "about.title": "关于 NIARIM",
       "about.lead":
-        "人人都能轻松制作动画。人人都能成为创作者。NIARIM 是一款手绘动画制作应用，希望不分年龄、不论男女，任何人都能轻松享受动画制作的乐趣。我们兼顾了直观易用的操作体验与可以深入打磨作品的创作自由度。",
+        "NIARIM 是一款手绘动画制作应用。无论你是喜欢画画的人，还是第一次做动画，都只要一部手机就能完成作品。操作直观易用，打磨又可以很深入——既保留画画的乐趣，也留足完成作品的自由度。",
       "about.name.eyebrow": "The Name",
       "about.name.title": "“NIARIM”是什么意思？",
       "about.name.body":
@@ -131,9 +131,9 @@
         "NIARIM 分为用于绘图的“画布模式”与用于让画面动起来的“时间轴模式”。无需在绘图应用和视频编辑应用之间来回切换。画好图，直接让它动起来，再配上声音完成作品——整个制作流程都汇集在一个应用中。",
       "about.philosophy.eyebrow": "Philosophy",
       "about.philosophy.title": "NIARIM 重视的事",
-      "about.philosophy.item1.title": "人人都能轻松制作动画。",
+      "about.philosophy.item1.title": "只要一部手机，就能制作动画。",
       "about.philosophy.item1.body":
-        "不需要专业知识或特殊工具。只要一部智能手机，人人都能成为创作者。这正是 NIARIM 所追求的世界。",
+        "不需要专业知识或特殊工具。只要一部智能手机，从画画到导出，每一步都能完成。",
       "about.philosophy.item2.title": "致力于让应用更轻量",
       "about.philosophy.item2.body":
         "随着帧数和图层数量的增加，动画制作容易让数据变得沉重。除了公共图层、缓存管理、释放空间等功能外，NIARIM 还提供性能设置，可以选择画质预设，或按需单独调整各项设置以适配你的设备，努力减轻对设备的负担。不需要特殊设备，也能开始真正的创作。",
@@ -170,7 +170,7 @@
       "about.eyebrow": "About NIARIM",
       "about.title": "關於 NIARIM",
       "about.lead":
-        "人人都能輕鬆製作動畫。人人都能成為創作者。NIARIM 是一款手繪動畫製作應用程式，希望不分年齡、不分男女，任何人都能輕鬆享受動畫製作的樂趣。我們兼顧了直覺易用的操作體驗與可以深入琢磨作品的創作自由度。",
+        "NIARIM 是一款手繪動畫製作應用程式。無論你是喜歡畫畫的人，還是第一次做動畫，都只要一支手機就能完成作品。操作直覺易用，打磨又可以很深入——既保留畫畫的樂趣，也留足完成作品的自由度。",
       "about.name.eyebrow": "The Name",
       "about.name.title": "「NIARIM」是什麼意思？",
       "about.name.body":
@@ -180,9 +180,9 @@
         "NIARIM 分為用於繪圖的「畫布模式」與用於讓畫面動起來的「時間軸模式」。不需要在繪圖應用程式和影片編輯應用程式之間來回切換。畫好圖，直接讓它動起來，再配上聲音完成作品——整個製作流程都彙整在一個應用程式中。",
       "about.philosophy.eyebrow": "Philosophy",
       "about.philosophy.title": "NIARIM 重視的事",
-      "about.philosophy.item1.title": "人人都能輕鬆製作動畫。",
+      "about.philosophy.item1.title": "只要一支手機，就能製作動畫。",
       "about.philosophy.item1.body":
-        "不需要專業知識或特殊工具。只要一支智慧型手機，人人都能成為創作者。這正是 NIARIM 所追求的世界。",
+        "不需要專業知識或特殊工具。只要一支智慧型手機，從畫畫到匯出，每一步都能完成。",
       "about.philosophy.item2.title": "致力於讓應用程式更輕量",
       "about.philosophy.item2.body":
         "隨著影格數和圖層數量的增加，動畫製作容易讓資料變得沉重。除了共用圖層、快取管理、釋放空間等功能外，NIARIM 還提供效能設定，可以選擇畫質預設集，或依需求單獨調整各項設定以配合你的裝置，努力減輕對裝置的負擔。不需要特殊設備，也能開始真正的創作。",
@@ -219,7 +219,7 @@
       "about.eyebrow": "About NIARIM",
       "about.title": "NIARIM 소개",
       "about.lead":
-        "누구나 손쉽게 애니메이션을 만든다. 누구나 크리에이터가 된다. NIARIM은 남녀노소 누구나 손쉽게 애니메이션 제작을 즐길 수 있는 손그림 애니메이션 제작 앱입니다. 직관적인 조작감을 중시하면서, 세밀하게 다듬을 수 있는 제작 자유도도 함께 갖추고 있습니다.",
+        "NIARIM은 손그림 애니메이션 제작 앱입니다. 그림 그리기를 좋아하는 사람도, 처음 애니메이션을 만드는 사람도, 스마트폰 하나로 작품을 만들 수 있습니다. 조작은 직관적으로, 다듬기는 끝까지. 그리는 즐거움과 작품을 완성하는 자유도를 모두 소중히 합니다。",
       "about.name.eyebrow": "The Name",
       "about.name.title": "NIARIM은 어떤 의미인가요?",
       "about.name.body":
@@ -229,9 +229,9 @@
         "NIARIM은 그림을 그리기 위한 “캔버스 모드”와, 움직이기 위한 “타임라인 모드”로 나뉘어 있습니다. 그림 앱과 영상 편집 앱을 오갈 필요가 없습니다. 그림을 그리고, 그대로 움직이고, 소리를 맞춰 완성한다. 제작의 흐름을 하나의 앱에 담았습니다.",
       "about.philosophy.eyebrow": "Philosophy",
       "about.philosophy.title": "NIARIM이 소중히 여기는 것",
-      "about.philosophy.item1.title": "누구나 손쉽게, 애니메이션을 만들 수 있다.",
+      "about.philosophy.item1.title": "스마트폰 하나로 애니메이션을 만들 수 있다.",
       "about.philosophy.item1.body":
-        "전문적인 지식이나 특별한 도구는 필요 없습니다. 스마트폰 하나로, 누구나 크리에이터가 된다. NIARIM이 지향하는 세상입니다.",
+        "전문적인 지식이나 특별한 도구는 필요 없습니다. 스마트폰 하나면 그리기부터 내보내기까지 모두 할 수 있습니다.",
       "about.philosophy.item2.title": "앱 경량화를 위한 노력",
       "about.philosophy.item2.body":
         "프레임 수와 레이어 수가 늘어날수록 애니메이션 제작은 데이터가 무거워지기 쉽습니다. NIARIM은 공통 레이어, 캐시 관리, 용량 확보 기능뿐 아니라, 성능 설정에서 화질 프리셋을 고르거나 각 항목을 기기에 맞게 개별 조정할 수 있도록 마련해 기기에 걸리는 부담을 줄이기 위해 노력하며 개발하고 있습니다. 특별한 장비가 없어도 본격적인 제작을 시작할 수 있습니다.",
@@ -268,7 +268,7 @@
       "about.eyebrow": "About NIARIM",
       "about.title": "À propos de NIARIM",
       "about.lead":
-        "Créer de l’animation, facilement, pour tous. Faire de chacun un créateur. NIARIM est une application de création d’animation dessinée à la main, pensée pour que chacun, quel que soit son âge, puisse profiter facilement de la création d’animation. Nous mettons l’accent sur une prise en main intuitive, tout en offrant une grande liberté créative pour peaufiner chaque détail.",
+        "NIARIM est une application d’animation dessinée à la main. Que vous aimiez dessiner ou que vous fassiez votre première animation, un simple smartphone suffit pour créer une œuvre. La prise en main reste intuitive quand les outils vont loin : le plaisir de dessiner et la liberté de finir chaque pièce comme il faut.",
       "about.name.eyebrow": "The Name",
       "about.name.title": "Que signifie « NIARIM » ?",
       "about.name.body":
@@ -278,9 +278,9 @@
         "NIARIM se divise en un « Mode Canevas » pour dessiner et un « Mode Timeline » pour donner du mouvement. Plus besoin de jongler entre une appli de dessin et un logiciel de montage vidéo. Dessinez, animez aussitôt, ajoutez le son et peaufinez — tout le flux de création tient dans une seule application.",
       "about.philosophy.eyebrow": "Philosophy",
       "about.philosophy.title": "Ce à quoi NIARIM tient",
-      "about.philosophy.item1.title": "Tout le monde peut faire de l’animation facilement.",
+      "about.philosophy.item1.title": "Faire de l’animation avec un simple smartphone.",
       "about.philosophy.item1.body":
-        "Aucune connaissance ni outil spécialisé requis. Un simple smartphone suffit pour que chacun devienne créateur. C’est le monde vers lequel NIARIM tend.",
+        "Aucune connaissance ni outil spécialisé requis. Un simple smartphone suffit pour aller du dessin à l’export.",
       "about.philosophy.item2.title":
         "Des efforts pour garder l’application légère",
       "about.philosophy.item2.body":
@@ -322,7 +322,7 @@
       "about.eyebrow": "About NIARIM",
       "about.title": "Acerca de NIARIM",
       "about.lead":
-        "Crear animación, fácil, para todos. Que cualquiera pueda crear. NIARIM es una app de animación dibujada a mano, pensada para que cualquier persona, sin importar su edad, disfrute de crear animación fácilmente. Cuidamos que el manejo sea intuitivo, además de ofrecer una gran libertad creativa para perfeccionar cada detalle.",
+        "NIARIM es una app de animación dibujada a mano. Te guste dibujar o estés haciendo tu primera animación, puedes crear una obra con solo un smartphone. El manejo es intuitivo y las herramientas llegan lejos: el placer de dibujar y la libertad de terminar cada pieza como quieres.",
       "about.name.eyebrow": "The Name",
       "about.name.title": "¿Qué significa «NIARIM»?",
       "about.name.body":
@@ -332,9 +332,9 @@
         "NIARIM se divide en un «Modo Lienzo» para dibujar y un «Modo Línea de Tiempo» para dar movimiento. No hace falta ir y venir entre una app de dibujo y un editor de vídeo. Dibuja, anímalo al instante y remátalo con sonido: todo el flujo de creación cabe en una sola app.",
       "about.philosophy.eyebrow": "Philosophy",
       "about.philosophy.title": "Lo que valora NIARIM",
-      "about.philosophy.item1.title": "Cualquiera puede hacer animación con facilidad.",
+      "about.philosophy.item1.title": "Haz animación con solo un smartphone.",
       "about.philosophy.item1.body":
-        "No hace falta conocimiento ni herramientas especializadas. Con solo un smartphone, cualquiera puede crear. Ese es el mundo al que aspira NIARIM.",
+        "No hace falta conocimiento ni herramientas especializadas. Con solo un smartphone puedes ir del dibujo a la exportación.",
       "about.philosophy.item2.title": "Trabajando para mantener la app ligera",
       "about.philosophy.item2.body":
         "Crear animación tiende a generar más datos a medida que aumentan los fotogramas y las capas. Además de las capas comunes, la gestión de caché y las herramientas para liberar espacio, también hemos añadido ajustes de rendimiento que te permiten elegir un preajuste de calidad, o ajustar cada opción individualmente, según tu dispositivo, para aliviar la carga que soporta. No necesitas equipo especial para empezar a crear en serio.",

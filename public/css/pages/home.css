@@ -338,6 +338,11 @@
   color: #5b5c5b;
   line-height: 1.9;
 }
+/* The "view plans" link was a bare text link beside the price panels; as a
+   real button it reads as the way into Premium. */
+.nr-pricing .btn {
+  margin-top: 24px;
+}
 .nr-pricing-panel {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -2131,6 +2136,20 @@ body:has(.capture-viewer[open]) {
   gap: var(--tp-gap);
   margin: 24px 0 0;
 }
+/* The two tiles are different heights (line art 346x464, ink stars 400x380),
+   so the two names sat 78px apart. Both pictures sit in a 3:4 box of the
+   tile's height, the same trick as the brush groups, so the names line up. */
+#main .tp-figure.tp-pair figure {
+  grid-template-rows: calc(var(--tp-tile) * 464 / 346 + 2px) auto;
+  justify-items: center;
+}
+#main .tp-figure.tp-pair img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: calc(var(--tp-tile) * 464 / 346 + 2px);
+  align-self: center;
+}
 
 #main
   :is(.tp-pair, .tp-brush-items, .tp-mix-sheet, .tp-steps, .tp-filter-grid)
@@ -2202,8 +2221,28 @@ body:has(.capture-viewer[open]) {
 #main .tp-brush-group--fold .tp-brush-items {
   grid-template-columns: repeat(4, minmax(0, var(--tp-tile)));
 }
-/* Every picture sits in a box of the same height, so the names below line
-   up across the groups. */
+/* Screentones: the tights strip is shorter (346x377) than the two portraits
+   (346x464), so its name sat 50px higher. Same 3:4 box as the pairs above.
+   The pixel tones below are already uniform and keep their own size, and
+   the dither grid uses wider landscape tiles, so both are excluded. */
+#main
+  .tp-tones
+  > .tp-tone-grid:not(.tp-pixel-tone-grid):not(.tp-dither-grid)
+  figure {
+  grid-template-rows: calc(var(--tp-tile) * 464 / 346 + 2px) auto;
+  justify-items: center;
+}
+#main
+  .tp-tones
+  > .tp-tone-grid:not(.tp-pixel-tone-grid):not(.tp-dither-grid)
+  img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: calc(var(--tp-tile) * 464 / 346 + 2px);
+  align-self: center;
+}
+
 #main .tp-brush-items figure {
   --brush-box: var(--tp-tile);
   grid-template-rows: var(--brush-box) auto;
@@ -3391,8 +3430,13 @@ body:has(.capture-viewer[open]) {
   min-width: 0;
   margin: 0;
 }
+/* The badge shares the video's grid cell (see .tp-effect-duration below).
+   Without an explicit row the video auto-placed into the next row and the
+   badge floated 78px above the video instead of overlaying it. */
 #main .tp-effect-video,
 #main .tp-effect-still {
+  grid-row: 1;
+  grid-column: 1;
   display: block;
   width: 100%;
   height: auto;
