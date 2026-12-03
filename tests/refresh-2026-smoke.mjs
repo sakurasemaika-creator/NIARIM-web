@@ -500,8 +500,8 @@ try {
       ".tp-palette-demo--pixel .tp-palette-preview img",
     );
     const pixelToneColumns = pixelToneGrid
-      ? getComputedStyle(pixelToneGrid).gridTemplateColumns
-          .split(" ")
+      ? getComputedStyle(pixelToneGrid)
+          .gridTemplateColumns.split(" ")
           .filter(Boolean).length
       : 0;
     return {
