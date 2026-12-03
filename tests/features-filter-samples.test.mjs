@@ -6,6 +6,7 @@ const html = readFileSync("public/features/index.html", "utf8");
 const css = readFileSync("public/css/pages/home.css", "utf8");
 const script = readFileSync("public/js/features-filter-samples.js", "utf8");
 const dictionary = readFileSync("public/js/i18n-dict-showcase.js", "utf8");
+const generator = readFileSync(".github/workflows/generate-feature-showcases.yml", "utf8");
 
 const videoSamples = [
   "fade",
@@ -81,7 +82,7 @@ test("effect playback uses native controls without CSS-generated effects", () =>
 test("explicit-colour pixel art uses the dot-count source and exactly 48x48 pixels", () => {
   assert.match(
     html,
-    /src="\/assets\/images\/engine\/effects\/dot-color-explicit\.webp"\s+width="48"\s+height="48"/,
+    /src="\/assets\/images\/engine\/effects\/dot-color-explicit-48-v1\.webp"\s+width="48"\s+height="48"/,
   );
   assert.doesNotMatch(
     html,
@@ -127,10 +128,18 @@ test("pixel-mode tone samples are image files, not CSS approximations", () => {
   for (const pattern of patterns) {
     assert.match(
       html,
-      new RegExp(`src="/assets/images/engine/pixel-tones/${pattern}\\.webp"`),
+      new RegExp(`src="/assets/images/engine/pixel-tones/${pattern}-48-v1\\.webp"`),
     );
   }
-  assert.equal((html.match(/class="tp-tone-pixel-image"/g) || []).length, 10);
+  const toneImages = [...html.matchAll(/<img\b[^>]*class="tp-tone-pixel-image"[^>]*>/g)];
+  assert.equal(toneImages.length, 10);
+  for (const [tag] of toneImages) {
+    assert.match(tag, /width="48"/);
+    assert.match(tag, /height="48"/);
+  }
+  assert.match(generator, /Expected 48x48 ToneEngine sample/);
+  assert.match(generator, /Expected 48x48 FilterEngine output/);
+  assert.match(css, /grid-template-columns: repeat\(5, minmax\(0, 1fr\)\)/);
   assert.doesNotMatch(html, /tp-tone-pixel-sample/);
   assert.doesNotMatch(css, /tp-tone-pixel-sample/);
 });
