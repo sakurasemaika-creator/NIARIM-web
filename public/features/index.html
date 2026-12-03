@@ -194,6 +194,11 @@
               >
             </li>
             <li>
+              <a href="#tool-filter-overview" data-i18n="top.unique.filterOverview.title"
+                >フィルター</a
+              >
+            </li>
+            <li>
               <a href="#tool-filters" data-i18n="top.unique.filters.title"
                 >描画フィルター</a
               >
@@ -812,7 +817,51 @@
           </ul>
         </div>
 
-        <div class="tp-filters" id="tool-filters">
+                <section class="tp-filter-overview" id="tool-filter-overview">
+          <div class="tp-fill-text">
+            <h2 data-i18n="top.unique.filterOverview.title">フィルター</h2>
+            <p data-i18n="top.unique.filterOverview.body">
+              フィルターには、描画フィルターと演出フィルターの2種類があります。
+            </p>
+          </div>
+          <section
+            class="tp-filter-difference"
+            aria-labelledby="tp-filter-difference-title"
+          >
+            <h3
+              id="tp-filter-difference-title"
+              data-i18n="top.unique.filterDifference.title"
+            >
+              描画フィルターと演出フィルターの違い
+            </h3>
+            <div class="tp-filter-difference-grid">
+              <article>
+                <h4 data-i18n="top.unique.filterDifference.drawing">
+                  描画フィルター
+                </h4>
+                <p data-i18n="top.unique.filterDifference.drawingBody">
+                  選択中のレイヤーを対象に適用し、加工結果を絵に反映します。特定のレイヤーだけをぼかしたり、ドット絵に変換したりするときに使います。
+                </p>
+              </article>
+              <article>
+                <h4 data-i18n="top.unique.filterDifference.effect">
+                  演出フィルター
+                </h4>
+                <p data-i18n="top.unique.filterDifference.effectBody">
+                  タイムラインで開始・終了フレームを指定し、フレームの合成結果に非破壊で適用します。元のレイヤーを変えずに、雨や動くノイズなど時間とともに変化する効果も加えられます。
+                </p>
+              </article>
+            </div>
+            <p
+              class="tp-filter-difference-note"
+              data-i18n="top.unique.filterDifference.note"
+            >
+              フィルターの種類によっては、描画フィルターと演出フィルターの両方に用意されています。
+            </p>
+          </section>
+        </section>
+
+<div class="tp-filters" id="tool-filters">
           <div class="tp-fill-text">
             <h2 data-i18n="top.unique.filters.title">描画フィルター</h2>
             <p data-i18n="top.unique.filters.body">
@@ -942,41 +991,6 @@
               </figure>
             </li>
           </ul>
-          <section
-            class="tp-filter-difference"
-            aria-labelledby="tp-filter-difference-title"
-          >
-            <h3
-              id="tp-filter-difference-title"
-              data-i18n="top.unique.filterDifference.title"
-            >
-              描画フィルターと演出フィルターの違い
-            </h3>
-            <div class="tp-filter-difference-grid">
-              <article>
-                <h4 data-i18n="top.unique.filterDifference.drawing">
-                  描画フィルター
-                </h4>
-                <p data-i18n="top.unique.filterDifference.drawingBody">
-                  選択中のレイヤーを対象に適用し、加工結果を絵に反映します。特定のレイヤーだけをぼかしたり、ドット絵に変換したりするときに使います。
-                </p>
-              </article>
-              <article>
-                <h4 data-i18n="top.unique.filterDifference.effect">
-                  演出フィルター
-                </h4>
-                <p data-i18n="top.unique.filterDifference.effectBody">
-                  タイムラインで開始・終了フレームを指定し、フレームの合成結果に非破壊で適用します。元のレイヤーを変えずに、雨や動くノイズなど時間とともに変化する効果も加えられます。
-                </p>
-              </article>
-            </div>
-            <p
-              class="tp-filter-difference-note"
-              data-i18n="top.unique.filterDifference.note"
-            >
-              フィルターの種類によっては、描画フィルターと演出フィルターの両方に用意されています。
-            </p>
-          </section>
           <h3 class="tp-subhead" data-i18n="top.unique.monitor.title">
             モニター風：各スライダーの違い
           </h3>
@@ -1073,6 +1087,8 @@
               </div>
             </section>
           </div>
+        <div class="tp-dot-options">
+          <section class="tp-dot-option tp-dot-option--count">
           <h3 class="tp-subhead" data-i18n="top.unique.dots.title">
             ドット絵：ドット数を指定
           </h3>
@@ -1128,6 +1144,64 @@
               </figure>
             </li>
           </ul>
+          </section>
+          <section class="tp-dot-option tp-dot-option--palette">
+          <h3 class="tp-subhead" data-i18n="top.unique.pixelColor.title">
+            色を指定
+          </h3>
+          <p class="tp-subnote" data-i18n="top.unique.pixelColor.body">
+            「色を指定する」で色を選ぶと、指定した色だけでドット絵に変換できます。下は6色を指定した例です。
+          </p>
+          <div class="tp-palette-demo">
+            <figure class="tp-palette-preview">
+              <img
+                src="/assets/images/engine/effects/dot-color-explicit.webp"
+                width="48"
+                height="48"
+                alt="指定した6色で変換したドット絵の見本"
+                data-i18n-attr="alt:top.unique.pixelColor.alt"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption data-i18n="top.unique.pixelColor.alt">
+                6色を指定して変換したドット絵
+              </figcaption>
+            </figure>
+            <div class="tp-palette-info">
+              <p
+                class="tp-brush-label"
+                data-i18n="top.unique.pixelColor.paletteLabel"
+              >
+                この例で指定した色
+              </p>
+              <ul
+                class="tp-color-swatches"
+                aria-label="使用した6色"
+                data-i18n-attr="aria-label:top.unique.pixelColor.paletteLabel"
+              >
+                <li>
+                  <span style="--swatch: #232943"></span><code>#232943</code>
+                </li>
+                <li>
+                  <span style="--swatch: #55506c"></span><code>#55506C</code>
+                </li>
+                <li>
+                  <span style="--swatch: #9a6481"></span><code>#9A6481</code>
+                </li>
+                <li>
+                  <span style="--swatch: #d48b8f"></span><code>#D48B8F</code>
+                </li>
+                <li>
+                  <span style="--swatch: #f2bf9d"></span><code>#F2BF9D</code>
+                </li>
+                <li>
+                  <span style="--swatch: #fae3b0"></span><code>#FAE3B0</code>
+                </li>
+              </ul>
+            </div>
+          </div>
+          </section>
+        </div>
           <h3 class="tp-subhead" data-i18n="top.unique.dither.title">
             ドット絵：配色方式とディザリング
           </h3>
@@ -1183,60 +1257,7 @@
               </figure>
             </li>
           </ul>
-          <h3 class="tp-subhead" data-i18n="top.unique.pixelColor.title">
-            ドット絵：色を指定する
-          </h3>
-          <p class="tp-subnote" data-i18n="top.unique.pixelColor.body">
-            「色を指定する」で色を選ぶと、指定した色だけでドット絵に変換できます。下は6色を指定した例です。
-          </p>
-          <div class="tp-palette-demo">
-            <figure class="tp-palette-preview">
-              <img
-                src="/assets/images/engine/effects/dot-color-explicit.webp"
-                width="80"
-                height="80"
-                alt="指定した6色で変換したドット絵の見本"
-                data-i18n-attr="alt:top.unique.pixelColor.alt"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption data-i18n="top.unique.pixelColor.alt">
-                6色を指定して変換したドット絵
-              </figcaption>
-            </figure>
-            <div class="tp-palette-info">
-              <p
-                class="tp-brush-label"
-                data-i18n="top.unique.pixelColor.paletteLabel"
-              >
-                この例で指定した色
-              </p>
-              <ul
-                class="tp-color-swatches"
-                aria-label="使用した6色"
-                data-i18n-attr="aria-label:top.unique.pixelColor.paletteLabel"
-              >
-                <li>
-                  <span style="--swatch: #232943"></span><code>#232943</code>
-                </li>
-                <li>
-                  <span style="--swatch: #55506c"></span><code>#55506C</code>
-                </li>
-                <li>
-                  <span style="--swatch: #9a6481"></span><code>#9A6481</code>
-                </li>
-                <li>
-                  <span style="--swatch: #d48b8f"></span><code>#D48B8F</code>
-                </li>
-                <li>
-                  <span style="--swatch: #f2bf9d"></span><code>#F2BF9D</code>
-                </li>
-                <li>
-                  <span style="--swatch: #fae3b0"></span><code>#FAE3B0</code>
-                </li>
-              </ul>
-            </div>
-          </div>
+
         </div>
 
         <div class="tp-filters tp-effect-filters" id="tool-effect-filters">
