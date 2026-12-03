@@ -1426,7 +1426,7 @@
   var dict = window.NIARIM_I18N_DICT || (window.NIARIM_I18N_DICT = {});
   var labels = {
     ja: {
-      "top.unique.effectFilters.body": "動画は「月明りの谷」にNIARIM本体のFilterEngineを適用して生成した連続フレームをつないだものです。セピアとモノクロは同じエンジンで生成した静止画です。動画は自動再生せず、再生ボタンを押して確認できます。",
+      "top.unique.effectFilters.body": "動画はアプリに付属する元画像にNIARIM本体のFilterEngineを適用して生成した連続フレームをつないだものです。セピアとモノクロは同じエンジンで生成した静止画です。動画は自動再生せず、再生ボタンを押して確認できます。",
       "top.unique.effectFilters.fade": "フェード",
       "top.unique.effectFilters.fadeBody": "開始・終了フレームを指定し、画面を指定色へ徐々に切り替えます。",
       "top.unique.effectFilters.sepia": "セピア",
