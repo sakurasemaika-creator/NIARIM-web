@@ -504,6 +504,33 @@ try {
           .gridTemplateColumns.split(" ")
           .filter(Boolean).length
       : 0;
+    const faceEdgeDots = [
+      [12, 15], [35, 15], [12, 17], [12, 18], [13, 18], [35, 18],
+      [13, 19], [14, 19], [34, 19], [14, 20], [15, 20],
+    ];
+    const faceToneLeaks = pixelToneImages.flatMap((image) => {
+      if (image.naturalWidth !== 48 || image.naturalHeight !== 48) {
+        return [image.currentSrc || image.src];
+      }
+      const canvas = document.createElement("canvas");
+      canvas.width = 48;
+      canvas.height = 48;
+      const context = canvas.getContext("2d", { willReadFrequently: true });
+      if (!context) return [image.currentSrc || image.src];
+      context.drawImage(image, 0, 0, 48, 48);
+      const pixels = context.getImageData(0, 0, 48, 48).data;
+      return faceEdgeDots
+        .filter(([x, y]) => {
+          const offset = (y * 48 + x) * 4;
+          return (
+            pixels[offset] === 48 &&
+            pixels[offset + 1] === 36 &&
+            pixels[offset + 2] === 64 &&
+            pixels[offset + 3] === 255
+          );
+        })
+        .map(([x, y]) => `${image.currentSrc || image.src} @ ${x},${y}`);
+    });
     return {
       title: section?.querySelector(".tp-head h1")?.textContent.trim() || "",
       number: section?.querySelector(".tp-index")?.textContent.trim() || "",
@@ -520,6 +547,7 @@ try {
       pixelToneImages48: pixelToneImages.every(
         (image) => image.naturalWidth === 48 && image.naturalHeight === 48,
       ),
+      faceToneLeaks,
       pixelToneColumns,
       pixelColorImage48:
         pixelColorImage?.naturalWidth === 48 &&
@@ -537,6 +565,7 @@ try {
     featureShowcase.failedImages ||
     featureShowcase.pixelToneImageCount !== 10 ||
     !featureShowcase.pixelToneImages48 ||
+    featureShowcase.faceToneLeaks.length > 0 ||
     featureShowcase.pixelToneColumns !== 5 ||
     !featureShowcase.pixelColorImage48 ||
     featureShowcase.oldCatalogue ||
