@@ -494,6 +494,18 @@ try {
   const featureShowcase = await page.evaluate(() => {
     const section = document.querySelector("#recommended-features");
     const images = [...(section?.querySelectorAll("img") || [])];
+    const pixelToneGrid = section?.querySelector(".tp-pixel-tone-grid");
+    const pixelToneImages = [
+      ...(pixelToneGrid?.querySelectorAll("img") || []),
+    ];
+    const pixelColorImage = section?.querySelector(
+      ".tp-palette-demo--pixel .tp-palette-preview img",
+    );
+    const pixelToneColumns = pixelToneGrid
+      ? getComputedStyle(pixelToneGrid)
+          .gridTemplateColumns.split(" ")
+          .filter(Boolean).length
+      : 0;
     return {
       title: section?.querySelector(".tp-head h1")?.textContent.trim() || "",
       number: section?.querySelector(".tp-index")?.textContent.trim() || "",
@@ -506,6 +518,14 @@ try {
       failedImageSources: images
         .filter((image) => image.naturalWidth <= 0)
         .map((image) => image.currentSrc || image.src),
+      pixelToneImageCount: pixelToneImages.length,
+      pixelToneImages48: pixelToneImages.every(
+        (image) => image.naturalWidth === 48 && image.naturalHeight === 48,
+      ),
+      pixelToneColumns,
+      pixelColorImage48:
+        pixelColorImage?.naturalWidth === 48 &&
+        pixelColorImage?.naturalHeight === 48,
       oldCatalogue: document.querySelectorAll(".feature-section").length,
       overflow: document.documentElement.scrollWidth - innerWidth,
     };
@@ -517,6 +537,10 @@ try {
     featureShowcase.steps.join(",") !== "1,2,3,4" ||
     featureShowcase.imageCount < 40 ||
     featureShowcase.failedImages ||
+    featureShowcase.pixelToneImageCount !== 10 ||
+    !featureShowcase.pixelToneImages48 ||
+    featureShowcase.pixelToneColumns !== 5 ||
+    !featureShowcase.pixelColorImage48 ||
     featureShowcase.oldCatalogue ||
     featureShowcase.overflow > 2
   )
