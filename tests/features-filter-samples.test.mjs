@@ -86,7 +86,10 @@ test("pixel-mode tone samples are image files, not CSS approximations", () => {
     "grid",
     "scatter",
     "stripe",
+    "stripe-vertical",
+    "stripe-diagonal",
     "diagonal",
+    "brick",
     "dither",
     "sand",
   ];
@@ -96,7 +99,7 @@ test("pixel-mode tone samples are image files, not CSS approximations", () => {
       new RegExp(`src="/assets/images/engine/pixel-tones/${pattern}\\.webp"`),
     );
   }
-  assert.equal((html.match(/class="tp-tone-pixel-image"/g) || []).length, 7);
+  assert.equal((html.match(/class="tp-tone-pixel-image"/g) || []).length, 10);
   assert.doesNotMatch(html, /tp-tone-pixel-sample/);
   assert.doesNotMatch(css, /tp-tone-pixel-sample/);
 });
@@ -124,6 +127,10 @@ test("all seven languages describe the app-rendered effect samples", () => {
     "top.unique.effectFilters.confetti",
     "top.unique.effectFilters.sparkle",
     "top.unique.effectFilters.heatHaze",
+    "top.unique.tone.pixelVertical",
+    "top.unique.tone.pixelDiagonalStripe",
+    "top.unique.tone.pixelBrick",
+    "top.unique.tone.pixelDither",
   ]) {
     assert.match(dictionary, new RegExp(`"${key}"\\s*:`));
   }
