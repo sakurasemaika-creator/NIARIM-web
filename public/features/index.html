@@ -1191,20 +1191,12 @@
           </p>
           <div class="tp-palette-demo">
             <figure class="tp-palette-preview">
-              <canvas
-                width="56"
-                height="37"
-                data-pixel-palette-preview
-                aria-label="指定した6色で変換したドット絵の見本"
-                data-i18n-attr="aria-label:top.unique.pixelColor.alt"
-                hidden
-              ></canvas>
               <img
-                src="/assets/images/engine/filter-motion-scene.webp"
-                width="1024"
-                height="683"
-                alt=""
-                data-pixel-palette-fallback
+                src="/assets/images/engine/effects/dot-color-explicit.webp"
+                width="48"
+                height="32"
+                alt="指定した6色で変換したドット絵の見本"
+                data-i18n-attr="alt:top.unique.pixelColor.alt"
                 loading="lazy"
                 decoding="async"
               />
@@ -1251,119 +1243,314 @@
           <div class="tp-fill-text">
             <h2 data-i18n="top.unique.effectFilters.title">演出フィルター</h2>
             <p data-i18n="top.unique.effectFilters.body">
-              タイムラインで適用する範囲を指定し、複数の効果を重ねられます。雨や動くノイズはフレームごとに変化するため、動画として再生すると動きが見えます。下の見本は再生ボタンを押すと動きます。
+              以下はNIARIM本体のFilterEngineで元画像にフィルターを適用し、生成したフレームを動画にした見本です。動画は自動再生しません。各動画の再生ボタンを押して確認できます。
             </p>
           </div>
           <ul class="tp-effect-demo-grid">
             <li>
               <figure>
-                <div
-                  class="tp-effect-demo tp-effect-demo--rain"
-                  data-effect-demo="rain"
+                <video
+                  class="tp-effect-video"
+                  controls
+                  loop
+                  playsinline
+                  preload="none"
+                  poster="/assets/images/engine/effects/fade.webp"
+                  aria-label="演出フィルターのfadeサンプル"
+                  data-i18n-attr="aria-label:top.unique.effectFilters.fade"
                 >
-                  <img
-                    src="/assets/images/engine/filter-motion-scene.webp"
-                    width="1024"
-                    height="683"
-                    alt=""
-                    data-i18n-attr="alt:top.unique.effectFilters.posterAlt"
-                    loading="lazy"
-                    decoding="async"
+                  <source
+                    src="/assets/images/engine/effects/fade.mp4"
+                    type="video/mp4"
                   />
-                  <span
-                    class="tp-effect-demo__overlay"
-                    aria-hidden="true"
-                  ></span>
-                </div>
-                <figcaption data-i18n="top.unique.effectFilters.rain">
-                  雨
-                </figcaption>
+                </video>
+                <figcaption data-i18n="top.unique.effectFilters.fade">fade</figcaption>
               </figure>
-              <div class="tp-effect-demo-controls">
-                <button
-                  type="button"
-                  class="tp-effect-play"
-                  data-effect-toggle
-                  aria-pressed="false"
-                >
-                  <svg class="ic tp-effect-play-icon" aria-hidden="true">
-                    <use
-                      href="/assets/icons/ui/sprite.svg#ic-play_arrow"
-                    ></use></svg
-                  ><svg class="ic tp-effect-stop-icon" aria-hidden="true">
-                    <use href="/assets/icons/ui/sprite.svg#ic-pause"></use>
-                  </svg>
-                  <span
-                    data-effect-play-label
-                    data-i18n="top.unique.effectFilters.play"
-                    >再生</span
-                  >
-                  <span
-                    data-effect-stop-label
-                    data-i18n="top.unique.effectFilters.stop"
-                    hidden
-                    >停止</span
-                  >
-                </button>
-                <p data-i18n="top.unique.effectFilters.rainBody">
-                  雨粒の数・速さ・大きさ・風向きを調整できます。
-                </p>
-              </div>
+              <p class="tp-effect-description" data-i18n="top.unique.effectFilters.fadeBody"></p>
             </li>
             <li>
               <figure>
-                <div
-                  class="tp-effect-demo tp-effect-demo--noise"
-                  data-effect-demo="noise"
+                <video
+                  class="tp-effect-video"
+                  controls
+                  loop
+                  playsinline
+                  preload="none"
+                  poster="/assets/images/engine/effects/rain.webp"
+                  aria-label="演出フィルターのrainサンプル"
+                  data-i18n-attr="aria-label:top.unique.effectFilters.rain"
                 >
-                  <img
-                    src="/assets/images/engine/filter-motion-scene.webp"
-                    width="1024"
-                    height="683"
-                    alt=""
-                    data-i18n-attr="alt:top.unique.effectFilters.posterAlt"
-                    loading="lazy"
-                    decoding="async"
+                  <source
+                    src="/assets/images/engine/effects/rain.mp4"
+                    type="video/mp4"
                   />
-                  <span
-                    class="tp-effect-demo__overlay"
-                    aria-hidden="true"
-                  ></span>
-                </div>
-                <figcaption data-i18n="top.unique.effectFilters.noise">
-                  動くノイズ
-                </figcaption>
+                </video>
+                <figcaption data-i18n="top.unique.effectFilters.rain">rain</figcaption>
               </figure>
-              <div class="tp-effect-demo-controls">
-                <button
-                  type="button"
-                  class="tp-effect-play"
-                  data-effect-toggle
-                  aria-pressed="false"
+              <p class="tp-effect-description" data-i18n="top.unique.effectFilters.rainBody"></p>
+            </li>
+            <li>
+              <figure>
+                <video
+                  class="tp-effect-video"
+                  controls
+                  loop
+                  playsinline
+                  preload="none"
+                  poster="/assets/images/engine/effects/fog.webp"
+                  aria-label="演出フィルターのfogサンプル"
+                  data-i18n-attr="aria-label:top.unique.effectFilters.fog"
                 >
-                  <svg class="ic tp-effect-play-icon" aria-hidden="true">
-                    <use
-                      href="/assets/icons/ui/sprite.svg#ic-play_arrow"
-                    ></use></svg
-                  ><svg class="ic tp-effect-stop-icon" aria-hidden="true">
-                    <use href="/assets/icons/ui/sprite.svg#ic-pause"></use>
-                  </svg>
-                  <span
-                    data-effect-play-label
-                    data-i18n="top.unique.effectFilters.play"
-                    >再生</span
-                  >
-                  <span
-                    data-effect-stop-label
-                    data-i18n="top.unique.effectFilters.stop"
-                    hidden
-                    >停止</span
-                  >
-                </button>
-                <p data-i18n="top.unique.effectFilters.noiseBody">
-                  フィルムの粒状感のようなノイズがフレームごとに変化します。
-                </p>
-              </div>
+                  <source
+                    src="/assets/images/engine/effects/fog.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <figcaption data-i18n="top.unique.effectFilters.fog">fog</figcaption>
+              </figure>
+              <p class="tp-effect-description" data-i18n="top.unique.effectFilters.fogBody"></p>
+            </li>
+            <li>
+              <figure>
+                <video
+                  class="tp-effect-video"
+                  controls
+                  loop
+                  playsinline
+                  preload="none"
+                  poster="/assets/images/engine/effects/noise-filmGrain.webp"
+                  aria-label="演出フィルターのnoise-filmGrainサンプル"
+                  data-i18n-attr="aria-label:top.unique.effectFilters.noiseFilmGrain"
+                >
+                  <source
+                    src="/assets/images/engine/effects/noise-filmGrain.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <figcaption data-i18n="top.unique.effectFilters.noiseFilmGrain">noise-filmGrain</figcaption>
+              </figure>
+              <p class="tp-effect-description" data-i18n="top.unique.effectFilters.noiseBody"></p>
+            </li>
+            <li>
+              <figure>
+                <video
+                  class="tp-effect-video"
+                  controls
+                  loop
+                  playsinline
+                  preload="none"
+                  poster="/assets/images/engine/effects/noise-staticSnow.webp"
+                  aria-label="演出フィルターのnoise-staticSnowサンプル"
+                  data-i18n-attr="aria-label:top.unique.effectFilters.noiseStaticSnow"
+                >
+                  <source
+                    src="/assets/images/engine/effects/noise-staticSnow.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <figcaption data-i18n="top.unique.effectFilters.noiseStaticSnow">noise-staticSnow</figcaption>
+              </figure>
+              <p class="tp-effect-description" data-i18n="top.unique.effectFilters.noiseBody"></p>
+            </li>
+            <li>
+              <figure>
+                <video
+                  class="tp-effect-video"
+                  controls
+                  loop
+                  playsinline
+                  preload="none"
+                  poster="/assets/images/engine/effects/noise-colorNoise.webp"
+                  aria-label="演出フィルターのnoise-colorNoiseサンプル"
+                  data-i18n-attr="aria-label:top.unique.effectFilters.noiseColorNoise"
+                >
+                  <source
+                    src="/assets/images/engine/effects/noise-colorNoise.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <figcaption data-i18n="top.unique.effectFilters.noiseColorNoise">noise-colorNoise</figcaption>
+              </figure>
+              <p class="tp-effect-description" data-i18n="top.unique.effectFilters.noiseBody"></p>
+            </li>
+            <li>
+              <figure>
+                <video
+                  class="tp-effect-video"
+                  controls
+                  loop
+                  playsinline
+                  preload="none"
+                  poster="/assets/images/engine/effects/noise-oldFilm.webp"
+                  aria-label="演出フィルターのnoise-oldFilmサンプル"
+                  data-i18n-attr="aria-label:top.unique.effectFilters.noiseOldFilm"
+                >
+                  <source
+                    src="/assets/images/engine/effects/noise-oldFilm.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <figcaption data-i18n="top.unique.effectFilters.noiseOldFilm">noise-oldFilm</figcaption>
+              </figure>
+              <p class="tp-effect-description" data-i18n="top.unique.effectFilters.noiseBody"></p>
+            </li>
+            <li>
+              <figure>
+                <video
+                  class="tp-effect-video"
+                  controls
+                  loop
+                  playsinline
+                  preload="none"
+                  poster="/assets/images/engine/effects/noise-glitch.webp"
+                  aria-label="演出フィルターのnoise-glitchサンプル"
+                  data-i18n-attr="aria-label:top.unique.effectFilters.noiseGlitch"
+                >
+                  <source
+                    src="/assets/images/engine/effects/noise-glitch.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <figcaption data-i18n="top.unique.effectFilters.noiseGlitch">noise-glitch</figcaption>
+              </figure>
+              <p class="tp-effect-description" data-i18n="top.unique.effectFilters.noiseBody"></p>
+            </li>
+            <li>
+              <figure>
+                <video
+                  class="tp-effect-video"
+                  controls
+                  loop
+                  playsinline
+                  preload="none"
+                  poster="/assets/images/engine/effects/falling-snow.webp"
+                  aria-label="演出フィルターのfalling-snowサンプル"
+                  data-i18n-attr="aria-label:top.unique.effectFilters.snow"
+                >
+                  <source
+                    src="/assets/images/engine/effects/falling-snow.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <figcaption data-i18n="top.unique.effectFilters.snow">falling-snow</figcaption>
+              </figure>
+              <p class="tp-effect-description" data-i18n="top.unique.effectFilters.fallingBody"></p>
+            </li>
+            <li>
+              <figure>
+                <video
+                  class="tp-effect-video"
+                  controls
+                  loop
+                  playsinline
+                  preload="none"
+                  poster="/assets/images/engine/effects/falling-petals.webp"
+                  aria-label="演出フィルターのfalling-petalsサンプル"
+                  data-i18n-attr="aria-label:top.unique.effectFilters.petals"
+                >
+                  <source
+                    src="/assets/images/engine/effects/falling-petals.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <figcaption data-i18n="top.unique.effectFilters.petals">falling-petals</figcaption>
+              </figure>
+              <p class="tp-effect-description" data-i18n="top.unique.effectFilters.fallingBody"></p>
+            </li>
+            <li>
+              <figure>
+                <video
+                  class="tp-effect-video"
+                  controls
+                  loop
+                  playsinline
+                  preload="none"
+                  poster="/assets/images/engine/effects/falling-confetti.webp"
+                  aria-label="演出フィルターのfalling-confettiサンプル"
+                  data-i18n-attr="aria-label:top.unique.effectFilters.confetti"
+                >
+                  <source
+                    src="/assets/images/engine/effects/falling-confetti.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <figcaption data-i18n="top.unique.effectFilters.confetti">falling-confetti</figcaption>
+              </figure>
+              <p class="tp-effect-description" data-i18n="top.unique.effectFilters.fallingBody"></p>
+            </li>
+            <li>
+              <figure>
+                <video
+                  class="tp-effect-video"
+                  controls
+                  loop
+                  playsinline
+                  preload="none"
+                  poster="/assets/images/engine/effects/sparkle.webp"
+                  aria-label="演出フィルターのsparkleサンプル"
+                  data-i18n-attr="aria-label:top.unique.effectFilters.sparkle"
+                >
+                  <source
+                    src="/assets/images/engine/effects/sparkle.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <figcaption data-i18n="top.unique.effectFilters.sparkle">sparkle</figcaption>
+              </figure>
+              <p class="tp-effect-description" data-i18n="top.unique.effectFilters.sparkleBody"></p>
+            </li>
+            <li>
+              <figure>
+                <video
+                  class="tp-effect-video"
+                  controls
+                  loop
+                  playsinline
+                  preload="none"
+                  poster="/assets/images/engine/effects/heat-haze.webp"
+                  aria-label="演出フィルターのheat-hazeサンプル"
+                  data-i18n-attr="aria-label:top.unique.effectFilters.heatHaze"
+                >
+                  <source
+                    src="/assets/images/engine/effects/heat-haze.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <figcaption data-i18n="top.unique.effectFilters.heatHaze">heat-haze</figcaption>
+              </figure>
+              <p class="tp-effect-description" data-i18n="top.unique.effectFilters.heatHazeBody"></p>
+            </li>
+            <li>
+              <figure>
+                <img
+                  class="tp-effect-still"
+                  src="/assets/images/engine/effects/sepia.webp"
+                  width="480"
+                  height="320"
+                  alt="演出フィルターのsepiaサンプル"
+                  data-i18n-attr="alt:top.unique.effectFilters.sepia"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption data-i18n="top.unique.effectFilters.sepia">sepia</figcaption>
+              </figure>
+              <p class="tp-effect-description" data-i18n="top.unique.effectFilters.sepiaBody"></p>
+            </li>
+            <li>
+              <figure>
+                <img
+                  class="tp-effect-still"
+                  src="/assets/images/engine/effects/monochrome.webp"
+                  width="480"
+                  height="320"
+                  alt="演出フィルターのmonochromeサンプル"
+                  data-i18n-attr="alt:top.unique.effectFilters.monochrome"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption data-i18n="top.unique.effectFilters.monochrome">monochrome</figcaption>
+              </figure>
+              <p class="tp-effect-description" data-i18n="top.unique.effectFilters.monochromeBody"></p>
             </li>
           </ul>
         </div>
@@ -1431,93 +1618,107 @@
           <ul class="tp-filter-grid tp-tone-grid tp-pixel-tone-grid">
             <li>
               <figure>
-                <div
-                  class="tp-tone-pixel-sample tp-tone-pixel-sample--checker"
-                  role="img"
-                  aria-label="ピクセル市松の模様"
-                  data-i18n-attr="aria-label:top.unique.tone.pixelChecker"
-                ></div>
-                <figcaption data-i18n="top.unique.tone.pixelChecker">
-                  市松（1px）
-                </figcaption>
+                <img
+                  class="tp-tone-pixel-image"
+                  src="/assets/images/engine/pixel-tones/checker.webp"
+                  width="346"
+                  height="464"
+                  alt="ピクセルモードの市松（1px）トーンを適用した見本"
+                  data-i18n-attr="alt:top.unique.tone.pixelChecker"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption data-i18n="top.unique.tone.pixelChecker">市松（1px）</figcaption>
               </figure>
             </li>
             <li>
               <figure>
-                <div
-                  class="tp-tone-pixel-sample tp-tone-pixel-sample--grid"
-                  role="img"
-                  aria-label="ピクセル格子の模様"
-                  data-i18n-attr="aria-label:top.unique.tone.pixelGrid"
-                ></div>
-                <figcaption data-i18n="top.unique.tone.pixelGrid">
-                  格子（1px）
-                </figcaption>
+                <img
+                  class="tp-tone-pixel-image"
+                  src="/assets/images/engine/pixel-tones/grid.webp"
+                  width="346"
+                  height="464"
+                  alt="ピクセルモードの格子（1px）トーンを適用した見本"
+                  data-i18n-attr="alt:top.unique.tone.pixelGrid"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption data-i18n="top.unique.tone.pixelGrid">格子（1px）</figcaption>
               </figure>
             </li>
             <li>
               <figure>
-                <div
-                  class="tp-tone-pixel-sample tp-tone-pixel-sample--scatter"
-                  role="img"
-                  aria-label="ピクセル散らしの模様"
-                  data-i18n-attr="aria-label:top.unique.tone.pixelScatter"
-                ></div>
-                <figcaption data-i18n="top.unique.tone.pixelScatter">
-                  散らし（1px）
-                </figcaption>
+                <img
+                  class="tp-tone-pixel-image"
+                  src="/assets/images/engine/pixel-tones/scatter.webp"
+                  width="346"
+                  height="464"
+                  alt="ピクセルモードの散らし（1px）トーンを適用した見本"
+                  data-i18n-attr="alt:top.unique.tone.pixelScatter"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption data-i18n="top.unique.tone.pixelScatter">散らし（1px）</figcaption>
               </figure>
             </li>
             <li>
               <figure>
-                <div
-                  class="tp-tone-pixel-sample tp-tone-pixel-sample--stripe"
-                  role="img"
-                  aria-label="ピクセル横縞の模様"
-                  data-i18n-attr="aria-label:top.unique.tone.pixelBorder"
-                ></div>
-                <figcaption data-i18n="top.unique.tone.pixelBorder">
-                  横縞（1px）
-                </figcaption>
+                <img
+                  class="tp-tone-pixel-image"
+                  src="/assets/images/engine/pixel-tones/stripe.webp"
+                  width="346"
+                  height="464"
+                  alt="ピクセルモードの横縞（1px）トーンを適用した見本"
+                  data-i18n-attr="alt:top.unique.tone.pixelBorder"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption data-i18n="top.unique.tone.pixelBorder">横縞（1px）</figcaption>
               </figure>
             </li>
             <li>
               <figure>
-                <div
-                  class="tp-tone-pixel-sample tp-tone-pixel-sample--diagonal"
-                  role="img"
-                  aria-label="ピクセル斜め格子の模様"
-                  data-i18n-attr="aria-label:top.unique.tone.pixelDiagonal"
-                ></div>
-                <figcaption data-i18n="top.unique.tone.pixelDiagonal">
-                  斜め格子（1px）
-                </figcaption>
+                <img
+                  class="tp-tone-pixel-image"
+                  src="/assets/images/engine/pixel-tones/diagonal.webp"
+                  width="346"
+                  height="464"
+                  alt="ピクセルモードの斜め格子（1px）トーンを適用した見本"
+                  data-i18n-attr="alt:top.unique.tone.pixelDiagonal"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption data-i18n="top.unique.tone.pixelDiagonal">斜め格子（1px）</figcaption>
               </figure>
             </li>
             <li>
               <figure>
-                <div
-                  class="tp-tone-pixel-sample tp-tone-pixel-sample--dither"
-                  role="img"
-                  aria-label="ピクセルディザの模様"
-                  data-i18n-attr="aria-label:top.unique.tone.pixelDither"
-                ></div>
-                <figcaption data-i18n="top.unique.tone.pixelDither">
-                  ディザ（4×4）
-                </figcaption>
+                <img
+                  class="tp-tone-pixel-image"
+                  src="/assets/images/engine/pixel-tones/dither.webp"
+                  width="346"
+                  height="464"
+                  alt="ピクセルモードのディザ（4×4）トーンを適用した見本"
+                  data-i18n-attr="alt:top.unique.tone.pixelDither"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption data-i18n="top.unique.tone.pixelDither">ディザ（4×4）</figcaption>
               </figure>
             </li>
             <li>
               <figure>
-                <div
-                  class="tp-tone-pixel-sample tp-tone-pixel-sample--sand"
-                  role="img"
-                  aria-label="ピクセル砂目の模様"
-                  data-i18n-attr="aria-label:top.unique.tone.pixelSand"
-                ></div>
-                <figcaption data-i18n="top.unique.tone.pixelSand">
-                  砂目（1px）
-                </figcaption>
+                <img
+                  class="tp-tone-pixel-image"
+                  src="/assets/images/engine/pixel-tones/sand.webp"
+                  width="346"
+                  height="464"
+                  alt="ピクセルモードの砂目（1px）トーンを適用した見本"
+                  data-i18n-attr="alt:top.unique.tone.pixelSand"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption data-i18n="top.unique.tone.pixelSand">砂目（1px）</figcaption>
               </figure>
             </li>
           </ul>
