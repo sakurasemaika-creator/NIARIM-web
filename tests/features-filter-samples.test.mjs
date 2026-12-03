@@ -37,8 +37,6 @@ test("unique effect-filter samples are real videos made for manual playback", ()
   assert.doesNotMatch(html, /<video\b[^>]*\bautoplay\b/i);
   assert.equal((html.match(/<video\b[^>]*\bcontrols\b/g) || []).length, 11);
   assert.equal((html.match(/<video\b[^>]*\bpreload="none"/g) || []).length, 11);
-  assert.match(html, /effects\/sepia\.webp/);
-  assert.match(html, /effects\/monochrome\.webp/);
   assert.doesNotMatch(
     html,
     /data-effect-toggle|data-effect-demo|tp-effect-demo__overlay/,
@@ -46,23 +44,18 @@ test("unique effect-filter samples are real videos made for manual playback", ()
 });
 
 test("retired effect variants are absent from the website", () => {
-  for (const retired of [
-    "noise-filmGrain",
-    "noise-colorNoise",
-    "effects/sepia.webp",
-    "effects/monochrome.webp",
-  ]) {
-    assert.doesNotMatch(html, new RegExp(retired.replace(/[.*+?^${}()|[\\]\\]/g, "\\\\test("effect playback uses native controls without CSS-generated effects", () => {")));
-  }
-  for (const key of [
-    "top.unique.effectFilters.sepia",
-    "top.unique.effectFilters.monochrome",
-    "top.unique.effectFilters.noiseFilmGrain",
-    "top.unique.effectFilters.noiseColorNoise",
-  ]) {
-    assert.doesNotMatch(dictionary, new RegExp(key.replace(/[.*+?^${}()|[\\]\\]/g, "\\\\test("effect playback uses native controls without CSS-generated effects", () => {")));
-  }
-  assert.match(html, /top.unique.effectFilters.colorAdjustmentBody/);
+  assert.doesNotMatch(
+    html,
+    /noise-filmGrain|noise-colorNoise|effects\/sepia\.webp|effects\/monochrome\.webp/,
+  );
+  assert.doesNotMatch(
+    dictionary,
+    /top\.unique\.effectFilters\.(sepia|monochrome|noiseFilmGrain|noiseColorNoise)/,
+  );
+  assert.match(
+    html,
+    /data-i18n="top\.unique\.effectFilters\.colorAdjustmentBody"/,
+  );
 });
 
 test("effect playback uses native controls without CSS-generated effects", () => {
@@ -85,10 +78,10 @@ test("effect playback uses native controls without CSS-generated effects", () =>
   assert.match(css, /\.tp-effect-demo-grid/);
 });
 
-test("explicit-colour pixel art uses the same 80px pixel resolution as dithering", () => {
+test("explicit-colour pixel art uses the dot-count source aspect and 80px resolution", () => {
   assert.match(
     html,
-    /src="\/assets\/images\/engine\/effects\/dot-color-explicit\.webp"\s+width="80"\s+height="53"/,
+    /src="\/assets\/images\/engine\/effects\/dot-color-explicit\.webp"\s+width="80"\s+height="80"/,
   );
   assert.doesNotMatch(
     html,
