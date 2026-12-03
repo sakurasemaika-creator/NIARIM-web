@@ -1657,3 +1657,71 @@
     Object.assign(dict[entry[0]] || (dict[entry[0]] = {}), entry[1]);
   }
 })();
+
+
+// Unified pixel-art group and the parent introduction for both filter types.
+(function () {
+  "use strict";
+  var dict = window.NIARIM_I18N_DICT || (window.NIARIM_I18N_DICT = {});
+  var labels = {
+    ja: {
+      "top.unique.filterOverview.title": "フィルター",
+      "top.unique.filterOverview.body": "フィルターには、描画フィルターと演出フィルターの2種類があります。",
+      "top.unique.dots.body": "キャンバスの解像度に関係なく、横と縦のドット数を指定できます。下は同じ絵を48×48ドットと24×24ドットにした例です（色は元のまま）。",
+      "top.unique.pixelColor.title": "色を指定",
+      "top.unique.pixelColor.body": "使用する色を指定すると、その色だけでドット絵に変換できます。下は6色を指定し、48×48ドットにした例です。",
+      "top.unique.pixelColor.alt": "48×48ドットに6色を指定して変換したドット絵"
+    },
+    en: {
+      "top.unique.filterOverview.title": "Filters",
+      "top.unique.filterOverview.body": "NIARIM has two types of filters: drawing filters and effect filters.",
+      "top.unique.dots.body": "Choose the number of dots across and down, regardless of the canvas resolution. The examples show the same image at 48×48 and 24×24 dots, using its original colours.",
+      "top.unique.pixelColor.title": "Choose colours",
+      "top.unique.pixelColor.body": "Choose the exact colours to use, and the image will be converted using only those colours. The example uses six colours in a 48×48 pixel grid.",
+      "top.unique.pixelColor.alt": "48×48 pixel-art example converted with six specified colours"
+    },
+    "zh-Hans": {
+      "top.unique.filterOverview.title": "滤镜",
+      "top.unique.filterOverview.body": "NIARIM提供两种滤镜：绘图滤镜和演出滤镜。",
+      "top.unique.dots.body": "无论画布分辨率如何，都可以指定横向和纵向的像素数量。下方示例分别为48×48和24×24像素，保留原图颜色。",
+      "top.unique.pixelColor.title": "指定颜色",
+      "top.unique.pixelColor.body": "指定要使用的颜色后，图像只会使用这些颜色转换为像素画。下方示例使用6种颜色，并转换为48×48像素。",
+      "top.unique.pixelColor.alt": "使用指定的6种颜色转换成的48×48像素画"
+    },
+    "zh-Hant": {
+      "top.unique.filterOverview.title": "濾鏡",
+      "top.unique.filterOverview.body": "NIARIM提供兩種濾鏡：繪圖濾鏡和演出濾鏡。",
+      "top.unique.dots.body": "不論畫布解析度為何，都可以指定橫向和縱向的像素數量。下方範例分別為48×48和24×24像素，保留原圖色彩。",
+      "top.unique.pixelColor.title": "指定顏色",
+      "top.unique.pixelColor.body": "指定要使用的顏色後，圖像只會使用這些顏色轉換成像素畫。下方範例使用6種顏色，並轉換為48×48像素。",
+      "top.unique.pixelColor.alt": "使用指定的6種顏色轉換成的48×48像素畫"
+    },
+    ko: {
+      "top.unique.filterOverview.title": "필터",
+      "top.unique.filterOverview.body": "NIARIM에는 그리기 필터와 연출 필터, 두 종류의 필터가 있습니다.",
+      "top.unique.dots.body": "캔버스 해상도와 관계없이 가로와 세로의 도트 수를 지정할 수 있습니다. 아래는 같은 그림을 48×48 및 24×24 도트로 변환한 예시입니다(원래 색상 유지).",
+      "top.unique.pixelColor.title": "색상 지정",
+      "top.unique.pixelColor.body": "사용할 색상을 지정하면 해당 색상만으로 픽셀 아트를 만들 수 있습니다. 아래 예시는 6가지 색상을 지정해 48×48 도트로 변환한 것입니다.",
+      "top.unique.pixelColor.alt": "6가지 지정 색상으로 변환한 48×48 도트 이미지"
+    },
+    fr: {
+      "top.unique.filterOverview.title": "Filtres",
+      "top.unique.filterOverview.body": "NIARIM propose deux types de filtres : les filtres de dessin et les filtres d’effet.",
+      "top.unique.dots.body": "Choisissez le nombre de pixels en largeur et en hauteur, quelle que soit la résolution du canevas. Les exemples montrent la même image en 48×48 et 24×24 pixels, avec ses couleurs d’origine.",
+      "top.unique.pixelColor.title": "Choisir les couleurs",
+      "top.unique.pixelColor.body": "Choisissez les couleurs à utiliser pour convertir l’image en pixel art avec ces seules couleurs. L’exemple utilise six couleurs dans une grille de 48×48 pixels.",
+      "top.unique.pixelColor.alt": "Exemple de pixel art en 48×48 pixels converti avec six couleurs choisies"
+    },
+    es: {
+      "top.unique.filterOverview.title": "Filtros",
+      "top.unique.filterOverview.body": "NIARIM tiene dos tipos de filtros: filtros de dibujo y filtros de efecto.",
+      "top.unique.dots.body": "Elige cuántos puntos habrá a lo ancho y a lo alto, independientemente de la resolución del lienzo. Los ejemplos muestran la misma imagen en 48×48 y 24×24 puntos, conservando sus colores originales.",
+      "top.unique.pixelColor.title": "Elegir colores",
+      "top.unique.pixelColor.body": "Elige los colores que se usarán para convertir la imagen en pixel art. El ejemplo utiliza seis colores en una cuadrícula de 48×48 píxeles.",
+      "top.unique.pixelColor.alt": "Ejemplo de pixel art de 48×48 píxeles convertido con seis colores especificados"
+    }
+  };
+  for (var entry of Object.entries(labels)) {
+    Object.assign(dict[entry[0]] || (dict[entry[0]] = {}), entry[1]);
+  }
+})();
