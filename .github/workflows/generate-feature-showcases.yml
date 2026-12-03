@@ -171,16 +171,16 @@ jobs:
               if not video.is_file() or video.stat().st_size == 0:
                   raise SystemExit(f"Missing MP4 output: {video}")
 
-          # FilterEngine processes the same 400x400 source artwork used by
-          # the "dot count" samples. Publish at 80x80px without changing its
-          # square aspect ratio.
+          # FilterEngine processes the same source artwork as the dot-count
+          # samples at 384x384 with 8px cells. Downsampling each 8px cell once
+          # produces exactly 48x48 pixels, matching the dot-count example.
           pixel_source = effect_source / "dot-color-explicit.png"
           if not pixel_source.is_file() or pixel_source.stat().st_size == 0:
               raise SystemExit(f"Missing explicit-palette FilterEngine sample: {pixel_source}")
           with Image.open(pixel_source) as im:
-              if im.size != (400, 400):
-                  raise SystemExit(f"Expected 400x400 FilterEngine output, got {im.size}")
-              pixel_image = im.resize((80, 80), Image.Resampling.NEAREST)
+              if im.size != (384, 384):
+                  raise SystemExit(f"Expected 384x384 FilterEngine output, got {im.size}")
+              pixel_image = im.resize((48, 48), Image.Resampling.NEAREST)
               pixel_image.save(effect_assets / "dot-color-explicit.webp", "WEBP", lossless=True, method=6)
 
           # Pixel-mode tone images use the same line-art sample as the halftone
@@ -207,7 +207,7 @@ jobs:
 
           print(
               "Created 8 Bucket Fill comparisons, 12 monitor comparisons, "
-              "11 FilterEngine MP4 clips, one 80x80 explicit-palette pixel sample, "
+              "11 FilterEngine MP4 clips, one 48x48 explicit-palette pixel sample, "
               "and 10 ToneEngine pixel-tone images."
           )
           PY
