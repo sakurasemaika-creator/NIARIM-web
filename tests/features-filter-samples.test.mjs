@@ -6,79 +6,98 @@ const html = readFileSync("public/features/index.html", "utf8");
 const css = readFileSync("public/css/pages/home.css", "utf8");
 const script = readFileSync("public/js/features-filter-samples.js", "utf8");
 const dictionary = readFileSync("public/js/i18n-dict-showcase.js", "utf8");
-const scene = readFileSync(
-  "public/assets/images/engine/filter-motion-scene.webp",
-);
 
-test("recommended features page has both timeline-only moving filter samples", () => {
+const videoSamples = [
+  "fade",
+  "rain",
+  "fog",
+  "noise-filmGrain",
+  "noise-staticSnow",
+  "noise-colorNoise",
+  "noise-oldFilm",
+  "noise-glitch",
+  "falling-snow",
+  "falling-petals",
+  "falling-confetti",
+  "sparkle",
+  "heat-haze",
+];
+
+test("unique effect-filter samples are real videos made for manual playback", () => {
   assert.match(html, /id="tool-effect-filters"/);
-  assert.match(html, /data-effect-demo="rain"/);
-  assert.match(html, /data-effect-demo="noise"/);
-  assert.equal((html.match(/data-effect-toggle/g) || []).length, 2);
-  // Both toggles start stopped. Only these two buttons are counted: the
-  // page has other pressed-state buttons (the wide capture's zoom).
-  assert.equal(
-    (
-      html.match(
-        /<button\b[^>]*\bdata-effect-toggle\b[^>]*aria-pressed="false"/g,
-      ) || []
-    ).length,
-    2,
-  );
+  assert.equal((html.match(/<video\b/g) || []).length, videoSamples.length);
+  for (const name of videoSamples) {
+    assert.match(
+      html,
+      new RegExp(`src="/assets/images/engine/effects/${name}\\.mp4"`),
+    );
+    assert.match(
+      html,
+      new RegExp(`poster="/assets/images/engine/effects/${name}\\.webp"`),
+    );
+  }
   assert.doesNotMatch(html, /<video\b[^>]*\bautoplay\b/i);
-  assert.match(script, /demo\.classList\.toggle\("is-playing", playing\)/);
-  assert.match(
-    script,
-    /button\.setAttribute\("aria-pressed", String\(playing\)\)/,
-  );
+  assert.equal((html.match(/<video\b[^>]*\bcontrols\b/g) || []).length, 13);
+  assert.equal((html.match(/<video\b[^>]*\bpreload="none"/g) || []).length, 13);
+  assert.match(html, /effects\/sepia\.webp/);
+  assert.match(html, /effects\/monochrome\.webp/);
+  assert.doesNotMatch(html, /data-effect-toggle|data-effect-demo|tp-effect-demo__overlay/);
 });
 
-test("motion overlays are hidden until a preview is explicitly started", () => {
-  assert.match(css, /\.tp-effect-demo__overlay\s*\{[^}]*opacity:\s*0/s);
-  assert.match(
-    css,
-    /\.tp-effect-demo--rain\.is-playing \.tp-effect-demo__overlay/,
-  );
-  assert.match(
-    css,
-    /\.tp-effect-demo--noise\.is-playing \.tp-effect-demo__overlay/,
-  );
-  assert.match(css, /@media \(prefers-reduced-motion:\s*reduce\)/);
+test("effect playback uses native controls without CSS-generated effects", () => {
+  assert.match(script, /querySelectorAll\("#tool-effect-filters \.tp-effect-video"\)/);
+  assert.match(script, /video\.addEventListener\("play"/);
+  assert.match(script, /other\.pause\(\)/);
+  assert.match(script, /video\.pause\(\)/);
+  assert.doesNotMatch(script, /classList\.toggle|requestAnimationFrame|canvas|getContext/);
+  assert.doesNotMatch(css, /tp-effect-demo__overlay|tp-rain-fall|tp-noise-shift|@keyframes tp-/);
+  assert.match(css, /\.tp-effect-video/);
+  assert.match(css, /\.tp-effect-demo-grid/);
 });
 
-test("explicit palette sample and pixel-mode tone examples are present", () => {
-  assert.match(html, /data-pixel-palette-preview/);
-  // The formatting workflow writes the style attribute as "--swatch: #…".
+test("explicit-colour pixel art uses the same 48x32 source resolution as dithering", () => {
+  assert.match(
+    html,
+    /src="\/assets\/images\/engine\/effects\/dot-color-explicit\.webp"\s+width="48"\s+height="32"/,
+  );
+  assert.doesNotMatch(html, /data-pixel-palette-preview|data-pixel-palette-fallback/);
   assert.match(html, /--swatch:\s*#232943/i);
   assert.match(html, /--swatch:\s*#fae3b0/i);
-  for (const pattern of [
-    "checker",
-    "grid",
-    "scatter",
-    "stripe",
-    "diagonal",
-    "dither",
-    "sand",
-  ]) {
-    assert.match(html, new RegExp(`tp-tone-pixel-sample--${pattern}`));
-  }
-  assert.match(script, /const palette = \[/);
-  assert.match(script, /context\.putImageData\(frame, 0, 0\)/);
-  assert.equal(scene.subarray(0, 4).toString("ascii"), "RIFF");
-  assert.equal(scene.subarray(8, 12).toString("ascii"), "WEBP");
 });
 
-test("all seven site languages have the new filter and pixel-tone labels", () => {
+test("pixel-mode tone samples are image files, not CSS approximations", () => {
+  const patterns = ["checker", "grid", "scatter", "stripe", "diagonal", "dither", "sand"];
+  for (const pattern of patterns) {
+    assert.match(
+      html,
+      new RegExp(`src="/assets/images/engine/pixel-tones/${pattern}\\.webp"`),
+    );
+  }
+  assert.equal((html.match(/class="tp-tone-pixel-image"/g) || []).length, 7);
+  assert.doesNotMatch(html, /tp-tone-pixel-sample/);
+  assert.doesNotMatch(css, /tp-tone-pixel-sample/);
+});
+
+test("all seven languages describe the app-rendered effect samples", () => {
   for (const language of ["ja", "en", "zh-Hans", "zh-Hant", "ko", "fr", "es"]) {
-    assert.match(dictionary, new RegExp(`"${language}"\\s*:`));
+    assert.match(dictionary, new RegExp(`(?:^|\\n)\\s*${language}:|"${language}":`));
   }
   for (const key of [
-    "top.unique.filterDifference.title",
-    "top.unique.effectFilters.play",
-    "top.unique.effectFilters.stop",
-    "top.unique.pixelColor.title",
-    "top.unique.tone.pixelTitle",
-    "top.unique.tone.pixelDiagonal",
+    "top.unique.effectFilters.body",
+    "top.unique.effectFilters.fade",
+    "top.unique.effectFilters.sepia",
+    "top.unique.effectFilters.monochrome",
+    "top.unique.effectFilters.fog",
+    "top.unique.effectFilters.noiseFilmGrain",
+    "top.unique.effectFilters.noiseStaticSnow",
+    "top.unique.effectFilters.noiseColorNoise",
+    "top.unique.effectFilters.noiseOldFilm",
+    "top.unique.effectFilters.noiseGlitch",
+    "top.unique.effectFilters.snow",
+    "top.unique.effectFilters.petals",
+    "top.unique.effectFilters.confetti",
+    "top.unique.effectFilters.sparkle",
+    "top.unique.effectFilters.heatHaze",
   ]) {
     assert.match(dictionary, new RegExp(`"${key}"\\s*:`));
   }
