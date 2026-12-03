@@ -3326,8 +3326,16 @@ body:has(.capture-viewer[open]) {
     Menlo,
     monospace;
 }
+/* Ten 48x48 pixel-tone samples fill the available row: five columns
+   on desktop, four on tablets and two on phones. */
 #main .tp-pixel-tone-grid {
-  --tp-cols: 3;
+  width: 100%;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: start;
+}
+#main .tp-pixel-tone-grid > li,
+#main .tp-pixel-tone-grid figure {
+  min-width: 0;
 }
 #main .tp-pixel-tone-grid figure {
   display: grid;
@@ -3337,11 +3345,22 @@ body:has(.capture-viewer[open]) {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 346 / 464;
-  object-fit: cover;
+  aspect-ratio: 1;
+  object-fit: contain;
+  image-rendering: pixelated;
   border: 1px solid var(--rule);
   border-radius: var(--radius-sheet);
   background: var(--sheet);
+}
+@media (max-width: 880px) {
+  #main .tp-pixel-tone-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (max-width: 599px) {
+  #main .tp-pixel-tone-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 #main .tp-effect-demo-grid {
   display: grid;
