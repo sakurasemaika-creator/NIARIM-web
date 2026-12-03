@@ -384,7 +384,7 @@
     renderTriageBot();
   }
 
-  // ---- Triage with the owner's Claude subscription ---------------------------
+  // ---- Triage with Muse in the owner's own chat --------------------------------
 
   /** A 404 without a code here means the backend has no such route. */
   function triageErrorText(error) {
@@ -499,7 +499,7 @@
         title: "下見の鍵を作り直す",
         text: [
           "新しい鍵を作ります。今の鍵は使えなくなります。",
-          "自動の下見を続けるときは、Claude Codeの環境に保存した鍵も、新しい鍵に替えてください。",
+          "自動の下見の仕組みで使っている鍵があれば、新しい鍵に替えてください。",
         ],
         submitLabel: "作り直す",
         keys: [TRIAGE_TOKEN_KEY],
@@ -568,7 +568,7 @@
     if (!token) return;
     if (await copyText(token)) {
       el.botCopyStatus.textContent =
-        "コピーしました。Claude Codeの環境の『ネットワークの秘密』に保存してください。";
+        "コピーしました。自動の下見を動かす仕組みの秘密の設定に保存してください。チャットには貼らないでください。";
       return;
     }
     selectText(el.botTokenValue);
@@ -605,13 +605,13 @@
     el.promptText.value = prompt;
     el.promptBox.hidden = false;
     if (await copyText(prompt)) {
-      el.promptStatus.textContent = `${reportCount}件の通報の文をコピーしました。Claudeのチャットに貼ってください。`;
+      el.promptStatus.textContent = `${reportCount}件の通報の文をコピーしました。Museとのチャットに貼ってください。`;
       refocus(el.promptCopy);
       return;
     }
     el.promptBox.open = true;
     selectText(el.promptText);
-    el.promptStatus.textContent = `${reportCount}件の通報の文を作りました。自動でコピーできなかったので、下の文を選んだまま Ctrl+C（Macは⌘+C）でコピーし、Claudeのチャットに貼ってください。`;
+    el.promptStatus.textContent = `${reportCount}件の通報の文を作りました。自動でコピーできなかったので、下の文を選んだまま Ctrl+C（Macは⌘+C）でコピーし、Museとのチャットに貼ってください。`;
   }
 
   function renderImportResult(parsed, summary, error) {

@@ -525,7 +525,7 @@ test("AI triage, AI mode and token expiry are read defensively", () => {
   assert.equal(A.tokenExpiry(undefined), null);
 });
 
-// ---- Triage with the owner's Claude subscription ----------------------------
+// ---- Triage with Muse in the owner's own chat ---------------------------------
 
 test("the triage endpoints use the documented paths and bodies", async () => {
   const { api, fetch } = client((url) => {
@@ -628,7 +628,7 @@ const judgment = (reportId, extra) => ({
   ...extra,
 });
 
-test("parseTriageAnswer reads the ```json block of a Claude answer", () => {
+test("parseTriageAnswer reads the ```json block of a Muse answer", () => {
   const answer = [
     "通報を確認しました。",
     "```text",
@@ -817,7 +817,7 @@ test("the AI triage line names who wrote it", () => {
   assert.equal(view({ source: "api" }).sourceLabel, "AI", "no API key is used");
   assert.equal(
     view({ source: "subscription" }).sourceLabel,
-    "AI（サブスクの下見）",
+    "AI（自動の下見）",
   );
   assert.equal(view({ source: "chat" }).sourceLabel, "AI（チャット）");
   assert.equal(view({ source: "<b>x</b>" }).source, "unknown");
@@ -827,7 +827,7 @@ test("the AI triage line names who wrote it", () => {
   );
   assert.equal(
     view({ source: "subscription", triagedAt: null }).byline,
-    "判定：AI（サブスクの下見）",
+    "判定：AI（自動の下見）",
   );
   assert.equal(
     view({ source: "chat" }).line,
@@ -835,7 +835,7 @@ test("the AI triage line names who wrote it", () => {
   );
   assert.equal(
     A.aiTriageView({ status: "refused", source: "subscription" }).line,
-    "AI（サブスクの下見）：AIが判定できませんでした（人の確認が必要）",
+    "AI（自動の下見）：AIが判定できませんでした（人の確認が必要）",
   );
   assert.deepEqual(
     [A.aiTriageView(null).byline, A.aiTriageView(null).line],

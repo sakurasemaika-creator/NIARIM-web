@@ -151,16 +151,19 @@
             <dl class="admin-rules" id="admin-rules"></dl>
 
             <section class="admin-sub" aria-labelledby="admin-sub-title">
-              <h3 id="admin-sub-title">サブスクのClaudeで下見する</h3>
+              <h3 id="admin-sub-title">Museで下見する</h3>
               <p class="admin-small admin-muted">
-                Claudeのサブスクで、通報の見立て（参考の判定）を書いてもらいます。AnthropicのAPIキーは使いません。AIが書くのは見立てだけで、決めるのは運営です。「重大」の見立ては、確認するまで作品を一時非表示にします。
+                Muse（Meta Platforms,
+                Inc.）に、通報の見立て（参考の判定）を書いてもらいます。AIが書くのは見立てだけで、決めるのは運営です。「重大」の見立ては、確認するまで作品を一時非表示にします。Museに送るのは通報の内容と作品の公開情報だけで、通報した人を特定する情報は送りません。
               </p>
 
               <section class="admin-sub-part" aria-labelledby="admin-bot-title">
-                <h4 id="admin-bot-title">下見の鍵（自動の下見）</h4>
+                <h4 id="admin-bot-title">
+                  下見の鍵（自動の下見・現在は使われていません）
+                </h4>
                 <p class="admin-small admin-muted">
                   決まった時刻に動くClaude
-                  Codeのセッションが、この鍵で未対応の通報を読み、見立てを書き込みます。
+                  Codeのセッションによる自動の下見は廃止しました。Museにはプログラムから呼び出す口がないため、自動の下見の代わりは現在ありません。下見は下の「チャットで今すぐ頼む」から行ってください。この鍵は、将来の自動の下見の仕組みのために残してあります。
                 </p>
                 <p class="admin-bot-status" id="admin-bot-status"></p>
                 <ul class="admin-bot-details" id="admin-bot-details"></ul>
@@ -209,8 +212,7 @@
                     </button>
                   </div>
                   <p class="admin-secret-note" id="admin-bot-token-note">
-                    この鍵はこの画面を閉じると二度と表示されません。Claude
-                    Codeの環境の『ネットワークの秘密』に保存してください。チャットには貼らないでください。
+                    この鍵はこの画面を閉じると二度と表示されません。自動の下見を動かす仕組みがある場合に、その仕組みの秘密の設定に保存してください。チャットには貼らないでください。
                   </p>
                   <p class="admin-small">
                     保存するときのホスト：<code id="admin-bot-host"></code>
@@ -230,7 +232,7 @@
               >
                 <h4 id="admin-chat-title">チャットで今すぐ頼む</h4>
                 <p class="admin-small admin-muted">
-                  見立てを待っている通報（最大20件）をまとめた依頼の文をコピーして、Claudeのチャットに貼ります。Claudeの答えを下に貼ると、見立てとして取り込みます。
+                  見立てを待っている通報（最大20件）をまとめた依頼の文をコピーして、Museとのチャットに貼ります。Museの答えを下に貼ると、見立てとして取り込みます。
                 </p>
                 <div class="admin-row">
                   <button
@@ -250,7 +252,7 @@
                 <details class="admin-prompt" id="admin-prompt-box" hidden>
                   <summary>頼む文を見る</summary>
                   <label class="admin-visually-hidden" for="admin-prompt-text"
-                    >Claudeに頼む文</label
+                    >Museに頼む文</label
                   >
                   <textarea
                     id="admin-prompt-text"
@@ -260,7 +262,7 @@
                   ></textarea>
                 </details>
                 <div class="admin-field">
-                  <label for="admin-answer">Claudeの答えを貼る</label>
+                  <label for="admin-answer">Museの答えを貼る</label>
                   <textarea
                     id="admin-answer"
                     rows="6"

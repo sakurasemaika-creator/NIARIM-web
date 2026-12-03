@@ -349,7 +349,7 @@ a {
   }
 }
 
-/* ---- Triage with the owner's Claude subscription ---- */
+/* ---- Triage with Muse in the owner's own chat ---- */
 .admin-sub {
   display: grid;
   gap: 12px;

@@ -4,9 +4,9 @@
 // interception: GIS is a stand-in script that hands the page fake ID tokens,
 // and the API is a small in-memory backend with the shapes of
 // backend/src/api/routes/admin.ts. The walk signs in, changes the AI triage
-// mode, makes, copies, remakes and revokes the triage key of the scheduled
-// Claude Code session, pages through the queue, copies the request for a
-// Claude chat and takes the pasted answer back in, hides, dismisses, reviews
+// mode, makes, copies, remakes and revokes the triage key, pages through
+// the queue, copies the request for a Muse chat and takes the pasted answer
+// back in, hides, dismisses, reviews
 // (through a REPORT_CHANGED conflict), suspends and unsuspends, re-shows a
 // work, opens the detail view, survives an expired sign-in and signs out.
 // Report text carrying <script> and <img onerror> must stay text.
@@ -751,7 +751,7 @@ try {
         "the ID token is kept in memory only",
       );
 
-      // ---- Rules and the subscription triage (no Anthropic API key) -----------------------
+      // ---- Rules and the Muse triage (no AI provider API key) ---------------------------
       assert.equal(
         await page.locator("#admin-settings-title").textContent(),
         "通報の決まりとAIの下見",
@@ -759,7 +759,7 @@ try {
       assert.equal(await page.locator('input[name="ai-mode"]').count(), 0);
       assert.match(
         await page.locator("#admin-settings").textContent(),
-        /AnthropicのAPIキーは使いません/,
+        /Muse（Meta Platforms,\s*Inc.）に、通報の見立て/,
       );
       assert.doesNotMatch(
         await page.locator("#admin-settings").textContent(),
@@ -770,7 +770,7 @@ try {
         0,
       );
 
-      // ---- The triage key of the scheduled Claude Code session --------------------------------
+      // ---- The triage key (no scheduled session drives it today) ------------------------------
       const botStatus = page.locator("#admin-bot-status");
       const keyBox = page.locator("#admin-bot-token");
       const keyField = page.getByLabel("新しい下見の鍵");
@@ -797,7 +797,7 @@ try {
       );
       assert.match(
         await keyBox.textContent(),
-        /この鍵はこの画面を閉じると二度と表示されません。Claude\s+Codeの環境の『ネットワークの秘密』に保存してください。チャットには貼らないでください。/,
+        /この鍵はこの画面を閉じると二度と表示されません。自動の下見を動かす仕組みがある場合に、その仕組みの秘密の設定に保存してください。チャットには貼らないでください。/,
       );
       assert.equal(await botStatus.textContent(), "状態：設定済み");
       assert.match(
@@ -986,7 +986,7 @@ try {
       );
       await page.locator("#admin-more").waitFor({ state: "hidden" });
 
-      // ---- Ask a Claude chat now: copy the request, paste the answer back -----------------------
+      // ---- Ask a Muse chat now: copy the request, paste the answer back -------------------------
       const copyPrompt = page.getByRole("button", {
         name: "AIに頼む文をコピー",
       });
@@ -996,7 +996,7 @@ try {
       await promptStatus
         .filter({
           hasText:
-            "3件の通報の文をコピーしました。Claudeのチャットに貼ってください。",
+            "3件の通報の文をコピーしました。Museとのチャットに貼ってください。",
         })
         .waitFor();
       assert.deepEqual(
@@ -1032,7 +1032,7 @@ try {
       );
       await page.evaluate(() => (window.__clipboardFails = false));
 
-      const answer = page.getByLabel("Claudeの答えを貼る");
+      const answer = page.getByLabel("Museの答えを貼る");
       const importButton = page.getByRole("button", {
         name: "見立てを取り込む",
       });
@@ -1101,7 +1101,7 @@ try {
       await card(page, "rep3CCCC")
         .filter({ hasText: "判定：AI（チャット）" })
         .waitFor();
-      assert.match(await first.textContent(), /判定：AI（サブスクの下見）・/);
+      assert.match(await first.textContent(), /判定：AI（自動の下見）・/);
       assert.match(await second.textContent(), /AIが重大と判定したため/);
       assert.match(await second.textContent(), /<b>住所<\/b>が読めます/);
       assert.equal(await page.locator("#admin-queue b").count(), 0);

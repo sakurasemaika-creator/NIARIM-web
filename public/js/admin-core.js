@@ -5,8 +5,8 @@
  * - 待っている営業日（日本時間の月〜金）の数え方
  * - 画面へ出す値の安全な扱い（文字は textContent だけ、URL は http(s) だけ、
  *   サムネイルは YouTube の画像のホストだけ）
- * - サブスクのClaudeでの下見：チャットに貼られたClaudeの答えから見立ての
- *   一覧を取り出して確かめる（parseTriageAnswer）・取り込んだ結果のまとめ
+ * - Museでの下見：チャットに貼られたMuseの答えから見立ての一覧を取り出して
+ *   確かめる（parseTriageAnswer）・取り込んだ結果のまとめ
  * - オパールのクーポン・プレゼント：入力欄の値をバックエンドと同じ上限で
  *   確かめて送る本文にする（buildCouponRequest・buildPresentRequest。日時は
  *   日本時間で入力し +09:00 を付けて送る）・一覧に出す状態と対象の文
@@ -59,7 +59,7 @@
   const TRIAGE_MAX = 50;
   const RATIONALE_MAX = 300;
   const TRIAGE_PROMPT_LIMIT = 20;
-  // A pasted answer longer than this is not a Claude answer about 50 reports.
+  // A pasted answer longer than this is not a Muse answer about 50 reports.
   const ANSWER_MAX = 200000;
   // Opal coupons and presents: the limits of backend/src/lib/opalGifts.ts.
   const GIFT_COINS_MAX = 1000000;
@@ -393,11 +393,11 @@
       : text(value);
   }
 
-  /** Who wrote a triage: the owner's subscription (the scheduled Claude
-   *  Code session) or a Claude chat pasted back here. No Anthropic API key
-   *  is used; any other value is shown as plain 「AI」. */
+  /** Who wrote a triage: the triage bot's bearer-token path (no scheduled
+   *  session drives it today) or a Muse chat pasted back here. No AI
+   *  provider API key is used; any other value is shown as plain 「AI」. */
   const TRIAGE_SOURCE_LABELS = {
-    subscription: "AI（サブスクの下見）",
+    subscription: "AI（自動の下見）",
     chat: "AI（チャット）",
     unknown: "AI",
   };
@@ -460,9 +460,9 @@
   }
 
   /**
-   * The state of the triage key (the bearer token of the scheduled Claude
-   * Code session) from `settings.triageBot`. A backend without the key
-   * (no `triageBot`) reads as not set.
+   * The state of the triage key (the bearer token a scheduled judge would
+   * use; no scheduled session drives it today) from `settings.triageBot`.
+   * A backend without the key (no `triageBot`) reads as not set.
    */
   function triageBotView(bot) {
     if (!bot || typeof bot !== "object" || bot.configured !== true)
@@ -489,7 +489,7 @@
     return href ? new URL(href).host : "";
   }
 
-  // ---- Triage pasted from a Claude chat -------------------------------------
+  // ---- Triage pasted from a Muse chat -------------------------------------
 
   function tryJson(source) {
     try {
@@ -533,14 +533,14 @@
   }
 
   const ANSWER_NOT_FOUND =
-    "見立ての一覧（JSONの配列）が見つかりませんでした。Claudeの答えを、```json で始まる部分も含めてそのまま貼ってください。";
+    "見立ての一覧（JSONの配列）が見つかりませんでした。Museの答えを、```json で始まる部分も含めてそのまま貼ってください。";
 
   function enumValue(value) {
     return typeof value === "string" ? value.trim().toLowerCase() : value;
   }
 
   /**
-   * Reads the judgments out of a Claude chat answer pasted on the page: the
+   * Reads the judgments out of a Muse chat answer pasted on the page: the
    * first ```json block (else the first ``` block, else the first JSON
    * array in the text), as an array or as { results: [...] }. Each item is
    * checked against the backend's shape; the ones that fail, repeat a
@@ -551,11 +551,11 @@
     const errors = [];
     const results = [];
     const value = typeof input === "string" ? input.trim() : "";
-    if (!value) return { results, errors: ["Claudeの答えを貼ってください。"] };
+    if (!value) return { results, errors: ["Museの答えを貼ってください。"] };
     if (value.length > ANSWER_MAX)
       return {
         results,
-        errors: ["貼った文が長すぎます。Claudeの答えだけを貼ってください。"],
+        errors: ["貼った文が長すぎます。Museの答えだけを貼ってください。"],
       };
     const fence =
       value.match(/```[ \t]*json[ \t]*\r?\n([\s\S]*?)```/i) ||
@@ -566,7 +566,7 @@
     if (data === undefined) {
       errors.push(
         fence
-          ? "```で囲まれた部分を、JSONとして読めませんでした。Claudeの答えをそのまま貼ってください。"
+          ? "```で囲まれた部分を、JSONとして読めませんでした。Museの答えをそのまま貼ってください。"
           : ANSWER_NOT_FOUND,
       );
       return { results, errors };
@@ -1184,7 +1184,7 @@
     INVALID_RESET_STRIKES:
       "送った内容の形式が正しくありません。ページを読み込み直してください。",
     INVALID_TRIAGE:
-      "見立ての形が正しくありません。Claudeの答えをそのまま貼ったか確かめてください（一度に50件まで）。",
+      "見立ての形が正しくありません。Museの答えをそのまま貼ったか確かめてください（一度に50件まで）。",
     ALREADY_TRIAGED: "この通報には、すでに見立てがあります。",
     NOT_FOUND:
       "対象が見つかりません。削除されたか、IDが正しくない可能性があります。",
@@ -1437,7 +1437,7 @@
         request("POST", userPath(userId, "unsuspend"), {
           body: { resetStrikes: resetStrikes === true },
         }),
-      /** A new triage key for the scheduled Claude Code session; the one
+      /** A new triage key for a scheduled judge (none drives it today); the one
        *  before stops working. The key is in the response only this once. */
       async createTriageToken() {
         const data = await request("POST", "admin/triage/token", { body: {} });
@@ -1447,7 +1447,7 @@
       },
       revokeTriageToken: () =>
         request("POST", "admin/triage/token/revoke", { body: {} }),
-      /** The request to paste into a Claude chat, for the reports still
+      /** The request to paste into a Muse chat, for the reports still
        *  waiting for a judgment. */
       async triagePrompt({ limit = TRIAGE_PROMPT_LIMIT } = {}) {
         if (!Number.isInteger(limit) || limit < 1 || limit > TRIAGE_MAX)
