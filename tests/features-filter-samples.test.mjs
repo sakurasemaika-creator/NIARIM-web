@@ -11,9 +11,7 @@ const videoSamples = [
   "fade",
   "rain",
   "fog",
-  "noise-filmGrain",
   "noise-staticSnow",
-  "noise-colorNoise",
   "noise-oldFilm",
   "noise-glitch",
   "falling-snow",
@@ -37,14 +35,34 @@ test("unique effect-filter samples are real videos made for manual playback", ()
     );
   }
   assert.doesNotMatch(html, /<video\b[^>]*\bautoplay\b/i);
-  assert.equal((html.match(/<video\b[^>]*\bcontrols\b/g) || []).length, 13);
-  assert.equal((html.match(/<video\b[^>]*\bpreload="none"/g) || []).length, 13);
+  assert.equal((html.match(/<video\b[^>]*\bcontrols\b/g) || []).length, 11);
+  assert.equal((html.match(/<video\b[^>]*\bpreload="none"/g) || []).length, 11);
   assert.match(html, /effects\/sepia\.webp/);
   assert.match(html, /effects\/monochrome\.webp/);
   assert.doesNotMatch(
     html,
     /data-effect-toggle|data-effect-demo|tp-effect-demo__overlay/,
   );
+});
+
+test("retired effect variants are absent from the website", () => {
+  for (const retired of [
+    "noise-filmGrain",
+    "noise-colorNoise",
+    "effects/sepia.webp",
+    "effects/monochrome.webp",
+  ]) {
+    assert.doesNotMatch(html, new RegExp(retired.replace(/[.*+?^${}()|[\\]\\]/g, "\\\\test("effect playback uses native controls without CSS-generated effects", () => {")));
+  }
+  for (const key of [
+    "top.unique.effectFilters.sepia",
+    "top.unique.effectFilters.monochrome",
+    "top.unique.effectFilters.noiseFilmGrain",
+    "top.unique.effectFilters.noiseColorNoise",
+  ]) {
+    assert.doesNotMatch(dictionary, new RegExp(key.replace(/[.*+?^${}()|[\\]\\]/g, "\\\\test("effect playback uses native controls without CSS-generated effects", () => {")));
+  }
+  assert.match(html, /top.unique.effectFilters.colorAdjustmentBody/);
 });
 
 test("effect playback uses native controls without CSS-generated effects", () => {
@@ -114,12 +132,9 @@ test("all seven languages describe the app-rendered effect samples", () => {
   for (const key of [
     "top.unique.effectFilters.body",
     "top.unique.effectFilters.fade",
-    "top.unique.effectFilters.sepia",
-    "top.unique.effectFilters.monochrome",
+    "top.unique.effectFilters.colorAdjustmentBody",
     "top.unique.effectFilters.fog",
-    "top.unique.effectFilters.noiseFilmGrain",
     "top.unique.effectFilters.noiseStaticSnow",
-    "top.unique.effectFilters.noiseColorNoise",
     "top.unique.effectFilters.noiseOldFilm",
     "top.unique.effectFilters.noiseGlitch",
     "top.unique.effectFilters.snow",
