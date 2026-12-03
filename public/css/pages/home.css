@@ -3450,9 +3450,6 @@ body:has(.capture-viewer[open]) {
 #main .tp-filter-overview {
   margin-top: clamp(40px, 5vw, 64px);
 }
-#main .tp-filter-overview > .tp-fill-text > p {
-  max-width: 48em;
-}
 @media (max-width: 640px) {
   #main .tp-dot-options {
     grid-template-columns: minmax(0, 1fr);
