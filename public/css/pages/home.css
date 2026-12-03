@@ -3415,7 +3415,6 @@ body:has(.capture-viewer[open]) {
   font: 400 var(--fs-small) / 1.7 var(--font-sans);
 }
 
-
 /* Dot-count and explicit-palette modes are two choices within one pixel-art
    group. Keep them side by side on wider screens, and stack on phones. */
 #main .tp-dot-options {
