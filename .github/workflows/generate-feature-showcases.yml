@@ -6,6 +6,8 @@ on:
     paths:
       - ".github/workflows/generate-feature-showcases.yml"
       - "public/assets/images/engine/filter-original.webp"
+      - "public/features/index.html"
+      - "public/js/features-filter-samples.js"
   workflow_dispatch:
 
 permissions:
@@ -36,6 +38,10 @@ jobs:
         working-directory: niarim-app
         run: flutter pub get
 
+      - name: Render timeline-only effects with NIARIM FilterEngine and pixel tones with ToneEngine
+        working-directory: niarim-app
+        run: flutter test test/visual/feature_effect_filter_showcase_capture_test.dart --reporter expanded
+
       - name: Capture real Bucket Fill before and after
         working-directory: niarim-app
         run: flutter test test/visual/bucket_fill_open_line_capture_test.dart --reporter expanded
@@ -47,14 +53,18 @@ jobs:
           --reporter expanded
           --dart-define=MONITOR_SOURCE_PATH=../public/assets/images/engine/filter-original.webp
 
-      - name: Install image optimizer
-        run: python -m pip install --disable-pip-version-check Pillow
+      - name: Install image optimizer and video encoder
+        run: |
+          python -m pip install --disable-pip-version-check Pillow
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
 
       - name: Crop real app canvas captures and convert all comparisons to WebP
         shell: bash
         run: |
           python - <<'PY'
           from pathlib import Path
+          import subprocess
           from PIL import Image
 
           asset_dir = Path("public/assets/images/engine")
@@ -115,7 +125,74 @@ jobs:
                   method=6,
               )
 
-          print("Created 8 Bucket Fill comparison images, 12 monitor slider images and the monitor overview.")
+          # Convert frames produced by the app's FilterEngine into real MP4
+          # clips. No CSS-generated or browser-generated effect is used here.
+          effect_source = Path("niarim-app/build/feature-effect-captures")
+          effect_assets = asset_dir / "effects"
+          effect_assets.mkdir(parents=True, exist_ok=True)
+          video_names = [
+              "fade", "rain", "fog",
+              "noise-filmGrain", "noise-staticSnow", "noise-colorNoise",
+              "noise-oldFilm", "noise-glitch",
+              "falling-snow", "falling-petals", "falling-confetti",
+              "sparkle", "heat-haze",
+          ]
+          for name in video_names:
+              folder = effect_source / name
+              frames = sorted(folder.glob("frame-*.png"))
+              if len(frames) != 24:
+                  raise SystemExit(f"Expected 24 FilterEngine frames for {name}; got {len(frames)}")
+              poster = effect_assets / f"{name}.webp"
+              with Image.open(frames[0]) as im:
+                  im.save(poster, "WEBP", lossless=True, method=6)
+              video = effect_assets / f"{name}.mp4"
+              subprocess.run([
+                  "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+                  "-framerate", "12", "-i", str(folder / "frame-%03d.png"),
+                  "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+                  "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(video),
+              ], check=True)
+              if not video.is_file() or video.stat().st_size == 0:
+                  raise SystemExit(f"Missing MP4 output: {video}")
+
+          # Static colour treatments are also rendered by FilterEngine.
+          for name in ("sepia", "monochrome"):
+              source = effect_source / f"{name}.png"
+              if not source.is_file() or source.stat().st_size == 0:
+                  raise SystemExit(f"Missing FilterEngine still: {source}")
+              with Image.open(source) as im:
+                  im.save(effect_assets / f"{name}.webp", "WEBP", lossless=True, method=6)
+
+          # The explicit-colour pixel-art output is rendered at the same
+          # 48 x 32 source resolution as the neighbouring dithering examples.
+          pixel_source = effect_source / "dot-color-explicit.png"
+          if not pixel_source.is_file() or pixel_source.stat().st_size == 0:
+              raise SystemExit(f"Missing explicit-palette FilterEngine sample: {pixel_source}")
+          with Image.open(pixel_source) as im:
+              if im.size != (48, 32):
+                  raise SystemExit(f"Expected 48x32 explicit-palette sample, got {im.size}")
+              im.save(effect_assets / "dot-color-explicit.webp", "WEBP", lossless=True, method=6)
+
+          # Pixel-mode tone images all use the shared app line-art sample and
+          # the app's ToneEngine, with actual built-in 1-bit tone textures.
+          pixel_tone_source = Path("niarim-app/build/feature-tone-captures")
+          pixel_tone_assets = asset_dir / "pixel-tones"
+          pixel_tone_assets.mkdir(parents=True, exist_ok=True)
+          pixel_tone_names = ["checker", "grid", "scatter", "stripe", "diagonal", "dither", "sand"]
+          for name in pixel_tone_names:
+              source = pixel_tone_source / f"pixel-tone-{name}.png"
+              if not source.is_file() or source.stat().st_size == 0:
+                  raise SystemExit(f"Missing ToneEngine sample: {source}")
+              with Image.open(source) as im:
+                  if im.size != (346, 464):
+                      raise SystemExit(f"Unexpected pixel tone dimensions for {name}: {im.size}")
+                  im.save(pixel_tone_assets / f"{name}.webp", "WEBP", lossless=True, method=6)
+
+          print(
+              "Created 8 Bucket Fill comparisons, 12 monitor comparisons, "
+              "13 FilterEngine MP4 clips, 2 FilterEngine stills, one 48x32 "
+              "explicit-palette pixel sample, and 7 ToneEngine pixel-tone images."
+          )
           PY
 
       - name: Confirm every generated image exists
@@ -123,6 +200,9 @@ jobs:
           test "$(find public/assets/images/engine -maxdepth 1 -name 'bucket-join-*.webp' | wc -l)" -eq 8
           test "$(find public/assets/images/engine -maxdepth 1 -name 'monitor-*.webp' | wc -l)" -eq 12
           test -s public/assets/images/engine/filter-monitor.webp
+          test "$(find public/assets/images/engine/effects -maxdepth 1 -name '*.mp4' | wc -l)" -eq 13
+          test "$(find public/assets/images/engine/effects -maxdepth 1 -name '*.webp' | wc -l)" -eq 16
+          test "$(find public/assets/images/engine/pixel-tones -maxdepth 1 -name '*.webp' | wc -l)" -eq 7
 
       - name: Commit generated showcase images to dev_branch
         shell: bash
@@ -132,11 +212,13 @@ jobs:
           git add public/assets/images/engine/bucket-join-*.webp
           git add public/assets/images/engine/monitor-*.webp
           git add public/assets/images/engine/filter-monitor.webp
+          git add public/assets/images/engine/effects/
+          git add public/assets/images/engine/pixel-tones/
           if git diff --cached --quiet; then
             echo "Generated showcase images are already up to date."
             exit 0
           fi
-          git commit -m "Add real Bucket Fill and monitor filter comparisons"
+          git commit -m "Add FilterEngine effect videos and pixel tone samples"
           git push origin HEAD:dev_branch
 
       - name: Upload source PNGs and optimized WebP comparisons
@@ -149,5 +231,9 @@ jobs:
             niarim-app/build/monitor-filter-captures/*.png
             public/assets/images/engine/bucket-join-*.webp
             public/assets/images/engine/monitor-*.webp
+            niarim-app/build/feature-effect-captures/**/*.png
+            niarim-app/build/feature-tone-captures/*.png
+            public/assets/images/engine/effects/*
+            public/assets/images/engine/pixel-tones/*
           if-no-files-found: warn
           retention-days: 14
