@@ -1224,7 +1224,7 @@
     "top.unique.tone.pixelScatter": "散らし（1px）",
     "top.unique.tone.pixelBorder": "横縞（1px）",
     "top.unique.tone.pixelDiagonal": "斜め格子（1px）",
-    "top.unique.tone.pixelDither": "ディザ（4×4）",
+    "top.unique.tone.pixelDither": "ディザ（30%）",
     "top.unique.tone.pixelSand": "砂目（1px)"
   },
   "en": {
@@ -1255,7 +1255,7 @@
     "top.unique.tone.pixelScatter": "Scattered (1 px)",
     "top.unique.tone.pixelBorder": "Horizontal stripes (1 px)",
     "top.unique.tone.pixelDiagonal": "Diagonal grid (1 px)",
-    "top.unique.tone.pixelDither": "Dither (4×4)",
+    "top.unique.tone.pixelDither": "Dither (30%)",
     "top.unique.tone.pixelSand": "Grain (1 px)"
   },
   "zh-Hans": {
@@ -1286,7 +1286,7 @@
     "top.unique.tone.pixelScatter": "散点（1px）",
     "top.unique.tone.pixelBorder": "横条纹（1px）",
     "top.unique.tone.pixelDiagonal": "斜向网格（1px）",
-    "top.unique.tone.pixelDither": "抖动（4×4）",
+    "top.unique.tone.pixelDither": "抖动（30%）",
     "top.unique.tone.pixelSand": "砂粒（1px)"
   },
   "zh-Hant": {
@@ -1317,7 +1317,7 @@
     "top.unique.tone.pixelScatter": "散點（1px）",
     "top.unique.tone.pixelBorder": "橫條紋（1px）",
     "top.unique.tone.pixelDiagonal": "斜向網格（1px）",
-    "top.unique.tone.pixelDither": "抖動（4×4）",
+    "top.unique.tone.pixelDither": "抖動（30%）",
     "top.unique.tone.pixelSand": "砂粒（1px)"
   },
   "ko": {
@@ -1348,7 +1348,7 @@
     "top.unique.tone.pixelScatter": "흩뿌림(1px)",
     "top.unique.tone.pixelBorder": "가로 줄무늬(1px)",
     "top.unique.tone.pixelDiagonal": "대각선 격자(1px)",
-    "top.unique.tone.pixelDither": "디더링(4×4)",
+    "top.unique.tone.pixelDither": "디더링(30%)",
     "top.unique.tone.pixelSand": "모래 질감(1px)"
   },
   "fr": {
@@ -1379,7 +1379,7 @@
     "top.unique.tone.pixelScatter": "Points dispersés (1 px)",
     "top.unique.tone.pixelBorder": "Rayures horizontales (1 px)",
     "top.unique.tone.pixelDiagonal": "Grille diagonale (1 px)",
-    "top.unique.tone.pixelDither": "Tramage (4×4)",
+    "top.unique.tone.pixelDither": "Tramage (30%)",
     "top.unique.tone.pixelSand": "Grain (1 px)"
   },
   "es": {
@@ -1410,7 +1410,7 @@
     "top.unique.tone.pixelScatter": "Puntos dispersos (1 px)",
     "top.unique.tone.pixelBorder": "Rayas horizontales (1 px)",
     "top.unique.tone.pixelDiagonal": "Cuadrícula diagonal (1 px)",
-    "top.unique.tone.pixelDither": "Tramado (4×4)",
+    "top.unique.tone.pixelDither": "Tramado (30%)",
     "top.unique.tone.pixelSand": "Grano (1 px)"
   }
 };
