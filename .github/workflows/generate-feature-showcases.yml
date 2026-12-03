@@ -189,9 +189,9 @@ jobs:
           pixel_tone_assets = asset_dir / "pixel-tones"
           pixel_tone_assets.mkdir(parents=True, exist_ok=True)
           pixel_tone_names = [
-    "checker", "grid", "scatter", "stripe", "stripe-vertical",
-    "stripe-diagonal", "diagonal", "brick", "dither", "sand",
-]
+              "checker", "grid", "scatter", "stripe", "stripe-vertical",
+              "stripe-diagonal", "diagonal", "brick", "dither", "sand",
+          ]
           pixel_tone_hashes = set()
           for name in pixel_tone_names:
               source = pixel_tone_source / f"pixel-tone-{name}.png"
