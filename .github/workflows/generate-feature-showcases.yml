@@ -190,6 +190,12 @@ jobs:
               "checker", "grid", "scatter", "stripe", "stripe-vertical",
               "stripe-diagonal", "diagonal", "brick", "dither", "sand",
           ]
+          # Remove the previous unversioned samples. Their dimensions were
+          # not guaranteed to match the 48x48 grid, so they must not remain
+          # beside the new native 48x48 assets.
+          (effect_assets / "dot-color-explicit.webp").unlink(missing_ok=True)
+          for name in pixel_tone_names:
+              (pixel_tone_assets / f"{name}.webp").unlink(missing_ok=True)
           pixel_tone_hashes = set()
           for name in pixel_tone_names:
               source = pixel_tone_source / f"pixel-tone-{name}.png"
