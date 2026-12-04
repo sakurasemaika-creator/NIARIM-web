@@ -356,6 +356,21 @@
     hide: "違反として非表示",
     unhide: "作品を再表示",
   };
+  // 投稿者への事後連絡の種類。文面は投稿者に届くため「違反」ではなく
+  // 「不適切な内容の可能性」という言い方に統一する（管理画面の内部表示
+  // では「違反」を使ってよい）。
+  const MESSAGE_KIND_LABELS = {
+    cleared: "確認の結果のお知らせ（問題なし）",
+    upheld: "確認の結果のお知らせ（対応あり）",
+    info: "その他の連絡",
+  };
+  const MESSAGE_TEMPLATES = {
+    cleared:
+      "ご投稿について確認しました。不適切な内容は確認できなかったため、非表示を解除しました。お待たせして申し訳ありませんでした。ご不明な点があれば、アプリ内のお問い合わせからご連絡ください。",
+    upheld:
+      "ご投稿について確認しました。不適切な内容の可能性があると判断し、引き続き非表示としています。ご不明な点があれば、アプリ内のお問い合わせからご連絡ください。",
+    info: "",
+  };
   const SEVERITY_LABELS = {
     critical: "重大",
     high: "高",
@@ -1437,6 +1452,20 @@
         request("POST", userPath(userId, "unsuspend"), {
           body: { resetStrikes: resetStrikes === true },
         }),
+      /** 投稿者へ事後連絡を送る。アプリ内のお知らせとメールに同時配信される。 */
+      messageAuthor: async (userId, { kind, message, workId } = {}) => {
+        const body = {
+          kind: typeof kind === "string" ? kind : "",
+          message: typeof message === "string" ? message : "",
+        };
+        if (typeof workId === "string" && workId) body.workId = workId;
+        return request("POST", userPath(userId, "message"), { body });
+      },
+      /** 投稿者へ送った事後連絡の履歴。 */
+      listAuthorMessages: async (userId, { limit } = {}) =>
+        request("GET", userPath(userId, "messages"), {
+          query: limit ? { limit } : {},
+        }),
       /** A new triage key for a scheduled judge (none drives it today); the one
        *  before stops working. The key is in the response only this once. */
       async createTriageToken() {
@@ -1587,6 +1616,8 @@
     TRIAGE_SOURCE_LABELS,
     STATUS_LABELS,
     DECISION_LABELS,
+    MESSAGE_KIND_LABELS,
+    MESSAGE_TEMPLATES,
     PRIVACY_LABELS,
     ERROR_MESSAGES,
     text,

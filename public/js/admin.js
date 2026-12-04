@@ -757,6 +757,11 @@
       return;
     }
     let summary = `表示中：${reports.length}件`;
+    const counts = (state.settings || {}).reportCounts;
+    if (counts)
+      summary =
+        `未対応：${counts.pending ?? 0}件・確認中：${counts.reviewing ?? 0}件・` +
+        summary;
     if (state.tab !== "resolved") {
       const late = reports.filter((report) => {
         const waiting =
@@ -1077,6 +1082,7 @@
         report.author.postingSuspended ? "unsuspend" : "suspend",
         report.author.postingSuspended ? "停止を解除" : "投稿を停止",
       );
+    if (report.author?.available) add("message", "投稿者に連絡");
     if (!detailed) add("detail", "詳細を見る");
     return h("div", { class: "admin-actions" }, buttons);
   }
@@ -1149,6 +1155,22 @@
             ? `・${s.reportHideThreshold}人で自動の一時非表示`
             : ""),
       ),
+      report.work?.authorNotifiedAt || report.author?.suspensionNotifiedAt
+        ? h(
+            "p",
+            { class: "admin-notified" },
+            [
+              report.work?.authorNotifiedAt
+                ? `投稿者への通知：自動の一時非表示を${A.formatJstDateTime(report.work.authorNotifiedAt) || ""}に通知済み`
+                : null,
+              report.author?.suspensionNotifiedAt
+                ? `・投稿停止を${A.formatJstDateTime(report.author.suspensionNotifiedAt) || ""}に通知済み`
+                : null,
+            ]
+              .filter(Boolean)
+              .join(""),
+          )
+        : null,
       h(
         "section",
         {
@@ -1675,6 +1697,110 @@
           },
         });
         return;
+      case "message": {
+        if (!author?.userId) return;
+        // 履歴を先に読んでから連絡のダイアログを開く。
+        state.api
+          .listAuthorMessages(author.userId, { limit: 10 })
+          .catch(() => ({ messages: [] }))
+          .then(({ messages }) => {
+            const history = (messages || []).map(
+              (m) =>
+                `${A.formatJstDateTime(m.sentAt) || ""}・${A.labelOf(A.MESSAGE_KIND_LABELS, m.kind)}：${A.text(m.message)}`,
+            );
+            const kindId = fieldId();
+            const kindSelect = h(
+              "select",
+              { id: kindId, name: "kind" },
+              Object.entries(A.MESSAGE_KIND_LABELS).map(([value, label]) =>
+                h("option", { value }, label),
+              ),
+            );
+            const messageId = fieldId();
+            const messageInput = h("textarea", {
+              id: messageId,
+              name: "message",
+              rows: "6",
+              maxlength: "2000",
+            });
+            const templateButton = h(
+              "button",
+              {
+                type: "button",
+                class: "admin-button admin-button-small",
+              },
+              "定型文を入れる",
+            );
+            templateButton.addEventListener("click", () => {
+              const template = A.MESSAGE_TEMPLATES[kindSelect.value] || "";
+              if (template) messageInput.value = template;
+            });
+            confirmAction({
+              ...common,
+              title: "投稿者に連絡",
+              text: [
+                `「${A.text(author.displayName) || author.userId}」に、確認の結果などを送ります。アプリ内のお知らせとメールに同時に届きます。`,
+                "文面は投稿者に届くため、「違反」ではなく「不適切な内容の可能性」という言い方にしてください。",
+                history.length
+                  ? `これまでの連絡（${history.length}件）：`
+                  : "これまでの連絡はありません。",
+                ...history,
+              ],
+              fields: [
+                {
+                  name: "kind",
+                  node: h(
+                    "div",
+                    { class: "admin-field" },
+                    h("label", { for: kindId }, "連絡の種類"),
+                    kindSelect,
+                  ),
+                  read: () => kindSelect.value,
+                },
+                {
+                  name: "template",
+                  node: h("div", { class: "admin-field" }, templateButton),
+                  read: () => "",
+                },
+                {
+                  name: "message",
+                  node: h(
+                    "div",
+                    { class: "admin-field" },
+                    h(
+                      "label",
+                      { for: messageId },
+                      "連絡の内容（必須・2000文字まで）",
+                    ),
+                    messageInput,
+                  ),
+                  read: () => messageInput.value,
+                },
+              ],
+              validate: (values) => {
+                const value = A.text(values.message).trim();
+                if (!value || value.length > 2000)
+                  return "連絡の内容は1〜2000文字で入力してください。";
+                if (!A.MESSAGE_KIND_LABELS[values.kind])
+                  return "連絡の種類を選んでください。";
+                return null;
+              },
+              submitLabel: "投稿者に送る",
+              run: (values) =>
+                state.api.messageAuthor(author.userId, {
+                  kind: values.kind,
+                  message: values.message,
+                  workId: work?.workId,
+                }),
+              done(result) {
+                notify(
+                  `投稿者に連絡を送りました。アプリ内のお知らせ：${result.inAppSent ? "送信済み" : "送信できませんでした"}・メール：${result.emailSent ? "送信済み" : result.emailSkippedReason === "no-contact-email" ? "連絡先メールが未登録のため送れませんでした" : "送信できませんでした"}。`,
+                );
+              },
+            });
+          });
+        return;
+      }
       case "suspend":
         if (!author?.userId) return;
         confirmAction({
