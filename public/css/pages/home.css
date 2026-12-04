@@ -2261,6 +2261,25 @@ body:has(.capture-viewer[open]) {
   height: auto;
   max-height: var(--brush-box);
 }
+/* The hair presets mix a wide sample (1040x445) with a tall one
+   (299x538): capped by height alone, the wide one renders short and
+   wide while the tall one renders tall and narrow, so the two look
+   like different sizes. Both sit in the same box as the other brush
+   samples, the picture contained in it, so the frames — and the names
+   under them — line up. */
+#main
+  .tp-brush-group:not(.tp-brush-group--fold):not(.tp-brush-group--pixel)
+  .tp-brush-items
+  img {
+  box-sizing: border-box;
+  width: 100%;
+  height: var(--brush-box);
+  max-height: none;
+  object-fit: contain;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sheet);
+  background: var(--sheet);
+}
 /* The hearts are 32 px canvases shown at a whole multiple of their size,
    nearest neighbour, so every pixel stays square. */
 #main .tp-brush-group--pixel img {
