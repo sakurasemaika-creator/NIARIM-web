@@ -31,8 +31,11 @@
       },
       body: JSON.stringify(data),
     });
-    if (!response.ok && !(action === "status" && response.status === 404))
+    if (!response.ok && !(action === "status" && response.status === 404)) {
+      // Unread, the body keeps the request open.
+      response.body?.cancel().catch(() => {});
       throw new Error("account deletion request failed");
+    }
     return response.json();
   }
 
@@ -110,7 +113,10 @@
       const response = await fetch("/api/account-deletion/challenge", {
         cache: "no-store",
       });
-      if (!response.ok) return restart("error");
+      if (!response.ok) {
+        response.body?.cancel().catch(() => {});
+        return restart("error");
+      }
       const config = await response.json();
       nonce = config.nonce;
       const script = document.createElement("script");

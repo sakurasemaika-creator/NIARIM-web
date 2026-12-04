@@ -247,7 +247,11 @@
         cache: "no-store",
       },
     );
-    if (!response.ok) throw Error("Playback status " + response.status);
+    if (!response.ok) {
+      // Unread, the body keeps the request open.
+      response.body?.cancel().catch(() => {});
+      throw Error("Playback status " + response.status);
+    }
     return (await response.json())?.status;
   }
   function card(work, index, ranked) {
@@ -405,7 +409,10 @@
       },
     )
       .then((res) => {
-        if (!res.ok) throw Error("Community API status " + res.status);
+        if (!res.ok) {
+          res.body?.cancel().catch(() => {});
+          throw Error("Community API status " + res.status);
+        }
         return res.json();
       })
       .then((body) => {

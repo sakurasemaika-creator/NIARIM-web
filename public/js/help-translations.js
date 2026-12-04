@@ -12,7 +12,11 @@
     if (!pending.has(lang)) {
       pending.set(lang, fetch("/js/help-topics/" + lang + ".json")
         .then(function (response) {
-          if (!response.ok) throw new Error("Could not load Help translations");
+          if (!response.ok) {
+            // Unread, the body keeps the request open.
+            if (response.body) response.body.cancel().catch(function () {});
+            throw new Error("Could not load Help translations");
+          }
           return response.json();
         })
         .catch(function (error) {
