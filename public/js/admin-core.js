@@ -28,6 +28,11 @@
   const INQUIRY_STATUSES = ["open", "resolved", "all"];
   const INQUIRY_SOURCES = ["form", "mail", "all"];
   const INQUIRY_TO_ADDRESSES = ["support", "contact", "all"];
+  /** 管理画面からの返信で送信元に選べるアドレス。 */
+  const INQUIRY_REPLY_FROM_ADDRESSES = [
+    "support@miranima-studio.com",
+    "contact@miranima-studio.com",
+  ];
   const INQUIRY_ID = /^[A-Za-z0-9_-]{1,256}$/;
   const DAY_MS = 86400000;
   const JST_OFFSET_MS = 9 * 3600000;
@@ -433,6 +438,16 @@
   function inquiryReceivedAt(inquiry) {
     if (!inquiry || typeof inquiry !== "object") return "";
     return text(inquiry.receivedAt) || text(inquiry.createdAt);
+  }
+
+  /**
+   * 返信の送信元の既定：送信者が宛先に選んだほうのアドレス。知らない
+   * 値なら support にする。
+   */
+  function inquiryReplyFromAddress(toAddress) {
+    return toAddress === "contact"
+      ? "contact@miranima-studio.com"
+      : "support@miranima-studio.com";
   }
 
   /** 添付のサイズを「12 KB」「1.5 MB」のように出す。 */
@@ -1026,6 +1041,9 @@
     INQUIRY_INVALID_STATUS: "お問い合わせの状態の指定が正しくありません。",
     INQUIRY_INVALID_SOURCE: "お問い合わせの送信元の指定が正しくありません。",
     INQUIRY_INVALID_TO_ADDRESS: "お問い合わせの宛先の指定が正しくありません。",
+    INQUIRY_INVALID_FROM:
+      "返信の送信元の指定が正しくありません。support か contact を選んでください。",
+    INQUIRY_REPLY_TEXT_REQUIRED: "返信の本文を入力してください。",
     INVALID_ORDER: "並び順の指定が正しくありません。",
     INVALID_PAGE_SIZE:
       "一度に読み込む件数の指定が正しくありません（1〜50件）。",
@@ -1357,6 +1375,20 @@
         request("POST", inquiryPath(inquiryId, "resolve"), { body: {} }),
       reopenInquiry: async (inquiryId) =>
         request("POST", inquiryPath(inquiryId, "reopen"), { body: {} }),
+      /**
+       * Replies to an inquiry from the admin page. `from` is one of
+       * INQUIRY_REPLY_FROM_ADDRESSES; the server sends it with Resend,
+       * records the reply and marks the inquiry resolved.
+       */
+      replyInquiry: async (inquiryId, { text: replyText, from } = {}) => {
+        if (typeof replyText !== "string" || !replyText.trim())
+          return Promise.reject(localError("INQUIRY_REPLY_TEXT_REQUIRED"));
+        if (!INQUIRY_REPLY_FROM_ADDRESSES.includes(from))
+          return Promise.reject(localError("INQUIRY_INVALID_FROM"));
+        return request("POST", inquiryPath(inquiryId, "reply"), {
+          body: { text: replyText.trim(), from },
+        });
+      },
     };
   }
 
@@ -1505,6 +1537,7 @@
     INQUIRY_STATUSES,
     INQUIRY_SOURCES,
     INQUIRY_TO_ADDRESSES,
+    INQUIRY_REPLY_FROM_ADDRESSES,
     TARGET_BUSINESS_DAYS,
     WARN_BUSINESS_DAYS,
     NOTE_MAX,
@@ -1527,6 +1560,7 @@
     inquiryKindLabel,
     inquiryIdOf,
     inquiryReceivedAt,
+    inquiryReplyFromAddress,
     formatAttachmentSize,
     createElementFactory,
     safeHttpUrl,

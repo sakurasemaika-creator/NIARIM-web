@@ -6,10 +6,12 @@
  * ログイン・確かめるダイアログ・お知らせは /js/admin.js のものを使う
  * （admin.js が宛先ごとに create(ctx, { box }) を呼ぶ）。一覧・詳細の取得と状態の
  * 変更は admin-core.js（listInquiries・getInquiry・resolveInquiry・
- * reopenInquiry）、文字はすべて textContent で出す。
+ * reopenInquiry・replyInquiry）、文字はすべて textContent で出す。
  *
- * 返信そのものはこの画面から送らない。返信先のメールアドレスと件名を出し、
- * 「メールで返信する」でメールアプリを開く（返信はメールで行う）。
+ * 返信は詳細のフォームから送る。送信元アドレスはラジオボタンで選び、
+ * 既定は問い合わせの宛先（送信者が選んだほう）にする。送信前に確認
+ * ダイアログで送信先・送信元・本文を確かめる。送った返信は履歴に残る。
+ * メールアプリで返信するボタンも残してある。
  */
 (() => {
   "use strict";
@@ -48,6 +50,9 @@
       cards: new Map(),
       expanded: new Set(),
       busy: new Set(),
+      // 返信フォームの下書き（問い合わせ ID → { from, text }）。カードを
+      // 描き直しても消えないよう、ここに残す。送信が終わったら消す。
+      drafts: new Map(),
       // null: never asked; "ok" / "failed": how the first page went.
       loaded: null,
     };
@@ -129,33 +134,123 @@
       );
     }
 
+    function draftFor(inquiry) {
+      const id = A.inquiryIdOf(inquiry);
+      let draft = state.drafts.get(id);
+      if (!draft) {
+        draft = {
+          from: A.inquiryReplyFromAddress(inquiry.toAddress),
+          text: "",
+        };
+        state.drafts.set(id, draft);
+      }
+      return draft;
+    }
+
+    function renderReplyHistory(inquiry) {
+      const replies = Array.isArray(inquiry.replies) ? inquiry.replies : [];
+      if (!replies.length) return null;
+      return block(
+        "返信の履歴",
+        h(
+          "ul",
+          { class: "admin-replies" },
+          replies.map((reply) =>
+            h(
+              "li",
+              null,
+              h(
+                "p",
+                { class: "admin-meta" },
+                `送信元：${A.text(reply.from) || "不明"}`,
+                reply.sentAt
+                  ? `・送信日時：${A.formatJstDateTime(reply.sentAt) || "不明"}`
+                  : "",
+              ),
+              h(
+                "p",
+                { class: "admin-reason", dir: "auto" },
+                A.text(reply.text),
+              ),
+            ),
+          ),
+        ),
+      );
+    }
+
     function renderReply(inquiry) {
+      const id = A.inquiryIdOf(inquiry);
       const email = A.text(inquiry.email);
       const subject = A.text(inquiry.subject);
-      const replyButton = h(
+      const draft = draftFor(inquiry);
+      const fromRadios = A.INQUIRY_REPLY_FROM_ADDRESSES.map((address) => {
+        const input = h("input", {
+          type: "radio",
+          name: `inquiry-reply-from-${id}`,
+          value: address,
+          checked: draft.from === address,
+        });
+        input.addEventListener("change", () => {
+          draft.from = address;
+        });
+        return h(
+          "div",
+          { class: "admin-field-check" },
+          h("label", null, input, h("span", null, address)),
+        );
+      });
+      const textId = `inquiry-reply-text-${id}`;
+      const textArea = h("textarea", {
+        id: textId,
+        rows: "6",
+        maxlength: "10000",
+      });
+      textArea.value = draft.text;
+      textArea.addEventListener("input", () => {
+        draft.text = textArea.value;
+      });
+      const sendButton = actionButton(
+        inquiry,
+        "reply",
+        "送信内容を確認する",
+        isBusy(inquiry),
+      );
+      const mailButton = h(
         "button",
         { type: "button", class: "admin-button" },
-        "メールで返信する",
+        "メールアプリで返信する",
       );
-      replyButton.addEventListener("click", () => {
+      mailButton.addEventListener("click", () => {
         if (!email) return;
         const query = subject
           ? `?subject=${encodeURIComponent(`Re: ${subject}`)}`
           : "";
         window.location.href = `mailto:${email}${query}`;
       });
-      return block(
-        "返信",
-        h(
-          "p",
-          { class: "admin-small" },
-          "返信はメールで行います。この画面から直接送信はしません。",
+      return [
+        renderReplyHistory(inquiry),
+        block(
+          "返信する",
+          email
+            ? h("p", null, `返信先：${email}`)
+            : h("p", null, "返信先のメールアドレスがありません。"),
+          h("p", { class: "admin-small" }, "送信元アドレス"),
+          h("div", { class: "admin-radios" }, fromRadios),
+          h(
+            "div",
+            { class: "admin-field" },
+            h("label", { for: textId }, "返信の本文"),
+            textArea,
+          ),
+          h("div", { class: "admin-actions" }, sendButton),
+          h(
+            "p",
+            { class: "admin-small" },
+            "送信前に内容を確認します。送信すると、このお問い合わせは「対応済み」になります。",
+          ),
+          email ? mailButton : null,
         ),
-        email
-          ? h("p", null, `返信先：${email}`)
-          : h("p", null, "返信先のメールアドレスがありません。"),
-        email ? replyButton : null,
-      );
+      ];
     }
 
     function actionButton(inquiry, action, label, busy) {
@@ -416,6 +511,47 @@
 
     // ---- Actions -----------------------------------------------------------
 
+    function startReply(inquiry) {
+      const id = A.inquiryIdOf(inquiry);
+      const email = A.text(inquiry.email);
+      const draft = draftFor(inquiry);
+      const text = draft.text.trim();
+      if (!email) {
+        setStatus("返信先のメールアドレスがありません。");
+        return;
+      }
+      if (!text) {
+        setStatus("返信の本文を入力してください。");
+        const card = state.cards.get(id);
+        const textArea = card
+          ? card.querySelector(`#inquiry-reply-text-${id}`)
+          : null;
+        if (textArea) textArea.focus();
+        return;
+      }
+      ctx.confirmAction({
+        title: "返信を送信する",
+        text: [
+          `返信先：${email}`,
+          `送信元：${draft.from}`,
+          "",
+          ...text.split("\n"),
+        ],
+        submitLabel: "送信する",
+        keys: [inquiryKey(inquiry)],
+        run: async () => api().replyInquiry(id, { text, from: draft.from }),
+        done(result) {
+          state.drafts.delete(id);
+          const updated =
+            result && typeof result === "object" ? result.inquiry : null;
+          if (updated && A.inquiryIdOf(updated)) putInquiry(updated);
+          else refreshInquiry(id);
+          ctx.notify("返信を送信しました。");
+        },
+        focusAfter: () => focusAction(id, "reopen") || el.list,
+      });
+    }
+
     function startAction(action, inquiry) {
       const id = A.inquiryIdOf(inquiry);
       if (action === "detail") {
@@ -423,6 +559,10 @@
         else state.expanded.add(id);
         putInquiry(inquiry);
         focusAction(id, "detail");
+        return;
+      }
+      if (action === "reply") {
+        startReply(inquiry);
         return;
       }
       const resolving = action === "resolve";
@@ -517,6 +657,7 @@
         state.cards.clear();
         state.expanded.clear();
         state.busy.clear();
+        state.drafts.clear();
         state.pager = null;
         state.loaded = null;
         state.status = "open";

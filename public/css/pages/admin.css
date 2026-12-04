@@ -718,6 +718,29 @@ a {
   overflow-wrap: anywhere;
 }
 
+/* お問い合わせの返信フォーム：送信元アドレスのラジオボタン。 */
+.admin-radios {
+  display: grid;
+  gap: 2px;
+}
+
+/* お問い合わせの返信の履歴（送信元・送信日時・本文を1件ずつ）。 */
+.admin-replies {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.admin-replies li {
+  display: grid;
+  gap: 4px;
+  padding: 10px 12px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-control);
+}
+
 .admin-link {
   font-weight: 600;
 }

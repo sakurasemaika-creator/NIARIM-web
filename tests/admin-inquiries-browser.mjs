@@ -4,13 +4,15 @@
 // interception, as in tests/admin-browser.mjs: GIS is a stand-in script
 // that hands the page fake ID tokens, and the API is a small in-memory
 // backend with the shapes of the inquiry contract (GET /admin/inquiries,
-// GET /admin/inquiries/{id}, POST.../resolve, POST.../reopen). The walk
-// signs in, opens the support@ tab (two form inquiries and one mail, made
-// up on example.com), checks the cards (sender, retention, the note on a
-// mail stored in part), opens one detail (message, attachment name and the
-// reply address, with no direct send), filters by source, moves to the
-// contact@ tab with the arrow keys, resolves one inquiry and reopens it
-// again, and checks that the old #inquiries address opens support@.
+// GET /admin/inquiries/{id}, POST.../resolve, POST.../reopen,
+// POST.../reply). The walk signs in, opens the support@ tab (two form
+// inquiries and one mail, made up on example.com), checks the cards
+// (sender, retention, the note on a mail stored in part), opens one detail
+// (message, attachment name and the reply form, with the sender's chosen
+// address as the default), filters by source, moves to the contact@ tab
+// with the arrow keys, resolves one inquiry and reopens it again, replies
+// to it from the admin page and checks the reply history shows up, and
+// checks that the old #inquiries address opens support@.
 //
 // node tests/admin-inquiries-browser.mjs
 // ADMIN_BASE_URL=http://127.0.0.1:8790 node tests/admin-inquiries-browser.mjs
@@ -168,7 +170,7 @@ function makeBackend() {
       return [200, { inquiries: filtered, nextCursor: null }];
     }
     const match = path.match(
-      /^admin\/inquiries\/([^/]+)(?:\/(resolve|reopen))?$/,
+      /^admin\/inquiries\/([^/]+)(?:\/(resolve|reopen|reply))?$/,
     );
     if (match) {
       const inquiry = inquiries.find((item) => item.id === match[1]);
@@ -180,6 +182,28 @@ function makeBackend() {
       }
       if (method === "POST" && match[2] === "reopen") {
         inquiry.status = "open";
+        return [200, { inquiry }];
+      }
+      if (method === "POST" && match[2] === "reply") {
+        if (
+          typeof body.text !== "string" ||
+          !body.text.trim() ||
+          ![
+            "support@miranima-studio.com",
+            "contact@miranima-studio.com",
+          ].includes(body.from)
+        )
+          return [400, { error: "bad reply", code: "INVALID_REPLY" }];
+        inquiry.replies = [
+          ...(inquiry.replies ?? []),
+          {
+            from: body.from,
+            text: body.text.trim(),
+            sentAt: new Date().toISOString(),
+            sentBy: "test-moderator@miranima-studio.com",
+          },
+        ];
+        inquiry.status = "resolved";
         return [200, { inquiry }];
       }
     }
@@ -360,23 +384,36 @@ try {
   );
   assert.doesNotMatch(await usage.textContent(), /一部だけを保存/);
 
-  // ---- Detail: full message, attachment, reply by mail --------------------
+  // ---- Detail: full message, attachment, reply form ---------------------
   await usage.getByRole("button", { name: "詳細を見る" }).click();
   await list
     .locator(".admin-card", {
       hasText: "スクリーンショット2026-11-13 155517.png",
     })
     .waitFor();
-  assert.match(await usage.textContent(), /返信はメールで行います/);
   assert.match(await usage.textContent(), /返信先：hanako@example\.com/);
+  assert.match(await usage.textContent(), /送信元アドレス/);
   assert.equal(
-    await usage.getByRole("button", { name: "メールで返信する" }).count(),
+    await usage
+      .locator("input[type='radio'][value='support@miranima-studio.com']")
+      .isChecked(),
+    true,
+    "the sender's chosen address (support) is the default",
+  );
+  assert.equal(
+    await usage
+      .locator("input[type='radio'][value='contact@miranima-studio.com']")
+      .isChecked(),
+    false,
+  );
+  assert.equal(await usage.locator("textarea").count(), 1);
+  assert.equal(
+    await usage.getByRole("button", { name: "送信内容を確認する" }).count(),
     1,
   );
   assert.equal(
-    await usage.getByRole("button", { name: "直接送信" }).count(),
-    0,
-    "no direct send from the admin page",
+    await usage.getByRole("button", { name: "メールアプリで返信する" }).count(),
+    1,
   );
   await page.screenshot({ path: `${shotDir}/inquiry-admin-detail.png` });
   await usage.getByRole("button", { name: "詳細を閉じる" }).click();
@@ -540,6 +577,48 @@ try {
     0,
   );
 
+  // ---- Reply from the admin page ---------------------------------------
+  await usage.getByRole("button", { name: "詳細を見る" }).click();
+  await usage.locator("textarea").fill("確認しました。対応いたします。");
+  await usage.getByRole("button", { name: "送信内容を確認する" }).click();
+  await page.locator("#admin-confirm").waitFor();
+  const confirmText = await page.locator("#admin-confirm").textContent();
+  assert.match(confirmText, /返信先：hanako@example\.com/);
+  assert.match(confirmText, /送信元：support@miranima-studio\.com/);
+  assert.match(confirmText, /確認しました。対応いたします。/);
+  await page.locator("#admin-confirm-submit").click();
+  await page.waitForFunction(
+    () =>
+      document.querySelectorAll("#admin-inquiry-support-list .admin-card")
+        .length === 2,
+  );
+  assert.ok(
+    backend.log.some(
+      (entry) =>
+        entry.method === "POST" &&
+        entry.path === "/admin/inquiries/inq-20261119-1417/reply" &&
+        entry.status === 200 &&
+        entry.body.from === "support@miranima-studio.com" &&
+        entry.body.text === "確認しました。対応いたします。",
+    ),
+    "reply was posted",
+  );
+  await page.locator("#admin-inquiry-support-tab-resolved").click();
+  const replied = list.locator(".admin-card", {
+    hasText: "【NIARIM お問い合わせ】使い方について",
+  });
+  await replied.waitFor();
+  await replied.getByRole("button", { name: "詳細を見る" }).click();
+  await replied
+    .locator(".admin-replies", { hasText: "確認しました。対応いたします。" })
+    .waitFor();
+  assert.match(await replied.textContent(), /返信の履歴/);
+  assert.match(
+    await replied.textContent(),
+    /送信元：support@miranima-studio\.com/,
+  );
+  assert.match(await replied.textContent(), /確認しました。対応いたします。/);
+
   const stored = await page.evaluate(() => [
     localStorage.length,
     sessionStorage.length,
@@ -561,7 +640,7 @@ try {
   assert.equal(new URL(page.url()).hash, "#inquiries-support");
   assert.deepEqual(problems, [], "no page errors after reload");
   console.log(
-    "inquiry admin browser walk: ok (support@ 3, contact@ 1, keyboard, filters, resolve/reopen)",
+    "inquiry admin browser walk: ok (support@ 3, contact@ 1, keyboard, filters, resolve/reopen, reply)",
   );
 } finally {
   await browser.close();

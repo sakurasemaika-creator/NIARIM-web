@@ -1174,6 +1174,10 @@ test("inquiry detail and state changes use the documented paths", async () => {
   await api.getInquiry("inq-1");
   await api.resolveInquiry("inq-1");
   await api.reopenInquiry("inq-1");
+  await api.replyInquiry("inq-1", {
+    text: "ご連絡ありがとうございます。",
+    from: "support@miranima-studio.com",
+  });
   assert.deepEqual(
     fetch.calls.map(({ url, init }) => [
       url.href.replace(BASE, ""),
@@ -1184,8 +1188,34 @@ test("inquiry detail and state changes use the documented paths", async () => {
       ["admin/inquiries/inq-1", "GET", undefined],
       ["admin/inquiries/inq-1/resolve", "POST", "{}"],
       ["admin/inquiries/inq-1/reopen", "POST", "{}"],
+      [
+        "admin/inquiries/inq-1/reply",
+        "POST",
+        JSON.stringify({
+          text: "ご連絡ありがとうございます。",
+          from: "support@miranima-studio.com",
+        }),
+      ],
     ],
   );
+});
+
+test("inquiry reply rejects empty text and an unknown from without sending", async () => {
+  const { api, fetch } = client(() => ({
+    body: { inquiry: { id: "inq-1", status: "resolved" } },
+  }));
+  await assert.rejects(
+    api.replyInquiry("inq-1", {
+      text: "  ",
+      from: "support@miranima-studio.com",
+    }),
+    (error) => error.code === "INQUIRY_REPLY_TEXT_REQUIRED",
+  );
+  await assert.rejects(
+    api.replyInquiry("inq-1", { text: "hello", from: "other@example.com" }),
+    (error) => error.code === "INQUIRY_INVALID_FROM",
+  );
+  assert.equal(fetch.calls.length, 0);
 });
 
 test("inquiry labels fall back to the raw value", () => {
