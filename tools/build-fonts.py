@@ -36,7 +36,7 @@ site.css の @font-face ブロック（マーカーで囲んだ範囲）を書�
 import re, glob, subprocess, sys, os, json, hashlib, html
 from fontTools.ttLib import TTFont
 
-from font_chunks import CHUNKED_FAMILIES, chunk_faces
+from font_chunks import CHUNKED_FAMILIES, alias_latin_parts, chunk_faces
 from font_strays import drop_stray_contours
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -555,6 +555,7 @@ def build():
             count=1,
             flags=re.S,
         )
+    css = alias_latin_parts(css)
     open(CSS, "w", encoding="utf-8").write(css)
     print(f"  {os.path.basename(CSS)} の @font-face を更新")
     copy_font_block(css)

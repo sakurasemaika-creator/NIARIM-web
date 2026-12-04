@@ -276,9 +276,12 @@ p {
    --font-sans / --font-serif へ戻してしまい、ラテン言語でも CJK サブセットが
    転送されていた。:root だけに戻さないこと。 */
 html:root[data-latin-only] {
+  /* HakkouMinchoCJKLatin は CJK のうちラテン言語のページが描く字だけ
+     （法的文書の「・」・書体の名前）の小さな1ファイル。初期描画の日本語では
+     読まれない（tools/font_chunks.py の LATIN_PART_ALIASES）。 */
   --font-sans:
-    "HakkouMincho", "HakkouMinchoLatinFallback", "Noto Serif",
-    "Hiragino Mincho ProN", "Yu Mincho", serif;
+    "HakkouMincho", "HakkouMinchoLatinFallback", "HakkouMinchoCJKLatin",
+    "Noto Serif", "Hiragino Mincho ProN", "Yu Mincho", serif;
   --font-serif:
     "Kuramubon", "KuramubonLatinFallback", "Zen Kaku Gothic New",
     "Hiragino Kaku Gothic ProN", sans-serif;
@@ -391,7 +394,24 @@ body[data-i18n-title="meta.home.title"] #faq {
     U+30E9-30ED, U+30EF, U+30F3, U+30FC, U+FF09, U+FF0C;
 }
 @font-face {
+  font-family: "HakkouMinchoCJKKana";
+  font-display: swap;
+  src: url("/assets/fonts/HakkouMincho-subset.v13-kern.woff2") format("woff2");
+  unicode-range:
+    U+3001-3002, U+300B, U+3011, U+3042, U+3044, U+3046, U+3048, U+304A-3061,
+    U+3063-3069, U+306B, U+306D-306E, U+3070-3076, U+3078-3079, U+307C,
+    U+307E-3084, U+3086-308D, U+308F, U+3092-3093, U+30A1-30A4, U+30A6-30AD,
+    U+30AF-30BD, U+30BF-30C1, U+30C3-30C4, U+30C6-30CB, U+30CD-30E7,
+    U+30E9-30ED, U+30EF, U+30F3, U+30FC, U+FF09, U+FF0C;
+}
+@font-face {
   font-family: "HakkouMinchoCJK";
+  font-display: swap;
+  src: url("/assets/fonts/HakkouMincho-subset.v13-latin.woff2") format("woff2");
+  unicode-range: U+30FB, U+5149, U+660E, U+671D, U+767D;
+}
+@font-face {
+  font-family: "HakkouMinchoCJKLatin";
   font-display: swap;
   src: url("/assets/fonts/HakkouMincho-subset.v13-latin.woff2") format("woff2");
   unicode-range: U+30FB, U+5149, U+660E, U+671D, U+767D;

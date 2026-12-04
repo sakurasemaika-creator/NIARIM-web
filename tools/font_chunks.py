@@ -353,6 +353,41 @@ def split_stand_in(css, family):
     return css.replace(face, "\n".join(copies))
 
 
+# English, French and Spanish pages leave the CJK families out of their font
+# stack (html:root[data-latin-only] in site.css), so the Japanese text of the
+# first paint does not fetch CJK parts. The few CJK characters those pages
+# still draw are in two small parts that get a family name of their own for
+# the Latin stacks: "latin" ("・" bullets in the legal pages, the kanji of
+# the font names) and "kern" (the kana of "くらむぼん" on the font licenses).
+PART_ALIASES = {
+    ("HakkouMinchoCJK", "latin"): "HakkouMinchoCJKLatin",
+    ("HakkouMinchoCJK", "kern"): "HakkouMinchoCJKKana",
+}
+
+
+def alias_latin_parts(css):
+    """Write each part in PART_ALIASES once more under its alias, right after
+    it (and drop an alias left from before)."""
+    for alias in PART_ALIASES.values():
+        css = re.sub(
+            r'@font-face\s*\{[^}]*?font-family:\s*"'
+            + re.escape(alias)
+            + r'";[^}]*?\}\n?',
+            "",
+            css,
+        )
+    for (family, part), alias in PART_ALIASES.items():
+        for m in re.finditer(r"@font-face\s*\{[^}]*?\}", css):
+            face = m.group(0)
+            if f'font-family: "{family}";' in face and f"-{part}.woff2" in face:
+                copy = face.replace(
+                    f'font-family: "{family}";', f'font-family: "{alias}";'
+                )
+                css = css[: m.end()] + "\n" + copy + css[m.end() :]
+                break
+    return css
+
+
 def main():
     with open(CSS_FILES[0], encoding="utf-8") as f:
         css = f.read()
@@ -396,6 +431,7 @@ def main():
                 text = text.replace(old, new)
         for family in CHUNKED_FAMILIES:
             text = split_stand_in(text, family)
+        text = alias_latin_parts(text)
         with open(path, "w", encoding="utf-8") as f:
             f.write(text)
     if not replaced:

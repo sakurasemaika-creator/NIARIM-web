@@ -19,7 +19,7 @@ from fontTools import subset
 from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 
-from font_chunks import CHUNKED_FAMILIES, VERTICAL, chunk_faces, split_stand_in
+from font_chunks import CHUNKED_FAMILIES, VERTICAL, alias_latin_parts, chunk_faces, split_stand_in
 from font_strays import drop_stray_contours, stray_glyphs
 
 PART = re.compile(r"-(kern|latin|intl|home|pages|legal|rest)\.woff2$")
@@ -194,6 +194,7 @@ def main():
             updated = re.sub(r"unicode-range:\s*[^;]+;", "unicode-range:\n" + ranges(actual) + ";", stand_in[0])
             css = css[:stand_in.start()] + updated + css[stand_in.end():]
         print(f"{family}: {len(actual)} characters, {target.stat().st_size:,} bytes")
+    css = alias_latin_parts(css)
     sheet.write_text(css, encoding="utf-8")
     begin, end = "/* === BEGIN generated font-face", "/* === END generated font-face === */"
     block = css[css.index(begin) : css.index(end) + len(end)]
