@@ -155,7 +155,7 @@ node tools/shot.mjs ".fd-appbar" --dsf 4 --measure                 # 拡大＋�
 npx wrangler deploy
 ```
 
-Cloudflareダッシュボード連携でGitHub `main` ブランチから自動デプロイする場合、Build commandは空欄、Deploy commandは `npx wrangler deploy`、Root directoryは `/` を指定してください。
+Cloudflareダッシュボード連携でGitHubから自動デプロイする場合は、必ず `dev_branch` を選んでください。`main` はサイト本体の更新が遅れているため、本番用ブランチとして使わないでください。Build commandは空欄、Deploy commandは `npx wrangler deploy`、Root directoryは `/` を指定してください。なお、2026-12-04時点のCloudflare本番WorkerはGitHub自動連携ではなく、Wranglerによるデプロイとして登録されています。
 
 本番サイトには Cloudflare Access を設定しないでください（一般ユーザーが誰でも閲覧できる公式サイトのため）。
 
