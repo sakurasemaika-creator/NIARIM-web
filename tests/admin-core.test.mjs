@@ -1218,6 +1218,26 @@ test("inquiry reply rejects empty text and an unknown from without sending", asy
   assert.equal(fetch.calls.length, 0);
 });
 
+test("a reply is sent from the address the mail was sent to", () => {
+  assert.equal(
+    A.inquiryReplyFromAddress("contact"),
+    "contact@miranima-studio.com",
+  );
+  assert.equal(
+    A.inquiryReplyFromAddress("support"),
+    "support@miranima-studio.com",
+  );
+  // Rows written before the address was recorded, and unknown values.
+  assert.equal(
+    A.inquiryReplyFromAddress(undefined),
+    "support@miranima-studio.com",
+  );
+  assert.equal(
+    A.inquiryReplyFromAddress("other"),
+    "support@miranima-studio.com",
+  );
+});
+
 test("inquiry labels fall back to the raw value", () => {
   assert.equal(A.inquiryKindLabel("usage"), "使い方について");
   assert.equal(A.inquiryKindLabel("other"), "その他");

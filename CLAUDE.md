@@ -8,11 +8,11 @@
 
 - NIARIMだけの機能だと言い切らない（独自・ならでは・唯一・only・unique・独有など）。他のアプリに似た機能があり得るため、「おすすめ機能」のような言い方にする（所有者の依頼、2026-11-24）。「NIARIM独自の会員登録は必要ありません」のように、NIARIMの中の決まりを言うだけの文は対象外。
 
-## メールで届いたお問い合わせ（Email Worker）
+## メールで届いたお問い合わせ
 
-- `src/mail-inquiry.js`（メール1通→管理画面の写し。環境変数・通信・転送に触れない）と `src/mail-intake.js`（Email Worker）。受け取り方は「Workerで直接受けて `MAIL_FORWARD_TO` へ転送する」と「メールボックスのサーバーが転送した写しを `MAIL_INGEST_ADDRESSES` で受ける（転送しない）」の2通り。所有者の手順は受信の経路が分かるまで保留（README「メールで届いたお問い合わせの取り込み」）。
-- 転送先・取り込み用のアドレスは所有者が Cloudflare の Secret に入れる。所有者のメールボックスのアドレスをコード・設定・テスト・文書・コミットに書かない（テストは example.com の作ったアドレス）。
-- サービスから support@・contact@ へ送るメールには `X-Niarim-Origin` を付ける（フォームは `contact-form`、バックエンドの通報のお知らせは `moderation-notice`）。付けないと管理画面に取り込まれる。
+- support@・contact@ のメールの取り込みはこの Worker では行わない（所有者の判断、2026-12-04「控え用の箱を読む」）。さくらのメールサーバーが support@・contact@ のメールをメールボックスに残したまま控えのメールボックスへ転送し、バックエンドの定期実行（NIARIM リポジトリの `backend/src/batch/inquiryMailPoll.ts`）が IMAP で読んで保存する。Worker の `email()`・Email Routing・`postal-mime` は外した。手順はアプリのリポジトリの `backend/README.md`「メールで届いたお問い合わせ」。
+- 控えのメールボックスのアドレス・パスワード、所有者のメールボックスのアドレスをコード・設定・テスト・文書・コミットに書かない（テストは example.com の作ったアドレス）。
+- サービスから support@・contact@ へ送るメールには `X-Niarim-Origin` を付ける（フォームは `contact-form`、バックエンドの通報のお知らせは `moderation-notice`、管理ページからの返信は `inquiry-reply`）。付けないと管理画面に取り込まれる。
 
 ## 日本語のユーザー向け文章と yomiyasu
 

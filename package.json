@@ -30,8 +30,5 @@
     "playwright": "^1.62.1",
     "prettier": "3.6.2",
     "wrangler": "^4.126.0"
-  },
-  "dependencies": {
-    "postal-mime": "4.2.1"
   }
 }

@@ -49,7 +49,7 @@ test("valid multipart sends one escaped email and keeps reply-to separate", asyn
   assert.equal(payload.reply_to, "user@example.invalid");
   assert.equal(payload.from, env.CONTACT_FROM_EMAIL);
   assert.ok(payload.html.includes("&lt;script&gt;"));
-  // The Email Worker (mail-intake.js) skips this mail when it reaches
+  // The backend's mailbox poller skips the copy of this mail that reaches
   // support@: the form already stored the inquiry.
   assert.deepEqual(payload.headers, { "X-Niarim-Origin": "contact-form" });
 });

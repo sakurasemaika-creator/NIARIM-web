@@ -453,8 +453,9 @@ async function sendViaResend(env, data, attachments, attachmentNames) {
         // fromには使用しない（メールインジェクション・なりすまし対策）。
         reply_to: data.email,
         subject: `【NIARIM お問い合わせ】${typeLabel}`,
-        // support@ に届いたこのメールを Email Worker（mail-intake.js）が
-        // もう一度取り込まないための印。内容は送れた後に取り込み済み。
+        // support@ に届いたこのメールの控えを、バックエンドのメールの取り込み
+        // （控えのメールボックスを読む定期実行）がもう一度取り込まないための印。
+        // 内容は送れた後に取り込み済み。
         headers: { "X-Niarim-Origin": "contact-form" },
         text: textBody,
         html: htmlBody,

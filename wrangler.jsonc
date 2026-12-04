@@ -45,13 +45,6 @@
   // INQUIRY_INGEST_SECRET（お問い合わせの取り込み POST /inquiries 用の共有シークレット）も
   // `npx wrangler secret put INQUIRY_INGEST_SECRET` で設定すること。バックエンド側の
   // INQUIRY_INGEST_SECRET と同じ値にする。
-  // メールの取り込み（src/mail-intake.js の email()）の設定は、どれも本ファイルに書かない：
-  // - MAIL_FORWARD_TO：support@・contact@ を Worker で直接受けるときの転送先（Email Routing で
-  //   確認済みの宛先）。`npx wrangler secret put MAIL_FORWARD_TO` で設定する。所有者の
-  //   メールボックスのアドレスなので、本ファイル・コード・ドキュメントには書かない。アドレス
-  //   ごとに分けるときは MAIL_FORWARD_TO_SUPPORT・MAIL_FORWARD_TO_CONTACT も同じく Secret で。
-  //   決めていなければ転送しない（取り込みだけ。メールボックスを別のサーバーに置くとき）。
-  // - MAIL_INGEST_ADDRESSES：メールボックスのサーバーが写しを転送してくる取り込み用の
-  //   アドレス（カンマ区切り）。`npx wrangler secret put MAIL_INGEST_ADDRESSES` で設定する
-  //   （知られると、迷惑メールのフィルターを通らないメールを送り込めるため公開しない）。
+  // support@・contact@ に届いたメールの取り込みはこの Worker では行わない（バックエンドの
+  // 定期実行が控えのメールボックスを IMAP で読む。NIARIM リポジトリの backend/README.md「メールで届いたお問い合わせ」）。
 }

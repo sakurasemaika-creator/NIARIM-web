@@ -481,6 +481,25 @@ try {
     /差出人：佐藤 一郎 <ichiro@example\.com>/,
   );
   assert.doesNotMatch(await contactMail.textContent(), /一部だけを保存/);
+  // A mail to contact@ is answered from contact@ unless the admin changes it.
+  await contactMail.getByRole("button", { name: "詳細を見る" }).click();
+  await contactMail
+    .locator("input[type='radio'][value='contact@miranima-studio.com']")
+    .waitFor();
+  assert.equal(
+    await contactMail
+      .locator("input[type='radio'][value='contact@miranima-studio.com']")
+      .isChecked(),
+    true,
+    "a mail to contact@ is answered from contact@ by default",
+  );
+  assert.equal(
+    await contactMail
+      .locator("input[type='radio'][value='support@miranima-studio.com']")
+      .isChecked(),
+    false,
+  );
+  await contactMail.getByRole("button", { name: "詳細を閉じる" }).click();
   assert.ok(
     backend.log.some(
       (entry) =>

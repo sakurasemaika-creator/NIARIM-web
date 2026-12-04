@@ -22,7 +22,6 @@ import {
   sitemapXml,
 } from "./seo.js";
 import { handleContact } from "./contact.js";
-import { handleEmail } from "./mail-intake.js";
 import { handleAccountDeletion } from "./account-deletion.js";
 import {
   handleAdminConfig,
@@ -759,12 +758,5 @@ export default {
         jsonResponse(500, { error: "internal_error" }),
       );
     }
-  },
-
-  // support@・contact@ のメール（Cloudflare Email Routing の「Worker へ送る」）。
-  // 直接受けたメールは転送先があれば転送し、写しを管理画面へ取り込む
-  // （src/mail-intake.js）。
-  async email(message, env, ctx) {
-    await handleEmail(message, env, ctx);
   },
 };
