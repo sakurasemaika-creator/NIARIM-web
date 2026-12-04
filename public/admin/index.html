@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="/css/pages/admin.css" />
     <script defer src="/js/admin-core.js"></script>
     <script defer src="/js/admin-gifts.js"></script>
+    <script defer src="/js/admin-inquiries.js"></script>
     <script defer src="/js/admin.js"></script>
   </head>
   <body>
@@ -125,6 +126,17 @@
             tabindex="-1"
           >
             プレゼント
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="admin-view-tab-inquiries"
+            data-view="inquiries"
+            aria-controls="admin-view-inquiries"
+            aria-selected="false"
+            tabindex="-1"
+          >
+            お問い合わせ
           </button>
         </div>
 
@@ -974,6 +986,111 @@
               type="button"
               class="admin-button admin-more"
               id="admin-present-more"
+              hidden
+            >
+              もっと読み込む
+            </button>
+          </section>
+        </div>
+
+        <div
+          class="admin-view"
+          id="admin-view-inquiries"
+          role="tabpanel"
+          aria-labelledby="admin-view-tab-inquiries"
+          hidden
+        >
+          <section
+            class="admin-queue-section"
+            aria-labelledby="admin-inquiry-title"
+          >
+            <h2 id="admin-inquiry-title" class="admin-visually-hidden">
+              お問い合わせの一覧
+            </h2>
+            <div
+              class="admin-tabs"
+              role="tablist"
+              aria-label="お問い合わせの状態"
+            >
+              <button
+                type="button"
+                role="tab"
+                id="admin-inquiry-tab-open"
+                data-inquiry-status="open"
+                aria-controls="admin-inquiry-list"
+                aria-selected="true"
+              >
+                未対応
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="admin-inquiry-tab-resolved"
+                data-inquiry-status="resolved"
+                aria-controls="admin-inquiry-list"
+                aria-selected="false"
+                tabindex="-1"
+              >
+                対応済み
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="admin-inquiry-tab-all"
+                data-inquiry-status="all"
+                aria-controls="admin-inquiry-list"
+                aria-selected="false"
+                tabindex="-1"
+              >
+                すべて
+              </button>
+            </div>
+            <div class="admin-toolbar">
+              <label class="admin-order">
+                <span>送信元</span>
+                <select id="admin-inquiry-source">
+                  <option value="all">すべて</option>
+                  <option value="form">フォーム</option>
+                  <option value="mail">メール</option>
+                </select>
+              </label>
+              <label class="admin-order">
+                <span>宛先</span>
+                <select id="admin-inquiry-to-address">
+                  <option value="all">すべて</option>
+                  <option value="support">support</option>
+                  <option value="contact">contact</option>
+                </select>
+              </label>
+              <button
+                type="button"
+                class="admin-button"
+                id="admin-inquiry-reload"
+              >
+                読み込み直す
+              </button>
+              <p class="admin-small admin-muted" id="admin-inquiry-summary"></p>
+            </div>
+            <p class="admin-small admin-muted">
+              返信はメールで行います。この画面から直接送信はしません。詳細を開くと返信先のメールアドレスと「メールで返信する」が出ます。
+            </p>
+            <p
+              id="admin-inquiry-status"
+              class="admin-message"
+              role="status"
+              aria-live="polite"
+            ></p>
+            <div
+              id="admin-inquiry-list"
+              class="admin-queue"
+              role="tabpanel"
+              aria-labelledby="admin-inquiry-tab-open"
+              tabindex="-1"
+            ></div>
+            <button
+              type="button"
+              class="admin-button admin-more"
+              id="admin-inquiry-more"
               hidden
             >
               もっと読み込む

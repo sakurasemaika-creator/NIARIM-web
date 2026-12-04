@@ -2,7 +2,10 @@
  * /api/contact ハンドラー
  *
  * お問い合わせフォームの送信を受け取り、バリデーション・スパム対策・
- * レート制限を行ったうえで、Resend経由でメールを送信する。
+ * レート制限を行ったうえで、Resend経由でメールを送信する。送信が成功
+ * したら、同じ内容をバックエンドの POST /inquiries へも送り、管理画面
+ * の一覧に残す（取り込みに失敗しても、ユーザーへの送信成功の表示は
+ * 変えない。失敗はログに残すだけ）。
  *
  * メール送信サービスについて（README.mdにも記載）:
  *   - サービス名: Resend
@@ -149,6 +152,9 @@ export async function handleContact(request, env) {
 
   const attachments = [];
   const attachmentNames = [];
+  // 取り込み（POST /inquiries）へ送る添付の情報。ファイル本体は送らず、
+  // 名前・種類・サイズだけ送る。
+  const attachmentMeta = [];
   try {
     for (const [index, file] of attachmentFiles.entries()) {
       const buffer = await file.arrayBuffer();
@@ -160,9 +166,12 @@ export async function handleContact(request, env) {
       }
       const [, extension] = ALLOWED_ATTACHMENT_TYPES.get(file.type);
       const filename = `attachment-${index + 1}.${extension}`;
-      attachmentNames.push({
-        filename,
-        originalName: sanitizeFilename(file.name),
+      const originalName = sanitizeFilename(file.name);
+      attachmentNames.push({ filename, originalName });
+      attachmentMeta.push({
+        name: originalName,
+        type: file.type,
+        size: file.size,
       });
       attachments.push({
         filename,
@@ -192,6 +201,10 @@ export async function handleContact(request, env) {
     console.error("Resend send failed", sent.status, sent.detail);
     return jsonResponse(502, { error: "mail_send_failed" });
   }
+
+  // メールは届いた。取り込みの成否でこの応答は変えない。
+  const typeLabel = INQUIRY_TYPE_LABELS[data.type] || data.type;
+  await ingestInquiry(env, data, attachmentMeta, typeLabel);
 
   return jsonResponse(200, { ok: true });
 }
@@ -340,6 +353,71 @@ function escapeHtml(str) {
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#39;");
+}
+
+// 問い合わせの取り込み先（バックエンドの POST /inquiries）。管理画面の
+// 一覧と同じ NIARIM_PUBLIC_API_BASE_URL を使い、Worker から直接呼ぶ
+// （community-feed.js と同じ形）。INQUIRY_INGEST_SECRET は
+// `wrangler secret put INQUIRY_INGEST_SECRET` で設定する（本ファイルや
+// wrangler.jsonc には書かない）。未設定のときは取り込みだけ行わず、
+// メール送信の成功は変えない（Worker のログに残す）。
+function backendBaseUrl(env) {
+  const base = env.NIARIM_PUBLIC_API_BASE_URL;
+  if (typeof base !== "string" || !/^https:\/\/[a-z0-9.-]+\/?$/i.test(base))
+    return null;
+  return base.endsWith("/") ? base : base + "/";
+}
+
+// フォームに宛先の選択肢はなく、送信先は CONTACT_TO_EMAIL 1か所で決まる
+// （contact ページに並ぶ contact@miranima-studio.com は mailto の直送
+// リンク）。取り込みの toAddress は、その送信先から決める。
+function resolveInquiryToAddress(env) {
+  const to =
+    typeof env.CONTACT_TO_EMAIL === "string"
+      ? env.CONTACT_TO_EMAIL.trim().toLowerCase()
+      : "";
+  return to === "contact@miranima-studio.com" ? "contact" : "support";
+}
+
+async function ingestInquiry(env, data, attachmentMeta, typeLabel) {
+  const base = backendBaseUrl(env);
+  const secret = env.INQUIRY_INGEST_SECRET;
+  if (!base || typeof secret !== "string" || !secret) {
+    console.error(
+      "Inquiry ingest is not configured: set NIARIM_PUBLIC_API_BASE_URL and INQUIRY_INGEST_SECRET",
+    );
+    return;
+  }
+  try {
+    const response = await fetch(new URL("inquiries", base).href, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "X-Inquiry-Secret": secret,
+      },
+      body: JSON.stringify({
+        name: data.name,
+        email: data.email,
+        kind: data.type,
+        subject: `【NIARIM お問い合わせ】${typeLabel}`,
+        message: data.message,
+        attachments: attachmentMeta,
+        source: "form",
+        toAddress: resolveInquiryToAddress(env),
+        receivedAt: new Date().toISOString(),
+      }),
+      // Workers では redirect: "error" が無効で fetch 自体が TypeError を
+      // 投げるため、community-feed.js と同じく manual にする。
+      redirect: "manual",
+      signal: AbortSignal.timeout(10_000),
+    });
+    if (!response.ok) {
+      const detail = await response.text().catch(() => "");
+      console.error("Inquiry ingest failed", response.status, detail);
+    }
+  } catch (error) {
+    console.error("Inquiry ingest failed", String(error));
+  }
 }
 
 async function sendViaResend(env, data, attachments, attachmentNames) {

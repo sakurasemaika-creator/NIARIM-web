@@ -1,6 +1,7 @@
 /**
  * NIARIM の管理ページ（/admin/）の画面：通報の管理と、上のタブの切り替え。
- * クーポン・プレゼントの画面は /js/admin-gifts.js（ここから create する）。
+ * クーポン・プレゼントの画面は /js/admin-gifts.js、お問い合わせの画面は
+ * /js/admin-inquiries.js（ここから create する）。
  *
  * GoogleのIDトークンはこのタブのメモリーにだけ置き（localStorage・Cookieには
  * 書かない）、期限が切れたら・401が返ったら、もう一度ログインしてもらう。
@@ -111,7 +112,7 @@
   let fieldCount = 0;
   const fieldId = () => `admin-field-${++fieldCount}`;
 
-  const VIEWS = ["reports", "coupons", "presents"];
+  const VIEWS = ["reports", "coupons", "presents", "inquiries"];
   const gifts = window.NiarimAdminGifts
     ? window.NiarimAdminGifts.create({
         h,
@@ -123,6 +124,17 @@
         confirmAction,
         copyText,
         selectText,
+      })
+    : null;
+  const inquiries = window.NiarimAdminInquiries
+    ? window.NiarimAdminInquiries.create({
+        h,
+        api: () => state.api,
+        getToken,
+        requireSignIn,
+        handleAuthError,
+        notify,
+        confirmAction,
       })
     : null;
 
@@ -245,7 +257,10 @@
       el.notice.hidden = true;
       selectTab(state.tab);
     }
-    if (state.view !== "reports") gifts?.show(state.view);
+    if (state.view !== "reports") {
+      gifts?.show(state.view);
+      inquiries?.show(state.view);
+    }
   }
 
   function signOut() {
@@ -267,6 +282,7 @@
     el.rules.replaceChildren();
     clearTriage();
     gifts?.reset();
+    inquiries?.reset();
     el.botStatus.textContent = "";
     el.botDetails.replaceChildren();
     el.notice.hidden = true;
@@ -684,14 +700,15 @@
     reloadList();
   }
 
-  // ---- Views (通報・クーポン・プレゼント) ------------------------------------
+  // ---- Views (通報・クーポン・プレゼント・お問い合わせ) ------------------------------------
 
-  /** The view in the address (#coupons, #presents), so a reload keeps it. */
+  /** The view in the address (#coupons, #presents, #inquiries), so a reload keeps it. */
   function viewFromHash() {
     const view = window.location.hash.replace(/^#/, "");
-    return VIEWS.includes(view) && (view === "reports" || gifts)
-      ? view
-      : "reports";
+    if (!VIEWS.includes(view)) return "reports";
+    if (view === "reports") return view;
+    if (view === "inquiries") return inquiries ? view : "reports";
+    return gifts ? view : "reports";
   }
 
   function selectView(view, focus) {
@@ -712,7 +729,10 @@
         "",
         window.location.pathname + window.location.search + hash,
       );
-    if (view !== "reports" && getToken()) gifts?.show(view);
+    if (view !== "reports" && getToken()) {
+      gifts?.show(view);
+      inquiries?.show(view);
+    }
   }
 
   // ---- Queue ---------------------------------------------------------------

@@ -300,3 +300,100 @@ test("concurrent calls must reserve a slot before they can send mail", async () 
   assert.equal((await submit("192.0.2.6")).status, 200);
   assert.equal(send.mock.callCount(), 2);
 });
+
+// ---- Inquiry ingest (POST /inquiries) -------------------------------------
+
+const ingestEnv = {
+  ...env,
+  NIARIM_PUBLIC_API_BASE_URL: "https://api.example.invalid/",
+  INQUIRY_INGEST_SECRET: "ingest-secret",
+};
+
+test("a successful send also ingests the inquiry with metadata only", async () => {
+  const png = new Uint8Array([
+    0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 0, 0, 0, 13, 0x49, 0x48,
+    0x44, 0x52,
+  ]);
+  const send = mock.method(globalThis, "fetch", async (url) =>
+    String(url).includes("api.resend.com")
+      ? Response.json({ id: "mail" })
+      : Response.json({ id: "inq-1" }, { status: 201 }),
+  );
+  const response = await handleContact(
+    formRequest({ type: "usage", name: "名倉 瑞月" }, (form) => {
+      form.append(
+        "attachments",
+        new Blob([png], { type: "image/png" }),
+        "スクリーンショット2026-11-13 155517.png",
+      );
+    }),
+    ingestEnv,
+  );
+  assert.equal(response.status, 200);
+  assert.equal(send.mock.callCount(), 2);
+  const ingest = send.mock.calls[1].arguments;
+  assert.equal(ingest[0], "https://api.example.invalid/inquiries");
+  assert.equal(ingest[1].method, "POST");
+  assert.equal(ingest[1].headers["X-Inquiry-Secret"], "ingest-secret");
+  const body = JSON.parse(ingest[1].body);
+  assert.equal(body.name, "名倉 瑞月");
+  assert.equal(body.email, "user@example.invalid");
+  assert.equal(body.kind, "usage");
+  assert.equal(body.subject, "【NIARIM お問い合わせ】使い方について");
+  assert.equal(body.message, "Test message");
+  assert.equal(body.source, "form");
+  assert.equal(body.toAddress, "support");
+  assert.match(body.receivedAt, /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}/);
+  assert.deepEqual(body.attachments, [
+    {
+      name: "スクリーンショット2026-11-13 155517.png",
+      type: "image/png",
+      size: png.length,
+    },
+  ]);
+  assert.equal("content" in body.attachments[0], false);
+  assert.doesNotMatch(ingest[1].body, /base64|iVBOR/);
+});
+
+test("a failed ingest still returns success to the visitor", async () => {
+  const send = mock.method(globalThis, "fetch", async (url) =>
+    String(url).includes("api.resend.com")
+      ? Response.json({ id: "mail" })
+      : new Response("boom", { status: 500 }),
+  );
+  const response = await handleContact(formRequest(), ingestEnv);
+  assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), { ok: true });
+  assert.equal(send.mock.callCount(), 2);
+});
+
+test("ingest is skipped when the backend or secret is not configured", async () => {
+  const send = mock.method(globalThis, "fetch", async () =>
+    Response.json({ id: "mail" }),
+  );
+  const response = await handleContact(formRequest(), env);
+  assert.equal(response.status, 200);
+  // Only the Resend call: no backend URL or secret in this env.
+  assert.equal(send.mock.callCount(), 1);
+  const noSecret = await handleContact(formRequest(), {
+    ...ingestEnv,
+    INQUIRY_INGEST_SECRET: undefined,
+  });
+  assert.equal(noSecret.status, 200);
+  assert.equal(send.mock.callCount(), 2);
+});
+
+test("toAddress follows CONTACT_TO_EMAIL", async () => {
+  const send = mock.method(globalThis, "fetch", async (url) =>
+    String(url).includes("api.resend.com")
+      ? Response.json({ id: "mail" })
+      : Response.json({ id: "inq-2" }, { status: 201 }),
+  );
+  const response = await handleContact(formRequest(), {
+    ...ingestEnv,
+    CONTACT_TO_EMAIL: "contact@miranima-studio.com",
+  });
+  assert.equal(response.status, 200);
+  const ingest = send.mock.calls[1].arguments;
+  assert.equal(JSON.parse(ingest[1].body).toAddress, "contact");
+});

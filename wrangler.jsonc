@@ -42,4 +42,7 @@
     },
   ],
   // RESEND_API_KEY は `npx wrangler secret put RESEND_API_KEY` で設定すること（本ファイルには書かない）。
+  // INQUIRY_INGEST_SECRET（お問い合わせの取り込み POST /inquiries 用の共有シークレット）も
+  // `npx wrangler secret put INQUIRY_INGEST_SECRET` で設定すること。バックエンド側の
+  // INQUIRY_INGEST_SECRET と同じ値にする。
 }

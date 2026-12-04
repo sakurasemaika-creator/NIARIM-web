@@ -167,6 +167,9 @@ test("every server error code maps to a Japanese message", async () => {
     [409, "WORK_AUTHOR_MISMATCH", /ものではありません/],
     [409, "MODERATION_CHANGED", /同時に変わりました/],
     [400, "INVALID_STATUS", /状態の指定/],
+    [400, "INQUIRY_INVALID_STATUS", /お問い合わせの状態/],
+    [400, "INQUIRY_INVALID_SOURCE", /お問い合わせの送信元/],
+    [400, "INQUIRY_INVALID_TO_ADDRESS", /お問い合わせの宛先/],
     [400, "INVALID_PAGE_SIZE", /1〜50件/],
     [400, "INVALID_PAGE_CURSOR", /読み込み直して/],
     [400, "INVALID_NOTE", /1000文字/],
@@ -1342,4 +1345,158 @@ test("the gift pager reads 50 a page and never shows an item twice", async () =>
     { limit: 50, cursor: null },
     { limit: 50, cursor: "n1" },
   ]);
+});
+
+// ---- Inquiries -------------------------------------------------------------
+
+test("the inquiry list sends the status, source and toAddress filters", async () => {
+  const { api, fetch } = client(() => ({
+    body: { inquiries: [], nextCursor: null },
+  }));
+  const page = await api.listInquiries({
+    status: "all",
+    source: "mail",
+    toAddress: "contact",
+    limit: 20,
+  });
+  assert.deepEqual(page, { inquiries: [], nextCursor: null });
+  const [{ url, init }] = fetch.calls;
+  assert.equal(
+    url.href,
+    BASE + "admin/inquiries?status=all&source=mail&toAddress=contact&limit=20",
+  );
+  assert.equal(init.method, "GET");
+  assert.equal(init.headers.Authorization, "Bearer id-token");
+});
+
+test("the inquiry list rejects bad filters and a bad id without sending", async () => {
+  const codeOf = async (promise) => {
+    try {
+      await promise;
+      return null;
+    } catch (error) {
+      return error.code;
+    }
+  };
+  const { api, fetch } = client(() => ({ body: { inquiries: [] } }));
+  assert.equal(
+    await codeOf(api.listInquiries({ status: "pending" })),
+    "INQUIRY_INVALID_STATUS",
+  );
+  assert.equal(
+    await codeOf(api.listInquiries({ source: "phone" })),
+    "INQUIRY_INVALID_SOURCE",
+  );
+  assert.equal(
+    await codeOf(api.listInquiries({ toAddress: "sales" })),
+    "INQUIRY_INVALID_TO_ADDRESS",
+  );
+  assert.equal(
+    await codeOf(api.listInquiries({ limit: 0 })),
+    "INVALID_PAGE_SIZE",
+  );
+  assert.equal(await codeOf(api.getInquiry("../me")), "NOT_FOUND");
+  assert.equal(await codeOf(api.resolveInquiry("")), "NOT_FOUND");
+  assert.equal(await codeOf(api.reopenInquiry("")), "NOT_FOUND");
+  assert.equal(fetch.calls.length, 0);
+});
+
+test("inquiry detail and state changes use the documented paths", async () => {
+  const { api, fetch } = client(() => ({
+    body: { inquiry: { id: "inq-1", status: "resolved" } },
+  }));
+  await api.getInquiry("inq-1");
+  await api.resolveInquiry("inq-1");
+  await api.reopenInquiry("inq-1");
+  assert.deepEqual(
+    fetch.calls.map(({ url, init }) => [
+      url.href.replace(BASE, ""),
+      init.method,
+      init.body,
+    ]),
+    [
+      ["admin/inquiries/inq-1", "GET", undefined],
+      ["admin/inquiries/inq-1/resolve", "POST", "{}"],
+      ["admin/inquiries/inq-1/reopen", "POST", "{}"],
+    ],
+  );
+});
+
+test("inquiry labels fall back to the raw value", () => {
+  assert.equal(A.inquiryKindLabel("usage"), "使い方について");
+  assert.equal(A.inquiryKindLabel("other"), "その他");
+  // A backend that stores the Japanese name itself still reads the same.
+  assert.equal(A.inquiryKindLabel("使い方について"), "使い方について");
+  assert.equal(A.inquiryKindLabel("unknown-kind"), "unknown-kind");
+  assert.equal(A.labelOf(A.INQUIRY_STATUS_LABELS, "open"), "未対応");
+  assert.equal(A.labelOf(A.INQUIRY_SOURCE_LABELS, "mail"), "メール");
+  assert.equal(A.labelOf(A.INQUIRY_TO_ADDRESS_LABELS, "contact"), "contact");
+  assert.equal(A.inquiryIdOf({ id: "inq-1" }), "inq-1");
+  assert.equal(A.inquiryIdOf({ inquiryId: "inq-2" }), "inq-2");
+  assert.equal(A.inquiryIdOf({}), null);
+  assert.equal(
+    A.inquiryReceivedAt({ receivedAt: "2026-11-19T05:17:00.000Z" }),
+    "2026-11-19T05:17:00.000Z",
+  );
+  assert.equal(
+    A.inquiryReceivedAt({ createdAt: "2026-11-19T05:24:00.000Z" }),
+    "2026-11-19T05:24:00.000Z",
+  );
+});
+
+test("attachment sizes read in bytes, kilobytes and megabytes", () => {
+  assert.equal(A.formatAttachmentSize(0), "0 B");
+  assert.equal(A.formatAttachmentSize(512), "512 B");
+  assert.equal(A.formatAttachmentSize(1024), "1 KB");
+  assert.equal(A.formatAttachmentSize(1536), "1.5 KB");
+  assert.equal(A.formatAttachmentSize(2048), "2 KB");
+  assert.equal(A.formatAttachmentSize(5 * 1024 * 1024), "5 MB");
+  assert.equal(A.formatAttachmentSize("nope"), "");
+});
+
+test("the inquiry pager follows nextCursor and never shows one twice", async () => {
+  const pages = {
+    "": { inquiries: [{ id: "a" }, { id: "b" }], nextCursor: "c1" },
+    c1: { inquiries: [{ id: "b" }, { id: "c" }], nextCursor: null },
+  };
+  const { api, fetch } = client(async (url) => ({
+    body: pages[url.searchParams.get("cursor") || ""],
+  }));
+  const pager = A.createInquiryPager(api, {
+    status: "open",
+    source: "all",
+    toAddress: "all",
+    limit: 2,
+  });
+  const first = pager.next();
+  assert.equal(await pager.next(), null, "no second request while loading");
+  assert.deepEqual(
+    (await first).map((item) => item.id),
+    ["a", "b"],
+  );
+  assert.equal(pager.done, false);
+  assert.deepEqual(
+    (await pager.next()).map((item) => item.id),
+    ["c"],
+    "duplicates are dropped",
+  );
+  assert.equal(pager.done, true);
+  assert.deepEqual(await pager.next(), []);
+  assert.equal(fetch.calls.length, 2);
+  const [one, two] = fetch.calls.map(({ url }) =>
+    Object.fromEntries(url.searchParams),
+  );
+  assert.deepEqual(one, {
+    status: "open",
+    source: "all",
+    toAddress: "all",
+    limit: "2",
+  });
+  assert.deepEqual(two, {
+    status: "open",
+    source: "all",
+    toAddress: "all",
+    limit: "2",
+    cursor: "c1",
+  });
 });

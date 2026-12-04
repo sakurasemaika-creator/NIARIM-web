@@ -10,6 +10,9 @@
  * - オパールのクーポン・プレゼント：入力欄の値をバックエンドと同じ上限で
  *   確かめて送る本文にする（buildCouponRequest・buildPresentRequest。日時は
  *   日本時間で入力し +09:00 を付けて送る）・一覧に出す状態と対象の文
+ * - お問い合わせ：管理API（/admin/inquiries）の呼び出し、種別・送信元・
+ *   宛先の日本語化、添付サイズの表示、一覧のページ送り
+ *   （createInquiryPager）。返信はこの画面から送らない（メールで行う）。
  *
  * ブラウザーでは window.NiarimAdmin、Node（tests/admin-core.test.mjs）では
  * require() で読む。画面の組み立ては /js/admin.js。
@@ -24,6 +27,10 @@
 
   const STATUSES = ["pending", "reviewing", "resolved"];
   const ORDERS = ["oldest", "newest"];
+  const INQUIRY_STATUSES = ["open", "resolved", "all"];
+  const INQUIRY_SOURCES = ["form", "mail", "all"];
+  const INQUIRY_TO_ADDRESSES = ["support", "contact", "all"];
+  const INQUIRY_ID = /^[A-Za-z0-9_-]{1,256}$/;
   const DAY_MS = 86400000;
   const JST_OFFSET_MS = 9 * 3600000;
   const TARGET_BUSINESS_DAYS = 10;
@@ -351,6 +358,28 @@
     reviewing: "確認中",
     resolved: "対応済み",
   };
+  // 問い合わせの種別はフォームの type と同じ値（src/contact.js の
+  // INQUIRY_TYPES）。バックエンドが種別の日本語名そのままを返す場合も、
+  // inquiryKindLabel はその文字をそのまま出す。
+  const INQUIRY_KIND_LABELS = {
+    bug: "不具合報告",
+    request: "機能要望",
+    usage: "使い方について",
+    account: "アカウントについて",
+    other: "その他",
+  };
+  const INQUIRY_STATUS_LABELS = {
+    open: "未対応",
+    resolved: "対応済み",
+  };
+  const INQUIRY_SOURCE_LABELS = {
+    form: "フォーム",
+    mail: "メール",
+  };
+  const INQUIRY_TO_ADDRESS_LABELS = {
+    support: "support",
+    contact: "contact",
+  };
   const DECISION_LABELS = {
     dismiss: "却下（問題なし）",
     hide: "違反として非表示",
@@ -406,6 +435,39 @@
     return Object.prototype.hasOwnProperty.call(table, value)
       ? table[value]
       : text(value);
+  }
+
+  /** 問い合わせの種別の日本語名（知らない値はそのままの文字で出す）。 */
+  function inquiryKindLabel(value) {
+    return labelOf(INQUIRY_KIND_LABELS, value);
+  }
+
+  /** 一覧・詳細の問い合わせの ID（`id`、なければ `inquiryId`）。 */
+  function inquiryIdOf(inquiry) {
+    if (!inquiry || typeof inquiry !== "object") return null;
+    if (typeof inquiry.id === "string" && inquiry.id) return inquiry.id;
+    if (typeof inquiry.inquiryId === "string" && inquiry.inquiryId)
+      return inquiry.inquiryId;
+    return null;
+  }
+
+  /** 問い合わせの受付日時（`receivedAt`、なければ `createdAt`）。 */
+  function inquiryReceivedAt(inquiry) {
+    if (!inquiry || typeof inquiry !== "object") return "";
+    return text(inquiry.receivedAt) || text(inquiry.createdAt);
+  }
+
+  /** 添付のサイズを「12 KB」「1.5 MB」のように出す。 */
+  function formatAttachmentSize(bytes) {
+    const size = Number(bytes);
+    if (!Number.isFinite(size) || size < 0) return "";
+    if (size < 1024) return `${Math.floor(size)} B`;
+    if (size < 1024 * 1024) {
+      const kb = size / 1024;
+      return `${Number.isInteger(kb) ? kb : kb.toFixed(1)} KB`;
+    }
+    const mb = size / (1024 * 1024);
+    return `${Number.isInteger(mb) ? mb : mb.toFixed(1)} MB`;
   }
 
   /** Who wrote a triage: the triage bot's bearer-token path (no scheduled
@@ -1185,6 +1247,9 @@
     MODERATION_CHANGED:
       "作品または投稿者の状態が同時に変わりました。最新の状態を確かめてから、もう一度操作してください。",
     INVALID_STATUS: "通報の状態の指定が正しくありません。",
+    INQUIRY_INVALID_STATUS: "お問い合わせの状態の指定が正しくありません。",
+    INQUIRY_INVALID_SOURCE: "お問い合わせの送信元の指定が正しくありません。",
+    INQUIRY_INVALID_TO_ADDRESS: "お問い合わせの宛先の指定が正しくありません。",
     INVALID_ORDER: "並び順の指定が正しくありません。",
     INVALID_PAGE_SIZE:
       "一度に読み込む件数の指定が正しくありません（1〜50件）。",
@@ -1343,6 +1408,15 @@
         throw localError("NOT_FOUND", 404);
       return (
         `admin/users/${encodeURIComponent(userId)}` +
+        (action ? `/${action}` : "")
+      );
+    }
+
+    function inquiryPath(inquiryId, action) {
+      if (typeof inquiryId !== "string" || !INQUIRY_ID.test(inquiryId))
+        throw localError("NOT_FOUND", 404);
+      return (
+        `admin/inquiries/${encodeURIComponent(inquiryId)}` +
         (action ? `/${action}` : "")
       );
     }
@@ -1508,6 +1582,39 @@
           throw localError("INVALID_RESPONSE", 200);
         return data;
       },
+      /**
+       * Inquiries, newest first (20 a page). `status` is open (unresolved),
+       * resolved, or all; `source` is form, mail, or all; `toAddress` is
+       * support, contact, or all.
+       */
+      listInquiries({
+        status = "open",
+        source = "all",
+        toAddress = "all",
+        limit = 20,
+        cursor,
+      } = {}) {
+        if (!INQUIRY_STATUSES.includes(status))
+          return Promise.reject(localError("INQUIRY_INVALID_STATUS"));
+        if (!INQUIRY_SOURCES.includes(source))
+          return Promise.reject(localError("INQUIRY_INVALID_SOURCE"));
+        if (!INQUIRY_TO_ADDRESSES.includes(toAddress))
+          return Promise.reject(localError("INQUIRY_INVALID_TO_ADDRESS"));
+        if (!Number.isInteger(limit) || limit < 1 || limit > 50)
+          return Promise.reject(localError("INVALID_PAGE_SIZE"));
+        return request("GET", "admin/inquiries", {
+          query: { status, source, toAddress, limit, cursor },
+        }).then((data) => {
+          if (!Array.isArray(data.inquiries))
+            throw localError("INVALID_RESPONSE", 200);
+          return data;
+        });
+      },
+      getInquiry: async (inquiryId) => request("GET", inquiryPath(inquiryId)),
+      resolveInquiry: async (inquiryId) =>
+        request("POST", inquiryPath(inquiryId, "resolve"), { body: {} }),
+      reopenInquiry: async (inquiryId) =>
+        request("POST", inquiryPath(inquiryId, "reopen"), { body: {} }),
     };
   }
 
@@ -1543,6 +1650,57 @@
             if (!report || typeof report.reportId !== "string") return false;
             if (seen.has(report.reportId)) return false;
             seen.add(report.reportId);
+            return true;
+          });
+        } finally {
+          loading = false;
+        }
+      },
+    };
+  }
+
+  /**
+   * Pages through one inquiry queue with nextCursor, like
+   * createReportPager: a call made while a page is still loading returns
+   * null, and an inquiry already seen is not returned again. The filters
+   * are fixed when the pager is made; changing one starts a new pager.
+   */
+  function createInquiryPager(
+    api,
+    { status, source, toAddress, limit = 20 } = {},
+  ) {
+    let cursor = null;
+    let done = false;
+    let loading = false;
+    const seen = new Set();
+    return {
+      get done() {
+        return done;
+      },
+      get loading() {
+        return loading;
+      },
+      async next() {
+        if (done || loading) return done ? [] : null;
+        loading = true;
+        try {
+          const page = await api.listInquiries({
+            status,
+            source,
+            toAddress,
+            limit,
+            cursor,
+          });
+          cursor =
+            typeof page.nextCursor === "string" && page.nextCursor
+              ? page.nextCursor
+              : null;
+          done = cursor === null;
+          const inquiries = Array.isArray(page.inquiries) ? page.inquiries : [];
+          return inquiries.filter((inquiry) => {
+            const id = inquiryIdOf(inquiry);
+            if (!id || seen.has(id)) return false;
+            seen.add(id);
             return true;
           });
         } finally {
@@ -1602,6 +1760,9 @@
   return {
     STATUSES,
     ORDERS,
+    INQUIRY_STATUSES,
+    INQUIRY_SOURCES,
+    INQUIRY_TO_ADDRESSES,
     TARGET_BUSINESS_DAYS,
     WARN_BUSINESS_DAYS,
     NOTE_MAX,
@@ -1619,10 +1780,18 @@
     MESSAGE_KIND_LABELS,
     MESSAGE_TEMPLATES,
     PRIVACY_LABELS,
+    INQUIRY_KIND_LABELS,
+    INQUIRY_STATUS_LABELS,
+    INQUIRY_SOURCE_LABELS,
+    INQUIRY_TO_ADDRESS_LABELS,
     ERROR_MESSAGES,
     text,
     shorten,
     labelOf,
+    inquiryKindLabel,
+    inquiryIdOf,
+    inquiryReceivedAt,
+    formatAttachmentSize,
     createElementFactory,
     safeHttpUrl,
     safeThumbnailUrl,
@@ -1649,6 +1818,7 @@
     AdminApiError,
     createAdminApi,
     createReportPager,
+    createInquiryPager,
     createGiftPager,
     GIFT_COINS_MAX,
     GIFT_SPAN_DAYS,
