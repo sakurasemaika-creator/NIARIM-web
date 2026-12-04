@@ -441,7 +441,7 @@ textarea.form-control {
   font-variant-numeric: tabular-nums;
 }
 
-#main .contact-intro a[href^="mailto:"] {
+#main .contact-intro :is(a[href^="mailto:"], .contact-mail-note a) {
   color: var(--pencil-ink);
   text-decoration: underline;
   text-decoration-thickness: 1px;
@@ -449,11 +449,13 @@ textarea.form-control {
   overflow-wrap: anywhere;
 }
 
-#main .contact-intro a[href^="mailto:"]:hover {
+#main .contact-intro :is(a[href^="mailto:"], .contact-mail-note a):hover {
   text-decoration-thickness: 2px;
 }
 
-#main .contact-intro a[href^="mailto:"]:focus-visible {
+#main
+  .contact-intro
+  :is(a[href^="mailto:"], .contact-mail-note a):focus-visible {
   outline: 2px solid var(--pencil-ink);
   outline-offset: 2px;
 }
@@ -549,6 +551,17 @@ textarea.form-control {
   font-size: var(--fs-small);
   font-weight: 400;
   line-height: 1.6;
+}
+/* Under the two addresses: the emails sent to them are also stored on the
+   server and deleted a year after they arrive (the owner, 2026-12-04; the
+   same note as under the addresses of the MIRANIMA site). The same small
+   print as the form note, at the site's line length for running text. */
+#main .contact-intro > .contact-mail-note {
+  max-width: var(--measure-text);
+  margin: 16px 0 0;
+  color: var(--ink-2);
+  font-size: var(--fs-small);
+  line-height: 1.8;
 }
 #main .contact-intro .contact-personal-note,
 #main .contact-intro .contact-channel {
