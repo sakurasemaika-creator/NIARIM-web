@@ -639,7 +639,7 @@ html:lang(zh-Hant) .nr-main :is(h1, h2, h3) {
   aspect-ratio: 1440/900 !important;
 }
 .nr-duo .nr-device-label {
-  font-family: Arial, sans-serif;
+  font-family: var(--font-sans);
   letter-spacing: 0.12em;
   font-size: 0.62rem;
   color: #6f5965;

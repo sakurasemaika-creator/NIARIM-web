@@ -261,7 +261,8 @@ test("every page's footer has the store link, its badge asked for near the viewp
   const footers = pages.filter((page) =>
     read(page).includes('class="site-footer"'),
   );
-  assert.equal(footers.length, 13);
+  // 13 pages plus /tokushoho/ (the legal notice every footer links to).
+  assert.equal(footers.length, 14);
   for (const page of footers) {
     const footer = read(page).match(
       /<footer class="site-footer">[\s\S]*?<\/footer>/,
@@ -320,7 +321,8 @@ test("the store link is Google's badge or a plain site button, not an imitation"
     }
   }
   assert.doesNotMatch(css, /nr-play-badge-text[^{]*::(?:before|after)/);
-  const rule = css.match(/\.nr-play-badge-text\s*\{([^}]*)\}/)?.[1];
+  // The rule for the label itself, not the footer's narrower override.
+  const rule = css.match(/(?:^|\n)\.nr-play-badge-text\s*\{([^}]*)\}/)?.[1];
   assert.ok(rule, "the text label is styled");
   assert.match(rule, /background:\s*var\(--pencil-ink\)/);
   assert.match(rule, /color:\s*var\(--color-white\)/);
