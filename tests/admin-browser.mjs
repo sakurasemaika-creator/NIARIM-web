@@ -288,52 +288,6 @@ function makeBackend(tokens) {
       state.triageToken = null;
       return [200, { ok: true, settings }];
     }
-    if (method === "GET" && path === "/admin/triage/prompt") {
-      const waiting = reports
-        .filter((r) => r.status === "pending" && r.aiTriage?.status !== "ok")
-        .slice(0, Number(query.get("limit")));
-      return [
-        200,
-        {
-          prompt: waiting.length
-            ? [
-                "次の通報を見立てて、```json の配列で答えてください。",
-                ...waiting.map((r) => `- ${r.reportId}：${r.reason}`),
-              ].join("\n")
-            : "",
-          reportCount: waiting.length,
-          reportIds: waiting.map((r) => r.reportId),
-        },
-      ];
-    }
-    if (method === "POST" && path === "/admin/triage/results") {
-      if (!Array.isArray(body.results) || !body.results.length)
-        return [400, { error: "x", code: "INVALID_TRIAGE" }];
-      const results = body.results.map((item) => {
-        const r = reports.find((o) => o.reportId === item.reportId);
-        const fail = (code) => ({ reportId: item.reportId, ok: false, code });
-        if (!r) return fail("NOT_FOUND");
-        if (r.status === "resolved") return fail("REPORT_RESOLVED");
-        if (r.aiTriage?.status === "ok") return fail("ALREADY_TRIAGED");
-        const { reportId, ...judgment } = item;
-        const triagedAt = new Date().toISOString();
-        r.aiTriage = { status: "ok", source: "chat", ...judgment, triagedAt };
-        const work = r.workId && works[r.workId];
-        const autoHidden =
-          item.severity === "critical" &&
-          Boolean(work) &&
-          !work.moderationHidden;
-        if (autoHidden)
-          Object.assign(work, {
-            moderationHidden: true,
-            autoHidden: true,
-            autoHiddenReason: "ai",
-            autoHiddenAt: triagedAt,
-          });
-        return { reportId, ok: true, autoHidden };
-      });
-      return [200, { results }];
-    }
     if (method === "GET" && path === "/admin/reports") {
       const status = query.get("status");
       const order = query.get("order");
@@ -606,15 +560,6 @@ function clipboardStub() {
   });
 }
 
-const verdict = (reportId, extra) => ({
-  reportId,
-  severity: "low",
-  category: "none",
-  recommendedAction: "keep",
-  rationale: "規約に反する所は見当たりません",
-  ...extra,
-});
-
 const card = (page, id) =>
   page.locator(`#admin-queue > .admin-card[data-report-id="${id}"]`);
 const confirmDialog = (page) => page.locator("#admin-confirm");
@@ -797,7 +742,7 @@ try {
       );
       assert.match(
         await keyBox.textContent(),
-        /この鍵はこの画面を閉じると二度と表示されません。自動の下見を動かす仕組みがある場合に、その仕組みの秘密の設定に保存してください。チャットには貼らないでください。/,
+        /この鍵はこの画面を閉じると二度と表示されません。自動の下見の秘密の設定に保存してください。チャットには貼らないでください。/,
       );
       assert.equal(await botStatus.textContent(), "状態：設定済み");
       assert.match(
@@ -986,153 +931,6 @@ try {
       );
       await page.locator("#admin-more").waitFor({ state: "hidden" });
 
-      // ---- Ask a Muse chat now: copy the request, paste the answer back -------------------------
-      const copyPrompt = page.getByRole("button", {
-        name: "AIに頼む文をコピー",
-      });
-      const promptStatus = page.locator("#admin-prompt-status");
-      const promptBox = page.locator("#admin-prompt-box");
-      await copyPrompt.click();
-      await promptStatus
-        .filter({
-          hasText:
-            "3件の通報の文をコピーしました。Museとのチャットに貼ってください。",
-        })
-        .waitFor();
-      assert.deepEqual(
-        backend.log.filter((e) => e.path === "/admin/triage/prompt").at(-1)
-          .query,
-        { limit: "20" },
-      );
-      const copiedPrompt = await page.evaluate(() => window.__copied.at(-1));
-      assert.match(copiedPrompt, /rep3CCCC[\s\S]*rep2BBBB[\s\S]*rep4DDDD/);
-      assert.equal(
-        await page.locator("#admin-prompt-text").inputValue(),
-        copiedPrompt,
-      );
-      assert.equal(await promptBox.isVisible(), true);
-      assert.equal(await promptBox.getAttribute("open"), null, "collapsed");
-      // When the browser refuses the clipboard, the request is shown selected.
-      await page.evaluate(() => (window.__clipboardFails = true));
-      await copyPrompt.click();
-      await promptStatus
-        .filter({ hasText: "自動でコピーできなかった" })
-        .waitFor();
-      assert.equal(await promptBox.getAttribute("open"), "");
-      assert.deepEqual(
-        await page.evaluate(() => {
-          const field = document.activeElement;
-          return [
-            field.id,
-            field.selectionStart,
-            field.selectionEnd === field.value.length,
-          ];
-        }),
-        ["admin-prompt-text", 0, true],
-      );
-      await page.evaluate(() => (window.__clipboardFails = false));
-
-      const answer = page.getByLabel("Museの答えを貼る");
-      const importButton = page.getByRole("button", {
-        name: "見立てを取り込む",
-      });
-      const result = page.locator("#admin-answer-result");
-      const criticalOne = verdict("rep2BBBB", {
-        severity: "critical",
-        category: "privacy",
-        recommendedAction: "hide",
-        rationale: "<b>住所</b>が読めます",
-      });
-      await answer.fill(
-        [
-          "3件を確認しました。",
-          "```json",
-          JSON.stringify(
-            [
-              verdict("rep3CCCC"),
-              criticalOne,
-              verdict("rep1AAAA"),
-              verdict("rep9ZZZZ"),
-              verdict("rep4DDDD", { severity: "severe" }),
-            ],
-            null,
-            2,
-          ),
-          "```",
-          "判断は運営の方でお願いします。",
-        ].join("\n"),
-      );
-      await importButton.click();
-      await result.filter({ hasText: "取り込んだ見立て：2件" }).waitFor();
-      assert.deepEqual(
-        backend.log
-          .filter((e) => e.path === "/admin/triage/results")
-          .map((e) => e.body),
-        [
-          {
-            results: [
-              verdict("rep3CCCC"),
-              criticalOne,
-              verdict("rep1AAAA"),
-              verdict("rep9ZZZZ"),
-            ],
-          },
-        ],
-        "only the judgments that passed the check are sent",
-      );
-      const resultText = await result.textContent();
-      assert.match(
-        resultText,
-        /取り込んだ見立て：2件（「重大」で作品を一時非表示にしたもの：1件）/,
-      );
-      assert.match(resultText, /取り込めなかった見立て：2件/);
-      assert.match(resultText, /rep1AAAA：すでに見立てがある/);
-      assert.match(resultText, /rep9ZZZZ：通報が見つからない/);
-      assert.match(
-        resultText,
-        /送る前に外したもの：5件目（rep4DDDD）：重大度（severity）「severe」は使えません/,
-      );
-      assert.notEqual(
-        await answer.inputValue(),
-        "",
-        "the answer stays when part of it was not taken in",
-      );
-      // The queue is read again with the new judgments.
-      await card(page, "rep3CCCC")
-        .filter({ hasText: "判定：AI（チャット）" })
-        .waitFor();
-      assert.match(await first.textContent(), /判定：AI（自動の下見）・/);
-      assert.match(await second.textContent(), /AIが重大と判定したため/);
-      assert.match(await second.textContent(), /<b>住所<\/b>が読めます/);
-      assert.equal(await page.locator("#admin-queue b").count(), 0);
-      assert.equal(await page.evaluate(() => window.__xss), undefined);
-
-      // A clean answer is taken in whole and the box is emptied.
-      await answer.fill(JSON.stringify([verdict("rep4DDDD")]));
-      await importButton.click();
-      await result.filter({ hasText: "取り込んだ見立て：1件" }).waitFor();
-      assert.equal(await answer.inputValue(), "");
-      assert.doesNotMatch(
-        await result.textContent(),
-        /取り込めなかった|外した/,
-      );
-      await noHorizontalScroll(page, label + " triage");
-      await shot(page, `${label}-triage-chat`);
-      // An answer with nothing usable sends nothing.
-      const sentBefore = backend.log.length;
-      await answer.fill("すみません、判定できませんでした。");
-      await importButton.click();
-      await result
-        .filter({ hasText: "取り込める見立てがありませんでした" })
-        .waitFor();
-      assert.equal(backend.log.length, sentBefore);
-      await answer.fill("");
-      // The list was read again from the start: load its second page back.
-      await page.locator("#admin-more").click();
-      await card(page, "rep4DDDD")
-        .filter({ hasText: "判定：AI（チャット）" })
-        .waitFor();
-
       // ---- Hide (a double click sends one request) ------------------------------------------
       await first.getByRole("button", { name: "違反として非表示" }).click();
       await confirmDialog(page).getByLabel(/メモ/).fill("規約違反");
@@ -1305,11 +1103,6 @@ try {
         .filter({ hasText: "未対応の通報はありません。" })
         .waitFor();
       assert.equal(backend.log.at(-1).authorization, `Bearer ${tokens[1]}`);
-      await copyPrompt.click();
-      await promptStatus
-        .filter({ hasText: "見立てを待っている通報はありません。" })
-        .waitFor();
-      assert.equal(await promptBox.isVisible(), false);
 
       // ---- Switch tabs (also with the arrow keys) -------------------------------------------------
       await page.getByRole("tab", { name: "未対応" }).focus();
@@ -1338,7 +1131,6 @@ try {
       // ---- Sign out clears everything ----------------------------------------------------------
       await page.getByRole("button", { name: "鍵を作る" }).click();
       await keyField.waitFor();
-      await answer.fill("貼りかけの答え");
       await page.getByRole("button", { name: "ログアウト" }).click();
       await page
         .locator("#admin-sign-in-status")
@@ -1350,12 +1142,12 @@ try {
       assert.equal(await page.evaluate(() => window.__gisSignedOut), true);
       assert.deepEqual(
         await page.evaluate(() =>
-          ["admin-bot-token-value", "admin-prompt-text", "admin-answer"].map(
+          ["admin-bot-token-value"].map(
             (id) => document.getElementById(id).value,
           ),
         ),
-        ["", "", ""],
-        "the key, the request and the pasted answer leave with the sign-in",
+        [""],
+        "the key leaves with the sign-in",
       );
       assert.equal(await keyBox.isVisible(), false);
 

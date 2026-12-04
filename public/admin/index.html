@@ -170,12 +170,11 @@
               </p>
 
               <section class="admin-sub-part" aria-labelledby="admin-bot-title">
-                <h4 id="admin-bot-title">
-                  下見の鍵（自動の下見・現在は使われていません）
-                </h4>
+                <h4 id="admin-bot-title">下見の鍵（自動の下見）</h4>
                 <p class="admin-small admin-muted">
-                  決まった時刻に動くClaude
-                  Codeのセッションによる自動の下見は廃止しました。Museにはプログラムから呼び出す口がないため、自動の下見の代わりは現在ありません。下見は下の「チャットで今すぐ頼む」から行ってください。この鍵は、将来の自動の下見の仕組みのために残してあります。
+                  見立てを待っている通報は、30分ごとに自動で下見します。アプリの公開（2027-01-01
+                  00:00）の1時間後、2027-01-01 01:00
+                  から始まります。最大20件ずつ読み、見立ての指針に沿って1件ずつ判定して書き込みます。「重大」の判定は、確認するまで作品を一時非表示にします。見立てはあくまで参考で、決めるのは運営です。この鍵は、その自動の下見が通報を読むときに使うものです。
                 </p>
                 <p class="admin-bot-status" id="admin-bot-status"></p>
                 <ul class="admin-bot-details" id="admin-bot-details"></ul>
@@ -224,7 +223,7 @@
                     </button>
                   </div>
                   <p class="admin-secret-note" id="admin-bot-token-note">
-                    この鍵はこの画面を閉じると二度と表示されません。自動の下見を動かす仕組みがある場合に、その仕組みの秘密の設定に保存してください。チャットには貼らないでください。
+                    この鍵はこの画面を閉じると二度と表示されません。自動の下見の秘密の設定に保存してください。チャットには貼らないでください。
                   </p>
                   <p class="admin-small">
                     保存するときのホスト：<code id="admin-bot-host"></code>
@@ -236,67 +235,6 @@
                     aria-live="polite"
                   ></p>
                 </div>
-              </section>
-
-              <section
-                class="admin-sub-part"
-                aria-labelledby="admin-chat-title"
-              >
-                <h4 id="admin-chat-title">チャットで今すぐ頼む</h4>
-                <p class="admin-small admin-muted">
-                  見立てを待っている通報（最大20件）をまとめた依頼の文をコピーして、Museとのチャットに貼ります。Museの答えを下に貼ると、見立てとして取り込みます。
-                </p>
-                <div class="admin-row">
-                  <button
-                    type="button"
-                    class="admin-button"
-                    id="admin-prompt-copy"
-                  >
-                    AIに頼む文をコピー
-                  </button>
-                </div>
-                <p
-                  id="admin-prompt-status"
-                  class="admin-message"
-                  role="status"
-                  aria-live="polite"
-                ></p>
-                <details class="admin-prompt" id="admin-prompt-box" hidden>
-                  <summary>頼む文を見る</summary>
-                  <label class="admin-visually-hidden" for="admin-prompt-text"
-                    >Museに頼む文</label
-                  >
-                  <textarea
-                    id="admin-prompt-text"
-                    rows="8"
-                    readonly
-                    spellcheck="false"
-                  ></textarea>
-                </details>
-                <div class="admin-field">
-                  <label for="admin-answer">Museの答えを貼る</label>
-                  <textarea
-                    id="admin-answer"
-                    rows="6"
-                    autocomplete="off"
-                    spellcheck="false"
-                  ></textarea>
-                </div>
-                <div class="admin-row">
-                  <button
-                    type="button"
-                    class="admin-button"
-                    id="admin-answer-import"
-                  >
-                    見立てを取り込む
-                  </button>
-                </div>
-                <div
-                  id="admin-answer-result"
-                  class="admin-triage-result"
-                  role="status"
-                  aria-live="polite"
-                ></div>
               </section>
             </section>
           </section>

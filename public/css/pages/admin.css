@@ -434,13 +434,6 @@ a {
   font-weight: 600;
 }
 
-.admin-prompt summary {
-  padding: 10px 0;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.admin-prompt textarea,
 .admin-sub .admin-field textarea {
   width: 100%;
   padding: 8px 10px;
@@ -449,30 +442,6 @@ a {
   background: var(--sheet);
   font-size: 0.875rem;
   resize: vertical;
-}
-
-.admin-prompt textarea {
-  min-height: 10em;
-  background: var(--sheet-soft);
-}
-
-.admin-triage-result {
-  display: grid;
-  gap: 6px;
-}
-
-.admin-triage-result:empty {
-  display: none;
-}
-
-.admin-triage-result p {
-  font-weight: 600;
-}
-
-.admin-triage-result ul {
-  padding-left: 1.4em;
-  font-size: 0.875rem;
-  overflow-wrap: anywhere;
 }
 
 /* ---- Queue ---- */
