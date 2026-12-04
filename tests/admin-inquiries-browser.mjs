@@ -98,6 +98,7 @@ function seedInquiries() {
       toAddress: "support",
       status: "open",
       receivedAt: "2026-11-19T05:17:00.000Z",
+      deleteAt: "2027-11-19T05:17:00.000Z",
     },
   ];
 }
@@ -280,6 +281,8 @@ try {
   assert.match(await usage.textContent(), /tukiluna32@gmail\.com/);
   assert.match(await usage.textContent(), /使い方について/);
   assert.match(await usage.textContent(), /2026\/11\/19（木）14:17/);
+  // Stored inquiries are deleted a year after receipt (DynamoDB TTL).
+  assert.match(await usage.textContent(), /保存期限：2027\/11\/19（金）14:17/);
   assert.match(await usage.textContent(), /テストテスト/);
   assert.match(await usage.textContent(), /未対応/);
   assert.match(await usage.textContent(), /送信元：フォーム/);
@@ -288,6 +291,8 @@ try {
     hasText: "【NIARIM お問い合わせ】その他",
   });
   assert.match(await other.textContent(), /2026\/11\/19（木）14:24/);
+  // Rows stored before the retention have no deletion time.
+  assert.doesNotMatch(await other.textContent(), /保存期限/);
   assert.match(await other.textContent(), /動作確認のためのテスト送信です/);
 
   // ---- Detail: full message, attachment, reply by mail --------------------

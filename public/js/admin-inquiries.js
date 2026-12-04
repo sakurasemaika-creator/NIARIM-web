@@ -221,6 +221,9 @@
             "p",
             { class: "admin-meta" },
             `受付：${A.formatJstDateTime(receivedAt) || "不明"}`,
+            A.formatJstDateTime(inquiry.deleteAt)
+              ? `・保存期限：${A.formatJstDateTime(inquiry.deleteAt)}`
+              : "",
             A.text(inquiry.name) ? `・お名前：${A.text(inquiry.name)}` : "",
             A.text(inquiry.email)
               ? `・メールアドレス：${A.text(inquiry.email)}`
