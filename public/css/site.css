@@ -249,11 +249,21 @@ p {
    置き換わるまでのごく短い間、その日本語はOS標準の明朝/ゴシックで描かれる。
    ページの言語がCJKのときはこの指定は当たらないので、表示は従来どおり。
    属性は <head> のインラインスクリプトが第一描画より前に付ける。 */
-:root[data-latin-only] {
+/* html:root にして詳細度 (0,2,1) を上げる。:root[data-latin-only] (0,2,0) のままだと
+   後方にある :root:lang(ja/en/fr/es) (0,2,0) が後勝ちで CJK ファミリを
+   --font-sans / --font-serif へ戻してしまい、ラテン言語でも CJK サブセットが
+   転送されていた。:root だけに戻さないこと。 */
+html:root[data-latin-only] {
   --font-sans:
     "HakkouMincho", "HakkouMinchoLatinFallback", "Noto Serif",
     "Hiragino Mincho ProN", "Yu Mincho", serif;
   --font-serif:
+    "Kuramubon", "KuramubonLatinFallback", "Zen Kaku Gothic New",
+    "Hiragino Kaku Gothic ProN", sans-serif;
+  /* 見出し用の --font-display-with-body も同じく CJK を外す。
+     これが無いと、ヘルプカード見出し等が初期描画の日本語で CJK
+     サブセット（Kuramubon-subset.v9-rest 等）を要求してしまう。 */
+  --font-display-with-body:
     "Kuramubon", "KuramubonLatinFallback", "Zen Kaku Gothic New",
     "Hiragino Kaku Gothic ProN", sans-serif;
 }
@@ -2227,8 +2237,10 @@ p {
   transform: translateY(-2px);
   box-shadow: var(--shadow-md);
 }
-/* 白文字を載せるため、装飾用の --color-accent(#ff5c7a、白文字だと2.97:1)
-   ではなくコントラスト確保用の --color-accent-strong を背景に使う。 */
+/* .btn-accent は --color-accent-strong を背景に使うが、これは
+   --color-accent(#ff5c7a) と同じ値の別名で、白文字とのコントラストは
+   2.97:1 のまま（所有者がブランドの意図として維持を決めたもの）。
+   小さな文字用の濃い赤は --color-accent-text(#b8264a)。色は変えない。 */
 .btn-accent {
   background: var(--color-accent-strong);
   color: var(--color-white);
@@ -2417,8 +2429,8 @@ p {
 }
 
 .footer-social a {
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   display: inline-flex;
   align-items: center;
   justify-content: center;

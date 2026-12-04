@@ -271,11 +271,21 @@ p {
    置き換わるまでのごく短い間、その日本語はOS標準の明朝/ゴシックで描かれる。
    ページの言語がCJKのときはこの指定は当たらないので、表示は従来どおり。
    属性は <head> のインラインスクリプトが第一描画より前に付ける。 */
-:root[data-latin-only] {
+/* html:root にして詳細度 (0,2,1) を上げる。:root[data-latin-only] (0,2,0) のままだと
+   後方にある :root:lang(ja/en/fr/es) (0,2,0) が後勝ちで CJK ファミリを
+   --font-sans / --font-serif へ戻してしまい、ラテン言語でも CJK サブセットが
+   転送されていた。:root だけに戻さないこと。 */
+html:root[data-latin-only] {
   --font-sans:
     "HakkouMincho", "HakkouMinchoLatinFallback", "Noto Serif",
     "Hiragino Mincho ProN", "Yu Mincho", serif;
   --font-serif:
+    "Kuramubon", "KuramubonLatinFallback", "Zen Kaku Gothic New",
+    "Hiragino Kaku Gothic ProN", sans-serif;
+  /* 見出し用の --font-display-with-body も同じく CJK を外す。
+     これが無いと、ヘルプカード見出し等が初期描画の日本語で CJK
+     サブセット（Kuramubon-subset.v9-rest 等）を要求してしまう。 */
+  --font-display-with-body:
     "Kuramubon", "KuramubonLatinFallback", "Zen Kaku Gothic New",
     "Hiragino Kaku Gothic ProN", sans-serif;
 }
