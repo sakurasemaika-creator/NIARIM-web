@@ -226,6 +226,23 @@ spec-item＋長い説明文でページ内最長）がこのバグで表示さ�
   （幅は変えず高さだけ変えても折り返し結果は変わらないため、実際の
   折り返し崩れ調査には支障がない）。
 
+### 3.5 文の中のメールアドレスはハイフンで折り返す
+
+ブラウザはハイフンの後ろで行を変えるので、条文の中の
+`support@miranima-studio.com` が「support@miranima-」と「studio.com」に
+分かれ、ハイフンでつないだ語に読めた（プライバシーポリシー・利用規約、
+320〜1280pxの多くの言語）。ドメインを `<span class="mail-domain">` で包み、
+`legal.css` で `white-space: nowrap` にしてある。行に入らなければアドレスは
+丸ごと次の行へ送られ、1行にも入らない（文字がとても大きく画面が狭い）
+ときだけ本文の `overflow-wrap: break-word` で「@」の後ろから折れる。
+文字はアドレスのままなのでコピーもページ内の検索もできる。
+
+- `<wbr>` で「@」の後ろに折り目を作る形は使わない。Chromeは
+  `white-space: nowrap` の中の `<wbr>` でも行を変えるので、1280pxでも
+  「@」の後ろで折れた。
+- 印を入れた段落は `data-i18n` ではなく `data-i18n-html` で入れ、静的な
+  日本語の本文も辞書と同じ印にする（`tests/legal-static-fallback.test.mjs`）。
+
 ## 4. i18n（多言語対応）に関する注意
 
 - 辞書は `window.NIARIM_I18N_DICT` へのマージ方式。`i18n-dict.js`（ja/en）

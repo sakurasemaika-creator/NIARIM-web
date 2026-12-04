@@ -108,6 +108,15 @@
 .legal-body p[data-i18n-html] {
   white-space: pre-line;
 }
+/* 条文の中のメールアドレスは、ハイフンの所で折り返さない（どの幅でも
+   「support@miranima-」と「studio.com」に分かれ、ハイフンでつないだ語に
+   読めた）。ドメインを折り返さない1かたまりにしたので、アドレスは行に
+   入らなければ丸ごと次の行へ送られる。1行にも入らない（文字がとても大きく
+   画面が狭い）ときだけ、本文の overflow-wrap: break-word で「@」の後ろから
+   折り返す。文字はアドレスのままなので、コピーもページ内の検索もできる。 */
+.legal-body .mail-domain {
+  white-space: nowrap;
+}
 /* 既定ではaはcolor:inheritのため、本文中の「こちら」等のリンクが
    周囲の地の文と同じ色になり、リンクだと気づきにくかった。 */
 .legal-body a {
