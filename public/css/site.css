@@ -5792,22 +5792,3 @@ html body .site-footer::before {
 #main .support-next p {
   font-size: var(--fs-body);
 }
-
-/* Decorative face (Kuramubon) is kept for large display headings only.
-   Card, footer and table headings use the readable face (HakkouMincho):
-   at small sizes the distressed strokes made 「ン／ソ」「全」「の」 hard
-   to tell apart. !important and a higher-specificity selector are needed
-   to win over the earlier !important font layers. */
-html
-  body
-  :is(
-    .nr-gallery-meta h3,
-    .community-card .meta h3,
-    .feature-title,
-    .footer-col h2,
-    .footer-col h3,
-    #main .coins-table thead th,
-    #main .coins-table tbody th
-  ) {
-  font-family: var(--font-sans) !important;
-}

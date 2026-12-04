@@ -4497,10 +4497,3 @@ a {
 :root:is(:lang(zh-Hans), :lang(zh-Hant)) :is(.btn, .main-nav a) {
   word-break: keep-all !important;
 }
-
-/* The 404 footer uses the readable face for its headings, like every
-   other page: the decorative face is hard to read at small sizes. This
-   must come last to win over the earlier !important font layer. */
-html body :is(.footer-col h2, .footer-col h3) {
-  font-family: var(--font-sans) !important;
-}
