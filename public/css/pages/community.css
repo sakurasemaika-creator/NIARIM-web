@@ -855,6 +855,46 @@ html
   border-color: var(--color-accent-strong);
   color: #fff;
 }
+/* The plaza's two sides, as in the app: one switch of two halves right
+   under the tabs (landscape first), as wide as the panel up to 420px.
+   The tabs pick the list and are filled; the side shown is marked more
+   quietly (a tint, the accent text colour and a bar under it), so the two
+   rows do not read as one row of equal choices. */
+.community-sides {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  max-width: 420px;
+  margin-top: 0.75rem;
+  border: 1px solid var(--niarim-line);
+  border-radius: 10px;
+  background: var(--niarim-surface);
+  overflow: hidden;
+}
+.community-sides button {
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  color: var(--ink);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  transition:
+    background var(--duration-fast) var(--ease-out),
+    color var(--duration-fast) var(--ease-out);
+}
+.community-sides button + button {
+  border-inline-start: 1px solid var(--niarim-line);
+}
+.community-sides button:focus-visible {
+  outline-offset: -3px;
+}
+.community-sides button.is-active {
+  background: var(--niarim-accent-soft);
+  box-shadow: inset 0 -3px 0 var(--color-accent-strong);
+  color: var(--color-accent-text);
+}
+.community-sides button:hover:not(.is-active) {
+  background: var(--niarim-soft);
+}
 .community-gallery {
   gap: 0.9rem;
 }

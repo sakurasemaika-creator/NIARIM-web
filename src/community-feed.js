@@ -3,6 +3,10 @@
  * GET /works/latest and GET /ranking/{period}. No credentials are forwarded.
  * Period counters come from the same backend used by Flutter. We never
  * invent or locally re-rank scores; old backend responses remain explicit.
+ * Like the app, the lists show one side of the plaza at a time (`side`:
+ * landscape or portrait works), and a ranked work carries its place within
+ * its side from the backend (`rankingPlace`, ties share the better place),
+ * the place the ranking missions settle on.
  */
 const ALLOWED = new Map([
   ["latest", "/works/latest?limit=9"],
@@ -12,6 +16,7 @@ const ALLOWED = new Map([
   ["monthly", "/ranking/monthly?limit=9"],
   ["yearly", "/ranking/yearly?limit=9"],
 ]);
+const SIDES = new Set(["landscape", "portrait"]);
 const safeString = (value, max = 180) =>
   typeof value === "string" ? value.slice(0, max) : "";
 function safeYoutubeVideoId(value) {
@@ -49,6 +54,11 @@ function publicWork(value) {
       value.periodBookmarkCount >= 0
         ? value.periodBookmarkCount
         : null,
+    isShort: value.isShort === true,
+    rankingPlace:
+      Number.isSafeInteger(value.rankingPlace) && value.rankingPlace >= 1
+        ? value.rankingPlace
+        : null,
     thumbnailUrl: "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg",
     youtubeUrl: "https://www.youtube.com/watch?v=" + id,
   };
@@ -74,6 +84,12 @@ export async function handleCommunityFeed(request, env, fetchPublic = fetch) {
   const checkingPlayback = url.searchParams.has("playbackId");
   if (checking && checkingPlayback)
     return json({ error: "invalid_query" }, 400);
+  // The side only narrows a list; the status checks name their works.
+  const hasSide = url.searchParams.has("side");
+  if (hasSide && (checking || checkingPlayback))
+    return json({ error: "invalid_query" }, 400);
+  const side = hasSide ? url.searchParams.get("side") : null;
+  if (hasSide && !SIDES.has(side)) return json({ error: "invalid_side" }, 400);
   const ids = checking ? (url.searchParams.get("ids")?.split(",") ?? []) : [];
   if (
     checking &&
@@ -94,7 +110,9 @@ export async function handleCommunityFeed(request, env, fetchPublic = fetch) {
     ? "/works/" + playbackId + "/playback-status"
     : checking
       ? "/ranking/visibility?ids=" + encodeURIComponent(ids.join(","))
-      : ALLOWED.get(view);
+      : ALLOWED.has(view)
+        ? ALLOWED.get(view) + (side ? "&side=" + side : "")
+        : null;
   if (!route) return json({ error: "invalid_view" }, 400);
   const base = env.NIARIM_PUBLIC_API_BASE_URL;
   if (typeof base !== "string" || !/^https:\/\/[a-z0-9.-]+\/?$/i.test(base)) {
@@ -154,9 +172,13 @@ export async function handleCommunityFeed(request, env, fetchPublic = fetch) {
     }
     if (!payload || !Array.isArray(payload.works))
       return json({ error: "bad_response" }, 502);
+    // A backend that does not know `side` returns both sides: show only the
+    // works of the side asked for (it then gives no places either).
+    const onSide = (work) => !side || work.isShort === (side === "portrait");
     return json(
       {
         view,
+        side,
         metric:
           payload.metric === "periodBookmarks"
             ? "periodBookmarks"
@@ -166,7 +188,10 @@ export async function handleCommunityFeed(request, env, fetchPublic = fetch) {
           /^[0-9W]{4,9}$/.test(payload.windowId)
             ? payload.windowId
             : null,
-        works: payload.works.slice(0, 9).map(publicWork).filter(Boolean),
+        works: payload.works
+          .slice(0, 9)
+          .map(publicWork)
+          .filter((work) => work && onSide(work)),
         unavailableReason:
           payload.unavailableReason === "BOOKMARK_PERIOD_NOT_IMPLEMENTED"
             ? "BOOKMARK_PERIOD_NOT_IMPLEMENTED"

@@ -227,3 +227,106 @@ test("playback click preflight refuses invalid IDs and malformed backend replies
   );
   assert.equal(bad.status, 502);
 });
+
+test("a side narrows each list the app's way and keeps the backend's places", async () => {
+  for (const [view, path] of [
+    ["latest", "/works/latest"],
+    ["overall", "/ranking/bookmarks"],
+    ["weekly", "/ranking/weekly"],
+  ]) {
+    let endpoint = "";
+    const res = await handleCommunityFeed(
+      new Request(
+        "https://test.example/api/community?view=" + view + "&side=portrait",
+      ),
+      env,
+      async (url) => {
+        endpoint = url;
+        return Response.json({
+          side: "portrait",
+          works: [
+            { ...valid, workId: "aaaaaaaaaaa", isShort: true, rankingPlace: 1 },
+            { ...valid, workId: "bbbbbbbbbbb", isShort: true, rankingPlace: 1 },
+            { ...valid, workId: "ccccccccccc", isShort: true, rankingPlace: 3 },
+          ],
+        });
+      },
+    );
+    assert.equal(res.status, 200);
+    assert.ok(
+      endpoint.endsWith(path + "?limit=9&side=portrait"),
+      view + ": " + endpoint,
+    );
+    const body = await res.json();
+    assert.equal(body.side, "portrait");
+    assert.deepEqual(
+      body.works.map((work) => [work.workId, work.isShort, work.rankingPlace]),
+      [
+        ["aaaaaaaaaaa", true, 1],
+        ["bbbbbbbbbbb", true, 1],
+        ["ccccccccccc", true, 3],
+      ],
+    );
+  }
+});
+
+test("a backend that ignores the side only shows that side's works", async () => {
+  const res = await handleCommunityFeed(
+    new Request("https://test.example/api/community?view=daily&side=landscape"),
+    env,
+    async () =>
+      Response.json({
+        works: [
+          { ...valid, workId: "aaaaaaaaaaa", isShort: true },
+          { ...valid, workId: "bbbbbbbbbbb", isShort: false },
+          { ...valid, workId: "ccccccccccc" },
+        ],
+      }),
+  );
+  const body = await res.json();
+  assert.deepEqual(
+    body.works.map((work) => [work.workId, work.isShort, work.rankingPlace]),
+    [
+      ["bbbbbbbbbbb", false, null],
+      ["ccccccccccc", false, null],
+    ],
+  );
+});
+
+test("places are whole numbers from 1 and the side is checked", async () => {
+  const res = await handleCommunityFeed(
+    new Request("https://test.example/api/community?view=daily"),
+    env,
+    async () =>
+      Response.json({
+        works: [
+          { ...valid, rankingPlace: 0 },
+          { ...valid, rankingPlace: 2.5 },
+          { ...valid, rankingPlace: "4" },
+          { ...valid, rankingPlace: 7 },
+        ],
+      }),
+  );
+  const body = await res.json();
+  assert.equal(body.side, null);
+  assert.deepEqual(
+    body.works.map((work) => work.rankingPlace),
+    [null, null, null, 7],
+  );
+  for (const query of [
+    "view=daily&side=square",
+    "view=latest&side=",
+    "view=latest&side=PORTRAIT",
+    "ids=aaaaaaaaaaa&side=portrait",
+    "playbackId=aaaaaaaaaaa&side=landscape",
+  ]) {
+    const refused = await handleCommunityFeed(
+      new Request("https://test.example/api/community?" + query),
+      env,
+      async () => {
+        throw Error("must not query upstream");
+      },
+    );
+    assert.equal(refused.status, 400, query);
+  }
+});

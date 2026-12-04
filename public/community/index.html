@@ -235,6 +235,30 @@
                   累計
                 </button>
               </div>
+              <div
+                class="community-sides reveal"
+                role="group"
+                aria-label="画面の向き"
+                data-i18n-attr="aria-label:communityLive.side.title"
+              >
+                <button
+                  type="button"
+                  class="is-active"
+                  aria-pressed="true"
+                  data-community-side="landscape"
+                  data-i18n="communityLive.side.landscape"
+                >
+                  横画面
+                </button>
+                <button
+                  type="button"
+                  aria-pressed="false"
+                  data-community-side="portrait"
+                  data-i18n="communityLive.side.portrait"
+                >
+                  縦画面
+                </button>
+              </div>
               <p
                 class="community-ranking-note reveal"
                 data-i18n="communityPage.ranking.note"
@@ -349,10 +373,10 @@
               </div>
               <div class="prod-item reveal">
                 <h3 data-i18n="communityPage.advanced.shorts.title">
-                  縦画面モード
+                  横画面と縦画面
                 </h3>
                 <p data-i18n="communityPage.advanced.shorts.body">
-                  作品一覧は「総合」「縦画面のみ」「横画面のみ」で絞り込めます。「縦画面のみ」に絞って作品をタップすると、その作品から全画面の縦スクロール再生になり、上へスクロールすると前の作品、下へスクロールすると次の作品に移ります。
+                  作品広場は横画面と縦画面の作品に分かれていて、タブの下の切り替えで表示する側を選べます。ランキングでは横画面と縦画面の作品を別々に数え、ブックマークの数が同じ作品は同じ順位になります。アプリで「縦画面」を選んで作品をタップすると、その作品から「縦画面モード」で再生し、上へスクロールすると前の作品、下へスクロールすると次の作品に移ります。
                 </p>
               </div>
             </div>
@@ -532,15 +556,15 @@
     <script src="/js/i18n-dict-intl.js"></script>
     <script src="/js/i18n-dict-nav-extra.js"></script>
     <script src="/js/i18n-dict-showcase.js"></script>
-    <script src="/js/i18n-dict-community.js"></script>
+    <script src="/js/i18n-dict-community.js?v=20261204-sides"></script>
     <script src="/js/i18n-dict-narrative.js"></script>
     <script src="/js/i18n-dict-refresh-2026.js?v=20261112-visitor"></script>
-    <script src="/js/i18n-dict-community-live.js?v=20261112-visitor"></script>
+    <script src="/js/i18n-dict-community-live.js?v=20261204-sides"></script>
     <script src="/js/i18n-dict-opals.js"></script>
     <script src="/js/i18n.js"></script>
     <script src="/js/main.js"></script>
     <script src="/js/animations.js"></script>
-    <script src="/js/community.js?v=20261118-counts"></script>
+    <script src="/js/community.js?v=20261204-sides"></script>
     <script src="/js/config-links.js"></script>
     <script defer src="/js/brand-direction.js?v=20261112"></script>
     <script defer src="/js/store-release-link.js?v=20261119"></script>

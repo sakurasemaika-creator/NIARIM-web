@@ -1,15 +1,30 @@
 /**
  * Public-only live community views. Same API paths as the production Flutter
  * CommunityApi. No fabricated cards, credentials or local ranking metrics.
+ * Like the app, the lists show one side of the plaza at a time (landscape or
+ * portrait works, landscape first), and a ranked work shows the place the
+ * backend gives it within its side (ties share a place; a work the backend
+ * leaves out does not move the others). Without a place, works are numbered
+ * in order.
  */
 (function () {
   "use strict";
   const buttons = [...document.querySelectorAll("[data-community-tab]")];
+  const sideButtons = [...document.querySelectorAll("[data-community-side]")];
   const gallery = document.querySelector("[data-community-gallery]");
   if (!gallery || !buttons.length) return;
   let current =
     buttons.find((b) => b.classList.contains("is-active"))?.dataset
       .communityTab || "latest";
+  const SIDE_KEY = "niarim.community.side";
+  const sides = ["landscape", "portrait"];
+  let side = "landscape";
+  try {
+    const remembered = window.localStorage.getItem(SIDE_KEY);
+    if (sides.includes(remembered)) side = remembered;
+  } catch (_) {
+    // Storage blocked: start on the landscape side.
+  }
   let state = { kind: "loading", works: [] };
   let lastAttemptAt = null;
   let requestCounter = 0;
@@ -138,6 +153,25 @@
     const lang = document.documentElement.lang;
     return labels[lang] || labels.ja;
   }
+  // The side switch's wording is the app's, in the site dictionary.
+  function tr(key) {
+    const i18n = window.NIARIM_I18N;
+    const value = i18n
+      ? i18n.translate(document.documentElement.lang || "ja", key)
+      : key;
+    return value === key ? "" : value;
+  }
+  function sideCopy() {
+    return side === "portrait"
+      ? {
+          empty: tr("communityLive.side.emptyPortrait"),
+          other: tr("communityLive.side.showLandscape"),
+        }
+      : {
+          empty: tr("communityLive.side.emptyLandscape"),
+          other: tr("communityLive.side.showPortrait"),
+        };
+  }
   function renderFeedback() {
     feedback.hidden = !playbackMessage;
     feedback.textContent =
@@ -154,6 +188,28 @@
     const p = document.createElement("p");
     p.className = "community-live-message";
     p.textContent = copy()[kind] || copy().error;
+    const sideEmpty = kind === "empty" ? sideCopy() : null;
+    if (sideEmpty && sideEmpty.empty) {
+      // This side of the list is empty: say so and offer the other side,
+      // as the app does.
+      p.textContent = sideEmpty.empty;
+      if (sideEmpty.other) {
+        const actions = document.createElement("span");
+        actions.className = "community-live-actions";
+        const other = document.createElement("button");
+        other.type = "button";
+        other.className = "community-retry";
+        other.dataset.communityOtherSide = "";
+        other.textContent = sideEmpty.other;
+        other.addEventListener("click", () => {
+          chooseSide(side === "portrait" ? "landscape" : "portrait");
+          // The button goes with the message: keep the focus on the switch.
+          sideButtons.find((b) => b.dataset.communitySide === side)?.focus();
+        });
+        actions.append(other);
+        p.append(actions);
+      }
+    }
     if (kind === "error") {
       // No silent dead end: let the visitor retry in place and see when
       // the feed was last attempted, instead of only reloading the page.
@@ -269,7 +325,11 @@
     if (ranked) {
       const badge = document.createElement("span");
       badge.className = "rank-badge";
-      badge.textContent = String(index + 1);
+      badge.textContent = String(
+        Number.isSafeInteger(work.rankingPlace) && work.rankingPlace > 0
+          ? work.rankingPlace
+          : index + 1,
+      );
       thumb.append(badge);
     }
     const meta = document.createElement("div");
@@ -324,15 +384,26 @@
       b.classList.toggle("is-active", pressed);
       b.setAttribute("aria-pressed", String(pressed));
     });
+    sideButtons.forEach((b) => {
+      const pressed = b.dataset.communitySide === side;
+      b.classList.toggle("is-active", pressed);
+      b.setAttribute("aria-pressed", String(pressed));
+    });
     const thisRequest = ++requestCounter;
     state = { kind: "loading", works: [] };
     lastAttemptAt = new Date();
     render();
-    fetch("/api/community?view=" + encodeURIComponent(view), {
-      headers: { accept: "application/json" },
-      credentials: "omit",
-      cache: "no-store",
-    })
+    fetch(
+      "/api/community?view=" +
+        encodeURIComponent(view) +
+        "&side=" +
+        encodeURIComponent(side),
+      {
+        headers: { accept: "application/json" },
+        credentials: "omit",
+        cache: "no-store",
+      },
+    )
       .then((res) => {
         if (!res.ok) throw Error("Community API status " + res.status);
         return res.json();
@@ -362,8 +433,23 @@
         render();
       });
   }
+  function chooseSide(next) {
+    if (!sides.includes(next)) return;
+    side = next;
+    try {
+      window.localStorage.setItem(SIDE_KEY, side);
+    } catch (_) {
+      // Not remembered; the switch still works on this page.
+    }
+    select(current);
+  }
   buttons.forEach((button) =>
     button.addEventListener("click", () => select(button.dataset.communityTab)),
+  );
+  sideButtons.forEach((button) =>
+    button.addEventListener("click", () =>
+      chooseSide(button.dataset.communitySide),
+    ),
   );
   document.addEventListener("visibilitychange", () => {
     if (!document.hidden) select(current);
