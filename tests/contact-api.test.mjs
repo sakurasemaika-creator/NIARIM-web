@@ -49,6 +49,9 @@ test("valid multipart sends one escaped email and keeps reply-to separate", asyn
   assert.equal(payload.reply_to, "user@example.invalid");
   assert.equal(payload.from, env.CONTACT_FROM_EMAIL);
   assert.ok(payload.html.includes("&lt;script&gt;"));
+  // The Email Worker (mail-intake.js) skips this mail when it reaches
+  // support@: the form already stored the inquiry.
+  assert.deepEqual(payload.headers, { "X-Niarim-Origin": "contact-form" });
 });
 
 test("oversized actual body is rejected without trusting Content-Length", async () => {
@@ -320,7 +323,7 @@ test("a successful send also ingests the inquiry with metadata only", async () =
       : Response.json({ id: "inq-1" }, { status: 201 }),
   );
   const response = await handleContact(
-    formRequest({ type: "usage", name: "名倉 瑞月" }, (form) => {
+    formRequest({ type: "usage", name: "山田 花子" }, (form) => {
       form.append(
         "attachments",
         new Blob([png], { type: "image/png" }),
@@ -336,7 +339,7 @@ test("a successful send also ingests the inquiry with metadata only", async () =
   assert.equal(ingest[1].method, "POST");
   assert.equal(ingest[1].headers["X-Inquiry-Secret"], "ingest-secret");
   const body = JSON.parse(ingest[1].body);
-  assert.equal(body.name, "名倉 瑞月");
+  assert.equal(body.name, "山田 花子");
   assert.equal(body.email, "user@example.invalid");
   assert.equal(body.kind, "usage");
   assert.equal(body.subject, "【NIARIM お問い合わせ】使い方について");

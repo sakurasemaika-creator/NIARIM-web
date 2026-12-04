@@ -868,9 +868,13 @@ a {
   gap: 4px;
 }
 
-/* ---- Views: 通報・クーポン・プレゼント ---- */
+/* ---- Views: 通報・クーポン・プレゼント・support@・contact@ ----
+   On a phone the five tabs do not fit on one line: they wrap onto a second
+   line (each tab keeps the width of its label, so no label runs into the
+   next one). From 720px they stay on one line. */
 .admin-views {
   display: flex;
+  flex-wrap: wrap;
   gap: 4px;
   padding: 4px;
   border: 1px solid var(--rule);
@@ -880,9 +884,9 @@ a {
 }
 
 .admin-views [role="tab"] {
-  flex: 1 1 0;
+  flex: 1 1 auto;
   min-height: 44px;
-  padding: 8px 16px;
+  padding: 8px 12px;
   border: 1px solid transparent;
   border-radius: var(--radius-control);
   background: transparent;
@@ -900,12 +904,23 @@ a {
 }
 
 @media (min-width: 720px) {
+  /* max-width keeps the bar inside the page: when the tabs are wider than
+     the column, the bar scrolls instead of widening the page. */
   .admin-views {
+    flex-wrap: nowrap;
     justify-self: start;
+    max-width: 100%;
   }
 
   .admin-views [role="tab"] {
     flex: none;
+    min-width: 7.5em;
+    padding-inline: 16px;
+  }
+}
+
+@media (min-width: 960px) {
+  .admin-views [role="tab"] {
     min-width: 9em;
   }
 }

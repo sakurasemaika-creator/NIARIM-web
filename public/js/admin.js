@@ -1,7 +1,8 @@
 /**
  * NIARIM の管理ページ（/admin/）の画面：通報の管理と、上のタブの切り替え。
- * クーポン・プレゼントの画面は /js/admin-gifts.js、お問い合わせの画面は
- * /js/admin-inquiries.js（ここから create する）。
+ * クーポン・プレゼントの画面は /js/admin-gifts.js、お問い合わせの画面
+ * （support@・contact@ の2つ）は /js/admin-inquiries.js（ここから宛先ごとに
+ * create する）。
  *
  * GoogleのIDトークンはこのタブのメモリーにだけ置き（localStorage・Cookieには
  * 書かない）、期限が切れたら・401が返ったら、もう一度ログインしてもらう。
@@ -103,7 +104,13 @@
   let fieldCount = 0;
   const fieldId = () => `admin-field-${++fieldCount}`;
 
-  const VIEWS = ["reports", "coupons", "presents", "inquiries"];
+  const VIEWS = [
+    "reports",
+    "coupons",
+    "presents",
+    "inquiries-support",
+    "inquiries-contact",
+  ];
   const gifts = window.NiarimAdminGifts
     ? window.NiarimAdminGifts.create({
         h,
@@ -117,17 +124,25 @@
         selectText,
       })
     : null;
-  const inquiries = window.NiarimAdminInquiries
-    ? window.NiarimAdminInquiries.create({
-        h,
-        api: () => state.api,
-        getToken,
-        requireSignIn,
-        handleAuthError,
-        notify,
-        confirmAction,
-      })
-    : null;
+  // One view per address: support@ (the form and mail) and contact@ (mail).
+  const inquiryBoxes = window.NiarimAdminInquiries
+    ? ["support", "contact"]
+        .map((box) =>
+          window.NiarimAdminInquiries.create(
+            {
+              h,
+              api: () => state.api,
+              getToken,
+              requireSignIn,
+              handleAuthError,
+              notify,
+              confirmAction,
+            },
+            { box },
+          ),
+        )
+        .filter(Boolean)
+    : [];
 
   // ---- Sign-in -----------------------------------------------------------
 
@@ -250,7 +265,7 @@
     }
     if (state.view !== "reports") {
       gifts?.show(state.view);
-      inquiries?.show(state.view);
+      for (const box of inquiryBoxes) box.show(state.view);
     }
   }
 
@@ -273,7 +288,7 @@
     el.rules.replaceChildren();
     clearTriage();
     gifts?.reset();
-    inquiries?.reset();
+    for (const box of inquiryBoxes) box.reset();
     el.botStatus.textContent = "";
     el.botDetails.replaceChildren();
     el.notice.hidden = true;
@@ -576,14 +591,18 @@
       "自動でコピーできませんでした。選んだ鍵を Ctrl+C（Macは⌘+C）でコピーしてください。";
   }
 
-  // ---- Views (通報・クーポン・プレゼント・お問い合わせ) ------------------------------------
+  // ---- Views (通報・クーポン・プレゼント・support@・contact@) ------------------------------
 
-  /** The view in the address (#coupons, #presents, #inquiries), so a reload keeps it. */
+  /** The view in the address (#coupons, #presents, #inquiries-support,
+   *  #inquiries-contact), so a reload keeps it. The old #inquiries opens
+   *  support@, where the form's inquiries are. */
   function viewFromHash() {
-    const view = window.location.hash.replace(/^#/, "");
+    let view = window.location.hash.replace(/^#/, "");
+    if (view === "inquiries") view = "inquiries-support";
     if (!VIEWS.includes(view)) return "reports";
     if (view === "reports") return view;
-    if (view === "inquiries") return inquiries ? view : "reports";
+    if (view.startsWith("inquiries-"))
+      return inquiryBoxes.some((box) => box.view === view) ? view : "reports";
     return gifts ? view : "reports";
   }
 
@@ -607,7 +626,7 @@
       );
     if (view !== "reports" && getToken()) {
       gifts?.show(view);
-      inquiries?.show(view);
+      for (const box of inquiryBoxes) box.show(view);
     }
   }
 

@@ -130,13 +130,24 @@
           <button
             type="button"
             role="tab"
-            id="admin-view-tab-inquiries"
-            data-view="inquiries"
-            aria-controls="admin-view-inquiries"
+            id="admin-view-tab-inquiries-support"
+            data-view="inquiries-support"
+            aria-controls="admin-view-inquiries-support"
             aria-selected="false"
             tabindex="-1"
           >
-            お問い合わせ
+            support@
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="admin-view-tab-inquiries-contact"
+            data-view="inquiries-contact"
+            aria-controls="admin-view-inquiries-contact"
+            aria-selected="false"
+            tabindex="-1"
+          >
+            contact@
           </button>
         </div>
 
@@ -933,29 +944,34 @@
 
         <div
           class="admin-view"
-          id="admin-view-inquiries"
+          id="admin-view-inquiries-support"
           role="tabpanel"
-          aria-labelledby="admin-view-tab-inquiries"
+          aria-labelledby="admin-view-tab-inquiries-support"
+          data-inquiry-box="support"
           hidden
         >
           <section
             class="admin-queue-section"
-            aria-labelledby="admin-inquiry-title"
+            aria-labelledby="admin-inquiry-support-title"
           >
-            <h2 id="admin-inquiry-title" class="admin-visually-hidden">
-              お問い合わせの一覧
+            <h2 id="admin-inquiry-support-title" class="admin-visually-hidden">
+              support@ のお問い合わせの一覧
             </h2>
+            <p class="admin-small admin-muted">
+              support@
+              に届いたお問い合わせです。フォームから送られたものと、メールで直接届いたものが並びます。
+            </p>
             <div
               class="admin-tabs"
               role="tablist"
-              aria-label="お問い合わせの状態"
+              aria-label="support@ のお問い合わせの状態"
             >
               <button
                 type="button"
                 role="tab"
-                id="admin-inquiry-tab-open"
+                id="admin-inquiry-support-tab-open"
                 data-inquiry-status="open"
-                aria-controls="admin-inquiry-list"
+                aria-controls="admin-inquiry-support-list"
                 aria-selected="true"
               >
                 未対応
@@ -963,9 +979,9 @@
               <button
                 type="button"
                 role="tab"
-                id="admin-inquiry-tab-resolved"
+                id="admin-inquiry-support-tab-resolved"
                 data-inquiry-status="resolved"
-                aria-controls="admin-inquiry-list"
+                aria-controls="admin-inquiry-support-list"
                 aria-selected="false"
                 tabindex="-1"
               >
@@ -974,9 +990,9 @@
               <button
                 type="button"
                 role="tab"
-                id="admin-inquiry-tab-all"
+                id="admin-inquiry-support-tab-all"
                 data-inquiry-status="all"
-                aria-controls="admin-inquiry-list"
+                aria-controls="admin-inquiry-support-list"
                 aria-selected="false"
                 tabindex="-1"
               >
@@ -986,49 +1002,148 @@
             <div class="admin-toolbar">
               <label class="admin-order">
                 <span>送信元</span>
-                <select id="admin-inquiry-source">
+                <select id="admin-inquiry-support-source">
                   <option value="all">すべて</option>
                   <option value="form">フォーム</option>
                   <option value="mail">メール</option>
                 </select>
               </label>
-              <label class="admin-order">
-                <span>宛先</span>
-                <select id="admin-inquiry-to-address">
-                  <option value="all">すべて</option>
-                  <option value="support">support</option>
-                  <option value="contact">contact</option>
-                </select>
-              </label>
               <button
                 type="button"
                 class="admin-button"
-                id="admin-inquiry-reload"
+                id="admin-inquiry-support-reload"
               >
                 読み込み直す
               </button>
-              <p class="admin-small admin-muted" id="admin-inquiry-summary"></p>
+              <p
+                class="admin-small admin-muted"
+                id="admin-inquiry-support-summary"
+              ></p>
             </div>
             <p class="admin-small admin-muted">
               返信はメールで行います。この画面から直接送信はしません。詳細を開くと返信先のメールアドレスと「メールで返信する」が出ます。
             </p>
             <p
-              id="admin-inquiry-status"
+              id="admin-inquiry-support-status"
               class="admin-message"
               role="status"
               aria-live="polite"
             ></p>
             <div
-              id="admin-inquiry-list"
+              id="admin-inquiry-support-list"
               class="admin-queue"
               role="tabpanel"
-              aria-labelledby="admin-inquiry-tab-open"
+              aria-labelledby="admin-inquiry-support-tab-open"
               tabindex="-1"
             ></div>
             <button
               type="button"
               class="admin-button admin-more"
-              id="admin-inquiry-more"
+              id="admin-inquiry-support-more"
+              hidden
+            >
+              もっと読み込む
+            </button>
+          </section>
+        </div>
+
+        <div
+          class="admin-view"
+          id="admin-view-inquiries-contact"
+          role="tabpanel"
+          aria-labelledby="admin-view-tab-inquiries-contact"
+          data-inquiry-box="contact"
+          hidden
+        >
+          <section
+            class="admin-queue-section"
+            aria-labelledby="admin-inquiry-contact-title"
+          >
+            <h2 id="admin-inquiry-contact-title" class="admin-visually-hidden">
+              contact@ のお問い合わせの一覧
+            </h2>
+            <p class="admin-small admin-muted">
+              contact@ にメールで直接届いたお問い合わせです。
+            </p>
+            <div
+              class="admin-tabs"
+              role="tablist"
+              aria-label="contact@ のお問い合わせの状態"
+            >
+              <button
+                type="button"
+                role="tab"
+                id="admin-inquiry-contact-tab-open"
+                data-inquiry-status="open"
+                aria-controls="admin-inquiry-contact-list"
+                aria-selected="true"
+              >
+                未対応
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="admin-inquiry-contact-tab-resolved"
+                data-inquiry-status="resolved"
+                aria-controls="admin-inquiry-contact-list"
+                aria-selected="false"
+                tabindex="-1"
+              >
+                対応済み
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="admin-inquiry-contact-tab-all"
+                data-inquiry-status="all"
+                aria-controls="admin-inquiry-contact-list"
+                aria-selected="false"
+                tabindex="-1"
+              >
+                すべて
+              </button>
+            </div>
+            <div class="admin-toolbar">
+              <label class="admin-order">
+                <span>送信元</span>
+                <select id="admin-inquiry-contact-source">
+                  <option value="all">すべて</option>
+                  <option value="form">フォーム</option>
+                  <option value="mail">メール</option>
+                </select>
+              </label>
+              <button
+                type="button"
+                class="admin-button"
+                id="admin-inquiry-contact-reload"
+              >
+                読み込み直す
+              </button>
+              <p
+                class="admin-small admin-muted"
+                id="admin-inquiry-contact-summary"
+              ></p>
+            </div>
+            <p class="admin-small admin-muted">
+              返信はメールで行います。この画面から直接送信はしません。詳細を開くと返信先のメールアドレスと「メールで返信する」が出ます。
+            </p>
+            <p
+              id="admin-inquiry-contact-status"
+              class="admin-message"
+              role="status"
+              aria-live="polite"
+            ></p>
+            <div
+              id="admin-inquiry-contact-list"
+              class="admin-queue"
+              role="tabpanel"
+              aria-labelledby="admin-inquiry-contact-tab-open"
+              tabindex="-1"
+            ></div>
+            <button
+              type="button"
+              class="admin-button admin-more"
+              id="admin-inquiry-contact-more"
               hidden
             >
               もっと読み込む

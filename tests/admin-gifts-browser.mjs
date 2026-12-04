@@ -473,7 +473,10 @@ try {
 
       // ---- The view tabs -------------------------------------------------------------
       const tabs = page.getByRole("tablist", { name: "管理するもの" });
-      assert.equal(await tabs.getByRole("tab").count(), 4);
+      assert.deepEqual(
+        (await tabs.getByRole("tab").allTextContents()).map((t) => t.trim()),
+        ["通報", "クーポン", "プレゼント", "support@", "contact@"],
+      );
       assert.equal(
         await page
           .getByRole("tab", { name: "通報" })

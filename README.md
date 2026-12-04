@@ -175,7 +175,7 @@ Cloudflare上でメールを送信する方法を検討した結果、以下の�
 | NIARIMでの想定月間利用量 | 個人開発アプリのお問い合わせ窓口として、月間数十〜百通程度を想定。無料枠内で運用可能と見込まれる                            |
 
 - **Cloudflare Email Service**（Workers向け送信機能）は2026年時点でBetaかつ**Workers Paid向け**のため、無料枠を優先する方針から今回はResendを採用しています。
-- **Cloudflare Email Routing**は設定せず、受信はさくらメールボックスで運用します。
+- **Cloudflare Email Routing**は設定せず、受信はさくらメールボックスで運用します（メールで届いたお問い合わせを管理ページへ取り込むときの受け取り方は「メールで届いたお問い合わせの取り込み」の節）。
 - Cloudflare公式にも、WorkersからResendを使ってメールを送信する構成のチュートリアルが公開されています。
 
 将来的にCloudflare Email Serviceが無料枠付きで一般提供された場合や、別のメール送信サービスへ移行する場合は、`src/contact.js` の `sendViaResend` 関数を差し替えることで対応できます。フォーム側の窓口（`POST /api/contact`）は変更する必要がありません。
@@ -187,6 +187,25 @@ Cloudflare上でメールを送信する方法を検討した結果、以下の�
 - フォームの送信元と受信先は `support@miranima-studio.com` です。返信先にはフォームに入力されたメールアドレスを使います。MIRANIMA Studioの総合窓口は `contact@miranima-studio.com` です。
 - フォームは `SITE_ORIGIN` と `CONTACT_SITE_ORIGIN` で指定したホストからの同一オリジン送信を受け付けます。ローカル確認では `SITE_ORIGIN` をブラウザと同じローカルURLに設定してください。
 - 有効な送信設定がない場合、フォームは送信エラーを返します。お問い合わせページの直通メールリンクからも連絡できます。
+
+## メールで届いたお問い合わせの取り込み（Email Worker）
+
+support@・contact@ にメールで届いたお問い合わせの写しを、管理ページ（`/admin/`）の「support@」「contact@」のタブに出します。メールそのものはメールボックスに届き、写しはその代わりにはなりません。
+
+- **ファイル**：`src/mail-inquiry.js`（メール1通から写しを作る。受け取り方に依らず、環境変数・通信・転送に触れない。ほかの受け口からも呼べる）、`src/mail-intake.js`（Email Worker。`src/index.js` の `email()` から呼ばれる）。解析器は `postal-mime`（4.2.1に固定、MIT-0）で、メールが届いたときだけ読み込みます。
+- **受け取り方は2通り**（どちらを使うかは、下の「所有者の手順」を参照）：
+  - **直接受ける**：Cloudflare Email Routing で support@・contact@ のルールを「Worker へ送る（niarim-web）」にします。Worker はまず Secret `MAIL_FORWARD_TO`（アドレスごとに分けるときは `MAIL_FORWARD_TO_SUPPORT`・`MAIL_FORWARD_TO_CONTACT`）のメールボックスへ転送し、転送の失敗はそのまま Email Routing に返します。転送先を決めていないと転送せず、メールはどのメールボックスにも残りません（ログに `forward-not-configured`）。タブは封筒の宛先で決めます。
+  - **写しを受ける**：メールボックスは今のサーバー（さくらのメールボックス）に置いたまま、そのサーバーが support@・contact@ のメールの写しを、Email Routing を通る取り込み用のアドレスへ転送します。取り込み用のアドレスは Secret `MAIL_INGEST_ADDRESSES`（カンマ区切り）で、`MAIL_FORWARD_TO` は決めません。タブはヘッダーから決めます（X-Original-To → Delivered-To（上の行から）→ 取り込み用のアドレスのローカル部 → To → Cc）。封筒の送り主（転送したサーバー）は、取り込むかどうかの判定にも送り主にも使いません。support@ と contact@ の写しを別々の取り込み用のアドレス（ローカル部を `support`・`contact` にしたもの）へ転送すると、ヘッダーに元の宛先が無いメール（Bcc で届いたもの）もタブを決められます。To に support@ と contact@ の両方があり、ほかに手がかりが無いときは、先に書かれた方のタブに1件だけ入ります。
+- **取り込まないメール**（転送はします）：`X-Niarim-Origin` の付いたメール（お問い合わせフォームの送信と、バックエンドの通報のお知らせ）、自分のドメイン（サブドメインを含む）からのメール、不達の知らせ（送り主が空・mailer-daemon・postmaster、`multipart/report`）、`Auto-Submitted`（`no` 以外）、一斉配信（`Precedence: bulk/junk/list`・`List-Id`）、ほかのアドレス宛て、写しで元の宛先が見つからないもの。
+- **保存する内容**：宛先（support・contact）、送り主の名前とアドレス、件名（500字まで）、本文（テキスト。HTMLだけのメールは文字にしたもの。10,000字まで、超えたら末尾に印）、添付ファイルの名前・種類・大きさ（10件まで。中身は保存しない）、受け取った時刻。解析するのはメールの先頭64KiBまでで（無料プランのCPU時間に収めるため）、切ったときは「一部だけ保存」の印が付きます。全文と添付はメールボックスで見ます。保存期間と容量は、アプリのリポジトリの `backend/README.md`「メールで届いたお問い合わせ」。
+- **二重の取り込み**：同じ宛先・同じ Message-ID のメールは1件だけ保存します（再送や、直接と写しの両方で届いたとき。バックエンドが条件付きの書き込みで止める）。
+- **ログ**：決まった符号（`stored`・`duplicate`・`skipped:<理由>`・`backend-rejected` など）とHTTPの状態だけ。アドレス・件名・本文・Message-IDは出しません。
+- **前提**：Worker の Secret `INQUIRY_INGEST_SECRET` とバックエンドの SSM `/niarim/inquiry/ingest-secret` が同じ値で入り、バックエンドがデプロイ済みであること（お問い合わせフォームの取り込みと同じ）。
+- **大きさ**：Worker のアップロードの大きさは 1970.21 KiB（gzip 458.99 KiB）から 2169.87 KiB（gzip 508.12 KiB）に増えました（`wrangler deploy --dry-run` で測定）。
+
+### 所有者の手順（保留中）
+
+受信の経路（ドメインの MX がさくらのメールサーバーか、Cloudflare Email Routing か）を所有者が確かめています。確かめた後でここに手順を書きます。それまでは Email Routing のルールと Worker の Secret を変えません（Worker をデプロイしても、ルールを Worker へ向けない限りメールの流れは変わりません）。
 
 ## レート制限（Durable Objects）
 
@@ -224,10 +243,11 @@ Cloudflare上でメールを送信する方法を検討した結果、以下の�
 
 所有者だけが使う、作品広場への通報を確認・対応するページです。日本語だけで、サイトのどこからもリンクしません。`<meta name="robots" content="noindex, nofollow">` と `X-Robots-Tag: noindex, nofollow`（`src/admin.js`・`public/_headers`）を付け、サイトマップ・SEO・7言語の監査のページ一覧にも入れていません。
 
-- **ファイル**：`public/admin/index.html`、`public/js/admin-core.js`（管理APIの呼び出し・エラーの日本語化・営業日の数え方・URLの確認。画面を持たない）、`public/js/admin.js`（画面）、`public/css/pages/admin.css`（site.cssを読まない単独のファイル。色・角丸・線はサイトのトークンと同じ値）、`src/admin.js`（Worker側）。
+- **ファイル**：`public/admin/index.html`、`public/js/admin-core.js`（管理APIの呼び出し・エラーの日本語化・営業日の数え方・URLの確認。画面を持たない）、`public/js/admin.js`（画面）、`public/js/admin-gifts.js`（クーポン・プレゼント）、`public/js/admin-inquiries.js`（お問い合わせ）、`public/css/pages/admin.css`（site.cssを読まない単独のファイル。色・角丸・線はサイトのトークンと同じ値）、`src/admin.js`（Worker側）。
 - **ログイン**：ページは `GET /api/admin/config` から、アカウント削除のページと同じ `ACCOUNT_DELETION_GOOGLE_CLIENT_ID`（バックエンドの `GOOGLE_CLIENT_ID` と同じ公開のWebクライアントID）と、`NIARIM_PUBLIC_API_BASE_URL`（Lambda Function URL）を受け取り、Google Identity Servicesでログインします。IDトークンはそのタブのメモリーにだけ置き（localStorage・Cookieに書かない）、期限が切れたとき・401が返ったときはもう一度ログインしてもらいます。ログアウトすると画面の通報も消します。
 - **管理API**：ブラウザーがLambdaの `/admin/...` を `Authorization: Bearer <IDトークン>` で直接呼びます（Workerはトークンを中継しません）。バックエンドは `/admin/` のパスだけ、Originが `https://niarim.miranima-studio.com` のときにCORSを許すので、**本番のドメインで開いたときだけ**つながります。仕様はアプリのリポジトリの `backend/README.md`「作品広場の通報対応」。
 - **CSP**：`/admin/` だけ、GIS（`accounts.google.com/gsi/`）、Lambdaのオリジンへの通信、YouTubeのサムネイル（`i.ytimg.com`・`img.youtube.com`）を許すCSPに差し替えます（`src/admin.js`）。ほかのページのCSPは変えていません。
+- **お問い合わせのタブ**：「support@」「contact@」の2つのタブに、そのアドレスに届いたお問い合わせを出します（support@ はお問い合わせフォームから届いたものとメールで届いたもの、contact@ はメールで届いたもの）。それぞれの中に「未対応・対応済み・すべて」のタブと、届き方（フォーム・メール）の絞り込みがあります。メールの行には件名・差出人・保存期限と、一部だけを保存したときの注意を出します。古いURLの `#inquiries` は support@ のタブを開きます。未対応の件数は出していません（バックエンドで数えるには未対応を全部読む必要があるため）。
 - **安全のための決まり**：通報・作品・アカウントの文字はすべて `textContent` で出し（`innerHTML` を使わない）、リンク・画像はhttp(s)だけ、サムネイルはYouTubeの画像のホストだけ、YouTubeへのリンクは新しいタブ（`rel="noopener noreferrer"`）で開きます。
 
 ### 所有者が最初に1回だけすること
@@ -248,6 +268,8 @@ Cloudflare上でメールを送信する方法を検討した結果、以下の�
 
 ### テスト
 
+- `node --test tests/mail-inquiry.test.mjs tests/mail-intake.test.mjs`：メールの写し（文字コード・HTMLだけのメール・添付・長い本文と大きなメール）、取り込まないメール、直接受けたときと写しを受けたときのタブの決め方、転送と取り込みの順と失敗、ログに個人の情報が出ないこと。
+- `node tests/admin-inquiries-browser.mjs`：管理APIを差し替えて、support@・contact@ のタブ（キーボード・ARIA・URLの `#`）、状態のタブと届き方の絞り込み、メールの行の表示、対応済みにする・戻すを通します。
 - `node --test tests/admin-core.test.mjs tests/admin-worker.test.mjs`：APIの呼び出し（認証のヘッダー・エラーの日本語化・カーソルでの続きの読み込み）、日本時間の営業日、文字とURLの扱い、Workerの設定の返し方とCSP。
 - `node tests/admin-browser.mjs`：GISと管理APIを差し替えて、ログイン→通報の決まりの表示→一覧→非表示→却下→確認中→投稿の停止と解除→再表示→詳細→ログインの期限切れ→ログアウトを通します（通報の文に入れた `<script>`・`<img onerror>` が文字のまま出ることも）。`ADMIN_BASE_URL=http://127.0.0.1:8790`（`wrangler dev`）を付けるとWorkerのCSPの下で動かし、`ADMIN_SHOTS=artifacts/admin` を付けると画面を撮ります。
 

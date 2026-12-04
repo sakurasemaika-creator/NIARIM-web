@@ -1,14 +1,16 @@
-// Browser walk-through of the admin page's inquiries view (/admin/).
+// Browser walk-through of the admin page's support@ and contact@ views (/admin/).
 //
 // Google Identity Services and the moderation API are replaced by route
 // interception, as in tests/admin-browser.mjs: GIS is a stand-in script
 // that hands the page fake ID tokens, and the API is a small in-memory
 // backend with the shapes of the inquiry contract (GET /admin/inquiries,
 // GET /admin/inquiries/{id}, POST.../resolve, POST.../reopen). The walk
-// signs in, opens the inquiries tab, checks the two seeded inquiries from
-// 2026-11-19 show up, opens one detail (message, attachment name and the
-// reply address, with no direct send), filters by source and address,
-// resolves one inquiry and reopens it again.
+// signs in, opens the support@ tab (two form inquiries and one mail, made
+// up on example.com), checks the cards (sender, retention, the note on a
+// mail stored in part), opens one detail (message, attachment name and the
+// reply address, with no direct send), filters by source, moves to the
+// contact@ tab with the arrow keys, resolves one inquiry and reopens it
+// again, and checks that the old #inquiries address opens support@.
 //
 // node tests/admin-inquiries-browser.mjs
 // ADMIN_BASE_URL=http://127.0.0.1:8790 node tests/admin-inquiries-browser.mjs
@@ -58,13 +60,28 @@ const b64 = (value) => Buffer.from(JSON.stringify(value)).toString("base64url");
 const fakeToken = (n) =>
   `${b64({ alg: "RS256", typ: "JWT" })}.${b64({ exp: Math.floor(Date.now() / 1000) + 3600, n })}.sig${n}`;
 
-/** The two real inquiries from 2026-11-19 (JST), newest first. */
+/** Made-up inquiries (example.com), newest first within each address. */
 function seedInquiries() {
   return [
     {
+      id: "inq-mail-support",
+      name: "Example Sender",
+      email: "sender@example.com",
+      kind: null,
+      subject: "画面が固まります",
+      message: "書き出しの途中で画面が止まります。動画を添付します。",
+      attachments: [],
+      source: "mail",
+      toAddress: "support",
+      status: "open",
+      truncated: true,
+      receivedAt: "2026-12-04T01:00:00.000Z",
+      deleteAt: "2027-12-04T01:00:00.000Z",
+    },
+    {
       id: "inq-20261119-1424",
-      name: "名倉 瑞月",
-      email: "tukiluna32@gmail.com",
+      name: "山田 花子",
+      email: "hanako@example.com",
       kind: "other",
       subject: "【NIARIM お問い合わせ】その他",
       message: "動作確認のためのテスト送信です",
@@ -82,8 +99,8 @@ function seedInquiries() {
     },
     {
       id: "inq-20261119-1417",
-      name: "名倉 瑞月",
-      email: "tukiluna32@gmail.com",
+      name: "山田 花子",
+      email: "hanako@example.com",
       kind: "usage",
       subject: "【NIARIM お問い合わせ】使い方について",
       message: "テストテスト",
@@ -99,6 +116,21 @@ function seedInquiries() {
       status: "open",
       receivedAt: "2026-11-19T05:17:00.000Z",
       deleteAt: "2027-11-19T05:17:00.000Z",
+    },
+    {
+      id: "inq-mail-contact",
+      name: "佐藤 一郎",
+      email: "ichiro@example.com",
+      kind: null,
+      subject: "撮影のご相談",
+      message: "はじめまして。作品の撮影についてご相談があります。",
+      attachments: [{ name: "plan.pdf", type: "application/pdf", size: 52000 }],
+      source: "mail",
+      toAddress: "contact",
+      status: "open",
+      truncated: false,
+      receivedAt: "2026-12-03T09:30:00.000Z",
+      deleteAt: "2027-12-03T09:30:00.000Z",
     },
   ];
 }
@@ -261,24 +293,40 @@ try {
     .filter({ hasText: "test-moderator" })
     .waitFor();
 
-  // ---- The two seeded inquiries show up ----------------------------------
-  await page.locator("#admin-view-tab-inquiries").click();
-  const list = page.locator("#admin-inquiry-list");
+  // ---- support@: two form inquiries and one mail ---------------------------
+  await page.locator("#admin-view-tab-inquiries-support").click();
+  assert.equal(new URL(page.url()).hash, "#inquiries-support");
+  assert.equal(
+    await page.locator("#admin-view-inquiries-contact").isHidden(),
+    true,
+  );
+  const list = page.locator("#admin-inquiry-support-list");
   await list
     .locator(".admin-card", {
       hasText: "【NIARIM お問い合わせ】使い方について",
     })
     .waitFor();
-  assert.equal(await list.locator(".admin-card").count(), 2);
+  assert.equal(await list.locator(".admin-card").count(), 3);
   assert.equal(
-    await page.locator("#admin-inquiry-summary").textContent(),
-    "表示中：2件",
+    await page.locator("#admin-inquiry-support-summary").textContent(),
+    "表示中：3件",
+  );
+  const lists = backend.log.filter(
+    (entry) => entry.path === "/admin/inquiries",
+  );
+  assert.ok(lists.length > 0);
+  assert.ok(
+    lists.every((entry) => entry.query.toAddress === "support"),
+    "the support@ view asks for support@ only",
   );
   const usage = list.locator(".admin-card", {
     hasText: "【NIARIM お問い合わせ】使い方について",
   });
-  assert.match(await usage.textContent(), /名倉 瑞月/);
-  assert.match(await usage.textContent(), /tukiluna32@gmail\.com/);
+  assert.match(await usage.textContent(), /お名前：山田 花子/);
+  assert.match(
+    await usage.textContent(),
+    /メールアドレス：hanako@example\.com/,
+  );
   assert.match(await usage.textContent(), /使い方について/);
   assert.match(await usage.textContent(), /2026\/11\/19（木）14:17/);
   // Stored inquiries are deleted a year after receipt (DynamoDB TTL).
@@ -286,7 +334,8 @@ try {
   assert.match(await usage.textContent(), /テストテスト/);
   assert.match(await usage.textContent(), /未対応/);
   assert.match(await usage.textContent(), /送信元：フォーム/);
-  assert.match(await usage.textContent(), /宛先：support/);
+  // The tab says the address; the cards do not repeat it.
+  assert.doesNotMatch(await usage.textContent(), /宛先：/);
   const other = list.locator(".admin-card", {
     hasText: "【NIARIM お問い合わせ】その他",
   });
@@ -294,6 +343,22 @@ try {
   // Rows stored before the retention have no deletion time.
   assert.doesNotMatch(await other.textContent(), /保存期限/);
   assert.match(await other.textContent(), /動作確認のためのテスト送信です/);
+
+  // A mail sent straight to support@: its subject and sender, and the note
+  // that only part of it was stored.
+  const mail = list.locator(".admin-card", { hasText: "画面が固まります" });
+  assert.match(await mail.textContent(), /送信元：メール/);
+  assert.match(
+    await mail.textContent(),
+    /差出人：Example Sender <sender@example\.com>/,
+  );
+  assert.doesNotMatch(await mail.textContent(), /お名前：|メールアドレス：/);
+  assert.match(await mail.textContent(), /保存期限：2027\/12\/04（土）10:00/);
+  assert.match(
+    await mail.textContent(),
+    /メールが大きいため、本文や添付ファイルの一覧は一部だけを保存しています。/,
+  );
+  assert.doesNotMatch(await usage.textContent(), /一部だけを保存/);
 
   // ---- Detail: full message, attachment, reply by mail --------------------
   await usage.getByRole("button", { name: "詳細を見る" }).click();
@@ -303,7 +368,7 @@ try {
     })
     .waitFor();
   assert.match(await usage.textContent(), /返信はメールで行います/);
-  assert.match(await usage.textContent(), /返信先：tukiluna32@gmail\.com/);
+  assert.match(await usage.textContent(), /返信先：hanako@example\.com/);
   assert.equal(
     await usage.getByRole("button", { name: "メールで返信する" }).count(),
     1,
@@ -320,26 +385,103 @@ try {
     0,
   );
 
-  // ---- Filters: address and source ---------------------------------------
-  await page.locator("#admin-inquiry-to-address").selectOption("contact");
-  await page
-    .locator("#admin-inquiry-status")
-    .filter({ hasText: "未対応のお問い合わせはありません。" })
-    .waitFor();
-  assert.equal(await list.locator(".admin-card").count(), 0);
-  await page.locator("#admin-inquiry-to-address").selectOption("all");
-  await list.locator(".admin-card").first().waitFor();
-  assert.equal(await list.locator(".admin-card").count(), 2);
-  await page.locator("#admin-inquiry-source").selectOption("mail");
-  await page
-    .locator("#admin-inquiry-status")
-    .filter({ hasText: "未対応のお問い合わせはありません。" })
-    .waitFor();
-  await page.locator("#admin-inquiry-source").selectOption("form");
-  await list.locator(".admin-card").first().waitFor();
-  assert.equal(await list.locator(".admin-card").count(), 2);
+  // ---- Source filter -----------------------------------------------------
+  assert.equal(await page.locator("#admin-inquiry-to-address").count(), 0);
+  await page.locator("#admin-inquiry-support-source").selectOption("mail");
+  await page.waitForFunction(
+    () =>
+      document.querySelectorAll("#admin-inquiry-support-list .admin-card")
+        .length === 1,
+  );
+  assert.equal(
+    await list.locator(".admin-card", { hasText: "画面が固まります" }).count(),
+    1,
+  );
+  await page.locator("#admin-inquiry-support-source").selectOption("form");
+  await page.waitForFunction(
+    () =>
+      document.querySelectorAll("#admin-inquiry-support-list .admin-card")
+        .length === 2,
+  );
+  await page.locator("#admin-inquiry-support-source").selectOption("all");
+  await page.waitForFunction(
+    () =>
+      document.querySelectorAll("#admin-inquiry-support-list .admin-card")
+        .length === 3,
+  );
 
   await page.screenshot({ path: `${shotDir}/inquiry-admin-list.png` });
+
+  // ---- contact@ with the keyboard (arrow keys, like the other tabs) -------
+  await page.locator("#admin-view-tab-inquiries-support").focus();
+  await page.keyboard.press("ArrowRight");
+  const contactTab = page.locator("#admin-view-tab-inquiries-contact");
+  assert.equal(await contactTab.getAttribute("aria-selected"), "true");
+  assert.equal(await contactTab.getAttribute("tabindex"), "0");
+  assert.equal(
+    await page
+      .locator("#admin-view-tab-inquiries-support")
+      .getAttribute("tabindex"),
+    "-1",
+  );
+  assert.equal(
+    await page.evaluate(() => document.activeElement?.id),
+    "admin-view-tab-inquiries-contact",
+  );
+  assert.equal(new URL(page.url()).hash, "#inquiries-contact");
+  assert.equal(
+    await page.locator("#admin-view-inquiries-support").isHidden(),
+    true,
+  );
+  const contactList = page.locator("#admin-inquiry-contact-list");
+  const contactMail = contactList.locator(".admin-card", {
+    hasText: "撮影のご相談",
+  });
+  await contactMail.waitFor();
+  assert.equal(await contactList.locator(".admin-card").count(), 1);
+  assert.match(
+    await contactMail.textContent(),
+    /差出人：佐藤 一郎 <ichiro@example\.com>/,
+  );
+  assert.doesNotMatch(await contactMail.textContent(), /一部だけを保存/);
+  assert.ok(
+    backend.log.some(
+      (entry) =>
+        entry.path === "/admin/inquiries" &&
+        entry.query.toAddress === "contact",
+    ),
+    "the contact@ view asks for contact@",
+  );
+  await page.screenshot({ path: `${shotDir}/inquiry-admin-contact.png` });
+  // The status tabs inside the view: arrows move and the list follows.
+  await page.locator("#admin-inquiry-contact-tab-open").focus();
+  await page.keyboard.press("End");
+  assert.equal(
+    await page
+      .locator("#admin-inquiry-contact-tab-all")
+      .getAttribute("aria-selected"),
+    "true",
+  );
+  assert.equal(
+    await contactList.getAttribute("aria-labelledby"),
+    "admin-inquiry-contact-tab-all",
+  );
+  await page.keyboard.press("Home");
+  assert.equal(
+    await contactList.getAttribute("aria-labelledby"),
+    "admin-inquiry-contact-tab-open",
+  );
+  await contactMail.waitFor();
+  await page.locator("#admin-view-tab-inquiries-contact").focus();
+  await page.keyboard.press("ArrowLeft");
+  assert.equal(
+    await page
+      .locator("#admin-view-tab-inquiries-support")
+      .getAttribute("aria-selected"),
+    "true",
+  );
+  await list.locator(".admin-card").first().waitFor();
+  assert.equal(await list.locator(".admin-card").count(), 3);
 
   // ---- Resolve, then reopen ----------------------------------------------
   await usage.getByRole("button", { name: "対応済みにする" }).click();
@@ -347,11 +489,12 @@ try {
   await page.locator("#admin-confirm-submit").click();
   await page.waitForFunction(
     () =>
-      document.querySelectorAll("#admin-inquiry-list .admin-card").length === 1,
+      document.querySelectorAll("#admin-inquiry-support-list .admin-card")
+        .length === 2,
   );
   assert.equal(
-    await page.locator("#admin-inquiry-summary").textContent(),
-    "表示中：1件",
+    await page.locator("#admin-inquiry-support-summary").textContent(),
+    "表示中：2件",
   );
   assert.ok(
     backend.log.some(
@@ -362,7 +505,11 @@ try {
     ),
     "resolve was posted",
   );
-  await page.locator("#admin-inquiry-tab-resolved").click();
+  await page.locator("#admin-inquiry-support-tab-resolved").click();
+  assert.equal(
+    await list.getAttribute("aria-labelledby"),
+    "admin-inquiry-support-tab-resolved",
+  );
   await list
     .locator(".admin-card", {
       hasText: "【NIARIM お問い合わせ】使い方について",
@@ -376,15 +523,22 @@ try {
   await page.locator("#admin-confirm-submit").click();
   await page.waitForFunction(
     () =>
-      document.querySelectorAll("#admin-inquiry-list .admin-card").length === 0,
+      document.querySelectorAll("#admin-inquiry-support-list .admin-card")
+        .length === 0,
   );
   await page
-    .locator("#admin-inquiry-status")
+    .locator("#admin-inquiry-support-status")
     .filter({ hasText: "対応済みのお問い合わせはありません。" })
     .waitFor();
-  await page.locator("#admin-inquiry-tab-open").click();
+  await page.locator("#admin-inquiry-support-tab-open").click();
   await list.locator(".admin-card").first().waitFor();
-  assert.equal(await list.locator(".admin-card").count(), 2);
+  assert.equal(await list.locator(".admin-card").count(), 3);
+  // contact@ was not touched.
+  assert.equal(
+    backend.log.filter((entry) => entry.path.includes("inq-mail-contact"))
+      .length,
+    0,
+  );
 
   const stored = await page.evaluate(() => [
     localStorage.length,
@@ -393,8 +547,21 @@ try {
   ]);
   assert.deepEqual(stored, [0, 0, ""], "the ID token is kept in memory only");
   assert.deepEqual(problems, [], "no page errors");
+  // The old address of the single inquiries view opens support@.
+  // (From /admin/#inquiries-support this is a jump within the page, so
+  // load the page again.)
+  await page.goto(`${base}/admin/#inquiries`);
+  await page.reload();
+  await page.waitForFunction(
+    () =>
+      document
+        .getElementById("admin-view-tab-inquiries-support")
+        ?.getAttribute("aria-selected") === "true",
+  );
+  assert.equal(new URL(page.url()).hash, "#inquiries-support");
+  assert.deepEqual(problems, [], "no page errors after reload");
   console.log(
-    "inquiry admin browser walk: ok (2 inquiries, filters, resolve/reopen)",
+    "inquiry admin browser walk: ok (support@ 3, contact@ 1, keyboard, filters, resolve/reopen)",
   );
 } finally {
   await browser.close();

@@ -13,7 +13,7 @@
  *   - Cloudflare Workers/Pages からのメール送信チュートリアルが公式に提供されている
  *   - RESEND_API_KEY は `wrangler secret put RESEND_API_KEY` で設定し、コードに直接記載しない
  */
-import { jsonResponse } from "./utils.js";
+import { backendBaseUrl, jsonResponse } from "./utils.js";
 
 const NAME_MAX_LENGTH = 100;
 const MESSAGE_MAX_LENGTH = 1000;
@@ -357,16 +357,10 @@ function escapeHtml(str) {
 
 // 問い合わせの取り込み先（バックエンドの POST /inquiries）。管理画面の
 // 一覧と同じ NIARIM_PUBLIC_API_BASE_URL を使い、Worker から直接呼ぶ
-// （community-feed.js と同じ形）。INQUIRY_INGEST_SECRET は
-// `wrangler secret put INQUIRY_INGEST_SECRET` で設定する（本ファイルや
-// wrangler.jsonc には書かない）。未設定のときは取り込みだけ行わず、
-// メール送信の成功は変えない（Worker のログに残す）。
-function backendBaseUrl(env) {
-  const base = env.NIARIM_PUBLIC_API_BASE_URL;
-  if (typeof base !== "string" || !/^https:\/\/[a-z0-9.-]+\/?$/i.test(base))
-    return null;
-  return base.endsWith("/") ? base : base + "/";
-}
+// （community-feed.js と同じ形、backendBaseUrl は utils.js）。
+// INQUIRY_INGEST_SECRET は `wrangler secret put INQUIRY_INGEST_SECRET` で
+// 設定する（本ファイルや wrangler.jsonc には書かない）。未設定のときは
+// 取り込みだけ行わず、メール送信の成功は変えない（Worker のログに残す）。
 
 // フォームに宛先の選択肢はなく、送信先は CONTACT_TO_EMAIL 1か所で決まる
 // （contact ページに並ぶ contact@miranima-studio.com は mailto の直送
@@ -459,6 +453,9 @@ async function sendViaResend(env, data, attachments, attachmentNames) {
         // fromには使用しない（メールインジェクション・なりすまし対策）。
         reply_to: data.email,
         subject: `【NIARIM お問い合わせ】${typeLabel}`,
+        // support@ に届いたこのメールを Email Worker（mail-intake.js）が
+        // もう一度取り込まないための印。内容は送れた後に取り込み済み。
+        headers: { "X-Niarim-Origin": "contact-form" },
         text: textBody,
         html: htmlBody,
         attachments:

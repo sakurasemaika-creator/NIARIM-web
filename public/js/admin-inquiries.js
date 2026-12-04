@@ -1,9 +1,10 @@
 /**
- * NIARIM の管理ページ（/admin/）の「お問い合わせ」の画面。
+ * NIARIM の管理ページ（/admin/）の「support@」「contact@」の画面。
  *
- * フォーム経由とメール直送のお問い合わせを一覧で見て、対応済み・未対応を
- * 切り替える。ログイン・確かめるダイアログ・お知らせは /js/admin.js の
- * ものを使う（admin.js が create(ctx) を呼ぶ）。一覧・詳細の取得と状態の
+ * 宛先ごとに別のタブ（support@ はフォーム経由とメール直送、contact@ は
+ * メール直送）。お問い合わせを一覧で見て、対応済み・未対応を切り替える。
+ * ログイン・確かめるダイアログ・お知らせは /js/admin.js のものを使う
+ * （admin.js が宛先ごとに create(ctx, { box }) を呼ぶ）。一覧・詳細の取得と状態の
  * 変更は admin-core.js（listInquiries・getInquiry・resolveInquiry・
  * reopenInquiry）、文字はすべて textContent で出す。
  *
@@ -17,25 +18,30 @@
   if (!A) return;
   const byId = (id) => document.getElementById(id);
 
-  function create(ctx) {
+  /** The admin view of one address ("support" or "contact"); null when the
+   *  page has no such view. */
+  function create(ctx, { box } = {}) {
+    if (!A.INQUIRY_TO_ADDRESSES.includes(box) || box === "all") return null;
+    const view = `inquiries-${box}`;
+    const root = byId(`admin-view-${view}`);
+    if (!root) return null;
     const h = ctx.h;
     const api = () => ctx.api();
+    const part = (name) => byId(`admin-inquiry-${box}-${name}`);
 
     const el = {
-      tabs: Array.from(document.querySelectorAll("[data-inquiry-status]")),
-      source: byId("admin-inquiry-source"),
-      toAddress: byId("admin-inquiry-to-address"),
-      reload: byId("admin-inquiry-reload"),
-      summary: byId("admin-inquiry-summary"),
-      status: byId("admin-inquiry-status"),
-      list: byId("admin-inquiry-list"),
-      more: byId("admin-inquiry-more"),
+      tabs: Array.from(root.querySelectorAll("[data-inquiry-status]")),
+      source: part("source"),
+      reload: part("reload"),
+      summary: part("summary"),
+      status: part("status"),
+      list: part("list"),
+      more: part("more"),
     };
 
     const state = {
       status: "open",
       source: "all",
-      toAddress: "all",
       pager: null,
       generation: 0,
       items: new Map(),
@@ -183,22 +189,32 @@
       return h("div", { class: "admin-actions" }, buttons);
     }
 
+    /** Who sent it: a mail shows its From, a form the name and address
+     *  typed into it. */
+    function senderParts(inquiry) {
+      const name = A.text(inquiry.name);
+      const email = A.text(inquiry.email);
+      if (inquiry.source === "mail") {
+        const from = name && email ? `${name} <${email}>` : name || email;
+        return from ? [`・差出人：${from}`] : [];
+      }
+      return [
+        name ? `・お名前：${name}` : "",
+        email ? `・メールアドレス：${email}` : "",
+      ];
+    }
+
     function renderCard(inquiry) {
       const id = A.inquiryIdOf(inquiry);
       const detailed = state.expanded.has(id);
       const status = A.labelOf(A.INQUIRY_STATUS_LABELS, inquiry.status);
       const source = A.labelOf(A.INQUIRY_SOURCE_LABELS, inquiry.source);
-      const toAddress = A.labelOf(
-        A.INQUIRY_TO_ADDRESS_LABELS,
-        inquiry.toAddress,
-      );
       const kind = A.inquiryKindLabel(inquiry.kind);
       const subject = A.text(inquiry.subject);
       const receivedAt = A.inquiryReceivedAt(inquiry);
       const message = A.text(inquiry.message);
       const badges = [badge(status, inquiry.status)];
       if (source) badges.push(badge(`送信元：${source}`));
-      if (toAddress) badges.push(badge(`宛先：${toAddress}`));
       if (kind) badges.push(badge(kind));
       return h(
         "article",
@@ -224,10 +240,7 @@
             A.formatJstDateTime(inquiry.deleteAt)
               ? `・保存期限：${A.formatJstDateTime(inquiry.deleteAt)}`
               : "",
-            A.text(inquiry.name) ? `・お名前：${A.text(inquiry.name)}` : "",
-            A.text(inquiry.email)
-              ? `・メールアドレス：${A.text(inquiry.email)}`
-              : "",
+            ...senderParts(inquiry),
           ),
         ),
         block(
@@ -235,8 +248,19 @@
           h(
             "p",
             { class: "admin-reason", dir: "auto" },
-            detailed ? message : A.shorten(message, 240),
+            message
+              ? detailed
+                ? message
+                : A.shorten(message, 240)
+              : "（本文なし）",
           ),
+          inquiry.truncated === true
+            ? h(
+                "p",
+                { class: "admin-small admin-muted" },
+                "メールが大きいため、本文や添付ファイルの一覧は一部だけを保存しています。全文と添付ファイルはメールボックスで確認してください。",
+              )
+            : null,
         ),
         detailed ? renderAttachments(inquiry) : null,
         detailed ? renderReply(inquiry) : null,
@@ -331,7 +355,7 @@
       state.pager = A.createInquiryPager(api(), {
         status: state.status,
         source: state.source,
-        toAddress: state.toAddress,
+        toAddress: box,
         limit: 20,
       });
       loadMore();
@@ -371,14 +395,22 @@
       }
     }
 
-    function selectStatus(status, focus) {
-      state.status = status;
+    function markStatusTab(status, focus) {
       for (const tab of el.tabs) {
         const on = tab.dataset.inquiryStatus === status;
         tab.setAttribute("aria-selected", String(on));
         tab.tabIndex = on ? 0 : -1;
         if (on && focus) tab.focus();
       }
+      el.list.setAttribute(
+        "aria-labelledby",
+        `admin-inquiry-${box}-tab-${status}`,
+      );
+    }
+
+    function selectStatus(status, focus) {
+      state.status = status;
+      markStatusTab(status, focus);
       reloadList();
     }
 
@@ -464,20 +496,17 @@
       state.source = el.source.value;
       reloadList();
     });
-    el.toAddress.addEventListener("change", () => {
-      if (!A.INQUIRY_TO_ADDRESSES.includes(el.toAddress.value)) return;
-      state.toAddress = el.toAddress.value;
-      reloadList();
-    });
     el.reload.addEventListener("click", reloadList);
     el.more.addEventListener("click", loadMore);
     el.list.addEventListener("click", onListClick);
 
     return {
+      /** The admin view this controls ("inquiries-support" …). */
+      view,
       /** Shows the view: its list is read the first time (and after a
        *  failed first read). Other views are ignored. */
-      show(view) {
-        if (view !== "inquiries" || state.loaded === "ok") return;
+      show(shown) {
+        if (shown !== view || state.loaded === "ok") return;
         if (state.pager?.loading) return;
         reloadList();
       },
@@ -492,18 +521,12 @@
         state.loaded = null;
         state.status = "open";
         state.source = "all";
-        state.toAddress = "all";
         el.list.replaceChildren();
         el.summary.textContent = "";
         setStatus("");
         el.more.hidden = true;
         el.source.value = "all";
-        el.toAddress.value = "all";
-        for (const tab of el.tabs) {
-          const on = tab.dataset.inquiryStatus === "open";
-          tab.setAttribute("aria-selected", String(on));
-          tab.tabIndex = on ? 0 : -1;
-        }
+        markStatusTab("open", false);
       },
     };
   }
