@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { chromium } from "playwright";
 import { launchOptions } from "./browser-launch.mjs";
-import { withLatestNews } from "../tools/sync-latest-news.mjs";
+import { latestNewsStrip } from "../tools/sync-latest-news.mjs";
 
 const baseURL = process.env.AUDIT_BASE_URL || "http://127.0.0.1:8787";
 const outputDir = "artifacts/home-cls";
@@ -18,6 +18,22 @@ const cases = [
   { id: "ja-sp-390-news", lang: "ja", width: 390, height: 844, news: true },
   { id: "en-pc-1440-news", lang: "en", width: 1440, height: 900, news: true },
 ];
+// The Worker serves the page without its HTML comments, so the strip is
+// found by its element (it holds no other <div>) instead of the source
+// file's latest-news markers.
+function withServedLatestNews(html, item) {
+  const start = html.indexOf('<div class="nr-wrap nr-latest-news"');
+  const end = html.indexOf("</div>", start);
+  if (start === -1 || end === -1) {
+    throw new Error("the served home page has no latest-news strip");
+  }
+  return (
+    html.slice(0, start) +
+    latestNewsStrip(item) +
+    html.slice(end + "</div>".length)
+  );
+}
+
 const sampleNews = {
   id: "news-sample",
   datetime: "2026-12-01",
@@ -106,7 +122,7 @@ try {
           (url) => url.pathname === "/" || url.pathname === "/index.html",
           async (route) => {
             const response = await route.fetch();
-            const body = withLatestNews(await response.text(), {
+            const body = withServedLatestNews(await response.text(), {
               ...sampleNews,
               title: sampleNews.title[testCase.lang] || sampleNews.title.en,
             });
