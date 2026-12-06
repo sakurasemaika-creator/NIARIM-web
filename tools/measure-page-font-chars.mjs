@@ -76,6 +76,15 @@ function collect(families) {
       walkRules(sheet.cssRules);
     } catch (_) {}
   }
+  // The English, French and Spanish pages draw their few CJK characters
+  // with two parts of HakkouMinchoCJK written once more under another name
+  // (PART_ALIASES in tools/font_chunks.py). They are that font's characters:
+  // counted under the alias' name, they were missed, and the next split left
+  // the Latin part out.
+  const aliases = {
+    HakkouMinchoCJKLatin: "HakkouMinchoCJK",
+    HakkouMinchoCJKKana: "HakkouMinchoCJK",
+  };
   const used = {};
   const add = (text, style) => {
     const list = style.fontFamily
@@ -88,8 +97,9 @@ function collect(families) {
         const ranges = faces[family];
         if (!ranges) break; // a device font: none of the site's files
         if (ranges.some((r) => r.some(([a, b]) => cp >= a && cp <= b))) {
-          if (families.includes(family))
-            (used[family] = used[family] || new Set()).add(ch);
+          const owner = aliases[family] || family;
+          if (families.includes(owner))
+            (used[owner] = used[owner] || new Set()).add(ch);
           break;
         }
       }
