@@ -520,9 +520,7 @@ function getContactReceiptCopy(data) {
 function formatContactSender(configuredFrom, displayName) {
   const configured = String(configuredFrom || "").trim();
   const bracketedMailbox = configured.match(/<([^<>]+)>$/);
-  const mailbox = bracketedMailbox
-    ? bracketedMailbox[1].trim()
-    : configured;
+  const mailbox = bracketedMailbox ? bracketedMailbox[1].trim() : configured;
   return `${displayName} <${mailbox}>`;
 }
 
@@ -556,10 +554,7 @@ async function sendReceiptViaResend(env, data) {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        from: formatContactSender(
-          env.CONTACT_FROM_EMAIL,
-          copy.senderName,
-        ),
+        from: formatContactSender(env.CONTACT_FROM_EMAIL, copy.senderName),
         to: data.email,
         reply_to: env.CONTACT_TO_EMAIL,
         subject: copy.subject,
