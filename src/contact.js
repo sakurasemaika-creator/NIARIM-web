@@ -556,7 +556,10 @@ async function sendReceiptViaResend(env, data) {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        from: env.CONTACT_FROM_EMAIL,
+        from: formatContactSender(
+          env.CONTACT_FROM_EMAIL,
+          copy.senderName,
+        ),
         to: data.email,
         reply_to: env.CONTACT_TO_EMAIL,
         subject: copy.subject,
@@ -606,10 +609,7 @@ async function sendViaResend(env, data, attachments, attachmentNames) {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        from: formatContactSender(
-          env.CONTACT_FROM_EMAIL,
-          copy.senderName,
-        ),
+        from: env.CONTACT_FROM_EMAIL,
         to: env.CONTACT_TO_EMAIL,
         // ユーザー入力のメールアドレスをreply-toに設定し、そのまま返信できるようにする。
         // fromには使用しない（メールインジェクション・なりすまし対策）。
