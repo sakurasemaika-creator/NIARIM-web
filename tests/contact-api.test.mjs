@@ -413,12 +413,12 @@ test("a receipt email failure does not undo an accepted inquiry", async () => {
     }
     return Response.json({ id: "inq-3" }, { status: 201 });
   });
-  const response = await handleContact(
-    formRequest({ lang: "en" }),
-    ingestEnv,
-  );
+  const response = await handleContact(formRequest({ lang: "en" }), ingestEnv);
   assert.equal(response.status, 200);
-  assert.deepEqual(await response.json(), { ok: true, receiptEmailSent: false });
+  assert.deepEqual(await response.json(), {
+    ok: true,
+    receiptEmailSent: false,
+  });
   assert.equal(send.mock.callCount(), 3);
 });
 
