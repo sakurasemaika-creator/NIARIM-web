@@ -486,7 +486,8 @@ async function ingestInquiry(env, data, attachmentMeta, typeLabel) {
 }
 
 async function sendReceiptViaResend(env, data) {
-  const copy = CONTACT_RECEIPT_COPY[data.receiptLocale] || CONTACT_RECEIPT_COPY.ja;
+  const copy =
+    CONTACT_RECEIPT_COPY[data.receiptLocale] || CONTACT_RECEIPT_COPY.ja;
   const greeting = copy.greeting(data.name);
   const textBody = [
     greeting,
