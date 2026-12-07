@@ -51,6 +51,8 @@ const INQUIRY_TYPE_LABELS = {
 
 const CONTACT_RECEIPT_COPY = {
   ja: {
+    senderName: "MIRANIMA NIARIMサポート",
+    signature: "MIRANIMA NIARIMサポート担当",
     subject: "【NIARIM】お問い合わせを受け付けました",
     greeting: (name) => `${name} 様`,
     received:
@@ -60,6 +62,8 @@ const CONTACT_RECEIPT_COPY = {
     ignore: "このメールに心当たりがない場合は、返信せずに破棄してください。",
   },
   en: {
+    senderName: "MIRANIMA NIARIM Support",
+    signature: "MIRANIMA NIARIM Support Team",
     subject: "【NIARIM】We received your inquiry",
     greeting: (name) => `Hello ${name},`,
     received:
@@ -70,6 +74,8 @@ const CONTACT_RECEIPT_COPY = {
       "If you did not send this inquiry, you can safely ignore this email.",
   },
   "zh-Hans": {
+    senderName: "MIRANIMA NIARIM 客服",
+    signature: "MIRANIMA NIARIM 客服团队",
     subject: "【NIARIM】已收到您的咨询",
     greeting: (name) => `您好，${name}：`,
     received: "我们已收到您通过 NIARIM 官方网站咨询表单发送的消息。",
@@ -77,6 +83,8 @@ const CONTACT_RECEIPT_COPY = {
     ignore: "如果这不是您发送的咨询，请忽略此邮件。",
   },
   "zh-Hant": {
+    senderName: "MIRANIMA NIARIM 客服",
+    signature: "MIRANIMA NIARIM 客服團隊",
     subject: "【NIARIM】已收到您的諮詢",
     greeting: (name) => `您好，${name}：`,
     received: "我們已收到您透過 NIARIM 官方網站聯絡表單傳送的訊息。",
@@ -84,6 +92,8 @@ const CONTACT_RECEIPT_COPY = {
     ignore: "如果這不是您送出的諮詢，請忽略此郵件。",
   },
   ko: {
+    senderName: "MIRANIMA NIARIM 고객지원",
+    signature: "MIRANIMA NIARIM 고객지원팀",
     subject: "【NIARIM】문의가 접수되었습니다",
     greeting: (name) => `${name}님, 안녕하세요.`,
     received:
@@ -93,6 +103,8 @@ const CONTACT_RECEIPT_COPY = {
     ignore: "직접 보낸 문의가 아니라면 이 메일을 무시하셔도 됩니다.",
   },
   fr: {
+    senderName: "Assistance MIRANIMA NIARIM",
+    signature: "Équipe d’assistance MIRANIMA NIARIM",
     subject: "【NIARIM】Nous avons reçu votre message",
     greeting: (name) => `Bonjour ${name},`,
     received:
@@ -103,6 +115,8 @@ const CONTACT_RECEIPT_COPY = {
       "Si vous n’êtes pas à l’origine de cette demande, vous pouvez ignorer cet e-mail.",
   },
   es: {
+    senderName: "Soporte de MIRANIMA NIARIM",
+    signature: "Equipo de soporte de MIRANIMA NIARIM",
     subject: "【NIARIM】Hemos recibido tu consulta",
     greeting: (name) => `Hola ${name},`,
     received:
@@ -497,9 +511,23 @@ async function ingestInquiry(env, data, attachmentMeta, typeLabel) {
   }
 }
 
+function getContactReceiptCopy(data) {
+  return (
+    CONTACT_RECEIPT_COPY[data.receiptLocale] || CONTACT_RECEIPT_COPY.ja
+  );
+}
+
+// Keep the configured sending mailbox while displaying a clear, localized
+// support identity in both operator notifications and user receipt emails.
+function formatContactSender(configuredFrom, displayName) {
+  const configured = String(configuredFrom || "").trim();
+  const bracketedMailbox = configured.match(/<([^<>]+)>$/);
+  const mailbox = bracketedMailbox ? bracketedMailbox[1].trim() : configured;
+  return `${displayName} <${mailbox}>`;
+}
+
 async function sendReceiptViaResend(env, data) {
-  const copy =
-    CONTACT_RECEIPT_COPY[data.receiptLocale] || CONTACT_RECEIPT_COPY.ja;
+  const copy = getContactReceiptCopy(data);
   const greeting = copy.greeting(data.name);
   const textBody = [
     greeting,
@@ -509,14 +537,14 @@ async function sendReceiptViaResend(env, data) {
     "",
     copy.ignore,
     "",
-    "NIARIM",
+    copy.signature,
   ].join("\n");
   const htmlBody = [
     `<p>${escapeHtml(greeting)}</p>`,
     `<p>${escapeHtml(copy.received)}</p>`,
     `<p>${escapeHtml(copy.nextSteps)}</p>`,
     `<p>${escapeHtml(copy.ignore)}</p>`,
-    "<p>NIARIM</p>",
+    `<p>${escapeHtml(copy.signature)}</p>`,
   ].join("\n");
 
   try {
@@ -528,7 +556,7 @@ async function sendReceiptViaResend(env, data) {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        from: env.CONTACT_FROM_EMAIL,
+        from: formatContactSender(env.CONTACT_FROM_EMAIL, copy.senderName),
         to: data.email,
         reply_to: env.CONTACT_TO_EMAIL,
         subject: copy.subject,
@@ -545,6 +573,7 @@ async function sendReceiptViaResend(env, data) {
 }
 
 async function sendViaResend(env, data, attachments, attachmentNames) {
+  const copy = getContactReceiptCopy(data);
   const typeLabel = INQUIRY_TYPE_LABELS[data.type] || data.type;
   const originals = attachmentNames.map(({ filename, originalName }) =>
     originalName ? `${filename}: ${originalName}` : filename,
@@ -577,7 +606,7 @@ async function sendViaResend(env, data, attachments, attachmentNames) {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        from: env.CONTACT_FROM_EMAIL,
+        from: formatContactSender(env.CONTACT_FROM_EMAIL, copy.senderName),
         to: env.CONTACT_TO_EMAIL,
         // ユーザー入力のメールアドレスをreply-toに設定し、そのまま返信できるようにする。
         // fromには使用しない（メールインジェクション・なりすまし対策）。
