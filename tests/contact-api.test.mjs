@@ -425,7 +425,7 @@ test("a receipt email failure does not undo an accepted inquiry", async () => {
   assert.equal(send.mock.callCount(), 3);
 });
 
-test("receipt sender identity and signature match all seven website languages", async () => {
+test("support sender identity and signature match all seven website languages", async () => {
   const send = mock.method(globalThis, "fetch", async () =>
     Response.json({ id: "mail" }),
   );
@@ -441,32 +441,14 @@ test("receipt sender identity and signature match all seven website languages", 
   for (const [lang, senderName, signature] of cases) {
     const response = await handleContact(formRequest({ lang }), env);
     assert.equal(response.status, 200, lang);
-    const receipt = JSON.parse(resendCalls(send).at(-1).arguments[1].body);
-    assert.equal(receipt.from, `${senderName} <sender@example.invalid>`, lang);
-    assert.match(receipt.text, new RegExp(signature.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\test("receipt email uses the selected website language", async () => {
-  const send = mock.method(globalThis, "fetch", async () =>
-    Response.json({ id: "mail" }),
-  );
-  const response = await handleContact(formRequest({ lang: "fr" }), env);
-  assert.equal(response.status, 200);
-  const receipt = JSON.parse(resendCalls(send)[1].arguments[1].body);
-  assert.equal(receipt.subject, "【NIARIM】Nous avons reçu votre message");
-  assert.equal(receipt.from, "Assistance MIRANIMA NIARIM <sender@example.invalid>");
-  assert.match(receipt.text, /formulaire de contact du site NIARIM/);
-  assert.match(receipt.text, /Équipe d’assistance MIRANIMA NIARIM/);
-});")), lang);
-    assert.match(receipt.html, new RegExp(signature.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\test("receipt email uses the selected website language", async () => {
-  const send = mock.method(globalThis, "fetch", async () =>
-    Response.json({ id: "mail" }),
-  );
-  const response = await handleContact(formRequest({ lang: "fr" }), env);
-  assert.equal(response.status, 200);
-  const receipt = JSON.parse(resendCalls(send)[1].arguments[1].body);
-  assert.equal(receipt.subject, "【NIARIM】Nous avons reçu votre message");
-  assert.equal(receipt.from, "Assistance MIRANIMA NIARIM <sender@example.invalid>");
-  assert.match(receipt.text, /formulaire de contact du site NIARIM/);
-  assert.match(receipt.text, /Équipe d’assistance MIRANIMA NIARIM/);
-});")), lang);
+    const mails = resendCalls(send);
+    const inquiry = JSON.parse(mails.at(-2).arguments[1].body);
+    const receipt = JSON.parse(mails.at(-1).arguments[1].body);
+    const expectedFrom = `${senderName} <sender@example.invalid>`;
+    assert.equal(inquiry.from, expectedFrom, `${lang} operator notification`);
+    assert.equal(receipt.from, expectedFrom, `${lang} user receipt`);
+    assert.ok(receipt.text.includes(signature), `${lang} text signature`);
+    assert.ok(receipt.html.includes(signature), `${lang} HTML signature`);
   }
 });
 
