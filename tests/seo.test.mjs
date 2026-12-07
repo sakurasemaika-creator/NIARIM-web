@@ -20,18 +20,13 @@ test("the default English page uses the parameter-free canonical URL", () => {
 });
 
 test("non-default language URLs retain an explicit language parameter", () => {
-  assert.equal(
-    localizedUrl(origin, "/faq/", "fr"),
-    `${origin}/faq/?lang=fr`,
-  );
+  assert.equal(localizedUrl(origin, "/faq/", "fr"), `${origin}/faq/?lang=fr`);
   assert.equal(
     localizedUrl(origin, "/font-licenses/", "zh-Hant"),
     `${origin}/font-licenses/?lang=zh-Hant`,
   );
 });
 
-// Keep the literal sitemap markup in this contract test unchanged.
-// prettier-ignore
 test(
   "every sitemap language group uses the same URL for English and x-default",
   () => {
