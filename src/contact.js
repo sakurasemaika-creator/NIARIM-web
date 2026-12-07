@@ -556,7 +556,7 @@ async function sendReceiptViaResend(env, data) {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        from: formatContactSender(env.CONTACT_FROM_EMAIL, copy.senderName),
+        from: env.CONTACT_FROM_EMAIL,
         to: data.email,
         reply_to: env.CONTACT_TO_EMAIL,
         subject: copy.subject,
