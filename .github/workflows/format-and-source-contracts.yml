@@ -18,8 +18,6 @@ jobs:
           node-version: "22"
           cache: npm
       - run: npm ci
-      - name: Temporary formatting diff
-        run: npx prettier tests/contact-api.test.mjs | diff -u tests/contact-api.test.mjs - || true
       - name: Prettier formatting
         run: npm run format:check
       - name: Unit tests
