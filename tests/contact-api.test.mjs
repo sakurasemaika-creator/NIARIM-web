@@ -472,7 +472,11 @@ test("only user receipt emails use the localized MIRANIMA support sender", async
     const mails = resendCalls(send);
     const inquiry = JSON.parse(mails.at(-2).arguments[1].body);
     const receipt = JSON.parse(mails.at(-1).arguments[1].body);
-    assert.equal(inquiry.from, env.CONTACT_FROM_EMAIL, `${lang} operator notification`);
+    assert.equal(
+      inquiry.from,
+      env.CONTACT_FROM_EMAIL,
+      `${lang} operator notification`,
+    );
     assert.equal(
       receipt.from,
       `${senderName} <sender@example.invalid>`,
