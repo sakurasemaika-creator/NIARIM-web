@@ -185,7 +185,7 @@ Cloudflare上でメールを送信する方法を検討した結果、以下の�
 
 - Resendに送信ドメインの `miranima-studio.com` を登録し、提示された送信用DNSレコードを設定します。既存のさくらメールボックスはルートドメインの受信用MXを使用します。Resendの送信用レコードは指示された名前に追加します。
 - 認証済みドメイン向けの送信専用APIキーを発行し、Cloudflareの `niarim-web` Workerに暗号化された `RESEND_API_KEY` として登録します。
-- フォームの送信元と受信先は `support@miranima-studio.com` です。返信先にはフォームに入力されたメールアドレスを使います。MIRANIMA Studioの総合窓口は `contact@miranima-studio.com` です。
+- フォームの送信元メールアドレスと受信先は `support@miranima-studio.com` です。送信者名はフォームの表示言語に合わせて「MIRANIMA NIARIMサポート」など、運営主体とサポート窓口が分かる名称を付けます。返信先にはフォームに入力されたメールアドレスを使います。MIRANIMA Studioの総合窓口は `contact@miranima-studio.com` です。
 - フォームは `SITE_ORIGIN` と `CONTACT_SITE_ORIGIN` で指定したホストからの同一オリジン送信を受け付けます。ローカル確認では `SITE_ORIGIN` をブラウザと同じローカルURLに設定してください。
 - 有効な送信設定がない場合、フォームは送信エラーを返します。お問い合わせページの直通メールリンクからも連絡できます。
 - 運営宛ての問い合わせメール送信が成功した後、入力されたメールアドレス宛に受付確認メールを1通送ります。文面はフォームの表示言語（7言語）に合わせ、問い合わせ本文や添付ファイルは確認メールに含めません。
