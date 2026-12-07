@@ -18,10 +18,6 @@ jobs:
           node-version: "22"
           cache: npm
       - run: npm ci
-      - name: Temporary formatting diff
-        run: |
-          npx prettier src/contact.js | diff -u src/contact.js - || true
-          npx prettier README.md | diff -u README.md - || true
       - name: Prettier formatting
         run: npm run format:check
       - name: Unit tests
