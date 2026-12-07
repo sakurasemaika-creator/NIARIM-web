@@ -11,6 +11,7 @@
 const ALLOWED = new Map([
   ["latest", "/works/latest?limit=9"],
   ["overall", "/ranking/bookmarks?limit=9"],
+  ["reposts", "/ranking/reposts?limit=9"],
   ["daily", "/ranking/daily?limit=9"],
   ["weekly", "/ranking/weekly?limit=9"],
   ["monthly", "/ranking/monthly?limit=9"],
@@ -180,9 +181,11 @@ export async function handleCommunityFeed(request, env, fetchPublic = fetch) {
         view,
         side,
         metric:
-          payload.metric === "periodBookmarks"
-            ? "periodBookmarks"
-            : "bookmarks",
+          payload.metric === "reposts"
+            ? "reposts"
+            : payload.metric === "periodBookmarks"
+              ? "periodBookmarks"
+              : "bookmarks",
         windowId:
           typeof payload.windowId === "string" &&
           /^[0-9W]{4,9}$/.test(payload.windowId)

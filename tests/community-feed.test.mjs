@@ -70,6 +70,27 @@ test("overall ranking uses the same bookmarks endpoint as Flutter", async () => 
   assert.equal((await res.json()).works.length, 1);
   assert.equal(res.headers.get("cache-control"), "no-store");
 });
+test("repost ranking uses the app's cumulative repost endpoint and metric", async () => {
+  let endpoint = "";
+  const res = await handleCommunityFeed(
+    new Request("https://test.example/api/community?view=reposts"),
+    env,
+    async (url) => {
+      endpoint = url;
+      return Response.json({
+        period: "reposts",
+        metric: "reposts",
+        works: [valid],
+      });
+    },
+  );
+  assert.ok(endpoint.endsWith("/ranking/reposts?limit=9"), endpoint);
+  const body = await res.json();
+  assert.equal(body.view, "reposts");
+  assert.equal(body.metric, "reposts");
+  assert.equal(body.works[0].repostCount, 7);
+  assert.equal(body.works[0].bookmarkCount, 21);
+});
 test("daily, weekly, monthly and yearly use the app's real period ranking", async () => {
   for (const view of ["daily", "weekly", "monthly", "yearly"]) {
     let called = "";
@@ -232,6 +253,7 @@ test("a side narrows each list the app's way and keeps the backend's places", as
   for (const [view, path] of [
     ["latest", "/works/latest"],
     ["overall", "/ranking/bookmarks"],
+    ["reposts", "/ranking/reposts"],
     ["weekly", "/ranking/weekly"],
   ]) {
     let endpoint = "";
