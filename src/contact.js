@@ -49,6 +49,66 @@ const INQUIRY_TYPE_LABELS = {
   other: "その他",
 };
 
+const CONTACT_RECEIPT_COPY = {
+  ja: {
+    subject: "【NIARIM】お問い合わせを受け付けました",
+    greeting: (name) => `${name} 様`,
+    received: "NIARIM公式サイトのお問い合わせフォームからのメッセージを受け付けました。",
+    nextSteps: "内容を確認し、返信が必要な場合は担当者から改めてご連絡いたします。",
+    ignore: "このメールに心当たりがない場合は、返信せずに破棄してください。",
+  },
+  en: {
+    subject: "【NIARIM】We received your inquiry",
+    greeting: (name) => `Hello ${name},`,
+    received: "We have received your message through the NIARIM website contact form.",
+    nextSteps: "We will review your message and contact you if a reply is needed.",
+    ignore: "If you did not send this inquiry, you can safely ignore this email.",
+  },
+  "zh-Hans": {
+    subject: "【NIARIM】已收到您的咨询",
+    greeting: (name) => `您好，${name}：`,
+    received: "我们已收到您通过 NIARIM 官方网站咨询表单发送的消息。",
+    nextSteps: "我们会确认内容，并在需要回复时由工作人员与您联系。",
+    ignore: "如果这不是您发送的咨询，请忽略此邮件。",
+  },
+  "zh-Hant": {
+    subject: "【NIARIM】已收到您的諮詢",
+    greeting: (name) => `您好，${name}：`,
+    received: "我們已收到您透過 NIARIM 官方網站聯絡表單傳送的訊息。",
+    nextSteps: "我們會確認內容，並在需要回覆時由工作人員與您聯絡。",
+    ignore: "如果這不是您送出的諮詢，請忽略此郵件。",
+  },
+  ko: {
+    subject: "【NIARIM】문의가 접수되었습니다",
+    greeting: (name) => `${name}님, 안녕하세요.`,
+    received: "NIARIM 공식 웹사이트 문의 양식으로 보내 주신 메시지를 접수했습니다.",
+    nextSteps: "내용을 확인한 후 답변이 필요한 경우 담당자가 다시 연락드리겠습니다.",
+    ignore: "직접 보낸 문의가 아니라면 이 메일을 무시하셔도 됩니다.",
+  },
+  fr: {
+    subject: "【NIARIM】Nous avons reçu votre message",
+    greeting: (name) => `Bonjour ${name},`,
+    received: "Nous avons bien reçu votre message envoyé depuis le formulaire de contact du site NIARIM.",
+    nextSteps: "Nous examinerons votre message et vous contacterons si une réponse est nécessaire.",
+    ignore: "Si vous n’êtes pas à l’origine de cette demande, vous pouvez ignorer cet e-mail.",
+  },
+  es: {
+    subject: "【NIARIM】Hemos recibido tu consulta",
+    greeting: (name) => `Hola ${name},`,
+    received: "Hemos recibido tu mensaje enviado desde el formulario de contacto del sitio web de NIARIM.",
+    nextSteps: "Revisaremos tu mensaje y nos pondremos en contacto contigo si es necesario responder.",
+    ignore: "Si no has enviado esta consulta, puedes ignorar este correo.",
+  },
+};
+
+const CONTACT_RECEIPT_LOCALES = new Set(Object.keys(CONTACT_RECEIPT_COPY));
+
+function resolveContactReceiptLocale(value) {
+  return typeof value === "string" && CONTACT_RECEIPT_LOCALES.has(value)
+    ? value
+    : "ja";
+}
+
 export async function handleContact(request, env) {
   if (request.method !== "POST") {
     return jsonResponse(405, { error: "method_not_allowed" });
@@ -106,7 +166,7 @@ export async function handleContact(request, env) {
   // honeypot: ボットは通常この隠しフィールドまで埋めてしまうため、
   // 値が入っていた場合はユーザーには成功したように見せかけ、実際の送信は行わない。
   if (typeof body.company === "string" && body.company.trim().length > 0) {
-    return jsonResponse(200, { ok: true });
+    return jsonResponse(200, { ok: true, receiptEmailSent: true });
   }
 
   const validation = validateInput(body);
@@ -116,7 +176,10 @@ export async function handleContact(request, env) {
       field: validation.field,
     });
   }
-  const data = validation.data;
+  const data = {
+    ...validation.data,
+    receiptLocale: resolveContactReceiptLocale(form.get("lang")),
+  };
 
   const attachmentFiles = form
     .getAll("attachments")
@@ -202,11 +265,19 @@ export async function handleContact(request, env) {
     return jsonResponse(502, { error: "mail_send_failed" });
   }
 
-  // メールは届いた。取り込みの成否でこの応答は変えない。
+  // 運営宛てのメールは届いた。管理画面への取り込みと受付確認メールは
+  // 並行して行い、受付確認メールだけ失敗しても問い合わせ自体は受付済みにする。
   const typeLabel = INQUIRY_TYPE_LABELS[data.type] || data.type;
-  await ingestInquiry(env, data, attachmentMeta, typeLabel);
+  const [, receipt] = await Promise.all([
+    ingestInquiry(env, data, attachmentMeta, typeLabel),
+    sendReceiptViaResend(env, data),
+  ]);
+  if (!receipt.ok) {
+    // 名前・メールアドレス・本文などの個人情報はログに出さない。
+    console.error("Contact receipt email failed", receipt.status);
+  }
 
-  return jsonResponse(200, { ok: true });
+  return jsonResponse(200, { ok: true, receiptEmailSent: receipt.ok });
 }
 
 class PayloadTooLargeError extends Error {}
@@ -411,6 +482,52 @@ async function ingestInquiry(env, data, attachmentMeta, typeLabel) {
     }
   } catch (error) {
     console.error("Inquiry ingest failed", String(error));
+  }
+}
+
+async function sendReceiptViaResend(env, data) {
+  const copy = CONTACT_RECEIPT_COPY[data.receiptLocale] || CONTACT_RECEIPT_COPY.ja;
+  const greeting = copy.greeting(data.name);
+  const textBody = [
+    greeting,
+    "",
+    copy.received,
+    copy.nextSteps,
+    "",
+    copy.ignore,
+    "",
+    "NIARIM",
+  ].join("\n");
+  const htmlBody = [
+    `<p>${escapeHtml(greeting)}</p>`,
+    `<p>${escapeHtml(copy.received)}</p>`,
+    `<p>${escapeHtml(copy.nextSteps)}</p>`,
+    `<p>${escapeHtml(copy.ignore)}</p>`,
+    "<p>NIARIM</p>",
+  ].join("\n");
+
+  try {
+    const response = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      signal: AbortSignal.timeout(8_000),
+      headers: {
+        Authorization: `Bearer ${env.RESEND_API_KEY}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        from: env.CONTACT_FROM_EMAIL,
+        to: data.email,
+        reply_to: env.CONTACT_TO_EMAIL,
+        subject: copy.subject,
+        // 受付確認メール自体が控えのメールボックスから再取り込みされないようにする。
+        headers: { "X-Niarim-Origin": "contact-receipt" },
+        text: textBody,
+        html: htmlBody,
+      }),
+    });
+    return { ok: response.ok, status: response.status };
+  } catch {
+    return { ok: false, status: 0 };
   }
 }
 
