@@ -63,7 +63,10 @@ test("valid multipart sends the inquiry and a separate receipt email", async () 
   assert.deepEqual(inquiry.headers, { "X-Niarim-Origin": "contact-form" });
   assert.equal(receipt.to, "user@example.invalid");
   assert.equal(receipt.reply_to, env.CONTACT_TO_EMAIL);
-  assert.equal(receipt.from, "MIRANIMA NIARIMサポート <sender@example.invalid>");
+  assert.equal(
+    receipt.from,
+    "MIRANIMA NIARIMサポート <sender@example.invalid>",
+  );
   assert.equal(receipt.subject, "【NIARIM】お問い合わせを受け付けました");
   assert.match(receipt.text, /NIARIM公式サイトのお問い合わせフォーム/);
   assert.match(receipt.text, /MIRANIMA NIARIMサポート担当/);
