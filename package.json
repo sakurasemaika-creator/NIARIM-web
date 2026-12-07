@@ -23,7 +23,8 @@
     "audit:font-capture": "node tests/font-and-captures-contract.mjs",
     "audit:brand-direction": "node tests/brand-direction-contract.mjs",
     "audit:opal": "node tests/opal-brand-contract.mjs",
-    "audit:heading-font": "node tests/heading-font-cmap-audit.mjs"
+    "audit:heading-font": "node tests/heading-font-cmap-audit.mjs",
+    "test:seo": "node --test tests/seo.test.mjs"
   },
   "devDependencies": {
     "esbuild": "0.28.1",
