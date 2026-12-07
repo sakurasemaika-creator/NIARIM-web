@@ -9,8 +9,8 @@
     "communityLive.side.showLandscape": "横画面の作品を見る",
     "communityLive.side.showPortrait": "縦画面の作品を見る",
     "communityLive.loading": "作品を読み込んでいます。",
-    "communityPage.ranking.note": "新着作品や、ブックマークで人気を集めた作品を探せます。",
-    "narrative.community.3.body": "ブックマークの多い作品を、デイリー・週間・月間・年間・累計のランキングで見られます。",
+    "communityPage.ranking.note": "NIARIMアプリと同じ公開データを使い、日間・週間・月間・年間・累計のブックマークランキングと、累計リポストランキングを表示します。",
+    "narrative.community.3.body": "ブックマークの多い作品をデイリー・週間・月間・年間・累計で、リポストの多い作品を累計でランキング表示します。",
   },
   "en": {
     "communityLive.side.title": "Screen orientation",
@@ -21,8 +21,8 @@
     "communityLive.side.showLandscape": "See landscape works",
     "communityLive.side.showPortrait": "See portrait works",
     "communityLive.loading": "Loading published works...",
-    "communityPage.ranking.note": "Discover new works and popular creations based on bookmarks.",
-    "narrative.community.3.body": "See the most-bookmarked works in daily, weekly, monthly, yearly and all-time rankings.",
+    "communityPage.ranking.note": "Using the same public data as the NIARIM app, this page shows bookmark rankings (daily, weekly, monthly, yearly and all-time) plus an all-time repost ranking.",
+    "narrative.community.3.body": "See the most-bookmarked works in daily, weekly, monthly, yearly and all-time rankings, plus an all-time ranking of the most-reposted works.",
   },
   "zh-Hans": {
     "communityLive.side.title": "画面方向",
@@ -33,8 +33,8 @@
     "communityLive.side.showLandscape": "查看横屏作品",
     "communityLive.side.showPortrait": "查看竖屏作品",
     "communityLive.loading": "正在读取公开作品……",
-    "communityPage.ranking.note": "探索新作品以及受到大家收藏的热门作品。",
-    "narrative.community.3.body": "可以在每日、每周、每月、每年和累计排行榜中查看收藏最多的作品。",
+    "communityPage.ranking.note": "使用与 NIARIM 应用相同的公开数据，显示每日、每周、每月、每年及累计收藏排行榜，以及累计转发排行榜。",
+    "narrative.community.3.body": "可以在每日、每周、每月、每年和累计排行榜中查看收藏最多的作品，也可以查看累计转发排行榜。",
   },
   "zh-Hant": {
     "communityLive.side.title": "畫面方向",
@@ -45,8 +45,8 @@
     "communityLive.side.showLandscape": "查看橫向作品",
     "communityLive.side.showPortrait": "查看直向作品",
     "communityLive.loading": "正在讀取公開作品……",
-    "communityPage.ranking.note": "探索新作品以及受到大家喜愛的熱門作品。",
-    "narrative.community.3.body": "可以在每日、每週、每月、每年和累計排行榜中查看收藏最多的作品。",
+    "communityPage.ranking.note": "使用與 NIARIM 應用相同的公開資料，顯示每日、每週、每月、每年及累計收藏排行榜，以及累計轉發排行榜。",
+    "narrative.community.3.body": "可以在每日、每週、每月、每年和累計排行榜中查看收藏最多的作品，也可以查看累計轉發排行榜。",
   },
   "ko": {
     "communityLive.side.title": "화면 방향",
@@ -57,8 +57,8 @@
     "communityLive.side.showLandscape": "가로 화면 작품 보기",
     "communityLive.side.showPortrait": "세로 화면 작품 보기",
     "communityLive.loading": "공개 작품을 불러오는 중...",
-    "communityPage.ranking.note": "새 작품과 북마크로 사랑받는 인기 작품을 찾아보세요.",
-    "narrative.community.3.body": "북마크가 많은 작품을 일간·주간·월간·연간·누적 랭킹으로 볼 수 있습니다.",
+    "communityPage.ranking.note": "NIARIM 앱과 동일한 공개 데이터를 사용해 일간·주간·월간·연간·누적 북마크 랭킹과 누적 리포스트 랭킹을 표시합니다.",
+    "narrative.community.3.body": "북마크가 많은 작품을 일간·주간·월간·연간·누적으로, 리포스트가 많은 작품을 누적 랭킹으로 볼 수 있습니다.",
   },
   "fr": {
     "communityLive.side.title": "Orientation de l’écran",
@@ -69,8 +69,8 @@
     "communityLive.side.showLandscape": "Voir les œuvres horizontales",
     "communityLive.side.showPortrait": "Voir les œuvres verticales",
     "communityLive.loading": "Chargement des œuvres publiques…",
-    "communityPage.ranking.note": "Découvrez les nouveautés et les créations populaires auprès des utilisateurs.",
-    "narrative.community.3.body": "Consultez les œuvres les plus mises en favori dans les classements du jour, de la semaine, du mois, de l’année et de tous les temps.",
+    "communityPage.ranking.note": "Cette page utilise les mêmes données publiques que l’application NIARIM : classements des favoris (quotidien, hebdomadaire, mensuel, annuel et global) et classement global des repartages.",
+    "narrative.community.3.body": "Consultez les œuvres les plus mises en favori dans les classements du jour, de la semaine, du mois, de l’année et de tous les temps, ainsi qu’un classement global des œuvres les plus repartagées.",
   },
   "es": {
     "communityLive.side.title": "Orientación de la pantalla",
@@ -81,7 +81,7 @@
     "communityLive.side.showLandscape": "Ver obras horizontales",
     "communityLive.side.showPortrait": "Ver obras verticales",
     "communityLive.loading": "Cargando obras públicas…",
-    "communityPage.ranking.note": "Descubre obras nuevas y creaciones populares por sus marcadores.",
-    "narrative.community.3.body": "Consulta las obras con más marcadores en los rankings diario, semanal, mensual, anual y total.",
+    "communityPage.ranking.note": "Esta página usa los mismos datos públicos que la app de NIARIM: rankings de marcadores (diario, semanal, mensual, anual y total), además de un ranking total de republicaciones.",
+    "narrative.community.3.body": "Consulta las obras con más marcadores en los rankings diario, semanal, mensual, anual y total, además de un ranking total de las obras más republicadas.",
   }
 }; var dict=window.NIARIM_I18N_DICT||(window.NIARIM_I18N_DICT={}); Object.keys(translations).forEach(function(locale){dict[locale]=Object.assign(dict[locale]||{},translations[locale]);});})();
