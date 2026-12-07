@@ -30,6 +30,8 @@ test("non-default language URLs retain an explicit language parameter", () => {
   );
 });
 
+// Keep the literal sitemap markup in this contract test unchanged.
+// prettier-ignore
 test(
   "every sitemap language group uses the same URL for English and x-default",
   () => {
