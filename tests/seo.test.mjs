@@ -39,7 +39,7 @@ test(
       SEO_PAGE_PATHS.length * languages.length,
     );
     assert.ok(!sitemap.includes("?lang=en"));
-  
+
     for (const pathname of SEO_PAGE_PATHS) {
       const defaultUrl = localizedUrl(origin, pathname, DEFAULT_LANG);
       assert.ok(
