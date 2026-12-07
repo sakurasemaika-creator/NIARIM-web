@@ -3,7 +3,7 @@
  *
  * NIARIMアプリの作品広場（docs/AI設計書/29_動画投稿・ランキング機能仕様.md
  * と、その実装）に基づく。アプリで提供している機能として紹介する。
- * - ランキング種類: 累計/年間/月間/週間/デイリーの5種、Top50表示(8章)
+ * - ランキング種類: ブックマーク（累計/年間/月間/週間/デイリー）とリポスト（累計）、Top50表示
  * - 更新頻度: 初期1日2〜4回、基本1日2回(14章)
  * - 閲覧(新着・ランキング・作者別一覧含む)はログイン不要、投稿・通報・
  *   ブロックのみGoogleログイン必須(2章)
@@ -21,6 +21,7 @@
       "communityPage.lead":
         "NIARIMで制作された作品を発見できるコミュニティ機能です。閲覧はログイン不要で、誰でも気軽に楽しめます。",
       "communityPage.tabs.overall": "累計",
+      "communityPage.tabs.reposts": "リポスト",
       "communityPage.tabs.yearly": "年間",
       "communityPage.tabs.monthly": "月間",
       "communityPage.tabs.weekly": "週間",
@@ -74,6 +75,7 @@
       "communityPage.lead":
         "A community feature for discovering work made with NIARIM. Browsing requires no login, so anyone can enjoy it casually.",
       "communityPage.tabs.overall": "All-time",
+      "communityPage.tabs.reposts": "Reposts",
       "communityPage.tabs.yearly": "Yearly",
       "communityPage.tabs.monthly": "Monthly",
       "communityPage.tabs.weekly": "Weekly",
@@ -126,6 +128,7 @@
       "communityPage.lead":
         "可发现使用 NIARIM 制作的作品的社区功能。浏览无需登录，任何人都能轻松享受。",
       "communityPage.tabs.overall": "累计",
+      "communityPage.tabs.reposts": "转发",
       "communityPage.tabs.yearly": "年度",
       "communityPage.tabs.monthly": "月度",
       "communityPage.tabs.weekly": "周度",
@@ -178,6 +181,7 @@
       "communityPage.lead":
         "可發現使用 NIARIM 製作的作品的社群功能。瀏覽無需登入，任何人都能輕鬆享受。",
       "communityPage.tabs.overall": "累計",
+      "communityPage.tabs.reposts": "轉發",
       "communityPage.tabs.yearly": "年度",
       "communityPage.tabs.monthly": "月度",
       "communityPage.tabs.weekly": "每週",
@@ -230,6 +234,7 @@
       "communityPage.lead":
         "NIARIM으로 제작된 작품을 발견할 수 있는 커뮤니티 기능입니다. 열람은 로그인 없이 가능해 누구나 부담 없이 즐길 수 있습니다.",
       "communityPage.tabs.overall": "누적",
+      "communityPage.tabs.reposts": "리포스트",
       "communityPage.tabs.yearly": "연간",
       "communityPage.tabs.monthly": "월간",
       "communityPage.tabs.weekly": "주간",
@@ -282,6 +287,7 @@
       "communityPage.lead":
         "Une fonctionnalité communautaire pour découvrir les œuvres créées avec NIARIM. La consultation ne nécessite aucune connexion, pour que chacun en profite facilement.",
       "communityPage.tabs.overall": "Total",
+      "communityPage.tabs.reposts": "Repartages",
       "communityPage.tabs.yearly": "Annuel",
       "communityPage.tabs.monthly": "Mensuel",
       "communityPage.tabs.weekly": "Hebdo",
@@ -337,6 +343,7 @@
       "communityPage.lead":
         "Una función de comunidad para descubrir obras creadas con NIARIM. Consultar no requiere iniciar sesión, así que cualquiera puede disfrutarlo con facilidad.",
       "communityPage.tabs.overall": "Total",
+      "communityPage.tabs.reposts": "Republicaciones",
       "communityPage.tabs.yearly": "Anual",
       "communityPage.tabs.monthly": "Mensual",
       "communityPage.tabs.weekly": "Semanal",
