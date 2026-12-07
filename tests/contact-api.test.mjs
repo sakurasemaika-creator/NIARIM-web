@@ -425,7 +425,25 @@ test("a receipt email failure does not undo an accepted inquiry", async () => {
   assert.equal(send.mock.callCount(), 3);
 });
 
-test("receipt email uses the selected website language", async () => {
+test("receipt sender identity and signature match all seven website languages", async () => {
+  const send = mock.method(globalThis, "fetch", async () =>
+    Response.json({ id: "mail" }),
+  );
+  const cases = [
+    ["ja", "MIRANIMA NIARIMサポート", "MIRANIMA NIARIMサポート担当"],
+    ["en", "MIRANIMA NIARIM Support", "MIRANIMA NIARIM Support Team"],
+    ["zh-Hans", "MIRANIMA NIARIM 客服", "MIRANIMA NIARIM 客服团队"],
+    ["zh-Hant", "MIRANIMA NIARIM 客服", "MIRANIMA NIARIM 客服團隊"],
+    ["ko", "MIRANIMA NIARIM 고객지원", "MIRANIMA NIARIM 고객지원팀"],
+    ["fr", "Assistance MIRANIMA NIARIM", "Équipe d’assistance MIRANIMA NIARIM"],
+    ["es", "Soporte de MIRANIMA NIARIM", "Equipo de soporte de MIRANIMA NIARIM"],
+  ];
+  for (const [lang, senderName, signature] of cases) {
+    const response = await handleContact(formRequest({ lang }), env);
+    assert.equal(response.status, 200, lang);
+    const receipt = JSON.parse(resendCalls(send).at(-1).arguments[1].body);
+    assert.equal(receipt.from, `${senderName} <sender@example.invalid>`, lang);
+    assert.match(receipt.text, new RegExp(signature.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\test("receipt email uses the selected website language", async () => {
   const send = mock.method(globalThis, "fetch", async () =>
     Response.json({ id: "mail" }),
   );
@@ -436,6 +454,20 @@ test("receipt email uses the selected website language", async () => {
   assert.equal(receipt.from, "Assistance MIRANIMA NIARIM <sender@example.invalid>");
   assert.match(receipt.text, /formulaire de contact du site NIARIM/);
   assert.match(receipt.text, /Équipe d’assistance MIRANIMA NIARIM/);
+});")), lang);
+    assert.match(receipt.html, new RegExp(signature.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\test("receipt email uses the selected website language", async () => {
+  const send = mock.method(globalThis, "fetch", async () =>
+    Response.json({ id: "mail" }),
+  );
+  const response = await handleContact(formRequest({ lang: "fr" }), env);
+  assert.equal(response.status, 200);
+  const receipt = JSON.parse(resendCalls(send)[1].arguments[1].body);
+  assert.equal(receipt.subject, "【NIARIM】Nous avons reçu votre message");
+  assert.equal(receipt.from, "Assistance MIRANIMA NIARIM <sender@example.invalid>");
+  assert.match(receipt.text, /formulaire de contact du site NIARIM/);
+  assert.match(receipt.text, /Équipe d’assistance MIRANIMA NIARIM/);
+});")), lang);
+  }
 });
 
 test("toAddress follows CONTACT_TO_EMAIL", async () => {
