@@ -56,7 +56,7 @@ test("valid multipart sends the inquiry and a separate receipt email", async () 
   const inquiry = JSON.parse(mails[0].arguments[1].body);
   const receipt = JSON.parse(mails[1].arguments[1].body);
   assert.equal(inquiry.reply_to, "user@example.invalid");
-  assert.equal(inquiry.from, "MIRANIMA NIARIMサポート <sender@example.invalid>");
+  assert.equal(inquiry.from, env.CONTACT_FROM_EMAIL);
   assert.ok(inquiry.html.includes("&lt;script&gt;"));
   // The backend's mailbox poller skips the copy of this mail that reaches
   // support@: the form already stored the inquiry.
