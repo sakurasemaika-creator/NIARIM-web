@@ -516,7 +516,7 @@ function getContactReceiptCopy(data) {
 }
 
 // Keep the configured sending mailbox while displaying a clear, localized
-// support identity in both operator notifications and user receipt emails.
+// support identity only in the user receipt email.
 function formatContactSender(configuredFrom, displayName) {
   const configured = String(configuredFrom || "").trim();
   const bracketedMailbox = configured.match(/<([^<>]+)>$/);
