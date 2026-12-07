@@ -425,28 +425,59 @@ test("a receipt email failure does not undo an accepted inquiry", async () => {
   assert.equal(send.mock.callCount(), 3);
 });
 
-test("support sender identity and signature match all seven website languages", async () => {
+test("only user receipt emails use the localized MIRANIMA support sender", async () => {
   const send = mock.method(globalThis, "fetch", async () =>
     Response.json({ id: "mail" }),
   );
   const cases = [
-    ["ja", "MIRANIMA NIARIMサポート", "MIRANIMA NIARIMサポート担当"],
-    ["en", "MIRANIMA NIARIM Support", "MIRANIMA NIARIM Support Team"],
-    ["zh-Hans", "MIRANIMA NIARIM 客服", "MIRANIMA NIARIM 客服团队"],
-    ["zh-Hant", "MIRANIMA NIARIM 客服", "MIRANIMA NIARIM 客服團隊"],
-    ["ko", "MIRANIMA NIARIM 고객지원", "MIRANIMA NIARIM 고객지원팀"],
-    ["fr", "Assistance MIRANIMA NIARIM", "Équipe d’assistance MIRANIMA NIARIM"],
-    ["es", "Soporte de MIRANIMA NIARIM", "Equipo de soporte de MIRANIMA NIARIM"],
+    {
+      lang: "ja",
+      senderName: "MIRANIMA NIARIMサポート",
+      signature: "MIRANIMA NIARIMサポート担当",
+    },
+    {
+      lang: "en",
+      senderName: "MIRANIMA NIARIM Support",
+      signature: "MIRANIMA NIARIM Support Team",
+    },
+    {
+      lang: "zh-Hans",
+      senderName: "MIRANIMA NIARIM 客服",
+      signature: "MIRANIMA NIARIM 客服团队",
+    },
+    {
+      lang: "zh-Hant",
+      senderName: "MIRANIMA NIARIM 客服",
+      signature: "MIRANIMA NIARIM 客服團隊",
+    },
+    {
+      lang: "ko",
+      senderName: "MIRANIMA NIARIM 고객지원",
+      signature: "MIRANIMA NIARIM 고객지원팀",
+    },
+    {
+      lang: "fr",
+      senderName: "Assistance MIRANIMA NIARIM",
+      signature: "Équipe d’assistance MIRANIMA NIARIM",
+    },
+    {
+      lang: "es",
+      senderName: "Soporte de MIRANIMA NIARIM",
+      signature: "Equipo de soporte de MIRANIMA NIARIM",
+    },
   ];
-  for (const [lang, senderName, signature] of cases) {
+  for (const { lang, senderName, signature } of cases) {
     const response = await handleContact(formRequest({ lang }), env);
     assert.equal(response.status, 200, lang);
     const mails = resendCalls(send);
     const inquiry = JSON.parse(mails.at(-2).arguments[1].body);
     const receipt = JSON.parse(mails.at(-1).arguments[1].body);
-    const expectedFrom = `${senderName} <sender@example.invalid>`;
-    assert.equal(inquiry.from, expectedFrom, `${lang} operator notification`);
-    assert.equal(receipt.from, expectedFrom, `${lang} user receipt`);
+    assert.equal(inquiry.from, env.CONTACT_FROM_EMAIL, `${lang} operator notification`);
+    assert.equal(
+      receipt.from,
+      `${senderName} <sender@example.invalid>`,
+      `${lang} user receipt`,
+    );
     assert.ok(receipt.text.includes(signature), `${lang} text signature`);
     assert.ok(receipt.html.includes(signature), `${lang} HTML signature`);
   }
