@@ -32,7 +32,9 @@ export function escapeXml(value) {
 
 export function localizedUrl(origin, pathname, lang) {
   const url = new URL(pathname, `${String(origin).replace(/\/$/, "")}/`);
-  if (lang) url.searchParams.set("lang", lang);
+  // English is the site's default language and uses the parameter-free URL.
+  // All other language variants keep an explicit lang parameter.
+  if (lang && lang !== DEFAULT_LANG) url.searchParams.set("lang", lang);
   return url.toString();
 }
 
@@ -55,7 +57,9 @@ export function sitemapXml(origin, langs) {
           `<xhtml:link rel="alternate" hreflang="${escapeXml(lang)}" href="${escapeXml(localizedUrl(origin, pathname, lang))}" />`,
       )
       .join("");
-    const xDefault = `<xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(localizedUrl(origin, pathname))}" />`;
+    // x-default and the English default-language version must resolve to
+    // the same URL; otherwise Google can treat /?lang=en and / as duplicates.
+    const xDefault = `<xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(localizedUrl(origin, pathname, DEFAULT_LANG))}" />`;
 
     return langs.map(
       (lang) =>
