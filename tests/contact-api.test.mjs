@@ -16,6 +16,12 @@ const env = {
   CONTACT_TO_EMAIL: "recipient@example.invalid",
 };
 afterEach(() => mock.restoreAll());
+function resendCalls(fetchMock) {
+  return fetchMock.mock.calls.filter(
+    (call) => String(call.arguments[0]) === "https://api.resend.com/emails",
+  );
+}
+
 function formRequest(overrides = {}, extra) {
   const form = new FormData();
   for (const [key, value] of Object.entries({
@@ -35,7 +41,7 @@ function formRequest(overrides = {}, extra) {
   });
 }
 
-test("valid multipart sends one escaped email and keeps reply-to separate", async () => {
+test("valid multipart sends the inquiry and a separate receipt email", async () => {
   const fetch = mock.method(globalThis, "fetch", async () =>
     Response.json({ id: "test" }),
   );
@@ -44,14 +50,22 @@ test("valid multipart sends one escaped email and keeps reply-to separate", asyn
     env,
   );
   assert.equal(response.status, 200);
-  assert.equal(fetch.mock.callCount(), 1);
-  const payload = JSON.parse(fetch.mock.calls[0].arguments[1].body);
-  assert.equal(payload.reply_to, "user@example.invalid");
-  assert.equal(payload.from, env.CONTACT_FROM_EMAIL);
-  assert.ok(payload.html.includes("&lt;script&gt;"));
+  assert.deepEqual(await response.json(), { ok: true, receiptEmailSent: true });
+  const mails = resendCalls(fetch);
+  assert.equal(mails.length, 2);
+  const inquiry = JSON.parse(mails[0].arguments[1].body);
+  const receipt = JSON.parse(mails[1].arguments[1].body);
+  assert.equal(inquiry.reply_to, "user@example.invalid");
+  assert.equal(inquiry.from, env.CONTACT_FROM_EMAIL);
+  assert.ok(inquiry.html.includes("&lt;script&gt;"));
   // The backend's mailbox poller skips the copy of this mail that reaches
   // support@: the form already stored the inquiry.
-  assert.deepEqual(payload.headers, { "X-Niarim-Origin": "contact-form" });
+  assert.deepEqual(inquiry.headers, { "X-Niarim-Origin": "contact-form" });
+  assert.equal(receipt.to, "user@example.invalid");
+  assert.equal(receipt.reply_to, env.CONTACT_TO_EMAIL);
+  assert.equal(receipt.subject, "【NIARIM】お問い合わせを受け付けました");
+  assert.match(receipt.text, /NIARIM公式サイトのお問い合わせフォーム/);
+  assert.deepEqual(receipt.headers, { "X-Niarim-Origin": "contact-receipt" });
 });
 
 test("oversized actual body is rejected without trusting Content-Length", async () => {
@@ -121,7 +135,7 @@ test("the custom domain can submit its own form without accepting cross-origin p
   }
   assert.equal((await submit(origin)).status, 403);
   assert.equal((await submit(custom)).status, 200);
-  assert.equal(fetch.mock.callCount(), 1);
+  assert.equal(fetch.mock.callCount(), 2);
 });
 
 test("rate-limited requests are rejected before consuming the upload", async () => {
@@ -202,7 +216,7 @@ test("origin checks run before parsing or contacting the mail service", async ()
   sameOrigin.headers.delete("Origin");
   sameOrigin.headers.set("Sec-Fetch-Site", "same-origin");
   assert.equal((await handleContact(sameOrigin, env)).status, 200);
-  assert.equal(send.mock.callCount(), 1);
+  assert.equal(resendCalls(send).length, 2);
 });
 
 test("valid media types use numbered filenames with the verified extension", async () => {
@@ -243,7 +257,7 @@ test("valid media types use numbered filenames with the verified extension", asy
       env,
     );
     assert.equal(response.status, 200, type);
-    const payload = JSON.parse(send.mock.calls.at(-1).arguments[1].body);
+    const payload = JSON.parse(resendCalls(send).at(-2).arguments[1].body);
     assert.equal(payload.attachments[0].filename, `attachment-1.${extension}`);
     assert.match(payload.text, /元の&添付\.data/);
     assert.match(payload.html, /元の&amp;添付\.data/);
@@ -301,7 +315,7 @@ test("concurrent calls must reserve a slot before they can send mail", async () 
   assert.equal(replies.filter((reply) => reply.status === 200).length, 1);
   assert.equal(replies.filter((reply) => reply.status === 429).length, 9);
   assert.equal((await submit("192.0.2.6")).status, 200);
-  assert.equal(send.mock.callCount(), 2);
+  assert.equal(resendCalls(send).length, 4);
 });
 
 // ---- Inquiry ingest (POST /inquiries) -------------------------------------
@@ -333,7 +347,7 @@ test("a successful send also ingests the inquiry with metadata only", async () =
     ingestEnv,
   );
   assert.equal(response.status, 200);
-  assert.equal(send.mock.callCount(), 2);
+  assert.equal(send.mock.callCount(), 3);
   const ingest = send.mock.calls[1].arguments;
   assert.equal(ingest[0], "https://api.example.invalid/inquiries");
   assert.equal(ingest[1].method, "POST");
@@ -356,6 +370,8 @@ test("a successful send also ingests the inquiry with metadata only", async () =
   ]);
   assert.equal("content" in body.attachments[0], false);
   assert.doesNotMatch(ingest[1].body, /base64|iVBOR/);
+  const receipt = JSON.parse(send.mock.calls[2].arguments[1].body);
+  assert.equal(receipt.to, "user@example.invalid");
 });
 
 test("a failed ingest still returns success to the visitor", async () => {
@@ -366,8 +382,8 @@ test("a failed ingest still returns success to the visitor", async () => {
   );
   const response = await handleContact(formRequest(), ingestEnv);
   assert.equal(response.status, 200);
-  assert.deepEqual(await response.json(), { ok: true });
-  assert.equal(send.mock.callCount(), 2);
+  assert.deepEqual(await response.json(), { ok: true, receiptEmailSent: true });
+  assert.equal(send.mock.callCount(), 3);
 });
 
 test("ingest is skipped when the backend or secret is not configured", async () => {
@@ -376,14 +392,45 @@ test("ingest is skipped when the backend or secret is not configured", async () 
   );
   const response = await handleContact(formRequest(), env);
   assert.equal(response.status, 200);
-  // Only the Resend call: no backend URL or secret in this env.
-  assert.equal(send.mock.callCount(), 1);
+  // Two Resend calls: operator notification and user receipt. No backend URL.
+  assert.equal(send.mock.callCount(), 2);
   const noSecret = await handleContact(formRequest(), {
     ...ingestEnv,
     INQUIRY_INGEST_SECRET: undefined,
   });
   assert.equal(noSecret.status, 200);
-  assert.equal(send.mock.callCount(), 2);
+  assert.equal(send.mock.callCount(), 4);
+});
+
+test("a receipt email failure does not undo an accepted inquiry", async () => {
+  const send = mock.method(globalThis, "fetch", async (url, options) => {
+    if (String(url).includes("api.resend.com")) {
+      const payload = JSON.parse(options.body);
+      if (payload.to === "user@example.invalid") {
+        return new Response("receipt unavailable", { status: 503 });
+      }
+      return Response.json({ id: "inquiry-mail" });
+    }
+    return Response.json({ id: "inq-3" }, { status: 201 });
+  });
+  const response = await handleContact(
+    formRequest({ lang: "en" }),
+    ingestEnv,
+  );
+  assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), { ok: true, receiptEmailSent: false });
+  assert.equal(send.mock.callCount(), 3);
+});
+
+test("receipt email uses the selected website language", async () => {
+  const send = mock.method(globalThis, "fetch", async () =>
+    Response.json({ id: "mail" }),
+  );
+  const response = await handleContact(formRequest({ lang: "fr" }), env);
+  assert.equal(response.status, 200);
+  const receipt = JSON.parse(resendCalls(send)[1].arguments[1].body);
+  assert.equal(receipt.subject, "【NIARIM】Nous avons reçu votre message");
+  assert.match(receipt.text, /formulaire de contact du site NIARIM/);
 });
 
 test("toAddress follows CONTACT_TO_EMAIL", async () => {
