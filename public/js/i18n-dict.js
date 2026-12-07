@@ -496,9 +496,9 @@
       "contact.error.agree": "You must agree to the Privacy Policy.",
       "contact.status.successTitle": "Your message has been received.",
       "contact.status.successBody":
-        "A confirmation email has been sent to the address you entered. Please check your spam folder if it doesn't appear. We'll review your message and reply if needed.",
+        "A confirmation email has been sent to the address you entered. Please check your spam folder if it doesn’t appear. We'll review your message and reply if needed.",
       "contact.status.successNoReceiptBody":
-        "Your inquiry was received, but we couldn't send the confirmation email. Please check the email address you entered and your spam folder. We have your inquiry, so you don't need to submit it again.",
+        "Your inquiry was received, but we couldn’t send the confirmation email. Please check the email address you entered and your spam folder. We have your inquiry, so you don't need to submit it again.",
       "contact.status.errorTitle": "Something went wrong.",
       "contact.status.errorBody": "Please wait a moment and try again.",
       "contact.status.rateLimitBody":
