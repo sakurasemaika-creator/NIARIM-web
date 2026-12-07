@@ -56,15 +56,18 @@ test("valid multipart sends the inquiry and a separate receipt email", async () 
   const inquiry = JSON.parse(mails[0].arguments[1].body);
   const receipt = JSON.parse(mails[1].arguments[1].body);
   assert.equal(inquiry.reply_to, "user@example.invalid");
-  assert.equal(inquiry.from, env.CONTACT_FROM_EMAIL);
+  assert.equal(inquiry.from, "MIRANIMA NIARIMサポート <sender@example.invalid>");
   assert.ok(inquiry.html.includes("&lt;script&gt;"));
   // The backend's mailbox poller skips the copy of this mail that reaches
   // support@: the form already stored the inquiry.
   assert.deepEqual(inquiry.headers, { "X-Niarim-Origin": "contact-form" });
   assert.equal(receipt.to, "user@example.invalid");
   assert.equal(receipt.reply_to, env.CONTACT_TO_EMAIL);
+  assert.equal(receipt.from, "MIRANIMA NIARIMサポート <sender@example.invalid>");
   assert.equal(receipt.subject, "【NIARIM】お問い合わせを受け付けました");
   assert.match(receipt.text, /NIARIM公式サイトのお問い合わせフォーム/);
+  assert.match(receipt.text, /MIRANIMA NIARIMサポート担当/);
+  assert.match(receipt.html, /MIRANIMA NIARIMサポート担当/);
   assert.deepEqual(receipt.headers, { "X-Niarim-Origin": "contact-receipt" });
 });
 
@@ -430,7 +433,9 @@ test("receipt email uses the selected website language", async () => {
   assert.equal(response.status, 200);
   const receipt = JSON.parse(resendCalls(send)[1].arguments[1].body);
   assert.equal(receipt.subject, "【NIARIM】Nous avons reçu votre message");
+  assert.equal(receipt.from, "Assistance MIRANIMA NIARIM <sender@example.invalid>");
   assert.match(receipt.text, /formulaire de contact du site NIARIM/);
+  assert.match(receipt.text, /Équipe d’assistance MIRANIMA NIARIM/);
 });
 
 test("toAddress follows CONTACT_TO_EMAIL", async () => {
