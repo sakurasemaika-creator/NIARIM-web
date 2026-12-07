@@ -149,7 +149,9 @@
     "contact.error.agree": "请先同意隐私政策。",
     "contact.status.successTitle": "您的咨询已收到。",
     "contact.status.successBody":
-      "感谢您的联系。我们会确认内容，并在需要时回复您。",
+      "我们已向您填写的邮箱发送了受理确认邮件。如果没有收到，请检查垃圾邮件文件夹。我们会确认内容，并在需要时回复您。",
+    "contact.status.successNoReceiptBody":
+      "我们已收到您的咨询，但未能发送受理确认邮件。请检查您填写的邮箱地址和垃圾邮件文件夹。您的咨询已经送达，无需再次提交。",
     "contact.status.errorTitle": "提交失败。",
     "contact.status.errorBody": "请稍后再试一次。",
     "contact.status.rateLimitBody": "短时间内提交次数过多，请稍后再试。",
@@ -449,7 +451,9 @@
     "contact.error.agree": "請先同意隱私權政策。",
     "contact.status.successTitle": "您的諮詢已收到。",
     "contact.status.successBody":
-      "感謝您的聯絡。我們會確認內容，並於必要時回覆您。",
+      "我們已向您填寫的電子郵件地址寄出受理確認郵件。如果沒有收到，請檢查垃圾郵件資料夾。我們會確認內容，並於必要時回覆您。",
+    "contact.status.successNoReceiptBody":
+      "我們已收到您的諮詢，但未能寄出受理確認郵件。請檢查您填寫的電子郵件地址及垃圾郵件資料夾。您的諮詢已送達，無須再次提交。",
     "contact.status.errorTitle": "傳送失敗。",
     "contact.status.errorBody": "請稍後再試一次。",
     "contact.status.rateLimitBody": "短時間內傳送次數過多，請稍後再試。",
@@ -757,7 +761,9 @@
     "contact.error.agree": "개인정보처리방침에 동의해 주세요.",
     "contact.status.successTitle": "문의가 접수되었습니다.",
     "contact.status.successBody":
-      "연락 주셔서 감사합니다. 내용을 확인한 후 필요 시 답변드리겠습니다.",
+      "입력하신 이메일 주소로 접수 확인 메일을 보냈습니다. 메일이 보이지 않으면 스팸함도 확인해 주세요. 내용을 확인한 뒤 필요한 경우 답변드리겠습니다.",
+    "contact.status.successNoReceiptBody":
+      "문의는 접수되었지만 접수 확인 메일을 보내지 못했습니다. 입력하신 이메일 주소와 스팸함을 확인해 주세요. 문의는 정상적으로 접수되었으므로 다시 제출하지 않으셔도 됩니다.",
     "contact.status.errorTitle": "전송에 실패했습니다.",
     "contact.status.errorBody": "잠시 후 다시 시도해 주세요.",
     "contact.status.rateLimitBody":
@@ -1097,7 +1103,9 @@
       "Vous devez accepter la politique de confidentialité.",
     "contact.status.successTitle": "Votre message a bien été reçu.",
     "contact.status.successBody":
-      "Merci de nous avoir contactés. Nous examinerons votre message et vous répondrons si nécessaire.",
+      "Un e-mail de confirmation a été envoyé à l’adresse indiquée. S’il n’apparaît pas, vérifiez votre dossier de courriers indésirables. Nous examinerons votre message et répondrons si nécessaire.",
+    "contact.status.successNoReceiptBody":
+      "Votre demande a bien été reçue, mais nous n’avons pas pu envoyer l’e-mail de confirmation. Vérifiez l’adresse indiquée et votre dossier de courriers indésirables. Votre demande est bien enregistrée : il n’est pas nécessaire de la renvoyer.",
     "contact.status.errorTitle": "Une erreur est survenue.",
     "contact.status.errorBody": "Veuillez patienter un moment et réessayer.",
     "contact.status.rateLimitBody":
@@ -1438,7 +1446,9 @@
     "contact.error.agree": "Debes aceptar la política de privacidad.",
     "contact.status.successTitle": "Tu mensaje ha sido recibido.",
     "contact.status.successBody":
-      "Gracias por contactarnos. Revisaremos tu mensaje y responderemos si es necesario.",
+      "Hemos enviado un correo de confirmación a la dirección indicada. Si no lo ves, revisa la carpeta de correo no deseado. Revisaremos tu mensaje y responderemos si es necesario.",
+    "contact.status.successNoReceiptBody":
+      "Hemos recibido tu consulta, pero no pudimos enviar el correo de confirmación. Comprueba la dirección indicada y la carpeta de correo no deseado. Tu consulta ya está recibida; no hace falta enviarla de nuevo.",
     "contact.status.errorTitle": "Algo salió mal.",
     "contact.status.errorBody": "Espera un momento e inténtalo de nuevo.",
     "contact.status.rateLimitBody":
