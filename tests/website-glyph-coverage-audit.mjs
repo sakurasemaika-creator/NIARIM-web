@@ -282,6 +282,7 @@ try {
               "月間",
               "年間",
               "累計",
+              "リポスト",
             ];
             if (JSON.stringify(labels) !== JSON.stringify(expected))
               discovered.push({
