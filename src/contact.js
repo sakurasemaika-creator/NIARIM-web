@@ -512,9 +512,7 @@ async function ingestInquiry(env, data, attachmentMeta, typeLabel) {
 }
 
 function getContactReceiptCopy(data) {
-  return (
-    CONTACT_RECEIPT_COPY[data.receiptLocale] || CONTACT_RECEIPT_COPY.ja
-  );
+  return CONTACT_RECEIPT_COPY[data.receiptLocale] || CONTACT_RECEIPT_COPY.ja;
 }
 
 // Keep the configured sending mailbox while displaying a clear, localized
@@ -522,7 +520,9 @@ function getContactReceiptCopy(data) {
 function formatContactSender(configuredFrom, displayName) {
   const configured = String(configuredFrom || "").trim();
   const bracketedMailbox = configured.match(/<([^<>]+)>$/);
-  const mailbox = bracketedMailbox ? bracketedMailbox[1].trim() : configured;
+  const mailbox = bracketedMailbox
+    ? bracketedMailbox[1].trim()
+    : configured;
   return `${displayName} <${mailbox}>`;
 }
 
@@ -606,7 +606,10 @@ async function sendViaResend(env, data, attachments, attachmentNames) {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        from: formatContactSender(env.CONTACT_FROM_EMAIL, copy.senderName),
+        from: formatContactSender(
+          env.CONTACT_FROM_EMAIL,
+          copy.senderName,
+        ),
         to: env.CONTACT_TO_EMAIL,
         // ユーザー入力のメールアドレスをreply-toに設定し、そのまま返信できるようにする。
         // fromには使用しない（メールインジェクション・なりすまし対策）。
