@@ -1,0 +1,24 @@
+name: Temporary Prettier normalization
+on:
+  push:
+    branches: [tmp/prettier-normalize]
+permissions:
+  contents: read
+jobs:
+  format:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - name: Format changed source files
+        run: npx prettier --write src/contact.js tests/contact-api.test.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prettier-normalized-sources
+          path: |
+            src/contact.js
+            tests/contact-api.test.mjs
