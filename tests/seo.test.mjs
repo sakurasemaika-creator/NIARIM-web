@@ -30,7 +30,9 @@ test("non-default language URLs retain an explicit language parameter", () => {
   );
 });
 
-test("every sitemap language group uses the same URL for English and x-default", () => {
+test(
+  "every sitemap language group uses the same URL for English and x-default",
+  () => {
   const sitemap = sitemapXml(origin, languages);
   assert.equal(
     (sitemap.match(/<url>/g) || []).length,
