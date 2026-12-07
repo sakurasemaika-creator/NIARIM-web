@@ -53,16 +53,21 @@ const CONTACT_RECEIPT_COPY = {
   ja: {
     subject: "【NIARIM】お問い合わせを受け付けました",
     greeting: (name) => `${name} 様`,
-    received: "NIARIM公式サイトのお問い合わせフォームからのメッセージを受け付けました。",
-    nextSteps: "内容を確認し、返信が必要な場合は担当者から改めてご連絡いたします。",
+    received:
+      "NIARIM公式サイトのお問い合わせフォームからのメッセージを受け付けました。",
+    nextSteps:
+      "内容を確認し、返信が必要な場合は担当者から改めてご連絡いたします。",
     ignore: "このメールに心当たりがない場合は、返信せずに破棄してください。",
   },
   en: {
     subject: "【NIARIM】We received your inquiry",
     greeting: (name) => `Hello ${name},`,
-    received: "We have received your message through the NIARIM website contact form.",
-    nextSteps: "We will review your message and contact you if a reply is needed.",
-    ignore: "If you did not send this inquiry, you can safely ignore this email.",
+    received:
+      "We have received your message through the NIARIM website contact form.",
+    nextSteps:
+      "We will review your message and contact you if a reply is needed.",
+    ignore:
+      "If you did not send this inquiry, you can safely ignore this email.",
   },
   "zh-Hans": {
     subject: "【NIARIM】已收到您的咨询",
@@ -81,22 +86,29 @@ const CONTACT_RECEIPT_COPY = {
   ko: {
     subject: "【NIARIM】문의가 접수되었습니다",
     greeting: (name) => `${name}님, 안녕하세요.`,
-    received: "NIARIM 공식 웹사이트 문의 양식으로 보내 주신 메시지를 접수했습니다.",
-    nextSteps: "내용을 확인한 후 답변이 필요한 경우 담당자가 다시 연락드리겠습니다.",
+    received:
+      "NIARIM 공식 웹사이트 문의 양식으로 보내 주신 메시지를 접수했습니다.",
+    nextSteps:
+      "내용을 확인한 후 답변이 필요한 경우 담당자가 다시 연락드리겠습니다.",
     ignore: "직접 보낸 문의가 아니라면 이 메일을 무시하셔도 됩니다.",
   },
   fr: {
     subject: "【NIARIM】Nous avons reçu votre message",
     greeting: (name) => `Bonjour ${name},`,
-    received: "Nous avons bien reçu votre message envoyé depuis le formulaire de contact du site NIARIM.",
-    nextSteps: "Nous examinerons votre message et vous contacterons si une réponse est nécessaire.",
-    ignore: "Si vous n’êtes pas à l’origine de cette demande, vous pouvez ignorer cet e-mail.",
+    received:
+      "Nous avons bien reçu votre message envoyé depuis le formulaire de contact du site NIARIM.",
+    nextSteps:
+      "Nous examinerons votre message et vous contacterons si une réponse est nécessaire.",
+    ignore:
+      "Si vous n’êtes pas à l’origine de cette demande, vous pouvez ignorer cet e-mail.",
   },
   es: {
     subject: "【NIARIM】Hemos recibido tu consulta",
     greeting: (name) => `Hola ${name},`,
-    received: "Hemos recibido tu mensaje enviado desde el formulario de contacto del sitio web de NIARIM.",
-    nextSteps: "Revisaremos tu mensaje y nos pondremos en contacto contigo si es necesario responder.",
+    received:
+      "Hemos recibido tu mensaje enviado desde el formulario de contacto del sitio web de NIARIM.",
+    nextSteps:
+      "Revisaremos tu mensaje y nos pondremos en contacto contigo si es necesario responder.",
     ignore: "Si no has enviado esta consulta, puedes ignorar este correo.",
   },
 };
