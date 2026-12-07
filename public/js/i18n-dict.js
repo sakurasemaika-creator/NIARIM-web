@@ -162,7 +162,9 @@
       "contact.error.agree": "プライバシーポリシーへの同意が必要です。",
       "contact.status.successTitle": "お問い合わせをうけつけました。",
       "contact.status.successBody":
-        "ご連絡ありがとうございます。内容を確認のうえ、必要に応じてご返信いたします。",
+        "入力されたメールアドレス宛に受付確認メールを送信しました。届かない場合は、迷惑メールフォルダもご確認ください。内容を確認し、必要に応じてご返信いたします。",
+      "contact.status.successNoReceiptBody":
+        "お問い合わせ自体は受け付けていますが、受付確認メールを送信できませんでした。入力したメールアドレスに誤りがないか、また迷惑メールフォルダをご確認ください。お問い合わせは届いていますので、重ねて送信する必要はありません。",
       "contact.status.errorTitle": "送信できませんでした。",
       "contact.status.errorBody": "時間をおいて、もう一度お試しください。",
       "contact.status.rateLimitBody":
@@ -494,7 +496,9 @@
       "contact.error.agree": "You must agree to the Privacy Policy.",
       "contact.status.successTitle": "Your message has been received.",
       "contact.status.successBody":
-        "Thank you for reaching out. We’ll review your message and reply if needed.",
+        "A confirmation email has been sent to the address you entered. Please check your spam folder if it doesn't appear. We'll review your message and reply if needed.",
+      "contact.status.successNoReceiptBody":
+        "Your inquiry was received, but we couldn't send the confirmation email. Please check the email address you entered and your spam folder. We have your inquiry, so you don't need to submit it again.",
       "contact.status.errorTitle": "Something went wrong.",
       "contact.status.errorBody": "Please wait a moment and try again.",
       "contact.status.rateLimitBody":
