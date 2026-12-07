@@ -84,7 +84,7 @@ test("repost ranking uses the app's cumulative repost endpoint and metric", asyn
       });
     },
   );
-  assert.match(endpoint, /\\/ranking\\/reposts\\?limit=9$/);
+  assert.ok(endpoint.endsWith("/ranking/reposts?limit=9"), endpoint);
   const body = await res.json();
   assert.equal(body.view, "reposts");
   assert.equal(body.metric, "reposts");
