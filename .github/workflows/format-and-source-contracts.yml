@@ -18,6 +18,8 @@ jobs:
           node-version: "22"
           cache: npm
       - run: npm ci
+      - name: Debug formatted SEO test
+        run: npx prettier tests/seo.test.mjs
       - name: Prettier formatting
         run: npm run format:check
       - name: Unit tests
