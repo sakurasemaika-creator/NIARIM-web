@@ -341,6 +341,8 @@
       payload.set("email", form.elements.email.value.trim());
       payload.set("message", form.elements.message.value.trim());
       payload.set("agree", form.elements.agree.checked ? "true" : "false");
+      // 受付確認メールの言語を、送信時に表示しているサイトの言語に合わせる。
+      payload.set("lang", document.documentElement.lang || "ja");
       payload.set("company", form.elements.company.value); // honeypot
       if (form.elements.attachments) {
         Array.prototype.forEach.call(
@@ -361,7 +363,7 @@
       var controller = new AbortController();
       var timeout = setTimeout(function () {
         controller.abort();
-      }, 30000);
+      }, 40000);
       var response;
       var data;
       try {
@@ -396,7 +398,9 @@
           statusEl,
           "success",
           "contact.status.successTitle",
-          "contact.status.successBody",
+          data.receiptEmailSent === true
+            ? "contact.status.successBody"
+            : "contact.status.successNoReceiptBody",
         );
       } else if (response?.status === 413 && form.elements.attachments) {
         showServerFieldError(
