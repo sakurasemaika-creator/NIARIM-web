@@ -15,7 +15,7 @@ permissions:
 jobs:
   glyphs:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     strategy:
       fail-fast: false
       matrix:
@@ -28,11 +28,14 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npx playwright install --with-deps chromium
-      - name: Serve public site
+      - name: Start local Worker preview
         run: |
-          python3 -m http.server 8787 --directory public > /tmp/niarim-font-site.log 2>&1 &
-          for i in {1..30}; do curl -fsS http://127.0.0.1:8787/ >/dev/null && exit 0; sleep 1; done
-          cat /tmp/niarim-font-site.log
+          npx wrangler dev --ip 127.0.0.1 --port 8787 > /tmp/niarim-worker.log 2>&1 &
+          for i in {1..60}; do
+            if curl -fsS http://127.0.0.1:8787/ >/dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/niarim-worker.log
           exit 1
       - name: Inspect the selected locale on mobile and desktop
         env:

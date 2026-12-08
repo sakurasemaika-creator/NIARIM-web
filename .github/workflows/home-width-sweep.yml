@@ -44,11 +44,14 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npx playwright install --with-deps chromium
-      - name: Start static preview
+      - name: Start local Worker preview
         run: |
-          python3 -m http.server 8787 --directory public >/tmp/niarim-http.log 2>&1 &
-          for i in {1..30}; do curl -fsS http://127.0.0.1:8787/ >/dev/null && exit 0; sleep 1; done
-          cat /tmp/niarim-http.log
+          npx wrangler dev --ip 127.0.0.1 --port 8787 > /tmp/niarim-worker.log 2>&1 &
+          for i in {1..60}; do
+            if curl -fsS http://127.0.0.1:8787/ >/dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/niarim-worker.log
           exit 1
       - name: Audit all pages at eight widths and three key pages in seven languages
         run: node tests/modern-width-visual-audit.mjs

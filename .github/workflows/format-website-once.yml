@@ -1,0 +1,65 @@
+name: One-time website formatting repair
+
+on:
+  push:
+    branches: [dev_branch]
+    paths:
+      - "format-website-once.json"
+
+permissions:
+  contents: write
+
+jobs:
+  format:
+    if: contains(github.event.head_commit.added, 'format-website-once.json')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: dev_branch
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Format only the files in the current website repair
+        run: |
+          npx prettier --write \
+            public/css/pages/help.css \
+            public/help/index.html \
+            public/js/help.js \
+            public/js/main.js \
+            public/js/i18n-dict-nav-extra.js \
+            tools/app-help-topic-map.json \
+            public/js/help-topics/*.json \
+            .github/workflows/website-font-coverage.yml \
+            .github/workflows/home-width-sweep.yml \
+            .github/workflows/refresh-2026-smoke.yml \
+            .github/workflows/format-website-once.yml
+      - name: Commit canonical formatting
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add \
+            public/css/pages/help.css \
+            public/help/index.html \
+            public/js/help.js \
+            public/js/main.js \
+            public/js/i18n-dict-nav-extra.js \
+            tools/app-help-topic-map.json \
+            public/js/help-topics/ \
+            .github/workflows/website-font-coverage.yml \
+            .github/workflows/home-width-sweep.yml \
+            .github/workflows/refresh-2026-smoke.yml \
+            .github/workflows/format-website-once.yml
+          if git diff --cached --quiet; then
+            echo "All targeted website sources are already formatted."
+            exit 0
+          fi
+          git commit -m "style: format the website help guide and localization"
+          git push origin HEAD:dev_branch

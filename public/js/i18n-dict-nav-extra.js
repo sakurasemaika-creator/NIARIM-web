@@ -273,8 +273,8 @@
       "help.featureNavLabel": "機能の概要"
     },
     en: {
-      "meta.help.description": "Explore NIARIM's features and app-screen diagrams, and search detailed guides for each tool.",
-      "help.lead": "Explore NIARIM's features, view app-screen diagrams, and find detailed instructions for individual tools. Search for the feature or operation you need.",
+      "meta.help.description": "Explore NIARIM’s features and app-screen diagrams, and search detailed guides for each tool.",
+      "help.lead": "Explore NIARIM’s features, view app-screen diagrams, and find detailed instructions for individual tools. Search for the feature or operation you need.",
       "help.detailsHeading": "Detailed how-to guides",
       "help.featureNavLabel": "Feature overview"
     },
