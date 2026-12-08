@@ -104,6 +104,7 @@
     "footer.legal": "法律与相关信息",
     "footer.privacy": "隐私政策",
     "footer.terms": "使用条款",
+    "footer.childSafety": "儿童安全标准",
     "footer.x": "X（原 Twitter）",
     "footer.rights": "All Rights Reserved.",
 
@@ -406,6 +407,7 @@
     "footer.legal": "法律與相關資訊",
     "footer.privacy": "隱私權政策",
     "footer.terms": "使用條款",
+    "footer.childSafety": "兒童安全標準",
     "footer.x": "X（原 Twitter）",
     "footer.rights": "All Rights Reserved.",
 
@@ -715,6 +717,7 @@
     "footer.legal": "약관 및 고지",
     "footer.privacy": "개인정보처리방침",
     "footer.terms": "이용약관",
+    "footer.childSafety": "아동 안전 기준",
     "footer.x": "X(구 Twitter)",
     "footer.rights": "All Rights Reserved.",
 
@@ -1053,6 +1056,7 @@
     "footer.legal": "Mentions légales",
     "footer.privacy": "Politique de confidentialité",
     "footer.terms": "Conditions d’utilisation",
+    "footer.childSafety": "Normes de sécurité des enfants",
     "footer.x": "X (anciennement Twitter)",
     "footer.rights": "Tous droits réservés.",
 
@@ -1398,6 +1402,7 @@
     "footer.legal": "Información legal",
     "footer.privacy": "Política de privacidad",
     "footer.terms": "Términos de Servicio",
+    "footer.childSafety": "Normas de seguridad infantil",
     "footer.x": "X (antes Twitter)",
     "footer.rights": "Todos los derechos reservados.",
 
