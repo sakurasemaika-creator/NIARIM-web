@@ -11,7 +11,6 @@ permissions:
 
 jobs:
   format:
-    if: contains(github.event.head_commit.added, 'format-website-once.json')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -23,8 +22,19 @@ jobs:
         with:
           node-version: "22"
           cache: npm
+      - uses: actions/checkout@v4
+        with:
+          repository: sakurasemaika-creator/NIARIM
+          ref: dev_branch
+          path: app-help-source
+          persist-credentials: false
+          sparse-checkout: |
+            lib/l10n
+            lib/screens/help
       - name: Install locked dependencies
         run: npm ci
+      - name: Synchronize all seven Help locales from the App repository
+        run: node tools/sync-app-help.mjs app-help-source --write
       - name: Format only the files in the current website repair
         run: |
           npx prettier --write \
