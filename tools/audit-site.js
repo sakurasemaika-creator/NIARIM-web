@@ -28,6 +28,7 @@ const PAGES = [
   "/help/",
   "/premium/",
   "/community/",
+  "/child-safety/",
   "/news/",
   "/faq/",
   "/contact/",
