@@ -115,6 +115,7 @@
       "footer.legal": "規約・各種表記",
       "footer.privacy": "プライバシーポリシー",
       "footer.terms": "利用規約",
+      "footer.childSafety": "子どもの安全基準",
       "footer.x": "X（旧Twitter）",
       "footer.rights": "All Rights Reserved.",
 
@@ -449,6 +450,7 @@
       "footer.legal": "Legal & Notices",
       "footer.privacy": "Privacy Policy",
       "footer.terms": "Terms of Service",
+      "footer.childSafety": "Child Safety Standards",
       "footer.x": "X (formerly Twitter)",
       "footer.rights": "All Rights Reserved.",
 
