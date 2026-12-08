@@ -12,6 +12,7 @@ const routes = [
   "/features/",
   "/premium/",
   "/community/",
+  "/child-safety/",
   "/help/",
   "/faq/",
   "/news/",
