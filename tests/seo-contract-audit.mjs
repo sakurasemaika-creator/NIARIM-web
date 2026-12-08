@@ -20,6 +20,7 @@ assert.equal(
   `${origin}/features/?lang=en`,
 );
 assert.ok(SEO_PAGE_PATHS.includes("/opals/"));
+assert.ok(SEO_PAGE_PATHS.includes("/child-safety/"));
 assert.ok(!SEO_PAGE_PATHS.includes("/coins/"));
 assert.match(
   sitemapXml(origin, langs),
