@@ -10,6 +10,7 @@ const routes = [
   ["public/index.html", "/"],
   ["public/about/index.html", "/about/"],
   ["public/community/index.html", "/community/"],
+  ["public/child-safety/index.html", "/child-safety/"],
   ["public/contact/index.html", "/contact/"],
   ["public/faq/index.html", "/faq/"],
   ["public/features/index.html", "/features/"],
