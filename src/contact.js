@@ -268,7 +268,7 @@ export async function handleContact(request, env) {
       });
     }
   } catch (err) {
-    console.error("Failed to read attachments", err);
+    console.error("contact.attachments_read_failed");
     return jsonResponse(400, { error: "invalid_body" });
   }
 
@@ -287,7 +287,7 @@ export async function handleContact(request, env) {
   }
   const sent = await sendViaResend(env, data, attachments, attachmentNames);
   if (!sent.ok) {
-    console.error("Resend send failed", sent.status, sent.detail);
+    console.error("contact.resend_send_failed", sent.status);
     return jsonResponse(502, { error: "mail_send_failed" });
   }
 
@@ -504,10 +504,10 @@ async function ingestInquiry(env, data, attachmentMeta, typeLabel) {
     });
     if (!response.ok) {
       const detail = await response.text().catch(() => "");
-      console.error("Inquiry ingest failed", response.status, detail);
+      console.error("contact.inquiry_ingest_failed", response.status);
     }
   } catch (error) {
-    console.error("Inquiry ingest failed", String(error));
+    console.error("contact.inquiry_ingest_failed");
   }
 }
 
