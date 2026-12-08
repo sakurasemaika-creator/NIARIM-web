@@ -13,6 +13,7 @@ export const SEO_PAGE_PATHS = [
   "/",
   "/about/",
   "/community/",
+  "/child-safety/",
   "/contact/",
   "/faq/",
   "/features/",
