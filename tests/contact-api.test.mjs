@@ -504,3 +504,44 @@ test("toAddress follows CONTACT_TO_EMAIL", async () => {
   const ingest = send.mock.calls[1].arguments;
   assert.equal(JSON.parse(ingest[1].body).toAddress, "contact");
 });
+
+
+test("provider error response bodies are not written to Worker logs", async () => {
+  const logged = [];
+  mock.method(console, "error", (...args) => logged.push(args));
+  mock.method(globalThis, "fetch", async () =>
+    new Response("private@example.invalid Authorization: Bearer secret-value", {
+      status: 503,
+    }),
+  );
+  const response = await handleContact(formRequest(), env);
+  assert.equal(response.status, 502);
+  assert.deepEqual(logged, [["contact.resend_send_failed", 503]]);
+  assert.doesNotMatch(JSON.stringify(logged), /private@example|secret-value|Authorization/);
+});
+
+test("inquiry ingest response bodies are not written to Worker logs", async () => {
+  const logged = [];
+  mock.method(console, "error", (...args) => logged.push(args));
+  mock.method(globalThis, "fetch", async (url) => {
+    if (String(url).includes("api.resend.com")) return Response.json({ id: "mail" });
+    return new Response("private@example.invalid secret-value", { status: 500 });
+  });
+  const response = await handleContact(formRequest(), ingestEnv);
+  assert.equal(response.status, 200);
+  assert.deepEqual(logged, [["contact.inquiry_ingest_failed", 500]]);
+  assert.doesNotMatch(JSON.stringify(logged), /private@example|secret-value/);
+});
+
+test("inquiry ingest exception messages are not written to Worker logs", async () => {
+  const logged = [];
+  mock.method(console, "error", (...args) => logged.push(args));
+  mock.method(globalThis, "fetch", async (url) => {
+    if (String(url).includes("api.resend.com")) return Response.json({ id: "mail" });
+    throw new Error("private@example.invalid secret-value");
+  });
+  const response = await handleContact(formRequest(), ingestEnv);
+  assert.equal(response.status, 200);
+  assert.deepEqual(logged, [["contact.inquiry_ingest_failed"]]);
+  assert.doesNotMatch(JSON.stringify(logged), /private@example|secret-value/);
+});
