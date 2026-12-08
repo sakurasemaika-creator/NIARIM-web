@@ -170,4 +170,17 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
+  <url>
+    <loc>https://niarim.miranima-studio.com/child-safety/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://niarim.miranima-studio.com/child-safety/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://niarim.miranima-studio.com/child-safety/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://niarim.miranima-studio.com/child-safety/?lang=zh-Hans" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://niarim.miranima-studio.com/child-safety/?lang=zh-Hant" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://niarim.miranima-studio.com/child-safety/?lang=ko" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://niarim.miranima-studio.com/child-safety/?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://niarim.miranima-studio.com/child-safety/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://niarim.miranima-studio.com/child-safety/" />
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>
