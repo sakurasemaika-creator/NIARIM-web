@@ -33,8 +33,6 @@ jobs:
           node-version: "22"
           cache: npm
       - run: npm ci
-      - name: Inspect formatted test output
-        run: npx prettier tests/contact-api.test.mjs | tail -n 90
       - name: Prettier check for changed Worker sources and tests
         run: npx prettier --check src/contact.js src/index.js tests/contact-api.test.mjs .github/workflows/contact-security-tests.yml
       - name: Contact API and log-redaction tests
