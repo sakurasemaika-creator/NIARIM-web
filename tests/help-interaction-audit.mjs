@@ -49,6 +49,9 @@ try {
           .innerText();
         await input.fill(pressure);
         const visibleTopics = page.locator("[data-help-card]:visible");
+        const visibleResultCount = async () =>
+          (await visibleTopics.count()) +
+          (await page.locator("[data-guide-feature]:visible").count());
         assert.equal(
           await visibleTopics.first().locator("h3").innerText(),
           pressure,
@@ -71,7 +74,7 @@ try {
         );
         assert.equal(
           await resultCount.innerText(),
-          countFormat.replace("{count}", String(await visibleTopics.count())),
+          countFormat.replace("{count}", String(await visibleResultCount())),
         );
         assert.ok(await input.evaluate((el) => el === document.activeElement));
         await input.press("Escape");
@@ -126,7 +129,7 @@ try {
         assert.ok((await page.locator("[data-help-card][open]").count()) <= 1);
         assert.equal(
           await resultCount.innerText(),
-          countFormat.replace("{count}", String(await visibleTopics.count())),
+          countFormat.replace("{count}", String(await visibleResultCount())),
         );
         const folded = page.locator("#help-brush");
         await input.fill("ブラシ");
