@@ -507,14 +507,18 @@ test("toAddress follows CONTACT_TO_EMAIL", async () => {
 
 
 
+
 test("provider error response bodies are not written to Worker logs", async () => {
   const logged = [];
   mock.method(console, "error", (...args) => logged.push(args));
-  mock.method(globalThis, "fetch", async () =>
-    new Response(
-      "private@example.invalid Authorization: Bearer secret-value",
-      { status: 503 },
-    ),
+  mock.method(
+    globalThis,
+    "fetch",
+    async () =>
+      new Response(
+        "private@example.invalid Authorization: Bearer secret-value",
+        { status: 503 },
+      ),
   );
   const response = await handleContact(formRequest(), env);
   assert.equal(response.status, 502);
