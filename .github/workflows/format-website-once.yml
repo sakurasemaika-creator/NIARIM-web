@@ -29,7 +29,6 @@ jobs:
         run: |
           set -euo pipefail
           git rm .github/workflows/format-website-once.yml website-format-trigger.json
-          git rm .github/workflows/regenerate-locale-font-subsets-once.yml font-subset-regeneration-trigger.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add tests/help-interaction-audit.mjs
