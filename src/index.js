@@ -63,6 +63,7 @@ const PAGE_KEYS = new Map([
   ["/index.html", "home"],
   ["/about/", "about"],
   ["/community/", "community"],
+  ["/child-safety/", "child-safety"],
   ["/contact/", "contact"],
   ["/faq/", "faq"],
   ["/features/", "features"],
