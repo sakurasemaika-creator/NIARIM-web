@@ -1011,6 +1011,8 @@
     const status = A.labelOf(A.STATUS_LABELS, report.status);
     const triage = A.aiTriageView(report.aiTriage);
     const badges = [badge(status, report.status)];
+    if (report.category === "child_safety")
+      badges.push(badge("児童安全・優先", "child-safety"));
     if (report.decision)
       badges.push(badge(A.labelOf(A.DECISION_LABELS, report.decision)));
     if (waiting && waiting.level !== "ok")
