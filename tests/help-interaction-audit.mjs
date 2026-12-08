@@ -238,7 +238,8 @@ try {
     await page.waitForFunction(() => document.documentElement.lang === "en");
     const heading = page.locator('[data-i18n="help.entry1.title"]');
     const initialTitle = await heading.textContent();
-    assert.deepEqual(requested, ["en"]);
+    // The Worker embeds the default English Help locale in the initial HTML.
+    assert.deepEqual(requested, []);
 
     async function selectLanguage(lang) {
       await page.locator("[data-lang-trigger]").click();
@@ -267,8 +268,8 @@ try {
 
     await selectLanguage("en");
     assert.equal(await heading.textContent(), initialTitle);
-    assert.deepEqual(requested, ["en", "fr", "fr"]);
-    console.log("PASS Help loads one locale on demand, retries, and reuses it");
+    assert.deepEqual(requested, ["fr", "fr"]);
+    console.log("PASS Help uses the embedded default locale, loads requested locales, retries, and reuses them");
   } finally {
     await page.close();
   }

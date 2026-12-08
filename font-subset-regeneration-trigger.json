@@ -1,0 +1,9 @@
+{
+  "purpose": "One-time regeneration of Noto Serif SC/TC subsets to cover the existing privacy-policy glyphs.",
+  "created_at": "2026-12-08",
+  "sources": {
+    "repository": "google/fonts",
+    "commit": "8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+    "license": "OFL"
+  }
+}
