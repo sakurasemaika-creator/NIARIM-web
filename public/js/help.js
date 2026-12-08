@@ -26,7 +26,14 @@
     var categories = Array.prototype.slice.call(
       document.querySelectorAll("[data-help-category]"),
     );
-    if (!input || !categories.length) return;
+    const guideFeatures = Array.from(
+      document.querySelectorAll("[data-guide-feature]"),
+    );
+    const guideFeatureLinks = Array.from(
+      document.querySelectorAll("[data-guide-feature-link]"),
+    );
+    const guideOverview = document.querySelector(".guide-feature-overview");
+    if (!input || (!categories.length && !guideFeatures.length)) return;
 
     // Keep the existing fragment IDs on the explanation of each topic.
     categories.forEach(function (category) {
@@ -73,6 +80,19 @@
     function apply() {
       const query = foldSearchText(input.value).trim();
       const terms = query ? query.split(/\s+/) : [];
+      let guideMatches = 0;
+      for (const section of guideFeatures) {
+        const text = foldSearchText(section.textContent);
+        const matched = !query || terms.every((term) => text.includes(term));
+        section.hidden = !matched;
+        if (matched) guideMatches++;
+      }
+      for (const link of guideFeatureLinks) {
+        const id = (link.getAttribute("href") || "").split("#")[1];
+        const target = id && document.getElementById(id);
+        link.hidden = Boolean(query && (!target || target.hidden));
+      }
+      if (guideOverview) guideOverview.hidden = Boolean(query && guideMatches === 0);
       if (clear) clear.hidden = !input.value;
       if (!query && !openBeforeSearch) return;
       if (query && !openBeforeSearch) {
@@ -82,7 +102,7 @@
       }
 
       const ranks = new Map();
-      let matches = 0;
+      let matches = guideMatches;
       let best = Infinity;
       let bestCount = 0;
       for (const [category, cards] of cardsByCategory) {
@@ -170,7 +190,7 @@
     // Restore its content before native/smooth anchor scrolling measures it.
     document
       .querySelectorAll(
-        '.feature-nav a[href^="#help-"], .help-overview-nav a[href^="#"]',
+        '.feature-nav a[href^="#help-"], .guide-feature-nav a[href^="#guide-feature-"], .help-overview-nav a[href^="#"]',
       )
       .forEach(function (link) {
         link.addEventListener("click", function (event) {

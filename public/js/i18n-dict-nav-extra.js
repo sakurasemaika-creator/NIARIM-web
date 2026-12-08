@@ -259,3 +259,60 @@
     }
   }
 })();
+
+
+// Localized copy for the combined Help feature overview.
+(function () {
+  "use strict";
+  var DICT = window.NIARIM_I18N_DICT || (window.NIARIM_I18N_DICT = {});
+  var DATA = {
+    ja: {
+      "meta.help.description": "NIARIMの機能概要とアプリ画面の図解、各機能の詳しい使い方を検索・閲覧できます。",
+      "help.lead": "機能の全体像から、各ツールの詳しい使い方まで。画面イメージとあわせて確認できます。知りたい機能や操作を検索してください。",
+      "help.detailsHeading": "各機能の詳しい使い方",
+      "help.featureNavLabel": "機能の概要"
+    },
+    en: {
+      "meta.help.description": "Explore NIARIM's features and app-screen diagrams, and search detailed guides for each tool.",
+      "help.lead": "Explore NIARIM's features, view app-screen diagrams, and find detailed instructions for individual tools. Search for the feature or operation you need.",
+      "help.detailsHeading": "Detailed how-to guides",
+      "help.featureNavLabel": "Feature overview"
+    },
+    "zh-Hans": {
+      "meta.help.description": "浏览 NIARIM 的功能总览和应用界面示意图，并搜索各项功能的详细使用指南。",
+      "help.lead": "从功能总览到各项工具的详细操作，都可以结合应用界面示意图查看。搜索想了解的功能或操作即可。",
+      "help.detailsHeading": "详细操作指南",
+      "help.featureNavLabel": "功能概览"
+    },
+    "zh-Hant": {
+      "meta.help.description": "瀏覽 NIARIM 的功能總覽與應用介面示意圖，並搜尋各項功能的詳細使用指南。",
+      "help.lead": "從功能總覽到各項工具的詳細操作，都能搭配應用介面示意圖查看。搜尋想了解的功能或操作即可。",
+      "help.detailsHeading": "詳細操作指南",
+      "help.featureNavLabel": "功能總覽"
+    },
+    ko: {
+      "meta.help.description": "NIARIM의 기능 개요와 앱 화면 예시를 살펴보고 각 기능의 자세한 사용법을 검색할 수 있습니다.",
+      "help.lead": "기능 전체 보기부터 각 도구의 자세한 사용법까지 앱 화면 예시와 함께 확인할 수 있습니다. 궁금한 기능이나 조작을 검색하세요.",
+      "help.detailsHeading": "자세한 사용 방법",
+      "help.featureNavLabel": "기능 개요"
+    },
+    fr: {
+      "meta.help.description": "Découvrez les fonctionnalités et les schémas de l’interface de NIARIM, puis recherchez des guides détaillés pour chaque outil.",
+      "help.lead": "Découvrez les fonctionnalités de NIARIM et les instructions détaillées de chaque outil, accompagnées de schémas de l’interface. Recherchez la fonction ou l’opération souhaitée.",
+      "help.detailsHeading": "Guides d’utilisation détaillés",
+      "help.featureNavLabel": "Aperçu des fonctionnalités"
+    },
+    es: {
+      "meta.help.description": "Explora las funciones y los esquemas de la interfaz de NIARIM, y busca guías detalladas para cada herramienta.",
+      "help.lead": "Consulta un resumen de las funciones y las instrucciones detalladas de cada herramienta junto con esquemas de la interfaz. Busca la función o la operación que necesitas.",
+      "help.detailsHeading": "Guías de uso detalladas",
+      "help.featureNavLabel": "Resumen de funciones"
+    }
+  };
+  Object.keys(DATA).forEach(function (lang) {
+    if (!DICT[lang]) DICT[lang] = {};
+    Object.keys(DATA[lang]).forEach(function (key) {
+      DICT[lang][key] = DATA[lang][key];
+    });
+  });
+})();
