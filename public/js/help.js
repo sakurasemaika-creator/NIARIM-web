@@ -92,7 +92,8 @@
         const target = id && document.getElementById(id);
         link.hidden = Boolean(query && (!target || target.hidden));
       }
-      if (guideOverview) guideOverview.hidden = Boolean(query && guideMatches === 0);
+      if (guideOverview)
+        guideOverview.hidden = Boolean(query && guideMatches === 0);
       if (clear) clear.hidden = !input.value;
       if (!query && !openBeforeSearch) return;
       if (query && !openBeforeSearch) {

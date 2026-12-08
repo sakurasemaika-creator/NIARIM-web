@@ -1239,7 +1239,6 @@ html:lang(ja)
   font-family: var(--font-serif) !important;
 }
 
-
 /* The feature overview now lives inside the help guide. Keep its index in normal
    flow so it does not compete with the sticky detailed-help category index. */
 .feature-nav.guide-feature-nav {

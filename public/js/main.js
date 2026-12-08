@@ -799,11 +799,20 @@
     /* The merged overview inside the Help page reuses the same app-screen diagrams. */
     replaceFeatureDiagram('[data-guide-feature="drawing"]', canvasScreen(null));
     replaceFeatureDiagram('[data-guide-feature="animation"]', timelineScreen());
-    replaceFeatureDiagram('[data-guide-feature="editing"]', canvasScreen("layer"));
-    replaceFeatureDiagram('[data-guide-feature="advanced"]', canvasScreen("onion"));
+    replaceFeatureDiagram(
+      '[data-guide-feature="editing"]',
+      canvasScreen("layer"),
+    );
+    replaceFeatureDiagram(
+      '[data-guide-feature="advanced"]',
+      canvasScreen("onion"),
+    );
     replaceFeatureDiagram('[data-guide-feature="audio"]', audioScreen());
     replaceFeatureDiagram('[data-guide-feature="save"]', saveTreeScreen());
-    replaceFeatureDiagram('[data-guide-feature="workspace"]', workspaceScreen());
+    replaceFeatureDiagram(
+      '[data-guide-feature="workspace"]',
+      workspaceScreen(),
+    );
     replaceFeatureDiagram('[data-guide-feature="export"]', exportScreen());
 
     /* Home main-feature rows */
