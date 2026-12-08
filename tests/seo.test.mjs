@@ -10,6 +10,12 @@ import {
 const origin = "https://niarim.miranima-studio.com";
 const languages = ["ja", "en", "zh-Hans", "zh-Hant", "ko", "fr", "es"];
 
+test("the child-safety standards page is included in public SEO routes", () => {
+  assert.ok(SEO_PAGE_PATHS.includes("/child-safety/"));
+  assert.equal(localizedUrl(origin, "/child-safety/", "en"), `${origin}/child-safety/`);
+  assert.equal(localizedUrl(origin, "/child-safety/", "ja"), `${origin}/child-safety/?lang=ja`);
+});
+
 test("the default English page uses the parameter-free canonical URL", () => {
   assert.equal(DEFAULT_LANG, "en");
   assert.equal(localizedUrl(origin, "/", DEFAULT_LANG), `${origin}/`);
