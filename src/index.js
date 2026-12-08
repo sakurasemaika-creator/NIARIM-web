@@ -754,7 +754,7 @@ export default {
         ? withAdminPageHeaders(secured, env)
         : secured;
     } catch (err) {
-      console.error("Unhandled error", err);
+      console.error("worker.unhandled_error");
       return withSecurityHeaders(
         jsonResponse(500, { error: "internal_error" }),
       );
