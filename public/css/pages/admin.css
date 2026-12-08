@@ -591,6 +591,13 @@ a {
   color: var(--pencil-ink);
 }
 
+.admin-badge[data-kind="child-safety"] {
+  border-color: var(--pencil-ink);
+  background: var(--pencil-tint);
+  color: var(--pencil-ink);
+  font-weight: 700;
+}
+
 .admin-badge[data-kind="hidden"] {
   border-color: var(--ink);
 }
