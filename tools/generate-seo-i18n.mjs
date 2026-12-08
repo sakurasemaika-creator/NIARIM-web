@@ -14,6 +14,7 @@ const requiredPages = [
   "home",
   "about",
   "community",
+  "child-safety",
   "contact",
   "faq",
   "features",
