@@ -1,0 +1,37 @@
+name: One-time website Help test formatting
+
+on:
+  push:
+    branches: [dev_branch]
+    paths:
+      - "website-format-trigger.json"
+
+permissions:
+  contents: write
+
+jobs:
+  format:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: dev_branch
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci
+      - name: Format the updated Help interaction test
+        run: npx prettier --write tests/help-interaction-audit.mjs
+      - name: Remove one-time workflows and commit formatting
+        shell: bash
+        run: |
+          set -euo pipefail
+          git rm .github/workflows/format-website-once.yml website-format-trigger.json
+          git rm .github/workflows/regenerate-locale-font-subsets-once.yml font-subset-regeneration-trigger.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tests/help-interaction-audit.mjs
+          git commit -m "test: align Help locale requests with embedded default behavior"
+          git push origin HEAD:dev_branch

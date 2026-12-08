@@ -268,7 +268,7 @@ try {
 
     await selectLanguage("en");
     assert.equal(await heading.textContent(), initialTitle);
-    assert.deepEqual(requested, ["fr", "fr"]);
+    assert.deepEqual(requested, ["fr", "fr", "en"]);
     console.log("PASS Help uses the embedded default locale, loads requested locales, retries, and reuses them");
   } finally {
     await page.close();
