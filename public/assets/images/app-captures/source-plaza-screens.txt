@@ -3,5 +3,5 @@ platforms=sp 720x1520, pc 2560x1600 downscaled to 1920x1200
 languages=ja,en,es,fr,ko,zh-Hans,zh-Hant (the app set to each language)
 file_names=plaza-<screen>-<lang>.webp and plaza-<screen>-pc-<lang>.webp; the community page picks the page's language through the dictionary's img.plaza<Screen> / img.plaza<Screen>Pc keys, which the Worker applies before the browser asks for an image
 encoding=webp quality 82 method 6
-captured=2026-12-09 (captures-v24 plaza set, Plaza Tabs Capture #18 @fff7531d, sample description text shown in about panels)
+captured=2026-12-09 (detail scene refreshed from captures-v37 plaza set, Plaza Tabs Capture #34 @ccd7d9fe, viewer detail; other scenes captures-v26)
 note=the works shown are samples; the page says so under the section heading
