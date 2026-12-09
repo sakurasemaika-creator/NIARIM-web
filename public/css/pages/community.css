@@ -619,6 +619,69 @@
   }
 }
 
+/* ---- The plaza screens, smartphone and PC side by side ----
+   Each screen: its name and a line about it in the first column, then the
+   PC screen wide and the phone screen beside it at about the same height.
+   Narrower, the pair follows the text; on phones the PC screen takes the
+   width and the phone screen follows centred. */
+#main .plaza-screens {
+  display: grid;
+  gap: clamp(40px, 6vw, 72px);
+  margin-top: clamp(32px, 4vw, 56px);
+}
+
+#main .plaza-screen {
+  display: grid;
+  gap: clamp(20px, 3vw, 32px);
+}
+
+#main .plaza-screen-text > h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: var(--prod-name);
+  line-height: 1.5;
+}
+
+#main .plaza-screen-text > p {
+  max-width: var(--measure-text);
+  margin: 10px 0 0;
+  color: var(--ink-2);
+  font-size: var(--fs-body);
+  line-height: 1.85;
+}
+
+#main .plaza-screen-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: clamp(16px, 2.5vw, 32px);
+  align-items: start;
+  min-width: 0;
+}
+
+#main .plaza-screen-sp {
+  width: min(38vw, 190px);
+}
+
+@media (min-width: 1024px) {
+  #main .plaza-screen {
+    grid-template-columns: minmax(0, var(--prod-col)) minmax(0, 1fr);
+    column-gap: var(--prod-gap);
+    align-items: start;
+  }
+}
+
+@media (max-width: 640px) {
+  #main .plaza-screen-pair {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: clamp(20px, 5vw, 28px);
+  }
+
+  #main .plaza-screen-sp {
+    justify-self: center;
+    width: min(72vw, 256px);
+  }
+}
+
 /* ---- from the former niarim-game-site.css ---- */
 html:lang(ja) body :is(.community-gallery, .community-tabs) {
   font-family:
