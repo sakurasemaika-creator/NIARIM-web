@@ -596,7 +596,8 @@ html:lang(zh-Hant) .nr-main :is(h1, h2, h3) {
 .nr-play-trademark {
   margin-top: 8px;
   font-size: 0.75rem;
-  opacity: 0.8;
+  /* opacity で薄めると --ink-2 が地色と合成されて実効 #7d7781（3.97:1）と
+     基準未達になるため、薄めずにそのまま出す（6.26:1）。 */
 }
 
 .nr-store-notice {
