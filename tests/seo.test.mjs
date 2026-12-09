@@ -3,6 +3,7 @@ import { test } from "node:test";
 import {
   DEFAULT_LANG,
   localizedUrl,
+  SEO_PAGE_IMAGES,
   SEO_PAGE_PATHS,
   SITEMAP_LASTMOD,
   sitemapXml,
@@ -78,5 +79,27 @@ test("every sitemap entry carries the last modification date", () => {
       []
     ).length,
     SEO_PAGE_PATHS.length * languages.length,
+  );
+});
+
+test("the sitemap carries image entries for pages with artwork", () => {
+  const sitemap = sitemapXml(origin, languages);
+  assert.ok(
+    sitemap.includes(
+      'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"',
+    ),
+  );
+  const expected = Object.values(SEO_PAGE_IMAGES).reduce(
+    (sum, images) => sum + images.length,
+    0,
+  );
+  assert.equal(
+    (sitemap.match(/<image:image>/g) || []).length,
+    expected * languages.length,
+  );
+  assert.ok(
+    sitemap.includes(
+      `<image:loc>${origin}/assets/images/app-captures/timeline.webp</image:loc>`,
+    ),
   );
 });

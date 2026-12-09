@@ -31,6 +31,58 @@ export function escapeXml(value) {
   return String(value).replace(XML_ESCAPE, (char) => XML_ENTITIES[char]);
 }
 
+
+// Representative images per page for the image sitemap extension, so
+// Google Images can discover the captures and feature artwork that
+// only appear as <img> in the page body. Paths must exist under
+// public/; language variants share the same image files.
+export const SEO_PAGE_IMAGES = {
+  "/": [
+    "/assets/images/ogp-default.png",
+    "/assets/images/app-captures/canvas.webp",
+    "/assets/images/app-captures/layers.webp",
+    "/assets/images/app-captures/onion-skin.webp",
+    "/assets/images/app-captures/timeline.webp",
+    "/assets/images/app-captures/export.webp",
+    "/assets/images/app-captures/plaza-v7-ja.webp",
+    "/assets/images/engine/mixing-oil-v3.webp",
+  ],
+  "/about/": [
+    "/assets/images/app-captures/canvas-v4.webp",
+    "/assets/images/app-captures/pc-canvas-v4.webp",
+    "/assets/images/app-captures/timeline.webp",
+    "/assets/images/app-captures/pc-timeline.webp",
+  ],
+  "/community/": [
+    "/assets/images/app-captures/plaza-v7-ja.webp",
+    "/assets/images/app-captures/plaza-new-ja.webp",
+    "/assets/images/app-captures/plaza-ranking-ja.webp",
+    "/assets/images/app-captures/plaza-following-ja.webp",
+    "/assets/images/app-captures/plaza-search-ja.webp",
+    "/assets/images/app-captures/plaza-bookmarks-ja.webp",
+    "/assets/images/app-captures/plaza-vertical-ja.webp",
+    "/assets/images/app-captures/plaza-detail-ja.webp",
+  ],
+  "/features/": [
+    "/assets/images/engine/lineart-clean.webp",
+    "/assets/images/engine/mixing-oil-v3.webp",
+    "/assets/images/engine/mixing-watercolor-v3.webp",
+    "/assets/images/engine/autofill-colour.webp",
+    "/assets/images/engine/filter-retro-anime.webp",
+    "/assets/images/engine/tone-halftone-v2.webp",
+    "/assets/images/app-captures/layers.webp",
+    "/assets/images/app-captures/onion-skin.webp",
+    "/assets/images/app-captures/timeline.webp",
+    "/assets/images/app-captures/export.webp",
+  ],
+  "/help/": [
+    "/assets/images/app-captures/autofill-before-ja.webp",
+    "/assets/images/app-captures/autofill-result-ja.webp",
+    "/assets/images/app-captures/workspace.webp",
+    "/assets/images/app-captures/widget.webp",
+  ],
+};
+
 export function localizedUrl(origin, pathname, lang) {
   const url = new URL(pathname, `${String(origin).replace(/\/$/, "")}/`);
   // English is the site's default language and uses the parameter-free URL.
@@ -68,13 +120,20 @@ export function sitemapXml(origin, langs) {
     // the same URL; otherwise Google can treat /?lang=en and / as duplicates.
     const xDefault = `<xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(localizedUrl(origin, pathname, DEFAULT_LANG))}" />`;
 
+    const base = String(origin).replace(/\/$/, "");
+    const images = (SEO_PAGE_IMAGES[pathname] || [])
+      .map(
+        (path) =>
+          `<image:image><image:loc>${escapeXml(base + path)}</image:loc></image:image>`,
+      )
+      .join("");
     return langs.map(
       (lang) =>
-        `<url><loc>${escapeXml(localizedUrl(origin, pathname, lang))}</loc><lastmod>${SITEMAP_LASTMOD}</lastmod>${alternates}${xDefault}</url>`,
+        `<url><loc>${escapeXml(localizedUrl(origin, pathname, lang))}</loc><lastmod>${SITEMAP_LASTMOD}</lastmod>${alternates}${xDefault}${images}</url>`,
     );
   }).join("");
 
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${entries}</urlset>\n`;
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">${entries}</urlset>\n`;
 }
 
 export function applicationSchema(origin, languages) {

@@ -323,6 +323,13 @@ function structuredData(request, env, metadata) {
       about: { "@id": `${origin}/#software` },
       primaryImageOfPage: { "@id": `${origin}/#primaryimage` },
     },
+    {
+      "@type": "ImageObject",
+      "@id": `${origin}/#primaryimage`,
+      url: `${origin}/assets/images/ogp-default.png`,
+      contentUrl: `${origin}/assets/images/ogp-default.png`,
+      representativeOfPage: true,
+    },
   ];
 
   if (metadata.page === "faq") {
@@ -349,13 +356,6 @@ function structuredData(request, env, metadata) {
         name: "NIARIM",
         publisher: { "@id": organizationId },
         inLanguage: SEO_LANGS,
-      },
-      {
-        "@type": "ImageObject",
-        "@id": `${origin}/#primaryimage`,
-        url: `${origin}/assets/images/ogp-default.png`,
-        contentUrl: `${origin}/assets/images/ogp-default.png`,
-        representativeOfPage: true,
       },
       {
         "@type": "SoftwareApplication",
