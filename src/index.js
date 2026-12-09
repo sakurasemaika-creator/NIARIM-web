@@ -77,6 +77,13 @@ const PAGE_KEYS = new Map([
   ["/tokushoho/", "tokushoho"],
 ]);
 
+// The app's store listing (the same URL the pages link to) and the
+// official YouTube channel, named in the structured data so search
+// engines can tie the site, the app and the channel to one entity.
+const PLAY_STORE_URL =
+  "https://play.google.com/store/apps/details?id=com.niarim.niarim";
+const OFFICIAL_YOUTUBE_URL = "https://www.youtube.com/@MIRANIMA_App";
+
 const OG_LOCALES = {
   ja: "ja_JP",
   en: "en_US",
@@ -170,6 +177,43 @@ function absoluteAssetUrl(value, env, request) {
   return `${siteOrigin(request, env)}${value}`;
 }
 
+// An internal page link in the language the page is shown in. English is
+// the parameter-free default, so its links stay as written; every other
+// language carries ?lang= explicitly, because a crawler without the
+// language cookie would otherwise follow the link into the English page
+// and the localized pages would have no internal links at all. The hash
+// and any other parameters are kept; API, admin and asset links (a file
+// extension, other than a page's index.html) are left alone.
+function localizedHref(href, lang) {
+  if (!href || lang === DEFAULT_LANG) return href;
+  if (!href.startsWith("/") || href.startsWith("//")) return href;
+  let url;
+  try {
+    url = new URL(href, "https://placeholder.invalid");
+  } catch {
+    return href;
+  }
+  if (url.pathname.startsWith("/api/") || url.pathname.startsWith("/admin/")) {
+    return href;
+  }
+  if (/\.[^/]+$/.test(url.pathname) && !url.pathname.endsWith("/index.html")) {
+    return href;
+  }
+  url.searchParams.set("lang", lang);
+  return url.pathname + url.search + url.hash;
+}
+
+// The same rule for links inside a translated rich-text value, which the
+// HTMLRewriter's element handlers never see (the value replaces the
+// element's children wholesale).
+function localizeHtmlLinks(html, lang) {
+  if (lang === DEFAULT_LANG) return html;
+  return html.replace(
+    /href=(["'])(\/[^"']*)\1/g,
+    (match, quote, href) => `href=${quote}${localizedHref(href, lang)}${quote}`,
+  );
+}
+
 function pageMetadata(request) {
   const url = new URL(request.url);
   const pathname = normalizedPagePath(url.pathname);
@@ -216,6 +260,51 @@ function performanceHeadMarkup(page, lang) {
   return fontPreloadMarkup + scriptPreloads;
 }
 
+// The FAQ page's questions in the order the page shows them, from the
+// same dictionary the page itself is translated from, so the structured
+// data cannot drift from the visible Q&A. Answers written as rich text
+// (faq.a5.html and friends) lose their markup; the words stay.
+const FAQ_QUESTION_NUMBERS = [1, 2, 4, 5, 6, 8, 9, 7];
+
+function plainText(value) {
+  return String(value)
+    .replace(/<[^>]*>/g, "")
+    .replace(/&quot;/g, '"')
+    .replace(/&#0*39;|&#x0*27;|&apos;/gi, "'")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function faqStructuredData(lang, canonical) {
+  const translations = PAGE_TRANSLATIONS.faq[lang] || {};
+  return {
+    "@type": "FAQPage",
+    "@id": `${canonical}#faq`,
+    url: canonical,
+    inLanguage: lang,
+    mainEntity: FAQ_QUESTION_NUMBERS.flatMap((number) => {
+      const question = translations[`faq.q${number}`];
+      const answer =
+        translations[`faq.a${number}`] ?? translations[`faq.a${number}.html`];
+      if (!question || !answer) return [];
+      return [
+        {
+          "@type": "Question",
+          name: plainText(question),
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: plainText(answer),
+          },
+        },
+      ];
+    }),
+  };
+}
+
 function structuredData(request, env, metadata) {
   if (!metadata) return null;
   const origin = siteOrigin(request, env);
@@ -236,6 +325,10 @@ function structuredData(request, env, metadata) {
     },
   ];
 
+  if (metadata.page === "faq") {
+    graph.push(faqStructuredData(metadata.lang, canonical));
+  }
+
   if (metadata.page === "home") {
     graph.unshift(
       {
@@ -247,6 +340,7 @@ function structuredData(request, env, metadata) {
           "@type": "ImageObject",
           url: `${origin}/assets/images/logo/app_logo.v2.svg`,
         },
+        sameAs: [OFFICIAL_YOUTUBE_URL],
       },
       {
         "@type": "WebSite",
@@ -274,6 +368,8 @@ function structuredData(request, env, metadata) {
         operatingSystem: "Android",
         description: metadata.description,
         image: { "@id": `${origin}/#primaryimage` },
+        downloadUrl: PLAY_STORE_URL,
+        sameAs: [PLAY_STORE_URL, OFFICIAL_YOUTUBE_URL],
         publisher: { "@id": organizationId },
         inLanguage: SEO_LANGS,
         featureList: [
@@ -304,6 +400,17 @@ function hreflangMarkup(request, env) {
   return links.join("");
 }
 
+function registerLocalizedLinks(rewriter, lang) {
+  if (lang === DEFAULT_LANG) return rewriter;
+  return rewriter.on('a[href^="/"]', {
+    element(element) {
+      const href = element.getAttribute("href");
+      const next = localizedHref(href, lang);
+      if (next !== href) element.setAttribute("href", next);
+    },
+  });
+}
+
 function registerDiscardedMockContent(rewriter, page) {
   if (page === "home") {
     for (const selector of HOME_REPLACED_MEDIA_SELECTORS) {
@@ -328,13 +435,15 @@ function registerDiscardedMockContent(rewriter, page) {
   return rewriter;
 }
 
-function localizeElement(element, translations) {
+function localizeElement(element, translations, lang) {
   const richKey = element.getAttribute("data-i18n-html");
   const textKey = element.getAttribute("data-i18n");
   if (richKey && Object.hasOwn(translations, richKey)) {
     // These values come from the same source-controlled dictionary as the
     // browser's rich translations.
-    element.setInnerContent(translations[richKey], { html: true });
+    element.setInnerContent(localizeHtmlLinks(translations[richKey], lang), {
+      html: true,
+    });
   } else if (textKey && Object.hasOwn(translations, textKey)) {
     const content = translations[textKey]
       .split(/(<br\s*\/?>|<\/?em>|<\/?strong>)/gi)
@@ -391,7 +500,7 @@ function rewriteSeoHtml(response, request, env, metadata) {
     })
     .on("[data-i18n], [data-i18n-html], [data-i18n-attr]", {
       element(element) {
-        localizeElement(element, translations);
+        localizeElement(element, translations, metadata.lang);
       },
     })
     // The app captures in the page's language, before the browser asks for
@@ -499,6 +608,7 @@ function rewriteSeoHtml(response, request, env, metadata) {
       },
     });
 
+  registerLocalizedLinks(rewriter, metadata.lang);
   registerDiscardedMockContent(rewriter, metadata.page);
   // HTML comments are notes for whoever edits the page (many in Japanese,
   // which compresses poorly); the browser draws none of them.
@@ -565,7 +675,7 @@ function rewriteStandaloneHtml(response, metadata) {
     `<link rel="preload" href="${pageBundleUrl(page, lang)}" as="script">` +
     (served ? `<link rel="preload" href="${served}" as="script">` : "");
   let pageBundleInjected = false;
-  const transformed = new HTMLRewriter()
+  const rewriter = new HTMLRewriter()
     .on("html", {
       element(element) {
         element.setAttribute("lang", lang);
@@ -580,7 +690,7 @@ function rewriteStandaloneHtml(response, metadata) {
     })
     .on("[data-i18n], [data-i18n-html], [data-i18n-attr]", {
       element(element) {
-        localizeElement(element, translations);
+        localizeElement(element, translations, lang);
       },
     })
     .on('link[href^="/css/"][href$=".css"]', {
@@ -617,8 +727,9 @@ function rewriteStandaloneHtml(response, metadata) {
       element(element) {
         element.append(preloads, { html: true });
       },
-    })
-    .transform(response);
+    });
+  registerLocalizedLinks(rewriter, lang);
+  const transformed = rewriter.transform(response);
   const headers = new Headers(transformed.headers);
   headers.set("Content-Language", lang);
   headers.delete("ETag");
@@ -731,6 +842,33 @@ export default {
       }
 
       const metadata = pageMetadata(request);
+      // A page URL without ?lang= is the English page. When the visitor's
+      // cookie or Accept-Language asks for another language, send them to
+      // that language's explicit URL instead of serving different
+      // languages from one URL, which search engines read as duplicates
+      // of each other. The visitor still lands on the same page in the
+      // same language; only the URL names it. A temporary redirect,
+      // because the target depends on the request's headers.
+      if (
+        metadata &&
+        metadata.negotiated &&
+        metadata.lang !== DEFAULT_LANG &&
+        (request.method === "GET" || request.method === "HEAD")
+      ) {
+        const target = new URL(request.url);
+        target.pathname = normalizedPagePath(target.pathname);
+        target.searchParams.set("lang", metadata.lang);
+        return withSecurityHeaders(
+          new Response(null, {
+            status: 302,
+            headers: {
+              Location: target.pathname + target.search,
+              Vary: "Accept-Language, Cookie",
+              "Cache-Control": "private, no-store",
+            },
+          }),
+        );
+      }
       // The HTML is rewritten per language, so the asset's validators do not
       // describe what the visitor receives.
       const rewritten = metadata || STANDALONE_PATHS.has(url.pathname);

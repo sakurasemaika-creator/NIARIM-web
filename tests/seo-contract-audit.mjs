@@ -15,10 +15,7 @@ assert.equal(
   localizedUrl(origin, "/features/", "ja"),
   `${origin}/features/?lang=ja`,
 );
-assert.equal(
-  localizedUrl(origin, "/features/", "en"),
-  `${origin}/features/?lang=en`,
-);
+assert.equal(localizedUrl(origin, "/features/", "en"), `${origin}/features/`);
 assert.ok(SEO_PAGE_PATHS.includes("/opals/"));
 assert.ok(SEO_PAGE_PATHS.includes("/child-safety/"));
 assert.ok(!SEO_PAGE_PATHS.includes("/coins/"));

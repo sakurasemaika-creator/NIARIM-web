@@ -13,7 +13,7 @@
   var DICT = window.NIARIM_I18N_DICT || (window.NIARIM_I18N_DICT = {});
   var DATA = {
     ja: {
-      "meta.community.title": "作品広場",
+      "meta.community.title": "作品広場 | NIARIM",
       "meta.community.description":
         "NIARIMで作られた作品を、新着やランキングから発見できるコミュニティ機能のご紹介です。",
       "communityPage.eyebrow": "Community",
@@ -67,7 +67,7 @@
       "communityPage.cta.link": "アプリをダウンロード",
     },
     en: {
-      "meta.community.title": "Work Plaza",
+      "meta.community.title": "Work Plaza | NIARIM",
       "meta.community.description":
         "Discover works made with NIARIM through new arrivals and rankings — an introduction to the community feature.",
       "communityPage.eyebrow": "Community",
@@ -120,7 +120,7 @@
       "communityPage.cta.link": "Download the App",
     },
     "zh-Hans": {
-      "meta.community.title": "作品广场",
+      "meta.community.title": "作品广场 | NIARIM",
       "meta.community.description":
         "介绍可通过新作与排行榜发现 NIARIM 创作作品的社区功能。",
       "communityPage.eyebrow": "Community",
@@ -173,7 +173,7 @@
       "communityPage.cta.link": "下载应用",
     },
     "zh-Hant": {
-      "meta.community.title": "作品廣場",
+      "meta.community.title": "作品廣場 | NIARIM",
       "meta.community.description":
         "介紹可透過新作與排行榜發現 NIARIM 創作作品的社群功能。",
       "communityPage.eyebrow": "Community",
@@ -226,7 +226,7 @@
       "communityPage.cta.link": "下載應用程式",
     },
     ko: {
-      "meta.community.title": "작품 광장",
+      "meta.community.title": "작품 광장 | NIARIM",
       "meta.community.description":
         "NIARIM으로 만든 작품을 신작과 랭킹에서 발견할 수 있는 커뮤니티 기능을 소개합니다.",
       "communityPage.eyebrow": "Community",
@@ -279,7 +279,7 @@
       "communityPage.cta.link": "앱 다운로드",
     },
     fr: {
-      "meta.community.title": "Place des œuvres",
+      "meta.community.title": "Place des œuvres | NIARIM",
       "meta.community.description":
         "Découvrez les œuvres créées avec NIARIM via les nouveautés et les classements — présentation de la fonctionnalité communautaire.",
       "communityPage.eyebrow": "Community",
@@ -335,7 +335,7 @@
       "communityPage.cta.link": "Télécharger l’application",
     },
     es: {
-      "meta.community.title": "Plaza de Obras",
+      "meta.community.title": "Plaza de Obras | NIARIM",
       "meta.community.description":
         "Descubre las obras creadas con NIARIM a través de novedades y clasificaciones: una introducción a la función de comunidad.",
       "communityPage.eyebrow": "Community",

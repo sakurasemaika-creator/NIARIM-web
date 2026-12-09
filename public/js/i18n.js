@@ -74,10 +74,17 @@
       : fallback[key] || key;
   }
 
+  // English is the site's default language and its URLs carry no lang
+  // parameter (the canonical form the Worker serves); every other
+  // language names itself with ?lang=. The address bar and the internal
+  // links follow the same rule the Worker writes into the HTML, so
+  // switching language in the browser never produces a URL the server
+  // would canonicalize to a different one.
   function syncCurrentUrl(lang) {
     try {
       var url = new URL(window.location.href);
-      url.searchParams.set("lang", lang);
+      if (lang === DEFAULT_LANG) url.searchParams.delete("lang");
+      else url.searchParams.set("lang", lang);
       window.history.replaceState(
         null,
         "",
@@ -87,15 +94,6 @@
   }
 
   function localizeInternalLinks(lang) {
-    var current = new URL(window.location.href).searchParams.get("lang");
-    // Keep automatically negotiated navigation URLs shareable without a
-    // language override. A chosen language follows explicit links.
-    if (
-      !LANGS.some(function (item) {
-        return item.code === current;
-      })
-    )
-      return;
     document.querySelectorAll("a[href]").forEach(function (anchor) {
       var raw = anchor.getAttribute("href");
       if (!raw || raw.charAt(0) === "#") return;
@@ -103,13 +101,15 @@
         var url = new URL(raw, window.location.href);
         if (url.origin !== window.location.origin) return;
         if (url.pathname.indexOf("/api/") === 0) return;
+        if (url.pathname.indexOf("/admin/") === 0) return;
         if (
           anchor.hasAttribute("download") ||
           (/\.[^/]+$/.test(url.pathname) &&
             !url.pathname.endsWith("/index.html"))
         )
           return;
-        url.searchParams.set("lang", lang);
+        if (lang === DEFAULT_LANG) url.searchParams.delete("lang");
+        else url.searchParams.set("lang", lang);
         anchor.setAttribute("href", url.pathname + url.search + url.hash);
       } catch (_) {}
     });

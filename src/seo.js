@@ -50,6 +50,12 @@ export function robotsTxt(origin) {
   ].join("\n");
 }
 
+// The date the public pages last changed in a way a crawler should
+// revisit. The Worker cannot see file modification times, so this is
+// updated by hand when the pages' content or metadata changes; a date
+// that moves on its own would claim changes that never happened.
+export const SITEMAP_LASTMOD = "2026-12-09";
+
 export function sitemapXml(origin, langs) {
   const entries = SEO_PAGE_PATHS.flatMap((pathname) => {
     const alternates = langs
@@ -64,7 +70,7 @@ export function sitemapXml(origin, langs) {
 
     return langs.map(
       (lang) =>
-        `<url><loc>${escapeXml(localizedUrl(origin, pathname, lang))}</loc>${alternates}${xDefault}</url>`,
+        `<url><loc>${escapeXml(localizedUrl(origin, pathname, lang))}</loc><lastmod>${SITEMAP_LASTMOD}</lastmod>${alternates}${xDefault}</url>`,
     );
   }).join("");
 

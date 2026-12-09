@@ -4,6 +4,7 @@ import {
   DEFAULT_LANG,
   localizedUrl,
   SEO_PAGE_PATHS,
+  SITEMAP_LASTMOD,
   sitemapXml,
 } from "../src/seo.js";
 
@@ -66,4 +67,16 @@ test("every sitemap language group uses the same URL for English and x-default",
       `missing default-language location for ${pathname}`,
     );
   }
+});
+
+test("every sitemap entry carries the last modification date", () => {
+  const sitemap = sitemapXml(origin, languages);
+  assert.match(SITEMAP_LASTMOD, /^\d{4}-\d{2}-\d{2}$/);
+  assert.equal(
+    (
+      sitemap.match(new RegExp(`<lastmod>${SITEMAP_LASTMOD}</lastmod>`, "g")) ||
+      []
+    ).length,
+    SEO_PAGE_PATHS.length * languages.length,
+  );
 });

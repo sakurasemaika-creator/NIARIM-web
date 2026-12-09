@@ -45,47 +45,51 @@ function decodeHtmlAttribute(value) {
 }
 
 for (const testCase of [
-  { path: "/", lang: "en", canonical: "/?lang=en" },
+  { path: "/", lang: "en", canonical: "/" },
   {
+    // A parameter-free URL is the English page: a visitor whose
+    // Accept-Language asks for Japanese is sent to the explicit
+    // Japanese URL instead of being served Japanese from "/".
     path: "/",
-    lang: "ja",
-    canonical: "/?lang=ja",
+    redirect: "/?lang=ja",
     headers: { "Accept-Language": "ja-JP,ja;q=0.9,en;q=0.8" },
   },
   {
     path: "/index.html?lang=en",
     lang: "en",
-    canonical: "/?lang=en",
+    canonical: "/",
     headers: { "Accept-Language": "ja-JP", Cookie: "niarim_lang=ja" },
   },
   {
     path: "/?lang=de",
     lang: "en",
-    canonical: "/?lang=en",
+    canonical: "/",
     headers: { "Accept-Language": "de-DE,ja;q=0" },
   },
   {
     path: "/opals/",
-    lang: "ja",
-    canonical: "/opals/?lang=ja",
+    redirect: "/opals/?lang=ja",
     headers: { "Accept-Language": "en;q=0.3, ja-JP ;q=0.9" },
   },
   {
     path: "/opals/?lang=de",
-    lang: "fr",
-    canonical: "/opals/?lang=fr",
+    redirect: "/opals/?lang=fr",
     headers: { "Accept-Language": "de-DE,fr-FR;q=0.8,en;q=0.6" },
   },
   {
     path: "/opals/",
-    lang: "zh-Hant",
-    canonical: "/opals/?lang=zh-Hant",
+    redirect: "/opals/?lang=zh-Hant",
     headers: { "Accept-Language": "zh-TW" },
   },
   {
     path: "/opals/",
+    redirect: "/opals/?lang=ko",
+    headers: { Cookie: "niarim_lang=ko" },
+  },
+  {
+    path: "/opals/",
     lang: "en",
-    canonical: "/opals/?lang=en",
+    canonical: "/opals/",
     headers: { "Accept-Language": "ja-JP", Cookie: "other=1; niarim_lang=en" },
   },
   { path: "/?lang=ja", lang: "ja", canonical: "/?lang=ja" },
@@ -105,6 +109,21 @@ for (const testCase of [
     canonical: "/features/?lang=zh-Hant",
   },
 ]) {
+  if (testCase.redirect) {
+    const response = await fetch(`${base}${testCase.path}`, {
+      headers: testCase.headers,
+      redirect: "manual",
+    });
+    assert.equal(response.status, 302, `${testCase.path}: language redirect`);
+    assert.equal(
+      response.headers.get("location"),
+      testCase.redirect,
+      `${testCase.path}: language redirect target`,
+    );
+    assert.match(response.headers.get("vary"), /accept-language/i);
+    assert.match(response.headers.get("cache-control"), /private.*no-store/i);
+    continue;
+  }
   const { response, text } = await fetchText(testCase.path, testCase.headers);
   assert.equal(
     response.headers.get("content-language"),
@@ -367,6 +386,61 @@ for (const pathname of SEO_PAGE_PATHS) {
       }
     }
   }
+}
+
+// Internal links name the page's language, so a crawler without the
+// language cookie reaches the localized pages from each other, not only
+// from the sitemap. English links stay parameter-free (its canonical
+// form), hashes are kept, and asset links are untouched.
+{
+  const { text: ja } = await fetchText("/?lang=ja");
+  assert.ok(ja.includes('href="/features/?lang=ja"'), "ja internal link");
+  assert.ok(
+    ja.includes('href="/#download"') === false,
+    "ja hash link localized",
+  );
+  assert.ok(
+    ja.includes('href="/?lang=ja#download"'),
+    "ja hash link keeps hash",
+  );
+  assert.ok(!ja.includes('href="/premium/"'), "ja premium link localized");
+  const { text: en } = await fetchText("/");
+  assert.ok(
+    en.includes('href="/features/"'),
+    "en internal link parameter-free",
+  );
+  assert.ok(!en.includes('href="/features/?lang='), "en link has no lang");
+  const { text: faqJa } = await fetchText("/faq/?lang=ja");
+  assert.ok(
+    faqJa.includes('href="/community/?lang=ja"'),
+    "link inside a translated answer is localized",
+  );
+  assert.match(faqJa, /"@type":"FAQPage"/, "FAQPage structured data");
+  assert.equal(
+    (faqJa.match(/"@type":"Question"/g) || []).length,
+    8,
+    "FAQPage carries every visible question",
+  );
+  const { text: fontEs } = await fetchText("/font-licenses/?lang=es");
+  assert.match(fontEs, /<meta property="og:locale" content="es_ES" \/>/);
+  assert.match(
+    fontEs,
+    /<meta name="twitter:card" content="summary_large_image" \/>/,
+  );
+  const { text: communityJa } = await fetchText("/community/?lang=ja");
+  assert.match(communityJa, /<title>作品広場 \| NIARIM<\/title>/);
+  const { text: home } = await fetchText("/");
+  assert.ok(
+    home.includes(
+      '"downloadUrl":"https://play.google.com/store/apps/details?id=com.niarim.niarim"',
+    ),
+    "SoftwareApplication downloadUrl",
+  );
+  assert.ok(
+    home.includes('"sameAs":["https://www.youtube.com/@MIRANIMA_App"]'),
+    "Organization sameAs",
+  );
+  assert.match(sitemap.text, /<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/);
 }
 
 console.log(

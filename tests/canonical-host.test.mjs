@@ -17,6 +17,28 @@ test("pages opened on the legacy Workers host move to the canonical domain", () 
   }
 });
 
+test("pages opened over http move to https on the canonical domain", () => {
+  for (const path of ["/", "/features/?lang=ja", "/premium/#plans"]) {
+    const response = canonicalRedirect(
+      new Request("http://niarim.miranima-studio.com" + path),
+      env,
+    );
+    assert.equal(response.status, 301);
+    const expected = new URL(path, env.SITE_ORIGIN);
+    expected.hash = "";
+    assert.equal(response.headers.get("Location"), expected.toString());
+  }
+  // The legacy host over http goes straight to the https canonical URL.
+  const legacy = canonicalRedirect(
+    new Request("http://niarim-web.niarim.workers.dev/faq/"),
+    env,
+  );
+  assert.equal(
+    legacy.headers.get("Location"),
+    "https://niarim.miranima-studio.com/faq/",
+  );
+});
+
 test("API calls, form posts, preview hosts and the canonical domain are not redirected", () => {
   const cases = [
     new Request("https://niarim-web.niarim.workers.dev/api/community"),
@@ -26,6 +48,12 @@ test("API calls, form posts, preview hosts and the canonical domain are not redi
     }),
     new Request("https://abc123-niarim-web.niarim.workers.dev/"),
     new Request("https://niarim.miranima-studio.com/"),
+    new Request("http://niarim.miranima-studio.com/api/contact", {
+      method: "POST",
+      body: "x",
+    }),
+    new Request("http://niarim.miranima-studio.com/api/community"),
+    new Request("http://abc123-niarim-web.niarim.workers.dev/"),
   ];
   for (const request of cases) {
     assert.equal(canonicalRedirect(request, env), null);
@@ -35,6 +63,13 @@ test("API calls, form posts, preview hosts and the canonical domain are not redi
       new Request("https://niarim-web.niarim.workers.dev/"),
       {},
     ),
+    null,
+  );
+  // A local preview's own http origin must not redirect to itself.
+  assert.equal(
+    canonicalRedirect(new Request("http://127.0.0.1:8790/"), {
+      SITE_ORIGIN: "http://127.0.0.1:8790",
+    }),
     null,
   );
 });
