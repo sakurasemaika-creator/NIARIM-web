@@ -380,16 +380,25 @@
                     </p>
                   </div>
                 </div>
-                <figure class="feature-real-capture">
-                  <img
-                    src="/assets/images/app-captures/canvas-v4.webp"
-                    width="640"
-                    height="1400"
-                    alt="NIARIMの実際の描画画面。キャンバス、ツールバー、フレーム一覧を表示"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </figure>
+                <div
+                  class="feature-diagram feature-diagram--real"
+                  aria-hidden="true"
+                  data-capture-theme="canvas"
+                  data-capture-accent="#3AA6FF"
+                >
+                  <picture class="real-app-capture"
+                    ><source
+                      type="image/avif"
+                      srcset="/assets/images/app-captures/canvas-v4.avif" />
+                    <img
+                      src="/assets/images/app-captures/canvas-v4.webp"
+                      alt="NIARIMの実際の描画画面"
+                      width="320"
+                      height="569"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
+                </div>
                 <div class="spec-grid">
                   <div class="spec-item">
                     <h3 data-i18n="featuresPage.drawing.item1.title">Gペン</h3>
