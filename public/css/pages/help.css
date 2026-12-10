@@ -1262,3 +1262,17 @@ html:lang(ja)
 .guide-feature-section {
   scroll-margin-top: calc(var(--header-height) + 4.5rem);
 }
+
+
+/* Guide screenshots must retain their source colours. The generic .reveal
+   treatment starts at 60% opacity; applying it to an entire capture section
+   made every app image look dark until the section entered the viewport. */
+#main .guide-feature-section.reveal,
+#main .help-feature-intro.reveal {
+  opacity: 1;
+}
+#main .guide-feature-section .feature-diagram,
+#main .help-feature-intro .feature-diagram--real,
+#main .help-feature-intro > .autofill-captures {
+  filter: none;
+}

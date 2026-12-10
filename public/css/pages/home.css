@@ -1848,14 +1848,21 @@ body:has(.capture-viewer[open]) {
     padding-bottom: 32px;
   }
 
+  /* Product-first mobile order: show the real app screen before the copy,
+     so the page communicates what NIARIM is without scrolling. */
   #main .nr-hero-showcase {
-    order: 2;
-    margin-bottom: clamp(40px, 8vw, 64px);
+    order: -1;
+    margin-bottom: 22px;
+    justify-self: center;
+    justify-items: center;
   }
 
-  #main .nr-hero-showcase {
-    justify-self: start;
-    justify-items: start;
+  #main .nr-hero-copy {
+    order: 0;
+  }
+
+  #main .nr-frames {
+    order: 2;
   }
 
   #main .nr-hero-caption {
@@ -1886,8 +1893,49 @@ body:has(.capture-viewer[open]) {
   }
 }
 @media (max-width: 480px) {
-  #main :is(.nr-hero-feature-link, .nr-hero .nr-play-badge-link) {
+  /* The two primary actions are a matched pair: same width, height and
+     alignment. Keep the secondary screen link as a quiet text link below. */
+  #main .nr-hero .nr-store-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: min(100%, 360px);
+    margin-inline: auto;
+    gap: 10px;
+    align-items: stretch;
+  }
+
+  #main .nr-hero .nr-store-row::after {
+    display: none;
+  }
+
+  #main .nr-hero :is(.nr-play-badge-link, .nr-hero-feature-link) {
+    display: flex;
     width: 100%;
+    min-height: 56px;
+    box-sizing: border-box;
+    align-items: stretch;
+    justify-content: stretch;
+  }
+
+  #main .nr-hero .nr-play-badge-text {
+    display: flex;
+    width: 100%;
+    min-height: 56px;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 18px;
+  }
+
+  #main .nr-hero .nr-hero-feature-link {
+    min-height: 56px;
+    padding: 12px 18px;
+    text-align: center;
+  }
+
+  #main .nr-hero .nr-hero-screens-link {
+    justify-self: center;
+    order: 2;
   }
 
   #main .nr-frame {
