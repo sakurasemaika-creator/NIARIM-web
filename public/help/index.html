@@ -613,149 +613,24 @@
                     </p>
                   </div>
                 </div>
-                <div class="feature-diagram" aria-hidden="true">
-                  <!-- timeline_screen.dart _buildTopBar(): キャンバスへ戻る(arrow_back+
-             palette)→プロジェクト名(Expanded)→プロジェクト一覧へ戻る(home)
-             →Undo→Redo→三点メニュー(セーブツリー/自動塗り/長さ変更/
-             キャンバスサイズ変更/書き出し)。 -->
-                  <div class="fd-topbar">
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-arrow_back"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-timeline-title" data-i18n="fd.projectName"
-                      >プロジェクト名</span
-                    >
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-home_outlined"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-undo"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-redo"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-more_vert"
-                        ></use></svg
-                    ></span>
-                  </div>
-                  <!-- timeline_screen.dart _buildPreviewContent(): AppBar(戻る・undo等)
-             の直下にプレビュー本体が来る。 -->
-                  <div class="fd-canvas fd-preview-mini">
-                    <svg viewBox="0 0 400 220">
-                      <path
-                        class="fd-stroke"
-                        d="M118 95 A62 62 0 1 0 242 95 A62 62 0 1 0 118 95"
-                      />
-                    </svg>
-                  </div>
-                  <!-- timeline_screen.dart _buildPlaybackControls(): IconButton×5
-             （アイコン24px・タップ領域48×48）を並べただけで、再生ボタンだけ
-             を丸く強調する実装は無いため、5つとも同じ見た目にする。実際の
-             アイコン・実順序（skip_previous→fast_rewind→play_arrow→
-             fast_forward→skip_next）をそのまま再現。 -->
-                  <div class="fd-transport">
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-skip_previous"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-fast_rewind"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-play_arrow"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-fast_forward"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-skip_next"
-                        ></use></svg
-                    ></span>
-                  </div>
-                  <!-- timeline_screen.dart _buildToolbar(): 高さ40のツールバー。
-             動画追加・音声追加・ウォーターマーク・演出フィルター・
-             カメラキーフレーム追加・タイムスタンプ追加・書き出しの7項目。 -->
-                  <div class="fd-timeline-toolbar">
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-videocam"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-audiotrack"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-branding_watermark"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-movie_filter"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-camera"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-push_pin_outlined"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-file_download"
-                        ></use></svg
-                    ></span>
-                  </div>
-                  <div class="fd-frames">
-                    <span class="fd-frame">1</span>
-                    <span class="fd-frame">2</span>
-                    <span class="fd-frame">3</span>
-                    <span class="fd-frame is-active">4</span>
-                    <span class="fd-frame">5</span>
-                    <span class="fd-frame">6</span>
-                    <span class="fd-frame">7</span>
-                  </div>
+                <div
+                  class="feature-diagram feature-diagram--real"
+                  aria-hidden="true"
+                  data-capture-theme="timeline"
+                  data-capture-accent="#2E9B4F"
+                >
+                  <picture class="real-app-capture"
+                    ><source
+                      type="image/avif"
+                      srcset="/assets/images/app-captures/timeline-v4.avif" />
+                    <img
+                      src="/assets/images/app-captures/timeline-v4.webp"
+                      alt="NIARIMの実際のタイムライン画面"
+                      width="320"
+                      height="569"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
                 </div>
                 <div class="spec-grid">
                   <div class="spec-item">
@@ -861,194 +736,24 @@
                     </p>
                   </div>
                 </div>
-                <div class="feature-diagram" aria-hidden="true">
-                  <!-- canvas_screen.dart: レイヤーパネルはキャンバスの右側に
-             Positioned(width:250)でオーバーレイ表示される。キャンバスの
-             絵は背後にそのまま表示され続ける。 -->
-                  <div class="fd-topbar">
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-undo"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-redo"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-spacer"></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-settings"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-home_outlined"
-                        ></use></svg
-                    ></span>
-                  </div>
-                  <div class="fd-canvas">
-                    <svg viewBox="0 0 400 220">
-                      <path
-                        class="fd-stroke"
-                        d="M45 95 A55 55 0 1 0 155 95 A55 55 0 1 0 45 95"
-                      />
-                    </svg>
-                    <!-- layer_panel.dart _layerTypeIcon() で確認した実際の行構成
-               （表示/非表示16px→4px→種別アイコン12px→4px→サムネイル24×24→
-               名前→ドラッグハンドル16px=Icons.drag_handle）と、レイヤー種別
-               ごとの実アイコン・実配色（自動塗り下書き=edit/オレンジ、
-               自動塗り=palette/緑、共通レイヤー=link/青、フォルダ=folder/
-               amber、通常レイヤー=アイコン無し）をそのまま再現。行の高さは
-               ListTile(dense: true)の一行分=48px。 -->
-                    <div class="fd-layer-panel-overlay">
-                      <div class="fd-layers">
-                        <div class="fd-layer-header">
-                          <span data-i18n="fd.layerPanelTitle">レイヤー</span>
-                          <span class="fd-spacer"></span>
-                          <span class="fd-icon-btn"
-                            ><svg class="ic">
-                              <use
-                                href="/assets/icons/ui/sprite.svg#ic-merge_type"
-                              ></use></svg
-                          ></span>
-                          <span class="fd-icon-btn"
-                            ><svg class="ic">
-                              <use
-                                href="/assets/icons/ui/sprite.svg#ic-help_outline"
-                              ></use></svg
-                          ></span>
-                          <span class="fd-icon-btn"
-                            ><svg class="ic">
-                              <use
-                                href="/assets/icons/ui/sprite.svg#ic-search"
-                              ></use></svg
-                          ></span>
-                        </div>
-                        <div class="fd-layer-shortcuts">
-                          <span class="fd-shortcut-btn"
-                            ><svg class="ic">
-                              <use
-                                href="/assets/icons/ui/sprite.svg#ic-add"
-                              ></use></svg
-                            ><span data-i18n="fd.newLayer"
-                              >新規レイヤー</span
-                            ></span
-                          >
-                          <span class="fd-shortcut-btn"
-                            ><svg class="ic">
-                              <use
-                                href="/assets/icons/ui/sprite.svg#ic-folder"
-                              ></use></svg
-                            ><span data-i18n="fd.newFolder"
-                              >新規フォルダ</span
-                            ></span
-                          >
-                          <span class="fd-shortcut-btn"
-                            ><svg class="ic">
-                              <use
-                                href="/assets/icons/ui/sprite.svg#ic-library_add"
-                              ></use></svg
-                            ><span data-i18n="fd.addLayer">追加</span></span
-                          >
-                          <span class="fd-shortcut-btn"
-                            ><svg class="ic">
-                              <use
-                                href="/assets/icons/ui/sprite.svg#ic-image"
-                              ></use></svg
-                            ><span data-i18n="fd.importImage"
-                              >画像読み込み</span
-                            ></span
-                          >
-                        </div>
-                        <div class="fd-layer-row is-active">
-                          <svg class="ic ic-eye">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-visibility"
-                            ></use>
-                          </svg>
-                          <svg class="ic ic-type is-autofill-lineart">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-edit"
-                            ></use>
-                          </svg>
-                          <span class="fd-layer-thumb"></span>
-                          <span class="fd-layer-name" data-i18n="fd.layer4"
-                            >レイヤー4（自動塗り・下書き）</span
-                          >
-                          <svg class="ic ic-drag">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-drag_handle"
-                            ></use>
-                          </svg>
-                        </div>
-                        <div class="fd-layer-row">
-                          <svg class="ic ic-eye">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-visibility"
-                            ></use>
-                          </svg>
-                          <svg class="ic ic-type is-autofill">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-palette"
-                            ></use>
-                          </svg>
-                          <span class="fd-layer-thumb"></span>
-                          <span class="fd-layer-name" data-i18n="fd.layer3"
-                            >レイヤー3（自動塗り）</span
-                          >
-                          <svg class="ic ic-drag">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-drag_handle"
-                            ></use>
-                          </svg>
-                        </div>
-                        <div class="fd-layer-row">
-                          <svg class="ic ic-eye">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-visibility"
-                            ></use>
-                          </svg>
-                          <svg class="ic ic-type is-common">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-link"
-                            ></use>
-                          </svg>
-                          <span class="fd-layer-thumb"></span>
-                          <span class="fd-layer-name" data-i18n="fd.layer2"
-                            >レイヤー2（共通レイヤー）</span
-                          >
-                          <svg class="ic ic-drag">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-drag_handle"
-                            ></use>
-                          </svg>
-                        </div>
-                        <div class="fd-layer-row">
-                          <svg class="ic ic-eye">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-visibility_off"
-                            ></use>
-                          </svg>
-                          <span class="ic ic-type"></span>
-                          <span class="fd-layer-thumb"></span>
-                          <span class="fd-layer-name" data-i18n="fd.layer1"
-                            >レイヤー1</span
-                          >
-                          <svg class="ic ic-drag">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-drag_handle"
-                            ></use>
-                          </svg>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
+                <div
+                  class="feature-diagram feature-diagram--real"
+                  aria-hidden="true"
+                  data-capture-theme="layers"
+                  data-capture-accent="#FF8A3D"
+                >
+                  <picture class="real-app-capture"
+                    ><source
+                      type="image/avif"
+                      srcset="/assets/images/app-captures/layers-v4.avif" />
+                    <img
+                      src="/assets/images/app-captures/layers-v4.webp"
+                      alt="NIARIMの実際のレイヤー画面"
+                      width="320"
+                      height="569"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
                 </div>
                 <div class="spec-grid">
                   <div class="spec-item">
@@ -1210,60 +915,24 @@
            フィルターが集約されている）と、onion_skin_settings.dartの
            実際の既定色（前フレーム=赤#FF0000／次フレーム=青#0000FF）を
            そのまま再現。 -->
-                <div class="feature-diagram" aria-hidden="true">
-                  <div class="fd-topbar">
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-undo"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-redo"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-spacer"></span>
-                    <span class="fd-icon-btn is-active"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-settings"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-home_outlined"
-                        ></use></svg
-                    ></span>
-                  </div>
-                  <div class="fd-canvas">
-                    <svg viewBox="0 0 400 190">
-                      <path
-                        class="fd-stroke-prev"
-                        d="M115 80 A50 50 0 1 0 215 80 A50 50 0 1 0 115 80"
-                      />
-                      <path
-                        class="fd-stroke"
-                        d="M118 95 A62 62 0 1 0 242 95 A62 62 0 1 0 118 95"
-                      />
-                      <path
-                        class="fd-stroke-next"
-                        d="M137 95 A58 58 0 1 0 253 95 A58 58 0 1 0 137 95"
-                      />
-                    </svg>
-                  </div>
-                  <div class="fd-onion-legend">
-                    <span
-                      ><span class="dot prev"></span
-                      ><span data-i18n="fd.prevFrame">前フレーム</span></span
-                    >
-                    <span
-                      ><span class="dot next"></span
-                      ><span data-i18n="fd.nextFrame">次フレーム</span></span
-                    >
-                  </div>
+                <div
+                  class="feature-diagram feature-diagram--real"
+                  aria-hidden="true"
+                  data-capture-theme="onion-skin"
+                  data-capture-accent="#E85D75"
+                >
+                  <picture class="real-app-capture"
+                    ><source
+                      type="image/avif"
+                      srcset="/assets/images/app-captures/onion-skin-v4.avif" />
+                    <img
+                      src="/assets/images/app-captures/onion-skin-v4.webp"
+                      alt="NIARIMの実際のオニオンスキン画面"
+                      width="320"
+                      height="569"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
                 </div>
                 <div class="spec-grid">
                   <div class="spec-item">
@@ -1394,30 +1063,24 @@
            のトラックに、AudioWaveformServiceが生成した波形PNGを不透明度0.5
            で重ねて表示する（生成前・失敗時はプレーンな色帯にフォールバック）。
            「音量」はl10nの実文言（timelineClipVolumeLabel）。 -->
-                <div class="feature-diagram" aria-hidden="true">
-                  <div class="fd-audio-track">
-                    <span class="fd-waveform">
-                      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
-                      ><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
-                      ><i></i><i></i><i></i><i></i>
-                    </span>
-                    <svg class="ic">
-                      <use
-                        href="/assets/icons/ui/sprite.svg#ic-audiotrack"
-                      ></use>
-                    </svg>
-                    <span data-i18n="fd.audioClip">音声クリップ</span>
-                  </div>
-                  <div class="fd-audio-controls">
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-play_arrow"
-                        ></use></svg
-                    ></span>
-                    <span data-i18n="fd.volume">音量</span>
-                    <div class="fd-slider"><span></span></div>
-                  </div>
+                <div
+                  class="feature-diagram feature-diagram--real"
+                  aria-hidden="true"
+                  data-capture-theme="audio-editor"
+                  data-capture-accent="#4B8FDC"
+                >
+                  <picture class="real-app-capture"
+                    ><source
+                      type="image/avif"
+                      srcset="/assets/images/app-captures/audio-editor-v4.avif" />
+                    <img
+                      src="/assets/images/app-captures/audio-editor-v4.webp"
+                      alt="NIARIMの実際の音声編集画面"
+                      width="320"
+                      height="569"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
                 </div>
                 <div class="spec-grid">
                   <div class="spec-item">
@@ -1547,180 +1210,24 @@
            保存数制限なしの分岐履歴、自動保存はクラッシュ復元専用で
            両者と別領域。.niashareは素材・フォント同梱の共有用、.niatraは
            設定・ブラシ・トーン・スタンプ・オートフィル・テーマの引き継ぎ用。 -->
-                <div class="feature-diagram" aria-hidden="true">
-                  <div class="fd-diagram-label" data-i18n="fd.saveSlotsLabel">
-                    セーブスロット（最大10）
-                  </div>
-                  <div class="fd-slot-list">
-                    <div class="fd-slot-row">
-                      <span class="fd-slot-thumb"></span>
-                      <span class="fd-slot-info">
-                        <span class="fd-slot-title" data-i18n="fd.slot1"
-                          >スロット 1</span
-                        >
-                        <span class="fd-slot-date">2026/08/20 21:14</span>
-                      </span>
-                      <span class="fd-slot-actions">
-                        <svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-save_outlined"
-                          ></use>
-                        </svg>
-                        <svg class="ic">
-                          <use href="/assets/icons/ui/sprite.svg#ic-loop"></use>
-                        </svg>
-                      </span>
-                    </div>
-                    <div class="fd-slot-row">
-                      <span class="fd-slot-thumb"></span>
-                      <span class="fd-slot-info">
-                        <span class="fd-slot-title" data-i18n="fd.slot2"
-                          >スロット 2</span
-                        >
-                        <span class="fd-slot-date">2026/08/21 09:02</span>
-                      </span>
-                      <span class="fd-slot-actions">
-                        <svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-save_outlined"
-                          ></use>
-                        </svg>
-                        <svg class="ic">
-                          <use href="/assets/icons/ui/sprite.svg#ic-loop"></use>
-                        </svg>
-                      </span>
-                    </div>
-                  </div>
-                  <div class="fd-diagram-label" data-i18n="fd.saveTreeLabel">
-                    セーブツリー（保存数の制限なし）
-                  </div>
-                  <!-- save_tree_screen.dart: ListView(reverse:true) = root最下部・子孫が上。
-           HTML正順（初稿→線画修正→配色B→配色A）で表示することで再現。 -->
-                  <div class="fd-tree-list fd-tree-list--bottom-up">
-                    <div class="fd-tree-row2">
-                      <span class="fd-tree-dot"></span>
-                      <span class="fd-tree-text" data-i18n="fd.treeNode1"
-                        >初稿</span
-                      >
-                      <span class="fd-tree-date">08/20</span>
-                    </div>
-                    <div class="fd-tree-row2">
-                      <svg
-                        class="fd-tree-connector"
-                        width="20"
-                        height="36"
-                        viewBox="0 0 20 36"
-                        aria-hidden="true"
-                      >
-                        <line
-                          x1="10"
-                          y1="0"
-                          x2="10"
-                          y2="18"
-                          stroke="rgba(255,255,255,0.3)"
-                          stroke-width="1.5"
-                        />
-                        <line
-                          x1="10"
-                          y1="18"
-                          x2="20"
-                          y2="18"
-                          stroke="rgba(255,255,255,0.3)"
-                          stroke-width="1.5"
-                        />
-                      </svg>
-                      <span class="fd-tree-dot"></span>
-                      <span class="fd-tree-text" data-i18n="fd.treeNode2"
-                        >線画修正</span
-                      >
-                      <span class="fd-tree-date">08/21</span>
-                    </div>
-                    <div class="fd-tree-row2">
-                      <svg
-                        class="fd-tree-connector"
-                        width="40"
-                        height="36"
-                        viewBox="0 0 40 36"
-                        aria-hidden="true"
-                      >
-                        <line
-                          x1="10"
-                          y1="0"
-                          x2="10"
-                          y2="36"
-                          stroke="rgba(255,255,255,0.3)"
-                          stroke-width="1.5"
-                        />
-                        <line
-                          x1="30"
-                          y1="0"
-                          x2="30"
-                          y2="18"
-                          stroke="rgba(255,255,255,0.3)"
-                          stroke-width="1.5"
-                        />
-                        <line
-                          x1="30"
-                          y1="18"
-                          x2="40"
-                          y2="18"
-                          stroke="rgba(255,255,255,0.3)"
-                          stroke-width="1.5"
-                        />
-                      </svg>
-                      <span class="fd-tree-dot is-accent"></span>
-                      <span class="fd-tree-text" data-i18n="fd.treeNode3b"
-                        >配色B</span
-                      >
-                      <span class="fd-tree-date">08/22</span>
-                    </div>
-                    <div class="fd-tree-row2">
-                      <svg
-                        class="fd-tree-connector"
-                        width="40"
-                        height="36"
-                        viewBox="0 0 40 36"
-                        aria-hidden="true"
-                      >
-                        <line
-                          x1="10"
-                          y1="0"
-                          x2="10"
-                          y2="36"
-                          stroke="rgba(255,255,255,0.3)"
-                          stroke-width="1.5"
-                        />
-                        <line
-                          x1="30"
-                          y1="0"
-                          x2="30"
-                          y2="36"
-                          stroke="rgba(255,255,255,0.3)"
-                          stroke-width="1.5"
-                        />
-                        <line
-                          x1="30"
-                          y1="18"
-                          x2="40"
-                          y2="18"
-                          stroke="rgba(255,255,255,0.3)"
-                          stroke-width="1.5"
-                        />
-                      </svg>
-                      <span class="fd-tree-dot is-accent"></span>
-                      <span class="fd-tree-text" data-i18n="fd.treeNode3a"
-                        >配色A</span
-                      >
-                      <span class="fd-tree-date">08/22</span>
-                    </div>
-                  </div>
-                  <div class="fd-share-formats">
-                    <span class="fd-format-chip">.niapro</span>
-                    <span class="fd-share-arrow">→</span>
-                    <span class="fd-format-chip">.niashare</span>
-                    <span class="fd-share-arrow">/</span>
-                    <span class="fd-format-chip">.niatra</span>
-                  </div>
+                <div
+                  class="feature-diagram feature-diagram--real"
+                  aria-hidden="true"
+                  data-capture-theme="save-tree"
+                  data-capture-accent="#C15F35"
+                >
+                  <picture class="real-app-capture"
+                    ><source
+                      type="image/avif"
+                      srcset="/assets/images/app-captures/save-tree-v4.avif" />
+                    <img
+                      src="/assets/images/app-captures/save-tree-v4.webp"
+                      alt="NIARIMの実際のセーブツリー画面"
+                      width="320"
+                      height="569"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
                 </div>
                 <div class="spec-grid">
                   <div class="spec-item">
@@ -1819,46 +1326,24 @@
            三本指タップ→redo／二本指スワイプ→フレーム移動／長押し→スポイト）
            ・workspace_preset_service.dart（ワークスペースプリセットの
            保存・切替）に基づく概念図。 -->
-                <div class="feature-diagram" aria-hidden="true">
-                  <div class="fd-setting-row">
-                    <span data-i18n="fd.leftHandedMode">左手モード</span>
-                    <span class="fd-toggle is-on"></span>
-                  </div>
-                  <div class="fd-setting-row fd-gesture-map">
-                    <span
-                      ><strong data-i18n="fd.gestureTwoTap"
-                        >二本指タップ</strong
-                      >
-                      → <span data-i18n="fd.gestureUndo">元に戻す</span></span
-                    >
-                  </div>
-                  <div class="fd-setting-row fd-gesture-map">
-                    <span
-                      ><strong data-i18n="fd.gestureThreeTap"
-                        >三本指タップ</strong
-                      >
-                      → <span data-i18n="fd.gestureRedo">やり直す</span></span
-                    >
-                  </div>
-                  <div class="fd-setting-row fd-gesture-map">
-                    <span
-                      ><strong data-i18n="fd.gestureTwoSwipe"
-                        >二本指スワイプ</strong
-                      >
-                      →
-                      <span data-i18n="fd.gestureFrameMove"
-                        >フレーム移動</span
-                      ></span
-                    >
-                  </div>
-                  <div class="fd-setting-row fd-gesture-map">
-                    <span
-                      ><strong data-i18n="fd.gestureLongPress">長押し</strong> →
-                      <span data-i18n="fd.gestureEyedropper"
-                        >スポイト</span
-                      ></span
-                    >
-                  </div>
+                <div
+                  class="feature-diagram feature-diagram--real"
+                  aria-hidden="true"
+                  data-capture-theme="workspace"
+                  data-capture-accent="#E65F2B"
+                >
+                  <picture class="real-app-capture"
+                    ><source
+                      type="image/avif"
+                      srcset="/assets/images/app-captures/workspace-v4.avif" />
+                    <img
+                      src="/assets/images/app-captures/workspace-v4.webp"
+                      alt="NIARIMの実際の作業環境設定画面"
+                      width="320"
+                      height="569"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
                 </div>
                 <div class="spec-grid">
                   <div class="spec-item">
@@ -1946,34 +1431,24 @@
            指定は無い（作品そのものを表示するため）。作品をつくる／作品広場
            の2種類だけが「テーマに合わせる／色を選ぶ」のラジオボタンを持つ。
            背景色は種類ごとに独立して保存される。 -->
-                <div class="feature-diagram fd-widget-grid" aria-hidden="true">
-                  <div class="fd-widget-tile fd-widget-tile--art">
-                    <span class="fd-widget-frame"></span>
-                    <span class="fd-widget-name" data-i18n="fd.widgetLaunch"
-                      >起動画面</span
-                    >
-                    <span class="fd-widget-sub" data-i18n="fd.widgetFrameLabel"
-                      >3枚目のフレーム</span
-                    >
-                  </div>
-                  <div class="fd-widget-tile fd-widget-tile--create">
-                    <span class="fd-widget-name" data-i18n="fd.widgetCreate"
-                      >作品をつくる</span
-                    >
-                    <span class="fd-radio is-active"></span>
-                    <span class="fd-widget-sub" data-i18n="fd.widgetColorTheme"
-                      >テーマに合わせる</span
-                    >
-                  </div>
-                  <div class="fd-widget-tile fd-widget-tile--plaza">
-                    <span class="fd-widget-name" data-i18n="fd.widgetPlaza"
-                      >作品広場</span
-                    >
-                    <span class="fd-radio is-active"></span>
-                    <span class="fd-widget-sub" data-i18n="fd.widgetColorCustom"
-                      >色を選ぶ</span
-                    >
-                  </div>
+                <div
+                  class="feature-diagram feature-diagram--real"
+                  aria-hidden="true"
+                  data-capture-theme="widget"
+                  data-capture-accent="#00796B"
+                >
+                  <picture class="real-app-capture"
+                    ><source
+                      type="image/avif"
+                      srcset="/assets/images/app-captures/widget-v4.avif" />
+                    <img
+                      src="/assets/images/app-captures/widget-v4.webp"
+                      alt="NIARIMの実際のウィジェット設定画面"
+                      width="320"
+                      height="569"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
                 </div>
                 <div class="spec-grid">
                   <div class="spec-item">
@@ -2044,72 +1519,24 @@
            l10n.exportPreset*）、RadioListTile×4（二行、l10n.exportFormat*・
            helpTransparentWebmTitle）、FilledButton.icon(Icons.file_download、
            minimumSize height 48)をそのまま再現。 -->
-                <div class="feature-diagram" aria-hidden="true">
-                  <div class="fd-section-label" data-i18n="fd.sectionPreset">
-                    プリセット
-                  </div>
-                  <div class="fd-segmented">
-                    <span
-                      class="fd-segment is-active"
-                      data-i18n="fd.presetStandard"
-                      >標準</span
-                    >
-                    <span class="fd-segment" data-i18n="fd.presetHighQuality"
-                      >高画質</span
-                    >
-                    <span class="fd-segment" data-i18n="fd.presetCustom"
-                      >カスタム</span
-                    >
-                  </div>
-                  <div class="fd-section-label" data-i18n="fd.sectionFormat">
-                    形式
-                  </div>
-                  <div class="fd-format-list">
-                    <div class="fd-format-row">
-                      <span class="fd-radio is-active"></span>
-                      <span class="fd-format-text"
-                        ><strong>MP4</strong
-                        ><span data-i18n="fd.formatMp4Subtitle"
-                          >汎用動画形式</span
-                        ></span
-                      >
-                    </div>
-                    <div class="fd-format-row">
-                      <span class="fd-radio"></span>
-                      <span class="fd-format-text"
-                        ><strong>GIF</strong
-                        ><span data-i18n="fd.formatGifSubtitle"
-                          >アニメーションGIF</span
-                        ></span
-                      >
-                    </div>
-                    <div class="fd-format-row">
-                      <span class="fd-radio"></span>
-                      <span class="fd-format-text"
-                        ><strong data-i18n="fd.formatWebm">透過WebM</strong
-                        ><span data-i18n="fd.formatWebmSubtitle"
-                          >透明背景動画</span
-                        ></span
-                      >
-                    </div>
-                    <div class="fd-format-row">
-                      <span class="fd-radio"></span>
-                      <span class="fd-format-text"
-                        ><strong>AVI</strong
-                        ><span data-i18n="fd.formatAviSubtitle"
-                          >互換性重視の動画形式（透過非対応）</span
-                        ></span
-                      >
-                    </div>
-                  </div>
-                  <button type="button" class="fd-export-btn" tabindex="-1">
-                    <svg class="ic">
-                      <use
-                        href="/assets/icons/ui/sprite.svg#ic-file_download"
-                      ></use>
-                    </svg>
-                    <span data-i18n="fd.exportStart">書き出し開始</span>
-                  </button>
+                <div
+                  class="feature-diagram feature-diagram--real"
+                  aria-hidden="true"
+                  data-capture-theme="export"
+                  data-capture-accent="#0086C9"
+                >
+                  <picture class="real-app-capture"
+                    ><source
+                      type="image/avif"
+                      srcset="/assets/images/app-captures/export-v4.avif" />
+                    <img
+                      src="/assets/images/app-captures/export-v4.webp"
+                      alt="NIARIMの実際の書き出し画面"
+                      width="320"
+                      height="569"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
                 </div>
                 <div class="spec-grid">
                   <div class="spec-item">
@@ -2181,137 +1608,24 @@
                   </p>
                 </div>
 
-                <div class="feature-diagram" aria-hidden="true">
-                  <!-- canvas_screen.dart _buildTopBar(): Undo/Redo→Spacer→Settings/Home -->
-                  <!-- toolbar_widget.dart: ツール類→色スウォッチ→tune→layers→loop→save_outlined→straighten→help_outline -->
-                  <div class="fd-topbar">
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-undo"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-redo"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-spacer"></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-settings"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-home_outlined"
-                        ></use></svg
-                    ></span>
-                  </div>
-                  <div class="fd-canvas">
-                    <svg viewBox="0 0 400 220">
-                      <path
-                        class="fd-stroke"
-                        d="M118 95 A62 62 0 1 0 242 95 A62 62 0 1 0 118 95"
-                      />
-                    </svg>
-                    <div class="fd-toolbar-overlay">
-                      <span class="fd-icon-btn is-active"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-brush"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-icon-btn"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-eraser_fa"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-icon-btn"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-format_color_fill"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-icon-btn"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-colorize"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-icon-btn"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-pan_tool_alt"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-icon-btn"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-highlight_alt"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-icon-btn"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-transform"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-icon-btn"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-text_fields"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-icon-btn"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-category"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-color-swatch"></span>
-                      <span class="fd-icon-btn"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-tune"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-icon-btn"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-layers"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-icon-btn"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-loop"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-icon-btn"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-save_outlined"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-icon-btn"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-straighten"
-                          ></use></svg
-                      ></span>
-                      <span class="fd-icon-btn"
-                        ><svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-help_outline"
-                          ></use></svg
-                      ></span>
-                    </div>
-                  </div>
+                <div
+                  class="feature-diagram feature-diagram--real"
+                  aria-hidden="true"
+                  data-capture-theme="canvas"
+                  data-capture-accent="#3AA6FF"
+                >
+                  <picture class="real-app-capture"
+                    ><source
+                      type="image/avif"
+                      srcset="/assets/images/app-captures/canvas-v4.avif" />
+                    <img
+                      src="/assets/images/app-captures/canvas-v4.webp"
+                      alt="NIARIMの実際の描画画面"
+                      width="320"
+                      height="569"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
                 </div>
                 <div class="spec-grid ruled-rows">
                   <div class="spec-item">
@@ -2670,60 +1984,24 @@
              フィルターが集約されている）と、onion_skin_settings.dartの
              実際の既定色（前フレーム=赤#FF0000／次フレーム=青#0000FF）を
              そのまま再現。 -->
-                <div class="feature-diagram" aria-hidden="true">
-                  <div class="fd-topbar">
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-undo"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-redo"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-spacer"></span>
-                    <span class="fd-icon-btn is-active"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-settings"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-home_outlined"
-                        ></use></svg
-                    ></span>
-                  </div>
-                  <div class="fd-canvas">
-                    <svg viewBox="0 0 400 190">
-                      <path
-                        class="fd-stroke-prev"
-                        d="M115 80 A50 50 0 1 0 215 80 A50 50 0 1 0 115 80"
-                      />
-                      <path
-                        class="fd-stroke"
-                        d="M118 95 A62 62 0 1 0 242 95 A62 62 0 1 0 118 95"
-                      />
-                      <path
-                        class="fd-stroke-next"
-                        d="M137 95 A58 58 0 1 0 253 95 A58 58 0 1 0 137 95"
-                      />
-                    </svg>
-                  </div>
-                  <div class="fd-onion-legend">
-                    <span
-                      ><span class="dot prev"></span
-                      ><span data-i18n="fd.prevFrame">前フレーム</span></span
-                    >
-                    <span
-                      ><span class="dot next"></span
-                      ><span data-i18n="fd.nextFrame">次フレーム</span></span
-                    >
-                  </div>
+                <div
+                  class="feature-diagram feature-diagram--real"
+                  aria-hidden="true"
+                  data-capture-theme="onion-skin"
+                  data-capture-accent="#E85D75"
+                >
+                  <picture class="real-app-capture"
+                    ><source
+                      type="image/avif"
+                      srcset="/assets/images/app-captures/onion-skin-v4.avif" />
+                    <img
+                      src="/assets/images/app-captures/onion-skin-v4.webp"
+                      alt="NIARIMの実際のオニオンスキン画面"
+                      width="320"
+                      height="569"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
                 </div>
                 <div class="spec-grid ruled-rows">
                   <div class="spec-item">
@@ -2844,194 +2122,24 @@
                   </p>
                 </div>
 
-                <div class="feature-diagram" aria-hidden="true">
-                  <!-- canvas_screen.dart: レイヤーパネルはキャンバスの右側に
-               Positioned(width:250)でオーバーレイ表示される。キャンバスの
-               絵は背後にそのまま表示され続ける。 -->
-                  <div class="fd-topbar">
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-undo"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-redo"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-spacer"></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-settings"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-home_outlined"
-                        ></use></svg
-                    ></span>
-                  </div>
-                  <div class="fd-canvas">
-                    <svg viewBox="0 0 400 220">
-                      <path
-                        class="fd-stroke"
-                        d="M45 95 A55 55 0 1 0 155 95 A55 55 0 1 0 45 95"
-                      />
-                    </svg>
-                    <!-- layer_panel.dart _layerTypeIcon() で確認した実際の行構成
-                 （表示/非表示16px→4px→種別アイコン12px→4px→サムネイル24×24→
-                 名前→ドラッグハンドル16px=Icons.drag_handle）と、レイヤー種別
-                 ごとの実アイコン・実配色（自動塗り下書き=edit/オレンジ、
-                 自動塗り=palette/緑、共通レイヤー=link/青、フォルダ=folder/
-                 amber、通常レイヤー=アイコン無し）をそのまま再現。行の高さは
-                 ListTile(dense: true)の一行分=48px。 -->
-                    <div class="fd-layer-panel-overlay">
-                      <div class="fd-layers">
-                        <div class="fd-layer-header">
-                          <span data-i18n="fd.layerPanelTitle">レイヤー</span>
-                          <span class="fd-spacer"></span>
-                          <span class="fd-icon-btn"
-                            ><svg class="ic">
-                              <use
-                                href="/assets/icons/ui/sprite.svg#ic-merge_type"
-                              ></use></svg
-                          ></span>
-                          <span class="fd-icon-btn"
-                            ><svg class="ic">
-                              <use
-                                href="/assets/icons/ui/sprite.svg#ic-help_outline"
-                              ></use></svg
-                          ></span>
-                          <span class="fd-icon-btn"
-                            ><svg class="ic">
-                              <use
-                                href="/assets/icons/ui/sprite.svg#ic-search"
-                              ></use></svg
-                          ></span>
-                        </div>
-                        <div class="fd-layer-shortcuts">
-                          <span class="fd-shortcut-btn"
-                            ><svg class="ic">
-                              <use
-                                href="/assets/icons/ui/sprite.svg#ic-add"
-                              ></use></svg
-                            ><span data-i18n="fd.newLayer"
-                              >新規レイヤー</span
-                            ></span
-                          >
-                          <span class="fd-shortcut-btn"
-                            ><svg class="ic">
-                              <use
-                                href="/assets/icons/ui/sprite.svg#ic-folder"
-                              ></use></svg
-                            ><span data-i18n="fd.newFolder"
-                              >新規フォルダ</span
-                            ></span
-                          >
-                          <span class="fd-shortcut-btn"
-                            ><svg class="ic">
-                              <use
-                                href="/assets/icons/ui/sprite.svg#ic-library_add"
-                              ></use></svg
-                            ><span data-i18n="fd.addLayer">追加</span></span
-                          >
-                          <span class="fd-shortcut-btn"
-                            ><svg class="ic">
-                              <use
-                                href="/assets/icons/ui/sprite.svg#ic-image"
-                              ></use></svg
-                            ><span data-i18n="fd.importImage"
-                              >画像読み込み</span
-                            ></span
-                          >
-                        </div>
-                        <div class="fd-layer-row is-active">
-                          <svg class="ic ic-eye">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-visibility"
-                            ></use>
-                          </svg>
-                          <svg class="ic ic-type is-autofill-lineart">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-edit"
-                            ></use>
-                          </svg>
-                          <span class="fd-layer-thumb"></span>
-                          <span class="fd-layer-name" data-i18n="fd.layer4"
-                            >レイヤー4（自動塗り・下書き）</span
-                          >
-                          <svg class="ic ic-drag">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-drag_handle"
-                            ></use>
-                          </svg>
-                        </div>
-                        <div class="fd-layer-row">
-                          <svg class="ic ic-eye">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-visibility"
-                            ></use>
-                          </svg>
-                          <svg class="ic ic-type is-autofill">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-palette"
-                            ></use>
-                          </svg>
-                          <span class="fd-layer-thumb"></span>
-                          <span class="fd-layer-name" data-i18n="fd.layer3"
-                            >レイヤー3（自動塗り）</span
-                          >
-                          <svg class="ic ic-drag">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-drag_handle"
-                            ></use>
-                          </svg>
-                        </div>
-                        <div class="fd-layer-row">
-                          <svg class="ic ic-eye">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-visibility"
-                            ></use>
-                          </svg>
-                          <svg class="ic ic-type is-common">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-link"
-                            ></use>
-                          </svg>
-                          <span class="fd-layer-thumb"></span>
-                          <span class="fd-layer-name" data-i18n="fd.layer2"
-                            >レイヤー2（共通レイヤー）</span
-                          >
-                          <svg class="ic ic-drag">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-drag_handle"
-                            ></use>
-                          </svg>
-                        </div>
-                        <div class="fd-layer-row">
-                          <svg class="ic ic-eye">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-visibility_off"
-                            ></use>
-                          </svg>
-                          <span class="ic ic-type"></span>
-                          <span class="fd-layer-thumb"></span>
-                          <span class="fd-layer-name" data-i18n="fd.layer1"
-                            >レイヤー1</span
-                          >
-                          <svg class="ic ic-drag">
-                            <use
-                              href="/assets/icons/ui/sprite.svg#ic-drag_handle"
-                            ></use>
-                          </svg>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
+                <div
+                  class="feature-diagram feature-diagram--real"
+                  aria-hidden="true"
+                  data-capture-theme="layers"
+                  data-capture-accent="#FF8A3D"
+                >
+                  <picture class="real-app-capture"
+                    ><source
+                      type="image/avif"
+                      srcset="/assets/images/app-captures/layers-v4.avif" />
+                    <img
+                      src="/assets/images/app-captures/layers-v4.webp"
+                      alt="NIARIMの実際のレイヤー画面"
+                      width="320"
+                      height="569"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
                 </div>
                 <div class="autofill-captures">
                   <figure>
@@ -3214,149 +2322,24 @@
                   </p>
                 </div>
 
-                <div class="feature-diagram" aria-hidden="true">
-                  <!-- timeline_screen.dart _buildTopBar(): キャンバスへ戻る(arrow_back+
-               palette)→プロジェクト名(Expanded)→プロジェクト一覧へ戻る(home)
-               →Undo→Redo→三点メニュー(セーブツリー/自動塗り/長さ変更/
-               キャンバスサイズ変更/書き出し)。 -->
-                  <div class="fd-topbar">
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-arrow_back"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-timeline-title" data-i18n="fd.projectName"
-                      >プロジェクト名</span
-                    >
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-home_outlined"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-undo"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-redo"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-more_vert"
-                        ></use></svg
-                    ></span>
-                  </div>
-                  <!-- timeline_screen.dart _buildPreviewContent(): AppBar(戻る・undo等)
-               の直下にプレビュー本体が来る。 -->
-                  <div class="fd-canvas fd-preview-mini">
-                    <svg viewBox="0 0 400 220">
-                      <path
-                        class="fd-stroke"
-                        d="M118 95 A62 62 0 1 0 242 95 A62 62 0 1 0 118 95"
-                      />
-                    </svg>
-                  </div>
-                  <!-- timeline_screen.dart _buildPlaybackControls(): IconButton×5
-               （アイコン24px・タップ領域48×48）を並べただけで、再生ボタンだけ
-               を丸く強調する実装は無いため、5つとも同じ見た目にする。実際の
-               アイコン・実順序（skip_previous→fast_rewind→play_arrow→
-               fast_forward→skip_next）をそのまま再現。 -->
-                  <div class="fd-transport">
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-skip_previous"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-fast_rewind"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-play_arrow"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-fast_forward"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-skip_next"
-                        ></use></svg
-                    ></span>
-                  </div>
-                  <!-- timeline_screen.dart _buildToolbar(): 高さ40のツールバー。
-               動画追加・音声追加・ウォーターマーク・演出フィルター・
-               カメラキーフレーム追加・タイムスタンプ追加・書き出しの7項目。 -->
-                  <div class="fd-timeline-toolbar">
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-videocam"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-audiotrack"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-branding_watermark"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-movie_filter"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-camera"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-push_pin_outlined"
-                        ></use></svg
-                    ></span>
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-file_download"
-                        ></use></svg
-                    ></span>
-                  </div>
-                  <div class="fd-frames">
-                    <span class="fd-frame">1</span>
-                    <span class="fd-frame">2</span>
-                    <span class="fd-frame">3</span>
-                    <span class="fd-frame is-active">4</span>
-                    <span class="fd-frame">5</span>
-                    <span class="fd-frame">6</span>
-                    <span class="fd-frame">7</span>
-                  </div>
+                <div
+                  class="feature-diagram feature-diagram--real"
+                  aria-hidden="true"
+                  data-capture-theme="timeline"
+                  data-capture-accent="#2E9B4F"
+                >
+                  <picture class="real-app-capture"
+                    ><source
+                      type="image/avif"
+                      srcset="/assets/images/app-captures/timeline-v4.avif" />
+                    <img
+                      src="/assets/images/app-captures/timeline-v4.webp"
+                      alt="NIARIMの実際のタイムライン画面"
+                      width="320"
+                      height="569"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
                 </div>
                 <div class="spec-grid ruled-rows">
                   <div class="spec-item">
@@ -3400,30 +2383,24 @@
              のトラックに、AudioWaveformServiceが生成した波形PNGを不透明度0.5
              で重ねて表示する（生成前・失敗時はプレーンな色帯にフォールバック）。
              「音量」はl10nの実文言（timelineClipVolumeLabel）。 -->
-                <div class="feature-diagram" aria-hidden="true">
-                  <div class="fd-audio-track">
-                    <span class="fd-waveform">
-                      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
-                      ><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
-                      ><i></i><i></i><i></i><i></i>
-                    </span>
-                    <svg class="ic">
-                      <use
-                        href="/assets/icons/ui/sprite.svg#ic-audiotrack"
-                      ></use>
-                    </svg>
-                    <span data-i18n="fd.audioClip">音声クリップ</span>
-                  </div>
-                  <div class="fd-audio-controls">
-                    <span class="fd-icon-btn"
-                      ><svg class="ic">
-                        <use
-                          href="/assets/icons/ui/sprite.svg#ic-play_arrow"
-                        ></use></svg
-                    ></span>
-                    <span data-i18n="fd.volume">音量</span>
-                    <div class="fd-slider"><span></span></div>
-                  </div>
+                <div
+                  class="feature-diagram feature-diagram--real"
+                  aria-hidden="true"
+                  data-capture-theme="audio-editor"
+                  data-capture-accent="#4B8FDC"
+                >
+                  <picture class="real-app-capture"
+                    ><source
+                      type="image/avif"
+                      srcset="/assets/images/app-captures/audio-editor-v4.avif" />
+                    <img
+                      src="/assets/images/app-captures/audio-editor-v4.webp"
+                      alt="NIARIMの実際の音声編集画面"
+                      width="320"
+                      height="569"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
                 </div>
                 <div class="spec-grid ruled-rows">
                   <div class="spec-item">
@@ -3576,180 +2553,24 @@
              保存数制限なしの分岐履歴、自動保存は作品ファイルが破損した場合の復旧に使い
              両者と別領域。.niashareは素材・フォント同梱の共有用、.niatraは
              設定・ブラシ・トーン・スタンプ・オートフィル・テーマの引き継ぎ用。 -->
-                <div class="feature-diagram" aria-hidden="true">
-                  <div class="fd-diagram-label" data-i18n="fd.saveSlotsLabel">
-                    セーブスロット（最大10）
-                  </div>
-                  <div class="fd-slot-list">
-                    <div class="fd-slot-row">
-                      <span class="fd-slot-thumb"></span>
-                      <span class="fd-slot-info">
-                        <span class="fd-slot-title" data-i18n="fd.slot1"
-                          >スロット 1</span
-                        >
-                        <span class="fd-slot-date">2026/08/20 21:14</span>
-                      </span>
-                      <span class="fd-slot-actions">
-                        <svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-save_outlined"
-                          ></use>
-                        </svg>
-                        <svg class="ic">
-                          <use href="/assets/icons/ui/sprite.svg#ic-loop"></use>
-                        </svg>
-                      </span>
-                    </div>
-                    <div class="fd-slot-row">
-                      <span class="fd-slot-thumb"></span>
-                      <span class="fd-slot-info">
-                        <span class="fd-slot-title" data-i18n="fd.slot2"
-                          >スロット 2</span
-                        >
-                        <span class="fd-slot-date">2026/08/21 09:02</span>
-                      </span>
-                      <span class="fd-slot-actions">
-                        <svg class="ic">
-                          <use
-                            href="/assets/icons/ui/sprite.svg#ic-save_outlined"
-                          ></use>
-                        </svg>
-                        <svg class="ic">
-                          <use href="/assets/icons/ui/sprite.svg#ic-loop"></use>
-                        </svg>
-                      </span>
-                    </div>
-                  </div>
-                  <div class="fd-diagram-label" data-i18n="fd.saveTreeLabel">
-                    セーブツリー（保存数の制限なし）
-                  </div>
-                  <!-- save_tree_screen.dart: ListView(reverse:true) = root最下部・子孫が上。
-             HTML正順（初稿→線画修正→配色B→配色A）で表示することで再現。 -->
-                  <div class="fd-tree-list fd-tree-list--bottom-up">
-                    <div class="fd-tree-row2">
-                      <span class="fd-tree-dot"></span>
-                      <span class="fd-tree-text" data-i18n="fd.treeNode1"
-                        >初稿</span
-                      >
-                      <span class="fd-tree-date">08/20</span>
-                    </div>
-                    <div class="fd-tree-row2">
-                      <svg
-                        class="fd-tree-connector"
-                        width="20"
-                        height="36"
-                        viewBox="0 0 20 36"
-                        aria-hidden="true"
-                      >
-                        <line
-                          x1="10"
-                          y1="0"
-                          x2="10"
-                          y2="18"
-                          stroke="rgba(255,255,255,0.3)"
-                          stroke-width="1.5"
-                        />
-                        <line
-                          x1="10"
-                          y1="18"
-                          x2="20"
-                          y2="18"
-                          stroke="rgba(255,255,255,0.3)"
-                          stroke-width="1.5"
-                        />
-                      </svg>
-                      <span class="fd-tree-dot"></span>
-                      <span class="fd-tree-text" data-i18n="fd.treeNode2"
-                        >線画修正</span
-                      >
-                      <span class="fd-tree-date">08/21</span>
-                    </div>
-                    <div class="fd-tree-row2">
-                      <svg
-                        class="fd-tree-connector"
-                        width="40"
-                        height="36"
-                        viewBox="0 0 40 36"
-                        aria-hidden="true"
-                      >
-                        <line
-                          x1="10"
-                          y1="0"
-                          x2="10"
-                          y2="36"
-                          stroke="rgba(255,255,255,0.3)"
-                          stroke-width="1.5"
-                        />
-                        <line
-                          x1="30"
-                          y1="0"
-                          x2="30"
-                          y2="18"
-                          stroke="rgba(255,255,255,0.3)"
-                          stroke-width="1.5"
-                        />
-                        <line
-                          x1="30"
-                          y1="18"
-                          x2="40"
-                          y2="18"
-                          stroke="rgba(255,255,255,0.3)"
-                          stroke-width="1.5"
-                        />
-                      </svg>
-                      <span class="fd-tree-dot is-accent"></span>
-                      <span class="fd-tree-text" data-i18n="fd.treeNode3b"
-                        >配色B</span
-                      >
-                      <span class="fd-tree-date">08/22</span>
-                    </div>
-                    <div class="fd-tree-row2">
-                      <svg
-                        class="fd-tree-connector"
-                        width="40"
-                        height="36"
-                        viewBox="0 0 40 36"
-                        aria-hidden="true"
-                      >
-                        <line
-                          x1="10"
-                          y1="0"
-                          x2="10"
-                          y2="36"
-                          stroke="rgba(255,255,255,0.3)"
-                          stroke-width="1.5"
-                        />
-                        <line
-                          x1="30"
-                          y1="0"
-                          x2="30"
-                          y2="36"
-                          stroke="rgba(255,255,255,0.3)"
-                          stroke-width="1.5"
-                        />
-                        <line
-                          x1="30"
-                          y1="18"
-                          x2="40"
-                          y2="18"
-                          stroke="rgba(255,255,255,0.3)"
-                          stroke-width="1.5"
-                        />
-                      </svg>
-                      <span class="fd-tree-dot is-accent"></span>
-                      <span class="fd-tree-text" data-i18n="fd.treeNode3a"
-                        >配色A</span
-                      >
-                      <span class="fd-tree-date">08/22</span>
-                    </div>
-                  </div>
-                  <div class="fd-share-formats">
-                    <span class="fd-format-chip">.niapro</span>
-                    <span class="fd-share-arrow">→</span>
-                    <span class="fd-format-chip">.niashare</span>
-                    <span class="fd-share-arrow">/</span>
-                    <span class="fd-format-chip">.niatra</span>
-                  </div>
+                <div
+                  class="feature-diagram feature-diagram--real"
+                  aria-hidden="true"
+                  data-capture-theme="save-tree"
+                  data-capture-accent="#C15F35"
+                >
+                  <picture class="real-app-capture"
+                    ><source
+                      type="image/avif"
+                      srcset="/assets/images/app-captures/save-tree-v4.avif" />
+                    <img
+                      src="/assets/images/app-captures/save-tree-v4.webp"
+                      alt="NIARIMの実際のセーブツリー画面"
+                      width="320"
+                      height="569"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
                 </div>
                 <div class="spec-grid ruled-rows">
                   <div class="spec-item">
@@ -3890,73 +2711,24 @@
              l10n.exportPreset*）、RadioListTile×4（二行、l10n.exportFormat*・
              helpTransparentWebmTitle）、FilledButton.icon(Icons.file_download、
              minimumSize height 48)をそのまま再現。 -->
-                <div class="feature-diagram" aria-hidden="true">
-                  <div class="fd-section-label" data-i18n="fd.sectionPreset">
-                    プリセット
-                  </div>
-                  <div class="fd-segmented">
-                    <span
-                      class="fd-segment is-active"
-                      data-i18n="fd.presetStandard"
-                      >標準</span
-                    >
-                    <span class="fd-segment" data-i18n="fd.presetHighQuality"
-                      >高画質</span
-                    >
-                    <span class="fd-segment" data-i18n="fd.presetCustom"
-                      >カスタム</span
-                    >
-                  </div>
-                  <div class="fd-section-label" data-i18n="fd.sectionFormat">
-                    形式
-                  </div>
-                  <div class="fd-format-list">
-                    <div class="fd-format-row">
-                      <span class="fd-radio is-active"></span>
-                      <span class="fd-format-text"
-                        ><strong>MP4</strong
-                        ><span data-i18n="fd.formatMp4Subtitle"
-                          >完成した動画を投稿・共有する</span
-                        ></span
-                      >
-                    </div>
-                    <div class="fd-format-row">
-                      <span class="fd-radio"></span>
-                      <span class="fd-format-text"
-                        ><strong>GIF</strong
-                        ><span data-i18n="fd.formatGifSubtitle"
-                          >音のない短いアニメをくり返し再生する</span
-                        ></span
-                      >
-                    </div>
-                    <div class="fd-format-row">
-                      <span class="fd-radio"></span>
-                      <span class="fd-format-text"
-                        ><strong data-i18n="fd.formatWebm">透過WebM</strong
-                        ><span data-i18n="fd.formatWebmSubtitle"
-                          >背景を透明にして、別の映像に重ねる</span
-                        ></span
-                      >
-                    </div>
-                    <div class="fd-format-row">
-                      <span class="fd-radio"></span>
-                      <span class="fd-format-text"
-                        ><strong>AVI</strong
-                        ><span data-i18n="fd.formatAviSubtitle"
-                          >AVI対応の編集ソフトで使う（Motion
-                          JPEG・背景あり）</span
-                        ></span
-                      >
-                    </div>
-                  </div>
-                  <button type="button" class="fd-export-btn" tabindex="-1">
-                    <svg class="ic">
-                      <use
-                        href="/assets/icons/ui/sprite.svg#ic-file_download"
-                      ></use>
-                    </svg>
-                    <span data-i18n="fd.exportStart">書き出し開始</span>
-                  </button>
+                <div
+                  class="feature-diagram feature-diagram--real"
+                  aria-hidden="true"
+                  data-capture-theme="export"
+                  data-capture-accent="#0086C9"
+                >
+                  <picture class="real-app-capture"
+                    ><source
+                      type="image/avif"
+                      srcset="/assets/images/app-captures/export-v4.avif" />
+                    <img
+                      src="/assets/images/app-captures/export-v4.webp"
+                      alt="NIARIMの実際の書き出し画面"
+                      width="320"
+                      height="569"
+                      loading="lazy"
+                      decoding="async"
+                  /></picture>
                 </div>
                 <div class="spec-grid ruled-rows">
                   <div class="spec-item export-format-guide">
