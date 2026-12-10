@@ -142,9 +142,20 @@
       <div class="container page-sheet">
         <div class="about-hero page-sheet-head">
           <h1 data-i18n="faq.title">よくある質問</h1>
+          <nav
+            class="support-hub"
+            aria-label="サポート"
+            data-i18n-attr="aria-label:nav.support"
+          >
+            <a href="/help/" data-i18n="nav.help">使い方ガイド</a>
+            <a href="#faq-list" aria-current="page" data-i18n="nav.faq"
+              >よくある質問</a
+            >
+            <a href="/contact/" data-i18n="nav.contact">お問い合わせ</a>
+          </nav>
         </div>
         <div class="page-sheet-body">
-          <div class="faq-list reveal">
+          <div class="faq-list reveal" id="faq-list">
             <div class="faq-item">
               <button type="button" class="faq-question" aria-expanded="false">
                 <span data-i18n="faq.q1">NIARIMとは、どんなアプリですか？</span

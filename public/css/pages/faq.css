@@ -591,3 +591,43 @@ html
   display: grid;
   gap: 12px;
 }
+
+/* The guide, the FAQ (this page) and the contact form are one row under
+   the title, the current one underlined in the red pencil — the same
+   support hub as the guide and contact pages. */
+.support-hub {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 clamp(20px, 3vw, 32px);
+  margin: 1rem 0 0;
+}
+
+.support-hub a {
+  display: inline-flex;
+  min-height: 48px;
+  min-width: 44px;
+  align-items: center;
+  color: var(--ink-2);
+  font: 600 0.9375rem/1.4 var(--font-serif);
+  text-decoration: underline;
+  text-decoration-color: var(--rule-strong);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.35em;
+}
+
+.support-hub a:hover {
+  color: var(--ink);
+  text-decoration-color: var(--pencil);
+}
+
+.support-hub a[aria-current] {
+  color: var(--ink);
+  text-decoration-color: var(--pencil);
+  text-decoration-thickness: 2px;
+}
+
+.support-hub a:focus-visible {
+  outline: 2px solid var(--pencil-ink);
+  outline-offset: 3px;
+}
