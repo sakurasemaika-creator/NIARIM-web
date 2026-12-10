@@ -1275,3 +1275,64 @@ html:lang(ja)
 #main .help-feature-intro > .autofill-captures {
   filter: none;
 }
+
+/* The drawing guide shows two genuine NIARIM captures: the portrait
+   phone workspace and the landscape PC workspace. Keep each source image's
+   complete native frame visible at every viewport; never crop with cover. */
+#main .guide-feature-section--captures {
+  display: block;
+  width: 100%;
+  min-width: 0;
+}
+#main .guide-feature-section--captures > .guide-capture-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1000fr) minmax(0, 2845fr);
+  align-items: center;
+  gap: clamp(12px, 2vw, 28px);
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin: clamp(20px, 2.4vw, 28px) 0 0;
+}
+#main .guide-capture-pair > .guide-capture {
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+}
+#main .guide-capture-pair picture,
+#main .guide-capture-pair img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+#main .guide-capture-pair img {
+  object-fit: contain;
+  object-position: center;
+}
+#main .guide-capture-pair figcaption {
+  margin-top: 0.5rem;
+  color: var(--color-text-muted);
+  font-size: var(--fs-caption);
+  text-align: center;
+}
+#main .guide-feature-section--captures > .spec-grid {
+  width: 100%;
+  min-width: 0;
+  margin-top: var(--space-lg);
+}
+@media (max-width: 560px) {
+  #main .guide-feature-section--captures > .guide-capture-pair {
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(18px, 5vw, 28px);
+  }
+  #main .guide-capture-pair > .guide-capture--phone picture,
+  #main .guide-capture-pair > .guide-capture--phone img {
+    width: min(100%, 240px);
+    margin-inline: auto;
+  }
+  #main .guide-capture-pair > .guide-capture--pc picture,
+  #main .guide-capture-pair > .guide-capture--pc img {
+    width: 100%;
+  }
+}
