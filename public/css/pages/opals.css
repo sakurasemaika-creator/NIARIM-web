@@ -231,14 +231,18 @@ table {
 }
 
 #main.coins-main .section > .container > p:not(.coins-caution) {
-  max-width: var(--measure-text);
+  /* No measure cap on this page: the sections, ruled rows and sheets all
+     span the full container, so capping the text at about 511px in
+     Japanese left it wrapping at well under half the width with bare
+     paper to its right. */
+  max-width: none;
   margin: 0;
   color: var(--ink);
   font: 400 var(--fs-body) / 1.85 var(--font-sans);
 }
 
 #main.coins-main .section :is(.coins-caution, .coins-detail-note) {
-  max-width: var(--measure-text);
+  max-width: none;
   margin: 20px 0 0;
   color: var(--ink-2);
   font: 400 var(--fs-small) / 1.8 var(--font-sans);
@@ -248,6 +252,13 @@ table {
    only the space around them is set here. */
 #main.coins-main .ruled-rows {
   margin: clamp(28px, 3.5vw, 40px) 0 0;
+}
+
+/* The shared ruled rows cap their text at the body measure (site.css);
+   on this page the right column is far wider, so the text wrapped early
+   and left the rest of the row empty. Let it fill its column. */
+#main.coins-main .ruled-rows > * > :not(h3) {
+  max-width: none;
 }
 
 /* ---- Accordions (native details): the FAQ's rows — a white sheet with a
@@ -416,7 +427,7 @@ table {
 }
 
 #main .coins-catalog-head > p {
-  max-width: var(--measure-text);
+  max-width: none;
   margin: 0;
 }
 
@@ -440,7 +451,7 @@ table {
 }
 
 #main .coins-bundle-details p {
-  max-width: var(--measure-text);
+  max-width: none;
   margin: 12px 0 0;
   color: var(--ink);
   font: 400 var(--fs-body) / 1.85 var(--font-sans);
@@ -750,7 +761,7 @@ html:lang(ja) #main .coins-table :is(thead, tbody) th:first-child {
 }
 
 #main .coins-conversion-panel p {
-  max-width: var(--measure-text);
+  max-width: none;
   margin: 0;
   color: var(--ink-2);
   font: 400 var(--fs-body) / 1.85 var(--font-sans);
