@@ -4065,6 +4065,9 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "サポート",
       "nav.download": "ダウンロード",
       "faq.title": "よくある質問",
+      "nav.help": "使い方ガイド",
+      "nav.faq": "よくある質問",
+      "nav.contact": "お問い合わせ",
       "faq.q1": "NIARIMとは、どんなアプリですか？",
       "faq.a1":
         "NIARIMは、自分で描いた絵を自分の手で動かし、アニメーション作品として制作できるスマートフォン向けアプリです。",
@@ -4092,7 +4095,6 @@ export const PAGE_TRANSLATIONS = {
         '不具合の報告、機能のご要望、使い方についてのご質問は、<a href="/contact/">お問い合わせフォーム</a>からお送りください。',
       "support.notSolved":
         "解決しないときは、お問い合わせフォームからご連絡ください。",
-      "nav.contact": "お問い合わせ",
       "cta.title": "実際にアニメーションを つくってみよう！",
       "cta.body":
         "描きたいと思ったら今すぐにでも始められる。全フレーム手描きでもキーフレームアニメーションでもあなたのお好みで。納得するまでとことんこだわってあなただけのオリジナル作品をつくろう。完成したら作品広場でみんなにみてもらうことができます。逆に、他の人の作品をみることもできます。つくって、公開して、みつけよう。",
@@ -4103,8 +4105,6 @@ export const PAGE_TRANSLATIONS = {
       "footer.community": "コミュニティ",
       "nav.news": "お知らせ",
       "footer.support": "サポート",
-      "nav.help": "使い方ガイド",
-      "nav.faq": "よくある質問",
       "footer.accountDeletion": "アカウントの削除",
       "footer.legal": "規約・各種表記",
       "footer.privacy": "プライバシーポリシー",
@@ -4130,6 +4130,9 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "Support",
       "nav.download": "Download",
       "faq.title": "Frequently Asked Questions",
+      "nav.help": "Guide",
+      "nav.faq": "FAQ",
+      "nav.contact": "Contact",
       "faq.q1": "What kind of app is NIARIM?",
       "faq.a1":
         "NIARIM is a mobile app for creating animation from artwork you draw and move yourself.",
@@ -4157,7 +4160,6 @@ export const PAGE_TRANSLATIONS = {
         'To report a bug, request a feature, or ask how to use the app, please use the <a href="/contact/">contact form</a>.',
       "support.notSolved":
         "Still need help? Send us a message through the contact form.",
-      "nav.contact": "Contact",
       "cta.title": "Let’s actually make an animation!",
       "cta.body":
         "The moment you feel like drawing, you can start. Draw every frame by hand or use keyframe animation, whichever you prefer. Take it as far as you want and make an original work that is all yours. When it’s done, everyone can watch it in the Work Plaza, and you can watch other people’s works too. Make it, publish it, discover it.",
@@ -4168,8 +4170,6 @@ export const PAGE_TRANSLATIONS = {
       "footer.community": "Community",
       "nav.news": "News",
       "footer.support": "Support",
-      "nav.help": "Guide",
-      "nav.faq": "FAQ",
       "footer.accountDeletion": "Delete your account",
       "footer.legal": "Legal & Notices",
       "footer.privacy": "Privacy Policy",
@@ -4195,6 +4195,9 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "支持",
       "nav.download": "下载",
       "faq.title": "常见问题",
+      "nav.help": "使用指南",
+      "nav.faq": "常见问题",
+      "nav.contact": "联系我们",
       "faq.q1": "NIARIM 是一款怎样的应用？",
       "faq.a1":
         "NIARIM 是一款让你亲手绘制并让画面动起来、制作动画作品的手机应用。",
@@ -4219,7 +4222,6 @@ export const PAGE_TRANSLATIONS = {
       "faq.a7.html":
         '如需报告问题、提出功能建议或咨询使用方法，请填写<a href="/contact/">联系表单</a>。',
       "support.notSolved": "仍未解决？请通过联系表单与我们联系。",
-      "nav.contact": "联系我们",
       "cta.title": "一起来做一部动画吧！",
       "cta.body":
         "想画的时候，现在就能开始。全部帧手绘也好，关键帧动画也好，随你喜欢。尽情打磨到满意为止，做出只属于你的原创作品吧。完成后可以在作品广场让大家观看，也可以观看别人的作品。去创作，去发布，去发现。",
@@ -4230,8 +4232,6 @@ export const PAGE_TRANSLATIONS = {
       "footer.community": "社区",
       "nav.news": "最新消息",
       "footer.support": "支持",
-      "nav.help": "使用指南",
-      "nav.faq": "常见问题",
       "footer.accountDeletion": "删除账号",
       "footer.legal": "法律与相关信息",
       "footer.privacy": "隐私政策",
@@ -4256,6 +4256,9 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "支援",
       "nav.download": "下載",
       "faq.title": "常見問題",
+      "nav.help": "使用指南",
+      "nav.faq": "常見問題",
+      "nav.contact": "聯絡我們",
       "faq.q1": "NIARIM 是一款怎樣的應用程式？",
       "faq.a1":
         "NIARIM 是一款讓你親手繪製並讓畫面動起來、製作動畫作品的手機應用程式。",
@@ -4281,7 +4284,6 @@ export const PAGE_TRANSLATIONS = {
       "faq.a7.html":
         '如需回報問題、提出功能建議或詢問使用方法，請填寫<a href="/contact/">聯絡表單</a>。',
       "support.notSolved": "仍未解決嗎？請透過聯絡表單與我們聯繫。",
-      "nav.contact": "聯絡我們",
       "cta.title": "一起來做一部動畫吧！",
       "cta.body":
         "想畫的時候，現在就能開始。全部影格手繪也好，關鍵影格動畫也好，隨你喜歡。盡情琢磨到滿意為止，做出只屬於你的原創作品吧。完成後可以在作品廣場讓大家觀看，也可以觀看別人的作品。去創作，去發布，去發現。",
@@ -4292,8 +4294,6 @@ export const PAGE_TRANSLATIONS = {
       "footer.community": "社群",
       "nav.news": "最新消息",
       "footer.support": "支援",
-      "nav.help": "使用指南",
-      "nav.faq": "常見問題",
       "footer.accountDeletion": "刪除帳號",
       "footer.legal": "法律與相關資訊",
       "footer.privacy": "隱私權政策",
@@ -4319,6 +4319,9 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "지원",
       "nav.download": "다운로드",
       "faq.title": "자주 묻는 질문",
+      "nav.help": "이용 가이드",
+      "nav.faq": "자주 묻는 질문",
+      "nav.contact": "문의하기",
       "faq.q1": "NIARIM은 어떤 앱인가요?",
       "faq.a1":
         "NIARIM은 직접 그린 그림을 스스로 움직여 애니메이션 작품으로 만들 수 있는 스마트폰 앱입니다.",
@@ -4345,7 +4348,6 @@ export const PAGE_TRANSLATIONS = {
       "faq.a7.html":
         '오류 신고, 기능 요청, 사용법 관련 문의는 <a href="/contact/">문의 양식</a>을 이용해 주세요.',
       "support.notSolved": "해결되지 않았다면 문의 양식으로 연락해 주세요.",
-      "nav.contact": "문의하기",
       "cta.title": "실제로 애니메이션을 만들어 보자!",
       "cta.body":
         "그리고 싶다는 생각이 들면 지금 바로 시작할 수 있습니다. 모든 프레임을 손으로 그려도, 키프레임 애니메이션으로 만들어도 원하는 대로 고를 수 있습니다. 만족할 때까지 충분히 공들여 나만의 오리지널 작품을 만들어 보세요. 완성하면 작품 광장에서 모두에게 보여 줄 수 있고, 다른 사람의 작품도 볼 수 있습니다. 만들고, 공개하고, 발견하자.",
@@ -4356,8 +4358,6 @@ export const PAGE_TRANSLATIONS = {
       "footer.community": "커뮤니티",
       "nav.news": "소식",
       "footer.support": "지원",
-      "nav.help": "이용 가이드",
-      "nav.faq": "자주 묻는 질문",
       "footer.accountDeletion": "계정 삭제",
       "footer.legal": "약관 및 고지",
       "footer.privacy": "개인정보처리방침",
@@ -4383,6 +4383,9 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "Aide",
       "nav.download": "Télécharger",
       "faq.title": "Questions fréquentes",
+      "nav.help": "Guide",
+      "nav.faq": "FAQ",
+      "nav.contact": "Contact",
       "faq.q1": "Quel type d’application est NIARIM ?",
       "faq.a1":
         "NIARIM est une application mobile permettant de créer une animation à partir de dessins que vous réalisez et animez vous-même.",
@@ -4410,7 +4413,6 @@ export const PAGE_TRANSLATIONS = {
         'Pour signaler un problème, demander une fonctionnalité ou poser une question sur l’utilisation de l’application, utilisez le <a href="/contact/">formulaire de contact</a>.',
       "support.notSolved":
         "Le problème persiste ? Écrivez-nous via le formulaire de contact.",
-      "nav.contact": "Contact",
       "cta.title": "Passons à la pratique, créons une animation !",
       "cta.body":
         "Dès que l’envie de dessiner vous prend, vous pouvez commencer. Dessinez chaque image à la main ou animez par images clés, comme vous préférez. Peaufinez jusqu’à être satisfait et créez une œuvre originale bien à vous. Une fois terminée, tout le monde pourra la voir dans la Place des œuvres, et vous pourrez voir les œuvres des autres. Créez, publiez, découvrez.",
@@ -4422,8 +4424,6 @@ export const PAGE_TRANSLATIONS = {
       "footer.community": "Communauté",
       "nav.news": "Actualités",
       "footer.support": "Aide",
-      "nav.help": "Guide",
-      "nav.faq": "FAQ",
       "footer.accountDeletion": "Supprimer votre compte",
       "footer.legal": "Mentions légales",
       "footer.privacy": "Politique de confidentialité",
@@ -4449,6 +4449,9 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "Ayuda",
       "nav.download": "Descargar",
       "faq.title": "Preguntas frecuentes",
+      "nav.help": "Guía",
+      "nav.faq": "Preguntas frecuentes",
+      "nav.contact": "Contacto",
       "faq.q1": "¿Qué tipo de app es NIARIM?",
       "faq.a1":
         "NIARIM es una app móvil para crear animación a partir de dibujos que haces y mueves tú mismo.",
@@ -4476,7 +4479,6 @@ export const PAGE_TRANSLATIONS = {
         'Para informar de un error, solicitar una función o preguntar cómo usar la aplicación, utiliza el <a href="/contact/">formulario de contacto</a>.',
       "support.notSolved":
         "¿Sigues sin encontrar la solución? Escríbenos mediante el formulario de contacto.",
-      "nav.contact": "Contacto",
       "cta.title": "¡Vamos a hacer una animación de verdad!",
       "cta.body":
         "Cuando te den ganas de dibujar, puedes empezar enseguida. Dibuja cada fotograma a mano o usa animación por fotogramas clave, como prefieras. Cuida cada detalle hasta que te convenza y crea una obra original solo tuya. Cuando la termines, todos podrán verla en la Plaza de Obras, y tú también podrás ver las obras de los demás. Crea, publica, descubre.",
@@ -4487,8 +4489,6 @@ export const PAGE_TRANSLATIONS = {
       "footer.community": "Comunidad",
       "nav.news": "Noticias",
       "footer.support": "Ayuda",
-      "nav.help": "Guía",
-      "nav.faq": "Preguntas frecuentes",
       "footer.accountDeletion": "Eliminar tu cuenta",
       "footer.legal": "Información legal",
       "footer.privacy": "Política de privacidad",
@@ -6909,49 +6909,13 @@ export const PAGE_TRANSLATIONS = {
       "help.category.community": "コミュニティ",
       "help.category.premium": "プレミアム",
       "help.category.settings": "設定",
-      "featuresPage.eyebrow": "Features",
-      "featuresPage.title": "NIARIMでできること",
-      "featuresPage.lead":
-        "描く工程から、動かし、書き出すところまで。制作の全工程をNIARIMがサポートします。",
-      "featuresPage.nav.drawing": "描画",
-      "featuresPage.nav.animation": "アニメーション",
-      "featuresPage.nav.editing": "編集",
-      "featuresPage.nav.advanced": "作画支援",
-      "featuresPage.nav.audio": "音声",
-      "featuresPage.nav.save": "保存・共有",
-      "featuresPage.nav.workspace": "作業環境",
-      "featuresPage.nav.widget": "ウィジェット",
-      "featuresPage.nav.export": "書き出し",
+      "help.detailsHeading": "各機能の詳しい使い方",
       "featuresPage.drawing.title": "描画",
       "featuresPage.drawing.lead":
         "目的に合わせて選べる、複数のブラシと描画設定。",
-      "narrative.drawing.1.heading": "ブラシで描く・色を塗る",
-      "narrative.drawing.1.body":
-        "ペンで描く。消す。塗る。選ぶ。変形する。必要な道具を使い分けながら、一枚の絵を仕上げていけます。",
-      "narrative.drawing.2.heading": "ブラシの細かな設定",
-      "narrative.drawing.2.body":
-        "Gペンやペン、エアブラシなどのブラシを使い分けるだけでなく、ブラシそのものを細かく調整できます。",
-      "narrative.drawing.3.heading": "ブラシ設定",
-      "narrative.drawing.3.body":
-        "太さや不透明度はもちろん、フェードやストローク減衰、混色などを設定できます。水彩のように色をなじませたり、線の端をかすれさせたり。描き方に合わせて、自分好みの描き味に調整できます。",
-      "narrative.drawing.4.heading": "筆圧と傾きにも対応",
-      "narrative.drawing.4.body":
-        "板タブ・液晶タブレットでは筆圧や傾きを利用できます。筆圧カーブを調整すれば、弱い力でも太く描けるようにするなど、自分の手癖に合わせて描き心地を変えられます。対応するペンのボタンには、消しゴムやスポイトなどの操作を割り当てることもできます。",
-      "featuresPage.drawing.item1.title": "Gペン",
-      "featuresPage.drawing.item1.body": "強弱のついた、輪郭線に向いたペン。",
-      "featuresPage.drawing.item2.title": "ペン",
-      "featuresPage.drawing.item2.body": "均一な線を描ける、標準的なペン。",
-      "featuresPage.drawing.item3.title": "エアブラシ",
-      "featuresPage.drawing.item3.body":
-        "やわらかいグラデーションを表現できます。",
-      "featuresPage.drawing.item4.title": "ユーザーペン",
-      "featuresPage.drawing.item4.body": "自分好みの描き心地に調整できます。",
       "featuresPage.drawing.item5.title": "色選択・透明色",
       "featuresPage.drawing.item5.body":
         "自由な色選択と、透明色による消しゴム的な描画に対応。",
-      "featuresPage.drawing.item6.title": "不透明度",
-      "featuresPage.drawing.item6.body":
-        "ブラシの不透明度を細かく調整できます。",
       "featuresPage.drawing.item7.title": "ズーム・パン",
       "featuresPage.drawing.item7.body": "細部まで拡大して描き込めます。",
       "featuresPage.drawing.item8.title": "消しゴム",
@@ -6972,330 +6936,9 @@ export const PAGE_TRANSLATIONS = {
       "featuresPage.drawing.item13.title": "図形ツール",
       "featuresPage.drawing.item13.body":
         "直線・円・四角形など、きれいな図形をワンタッチで描けます。",
-      "featuresPage.drawing.item14.title": "ブラシの詳細設定",
-      "featuresPage.drawing.item14.body":
-        "フェード・ストローク減衰・混色・筆圧カーブなど、ブラシの描き味を細部までカスタマイズできます。",
       "featuresPage.drawing.item15.title": "素材のタグ検索",
       "featuresPage.drawing.item15.body":
         "ブラシ・トーン・スタンプには「線画」「塗り」「ぼかし」「アナログ風」「ドット絵」「網点」といったタグが付いており、名前を覚えていなくてもタグで絞り込んで探せます。キーワード検索とタグ検索はワンタップで切り替えられ、自作素材には自分でタグを付けられます。",
-      "featuresPage.animation.title": "アニメーション",
-      "featuresPage.animation.lead":
-        "フレームを重ね、タイムラインで動きを組み立てます。",
-      "narrative.animation.1.heading": "手描きアニメーションをつくろう！",
-      "narrative.animation.1.body":
-        "一枚ずつ絵を描いて、フレームを重ねる。オニオンスキンで前後のフレームを確認しながら、動きのつながりを調整する。タイムラインでフレームやシーンを整理し、音にタイミングを合わせて絵を動かす。描いた絵が動き出すところまで、NIARIMひとつで完結します。",
-      "narrative.animation.3.heading": "手描き以外のアニメーションも",
-      "narrative.animation.4.heading": "キーフレームで動かす",
-      "narrative.animation.4.body":
-        "レイヤーの位置・拡大縮小・回転をキーフレームで指定。キーフレームの間は自動で補間されるので、パーツを動かしたモーションアニメーションもつくれます。複数のレイヤーをグループ化して、一緒に動かすこともできます。カメラキーフレームを使えば、パンやズームなどのカメラワークも設定できます。",
-      "narrative.animation.5.heading": "画像や動画を使う",
-      "narrative.animation.5.body":
-        "画像や動画素材をタイムラインに配置して、手描きの絵と組み合わせられます。",
-      "narrative.animation.6.heading": "ストップモーションも",
-      "narrative.animation.6.body":
-        "画像をフレームとして並べれば、ストップモーションのような作品も制作できます。手描きアニメーションを中心に、さまざまな表現方法を組み合わせられます。",
-      "fd.projectName": "プロジェクト名",
-      "featuresPage.animation.item1.title": "フレーム",
-      "featuresPage.animation.item1.body":
-        "一枚ずつフレームを追加し、絵を積み重ねます。",
-      "featuresPage.animation.item2.title": "タイムライン",
-      "featuresPage.animation.item2.body":
-        "フレームだけでなく、画像・動画・音声・共通レイヤー・カメラキーフレームなどを一つのタイムラインで管理できます。シーンを分けて作品を整理することもできます。",
-      "featuresPage.animation.item3.title": "フレーム編集",
-      "featuresPage.animation.item3.body":
-        "任意のフレームを選び、描き直せます。",
-      "featuresPage.animation.item4.title": "アニメーションプレビュー",
-      "featuresPage.animation.item4.body":
-        "制作中の動きを、いつでも確認できます。",
-      "featuresPage.animation.item5.title":
-        "カメラワーク（キーフレームアニメーション）",
-      "featuresPage.animation.item5.body":
-        "XY移動・拡大・回転をキーフレームで指定すると、なめらかなカメラワークを自動で補間してくれます。レイヤー自体を描き直す必要はありません。",
-      "featuresPage.animation.item6.title": "レイヤーグループ",
-      "featuresPage.animation.item6.body":
-        "複数のレイヤーをグループ化すれば、1つのキーフレームでまとめて動かせます。",
-      "featuresPage.editing.title": "編集",
-      "featuresPage.editing.lead": "納得がいくまで描き直せる、編集の自由さ。",
-      "narrative.editing.1.heading": "フィルターと色調整",
-      "narrative.editing.1.body": "描いた後の調整も、NIARIMの中で。",
-      "narrative.editing.2.heading": "レイヤー",
-      "narrative.editing.2.body":
-        "線画・色・背景などを分けて管理できます。レイヤーフォルダで整理したり、クリッピングを使ってはみ出しを防いだり。レイヤーのブレンドモードも豊富に用意しています。乗算、スクリーン、オーバーレイ、加算、減算などを使って、光や影の表現をつくれます。",
-      "narrative.editing.3.heading": "編集をもっと自由に",
-      "narrative.editing.4.heading": "共通レイヤー",
-      "narrative.editing.4.body":
-        "複数のフレームやシーンで同じ内容を表示できるレイヤーです。背景などの固定された要素を毎フレーム描き直す必要がありません。キャラクターを共通レイヤーにして、口だけを通常レイヤーに分けることもできます。キャラクター本体はそのまま表示しながら、口だけをフレームごとに描き替えて口パクさせることも可能です。",
-      "narrative.editing.5.heading": "自動塗り",
-      "narrative.editing.5.body":
-        "線画をもとに、あらかじめ設定したパーツごとの色やトーンを使って自動で塗り分けます。同じキャラクターを何度も描く手描きアニメーションでは、色塗りの負担を大きく減らせます。グラデーションや縁取り、線画になじませる色トレスにも対応しています。※自動塗りは生成AIを使用した機能ではありません。設定したルールに基づいて色を塗り分けます。",
-      "fd.layerPanelTitle": "レイヤー",
-      "fd.newLayer": "新規レイヤー",
-      "fd.newFolder": "新規フォルダ",
-      "fd.addLayer": "追加",
-      "fd.importImage": "画像読み込み",
-      "fd.layer4": "レイヤー4（自動塗り・下書き）",
-      "fd.layer3": "レイヤー3（自動塗り）",
-      "fd.layer2": "レイヤー2（共通レイヤー）",
-      "fd.layer1": "レイヤー1",
-      "featuresPage.editing.item1.title": "レイヤーを分けて描き直せる",
-      "featuresPage.editing.item1.body":
-        "線画・色・背景などをレイヤーで分けておけば、色だけをやり直したいときも線画に手を加えずに調整できます。",
-      "featuresPage.editing.item2.title": "塗りつぶし",
-      "featuresPage.editing.item2.body": "囲まれた領域を素早く塗りつぶせます。",
-      "featuresPage.editing.item3.title": "許容値",
-      "featuresPage.editing.item3.body":
-        "塗りつぶし範囲の許容値を調整できます。",
-      "featuresPage.editing.item4.title": "レイヤー",
-      "featuresPage.editing.item4.body":
-        "要素ごとにレイヤーを分けて管理できます。",
-      "featuresPage.editing.item5.title": "共通レイヤー",
-      "featuresPage.editing.item5.body":
-        "背景など複数フレームで使い回したい絵を1枚にまとめておけば、変更がすべてのフレームへ自動的に反映されます。",
-      "featuresPage.editing.item6.title": "ブレンドモード",
-      "featuresPage.editing.item6.body":
-        "乗算・スクリーンなど、レイヤー同士の重なり方を変えて表現の幅を広げられます。",
-      "featuresPage.editing.item7.title": "クリッピング",
-      "featuresPage.editing.item7.body":
-        "下のレイヤーの形に合わせて、上のレイヤーの描画をその範囲だけに制限できます。",
-      "featuresPage.editing.item8.title": "自由変形・メッシュ変形",
-      "featuresPage.editing.item8.body":
-        "描いた絵を自由変形やメッシュ変形で、狙った形へ細かく調整できます。メッシュ変形では、最大10×10の格子を使って、レイヤーを自由に変形できます。",
-      "featuresPage.advanced.title": "作画支援ツール",
-      "featuresPage.advanced.lead": "作画から仕上げまで、一歩進んだツール群。",
-      "narrative.advanced.1.heading": "よく使う操作のまとめ方",
-      "narrative.advanced.2.heading": "早替えツール",
-      "narrative.advanced.2.body":
-        "よく使うブラシやツールの組み合わせを登録して、ボタン一つで切り替え。「線画用」「色塗り用」「仕上げ用」など、自分だけの作業環境をつくれます。",
-      "narrative.advanced.3.heading": "お気に入り",
-      "narrative.advanced.3.body":
-        "よく使うブラシやスタンプなどをお気に入りに登録。必要なものだけをすぐに呼び出せます。",
-      "narrative.advanced.4.heading": "カラーピッカー",
-      "narrative.advanced.4.body":
-        "HSVとRGBを切り替えて色を選択。よく使うカラーセットはパレットに保存できます。",
-      "narrative.advanced.5.heading": "トーン・スタンプの活用",
-      "narrative.advanced.6.heading": "トーン",
-      "narrative.advanced.6.body":
-        "トーンは色情報を持たないため、そのとき指定している色でトーンの模様を描画できます。網点やライン柄など、さまざまなパターンを組み合わせて作品を仕上げられます。",
-      "narrative.advanced.7.heading": "スタンプ",
-      "narrative.advanced.7.body":
-        "スタンプは画像そのものが色情報を持っています。そのため、カラーチップで指定している色に関係なく、スタンプ固有の色で描画されます。効果線や背景パターン、小物などを登録して、必要なときにすぐ配置できます。回転や拡大縮小にも対応しています。",
-      "narrative.advanced.8.heading": "ピクセルモード",
-      "narrative.advanced.8.body":
-        "ブラシ・フォント・スタンプにピクセルモードを適用できます。アンチエイリアスを取り除き、くっきりとしたドット絵風の表現に。スタンプをピクセルモードで加工して、ドット絵風の素材として使うこともできます。",
-      "narrative.advanced.9.heading": "描画フィルター",
-      "narrative.advanced.9.body":
-        "レイヤーごとにフィルターを適用できます。ぼかし、シャープ、アンシャープマスク、トーンカーブ、レベル補正、周辺減光、ノイズ、レトロアニメ、ブラウン管、モニター風、アニメ風加工、縁取り、ドット絵、魚眼レンズ、質感変更、背景馴染ませなど。さらに、眼鏡断層フィルターでは、レンズの度数によってレンズ越しの景色がどのように歪んで見えるかを再現できます。",
-      "narrative.advanced.10.heading": "演出フィルター",
-      "narrative.advanced.10.body":
-        "こちらはフレームやシーンごとに適用できる映像効果です。複数フレームをまとめて処理できるので、作品全体や一つのシーンに同じ演出を加えることもできます。ノイズや雨、モニター越しに見たような質感にするモニター風、ホログラムや金属のような光沢をまとわせる質感変更などの演出を重ねて、作品全体の雰囲気を仕上げられます。レイヤーを直接加工するなら描画フィルター。フレームやシーン全体を演出するなら演出フィルター。用途に合わせて使い分けられます。",
-      "fd.prevFrame": "前フレーム",
-      "fd.nextFrame": "次フレーム",
-      "featuresPage.advanced.item1.title": "オニオンスキン",
-      "featuresPage.advanced.item1.body":
-        "前後のフレームを半透明で表示。前の絵や次の絵を確認しながら描けるので、動きのつながりを確認しながら作画できます。表示枚数や色、透明度も調整できます。",
-      "featuresPage.advanced.item2.title": "トーン",
-      "featuresPage.advanced.item2.body":
-        "漫画のようなスクリーントーンを貼り付けられます。網点パターンで陰影やグラデーションを表現する機能で、素材そのものを配置するスタンプとは役割が異なります。",
-      "featuresPage.advanced.item3.title": "スタンプ",
-      "featuresPage.advanced.item3.body":
-        "よく使う素材をスタンプとして登録し、繰り返し配置できます。網点で陰影を表すトーンとは異なり、絵や模様そのものを配置する機能です。",
-      "featuresPage.advanced.item4.title": "定規",
-      "featuresPage.advanced.item4.body":
-        "直線・円・楕円の定規を使って、狙った線を安定して引けます。",
-      "featuresPage.advanced.item5.title": "テキスト",
-      "featuresPage.advanced.item5.body":
-        "セリフや文字要素を、フォントを選んで作品に配置できます。",
-      "featuresPage.advanced.item6.title": "フィルター",
-      "featuresPage.advanced.item6.body":
-        "エフェクト・色調補正などのフィルターで、仕上がりの質感を調整できます。",
-      "featuresPage.advanced.item7.title": "フォント管理",
-      "featuresPage.advanced.item7.body":
-        "同梱フォントに加え、設定画面から追加のフリーフォントを探して利用できます。",
-      "featuresPage.advanced.item8.title": "ウォーターマーク",
-      "featuresPage.advanced.item8.body":
-        "画像または文字のウォーターマークを作品に追加できます（プレミアム機能）。",
-      "featuresPage.advanced.item9.title": "ピクセルモード",
-      "featuresPage.advanced.item9.body":
-        "ドット絵のようなピクセル表現で作品を制作できるモードです。専用のドット絵パレットを作成・保存でき、描画時やドット絵フィルター適用時に選んで使えます。パレットは.niapixelpaletteファイルとして書き出し・読み込みでき、ほかの人と共有することもできます。",
-      "featuresPage.advanced.item10.title": "カラーピッカー",
-      "featuresPage.advanced.item10.body":
-        "色相・彩度・明度から、描画色を直感的に選べます。",
-      "featuresPage.advanced.item11.title": "早替えツール・お気に入り",
-      "featuresPage.advanced.item11.body":
-        "よく使うペン・ブラシ・サイズの組み合わせを登録しておき、ワンタップで順番に切り替えられます。",
-      "featuresPage.advanced.item12.title": "描画フィルターと演出フィルター",
-      "featuresPage.advanced.item12.body":
-        "レイヤーに直接適用する「描画フィルター」と、開始・終了フレームを指定してシーン単位・複数フレームまとめての一括適用のどちらにも対応する「演出フィルター」の2種類を搭載。ぼかし・色調補正・グロー・雨・フィルムのような粒状ノイズなど、映像的な演出を重ねられます。",
-      "featuresPage.audio.title": "音声",
-      "featuresPage.audio.lead": "作品に音を添える、基本的な音声機能。",
-      "narrative.audio.1.heading": "音にタイミングを合わせて絵を動かす",
-      "narrative.audio.1.body":
-        "音声をタイムラインに配置して、音量やフェードイン・フェードアウトを調整できます。音声クリップには波形が薄く重ねて表示されるため、音の強弱を見ながら配置を調整できます。さらにタイムスタンプを打てば、音に合わせた口パクや動きのタイミングを確認する目印として使えます。",
-      "fd.audioClip": "音声クリップ",
-      "fd.volume": "音量",
-      "featuresPage.audio.item1.title": "音声の追加",
-      "featuresPage.audio.item1.body": "作品に音声ファイルを追加できます。",
-      "featuresPage.audio.item2.title": "音量",
-      "featuresPage.audio.item2.body": "音量を調整できます。",
-      "featuresPage.audio.item3.title": "開始フレーム",
-      "featuresPage.audio.item3.body":
-        "音声を再生し始めるフレームを指定できます。",
-      "featuresPage.audio.item4.title": "フェードイン・フェードアウト",
-      "featuresPage.audio.item4.body":
-        "音声の始まりと終わりを滑らかに調整できます。",
-      "featuresPage.audio.item5.title": "タイムスタンプ",
-      "featuresPage.audio.item5.body":
-        "特定のフレームにコメント付きの目印を打てます。音に合わせた口パクや動きのタイミングを確認する目印として使えます。",
-      "featuresPage.audio.item6.title": "波形表示",
-      "featuresPage.audio.item6.body":
-        "音声クリップに波形が薄く重ねて表示され、音の強弱を見ながらタイムライン上の配置を調整できます。",
-      "featuresPage.save.title": "保存・データ管理",
-      "featuresPage.save.lead":
-        "作品を守り、育て、別の端末へも届ける。柔軟な保存のしくみ。",
-      "narrative.save.1.heading": "軽量なプロジェクト管理",
-      "narrative.save.1.body":
-        "アニメーション制作では、フレーム数やレイヤー数が増えるほどデータも大きくなります。NIARIMでは、長く制作を続けられるようにさまざまな軽量化の仕組みを用意しています。",
-      "narrative.save.2.heading": "品質設定",
-      "narrative.save.2.body":
-        "低品質・中品質・高品質から選べるだけでなく、カスタム設定にも対応。保存方式やUndo回数、オニオンスキン、傾き検知など、端末の容量やスペックに合わせて細かな項目を調整できます。「容量を優先したい」「動作を軽くしたい」「Undoをもっと残したい」そんな使い方に合わせて、自分の環境を調整できます。",
-      "narrative.save.3.heading": "自動保存",
-      "narrative.save.3.body":
-        "編集を始めると前回の作業を開きます。作品ファイルが壊れている場合は、自動保存から復旧します。",
-      "narrative.save.4.heading": "セーブスロット",
-      "narrative.save.4.body": "重要な状態を自分で選んで保存。",
-      "narrative.save.5.heading": "セーブツリー",
-      "narrative.save.5.body":
-        "保存した状態から枝分かれして別の制作パターンを試せます。「この時点に戻って、別の展開を試したい」そんなときにも便利です。",
-      "narrative.save.6.heading": "別の端末への移行",
-      "narrative.save.6.body":
-        "別の端末へ移したり、ほかの人へ渡したりする場合は、プロジェクトを.niashare形式で書き出します。プロジェクト本体は常に含まれます。画像・動画・音声・フォントは、書き出すときに種類ごとに含めるかを選べます。受け取ったファイルは、自分のプロジェクトとして複製して使えます。",
-      "narrative.save.7.heading": "設定と制作環境の引き継ぎ",
-      "narrative.save.7.body":
-        ".niatraでアプリ環境を移行。新しい端末へ乗り換えるときは、.niatra形式の引き継ぎ機能が使えます。設定や素材だけでなく、ブラシ・自動塗り設定・テーマ・パレットなどをまとめて移行できるほか、制作中のプロジェクトも任意で選んで含められます。引き継ぎたい項目はチェックボックスから個別に選択できます。",
-      "narrative.save.8.body":
-        "作品を渡すなら.niashare。制作環境を引き継ぐなら.niatra。用途に合わせて使い分けられます。",
-      "fd.saveSlotsLabel": "セーブスロット（最大10）",
-      "fd.slot1": "スロット 1",
-      "fd.slot2": "スロット 2",
-      "fd.saveTreeLabel": "セーブツリー（保存数の制限なし）",
-      "fd.treeNode1": "初稿",
-      "fd.treeNode2": "線画修正",
-      "fd.treeNode3b": "配色B",
-      "fd.treeNode3a": "配色A",
-      "featuresPage.save.item1.title": "自動保存",
-      "featuresPage.save.item1.body":
-        "自動保存と手動保存は保存データの一覧で切り替えられます。作品ファイルが破損した場合は、読み込める最新の自動保存から復旧します。",
-      "featuresPage.save.item2.title": "セーブスロット",
-      "featuresPage.save.item2.body":
-        "決まった数のスロットに保存し、好きなタイミングで呼び出せます。",
-      "featuresPage.save.item3.title": "セーブツリー",
-      "featuresPage.save.item3.body":
-        "保存回数の制限なく、枝分かれした履歴として制作過程を残せます。",
-      "featuresPage.save.item4.title": "作品を共有（.niashare）",
-      "featuresPage.save.item4.body":
-        "使用した素材・フォントも一緒に書き出せる共有ファイル形式で、別の端末でもそのまま開けます。",
-      "featuresPage.save.item5.title": "環境を引き継ぐ（.niatra）",
-      "featuresPage.save.item5.body":
-        "設定・ブラシ・トーン・スタンプ・オートフィルプリセット・テーマ・パレット（カラーピッカー・ドット絵専用）など、選んだ項目だけをまとめて別端末へ移行できます。制作中のプロジェクトも任意で選んで含められます。",
-      "featuresPage.workspace.title": "作業環境",
-      "featuresPage.workspace.lead":
-        "利き手や操作スタイルに合わせて、UIそのものをカスタマイズできます。",
-      "narrative.workspace.1.heading": "自分好みの作業画面",
-      "narrative.workspace.2.heading": "テーマ・外観設定",
-      "narrative.workspace.2.body":
-        "アプリ全体のテーマや差し色を自分好みにカスタマイズできます。毎日使うアプリだからこそ、自分が使いやすい見た目に。",
-      "narrative.workspace.3.heading": "ワークスペース設定",
-      "narrative.workspace.3.body":
-        "PC・DeXモードへの切り替えや、作業環境に合わせた設定を用意。左利きモードにも対応しています。※左利きモードはPC・DeXモードのみの機能です。",
-      "narrative.workspace.4.heading": "ジェスチャー設定",
-      "narrative.workspace.4.body":
-        "2本指タップ、3本指タップ、スワイプ、長押しなどにUndo・Redo・フレーム移動・スポイトなどの操作を割り当てられます。よく使う操作を自分の手に合わせてカスタマイズできます。",
-      "fd.leftHandedMode": "左手モード",
-      "fd.gestureTwoTap": "二本指タップ",
-      "fd.gestureUndo": "元に戻す",
-      "fd.gestureThreeTap": "三本指タップ",
-      "fd.gestureRedo": "やり直す",
-      "fd.gestureTwoSwipe": "二本指スワイプ",
-      "fd.gestureFrameMove": "フレーム移動",
-      "fd.gestureLongPress": "長押し",
-      "fd.gestureEyedropper": "スポイト",
-      "featuresPage.workspace.item1.title": "ワークスペース",
-      "featuresPage.workspace.item1.body":
-        "左手モードやPC・DeXモードなどの設定をまとめて名前を付けて保存でき、アニメ用・線画用・背景用など、用途ごとに切り替えられます。",
-      "featuresPage.workspace.item2.title": "左手モード",
-      "featuresPage.workspace.item2.body":
-        "左利きの方でも操作しやすいよう、UIのレイアウトを反転できます。※ツールバーが画面下部に固定されるスマートフォンモードでは、この設定は使用できません。",
-      "featuresPage.workspace.item3.title": "ジェスチャー設定",
-      "featuresPage.workspace.item3.body":
-        "二本指タップ・三本指タップ・二本指スワイプ・長押しなどに、元に戻す・やり直す・フレーム移動・スポイトといった操作を割り当てられます。",
-      "featuresPage.workspace.item4.title": "テーマ・外観",
-      "featuresPage.workspace.item4.body":
-        "パステル調やくすみカラーなど、多彩なプリセットを収録。それだけでなく、アクセントカラーから文字色・パネル背景・選択色・更新マークまで、アプリのほぼすべての色をカラーピッカーで自由に組み合わせ、自分だけのテーマに編集できます。",
-      "featuresPage.widget.title": "ホーム画面ウィジェット",
-      "featuresPage.widget.lead":
-        "自分の作品を、スマホのホーム画面に置いておけます。",
-      "narrative.widget.1.heading": "作品をホーム画面に表示",
-      "narrative.widget.1.body":
-        "NIARIMのウィジェットは、表示する作品もフレームも背景色も自分で決められます。自分の描いた1コマがホーム画面にあること自体が、続きを描く理由になります。",
-      "narrative.widget.2.heading": "表示するフレームまで自分で選ぶ",
-      "narrative.widget.2.body":
-        "作品を選び、シーンを選び、その中の1フレームを選ぶ——という流れで表示内容を決めます。フレーム選択画面には実際に合成したプレビューが並ぶので、書き出さなくても仕上がりのまま選べます。",
-      "narrative.widget.3.heading": "ウィジェットのカラー設定",
-      "narrative.widget.3.body":
-        "「作品をつくる」「作品広場」の2種類は、背景色をアプリのテーマに合わせるか、好きな色を自分で決めるかを選べます。色は種類ごとに独立しているので、3種を並べて置いても一目で見分けられます。",
-      "fd.widgetLaunch": "起動画面",
-      "fd.widgetFrameLabel": "3枚目のフレーム",
-      "fd.widgetCreate": "作品をつくる",
-      "fd.widgetColorTheme": "テーマに合わせる",
-      "fd.widgetPlaza": "作品広場",
-      "fd.widgetColorCustom": "色を選ぶ",
-      "featuresPage.widget.item1.title": "起動画面ウィジェット",
-      "featuresPage.widget.item1.body":
-        "タップするとNIARIMが起動します。見た目は、アプリのテーマの色・選んだ色・好きな作品のフレーム1枚から選べます。",
-      "featuresPage.widget.item2.title": "作品をつくるウィジェット",
-      "featuresPage.widget.item2.body":
-        "タップすると「新規プロジェクト」画面が開きます。見た目は、アプリのテーマの色・選んだ色・好きな作品のフレーム1枚から選べます。",
-      "featuresPage.widget.item3.title": "作品広場ウィジェット",
-      "featuresPage.widget.item3.body":
-        "タップすると「作品広場」が開きます。見た目は、アプリのテーマの色・選んだ色・好きな作品のフレーム1枚から選べます。",
-      "featuresPage.widget.item4.title": "静止画で表示",
-      "featuresPage.widget.item4.body":
-        "ホーム画面ウィジェットは動画を再生できないため、選んだ作品の1コマを静止画として表示します。ウィジェットの追加自体はホーム画面の長押しから行ってください。",
-      "featuresPage.export.title": "書き出し",
-      "featuresPage.export.lead": "完成した作品を、動画として届けます。",
-      "narrative.export.1.heading": "作品の投稿・共有",
-      "narrative.export.1.body":
-        "完成した動画は、使い道に合わせて4つの形式から選んで書き出せます。1コマを画像にしたいときは、タイムラインからPNGまたはJPEGで保存できます。",
-      "fd.sectionPreset": "プリセット",
-      "fd.presetStandard": "標準",
-      "fd.presetHighQuality": "高画質",
-      "fd.presetCustom": "カスタム",
-      "fd.sectionFormat": "形式",
-      "fd.formatMp4Subtitle": "完成した動画を投稿・共有する",
-      "fd.formatGifSubtitle": "音のない短いアニメをくり返し再生する",
-      "fd.formatWebm": "透過WebM",
-      "fd.formatWebmSubtitle": "背景を透明にして、別の映像に重ねる",
-      "fd.formatAviSubtitle":
-        "AVI対応の編集ソフトで使う（Motion JPEG・背景あり）",
-      "fd.exportStart": "書き出し開始",
-      "featuresPage.export.item1.title": "解像度",
-      "featuresPage.export.item1.body":
-        "最大1920×1920までの解像度で書き出せます。",
-      "featuresPage.export.item2.title": "縦横比",
-      "featuresPage.export.item2.body": "縦横比を自由に設定できます。",
-      "featuresPage.export.item3.title": "書き出した作品の保存先と共有",
-      "featuresPage.export.item3.body":
-        "書き出した作品はホームの「作品一覧」でプロジェクト名から探せます。写真アプリに保存したり、ほかのアプリで開いたりするには「共有」を選んでください。",
-      "featuresPage.export.item4.title": "書き出し形式",
-      "featuresPage.export.item4.body":
-        "MP4・WebM・GIF・AVIに対応。透過WebMなら、背景を透明にしたアニメーション素材として利用できます。",
-      "featuresPage.export.item5.title": "制作・書き出し時間の上限",
-      "featuresPage.export.item5.body":
-        "無料では1作品90秒まで。プレミアムまたは最大尺の特典で、最長2時間まで制作・書き出しできます。特典がない場合も、長い作品の先頭90秒を書き出せます。作品数に上限はありません。",
-      "featuresPage.export.item6.title": "静止画書き出し",
-      "featuresPage.export.item6.body":
-        "タイムラインから、現在表示中のフレーム1枚をPNGまたはJPEGで保存できます。",
-      "help.detailsHeading": "各機能の詳しい使い方",
       "help.entry0.title": "基本の操作（タップ・長押し・スワイプ）",
       "help.entry0.desc":
         "ツールバーのアイコンはシングルタップでそのツールに切り替わります。同じアイコンを長押し、または上にスワイプすると詳細設定が開きます。ペンならブラシ・トーン・スタンプ・投げ縄塗りの切り替え、バケツならベタ塗りとトーン塗りの切り替え、選択ツールなら矩形・投げ縄・自動選択の切り替え、指ツールならぼかしとモザイクの切り替え、早替えツールなら登録内容の編集が、それぞれ長押し・上スワイプの先にあります。アイコンのダブルタップでは、そのツールの短い説明が画面下に出ます。\nキャンバスでは、2本指でつまむと拡大縮小、2本指でなぞると移動、2本指のタップで元に戻す、3本指のタップでやり直しです。画面の左右の端をダブルタップすると、前後のフレームへ移動します。\nマウスやペンタブレットを繋いでいる場合は、ホイールで拡大縮小、中ボタンのドラッグで移動できます。",
@@ -7380,6 +7023,26 @@ export const PAGE_TRANSLATIONS = {
       "help.entry72.title": "傾き検知",
       "help.entry72.desc":
         "対応スタイラスの傾き情報を使って、筆先を寝かせたときに線を太く・薄くするなど、実際の筆記具に近い描き心地を再現する設定です。パフォーマンス設定からON/OFFを切り替えられます。",
+      "featuresPage.advanced.title": "作画支援ツール",
+      "featuresPage.advanced.lead": "作画から仕上げまで、一歩進んだツール群。",
+      "featuresPage.advanced.item1.title": "オニオンスキン",
+      "featuresPage.advanced.item1.body":
+        "前後のフレームを半透明で表示。前の絵や次の絵を確認しながら描けるので、動きのつながりを確認しながら作画できます。表示枚数や色、透明度も調整できます。",
+      "featuresPage.advanced.item4.title": "定規",
+      "featuresPage.advanced.item4.body":
+        "直線・円・楕円の定規を使って、狙った線を安定して引けます。",
+      "featuresPage.advanced.item5.title": "テキスト",
+      "featuresPage.advanced.item5.body":
+        "セリフや文字要素を、フォントを選んで作品に配置できます。",
+      "featuresPage.advanced.item7.title": "フォント管理",
+      "featuresPage.advanced.item7.body":
+        "同梱フォントに加え、設定画面から追加のフリーフォントを探して利用できます。",
+      "featuresPage.advanced.item8.title": "ウォーターマーク",
+      "featuresPage.advanced.item8.body":
+        "画像または文字のウォーターマークを作品に追加できます（プレミアム機能）。",
+      "featuresPage.advanced.item9.title": "ピクセルモード",
+      "featuresPage.advanced.item9.body":
+        "ドット絵のようなピクセル表現で作品を制作できるモードです。専用のドット絵パレットを作成・保存でき、描画時やドット絵フィルター適用時に選んで使えます。パレットは.niapixelpaletteファイルとして書き出し・読み込みでき、ほかの人と共有することもできます。",
       "help.entry30.title": "定規",
       "help.entry30.desc":
         "直線・円・楕円・パース定規（消失点を使った透視図法用の定規）など、フリーハンドでは描きにくい正確な線を補助するための機能です。配置した定規に沿ってペン先が自動でスナップするため、定規なしでは難しい奥行きのある構図も描きやすくなります。定規はハンドルを操作して移動・回転・サイズ変更ができます。魚眼パースは、レンズの縁の円の中で横・縦の線が弧を描き、奥行きの線が中心へ集まる5点の曲線透視です。描き始めた向きに合う線に沿って描け、ハンドルで中心の移動・半径（円の右の丸）・傾き（円の上の丸）を変えられます。",
@@ -7398,8 +7061,16 @@ export const PAGE_TRANSLATIONS = {
       "help.entry47.title": "描画フィルター",
       "help.entry47.desc":
         "選択中のレイヤーに直接適用するフィルターです（演出フィルターがタイムライン全体・シーン単位に適用されるのに対し、描画フィルターはレイヤー単位）。ガウスぼかし・レンズぼかし・アニメ風加工・トーンカーブ・レベル補正・縁取り・シャープ・アンシャープマスク・周辺減光・レトロアニメ・ブラウン管・二値化・魚眼レンズ・色収差・眼鏡断層・ドット絵・質感変更フィルター・背景馴染ませ・墨溜まり・自動線画・プリズム・色反転・モザイク・ノイズ・球体陰影・水彩境界・モニター風の27種類が用意されています。水彩境界は作業レイヤーの塗った所の縁にだけ色を溜めて濃くし、乾いた水彩のようにします（縁より内側は塗ったときのままです。「色の境目にも付ける」で、隣り合う色の境目にも縁が付きます）。モニター風は絵をモニター越しに見たような質感にします。「画素の大きさ」が小さいとパソコンやテレビの細かい画素、大きいとライブ会場の大型LEDビジョンの丸い粒になります。「見る距離」が近いほど粒とすき間がくっきり見え、遠いほど粒がなじんで明るい所の光が広がります。アニメ風加工は色数を減らし、隣どうしの色の差が「色の違いの閾値」以上の境目に「境界線の太さ」の線を暗い側へ引きます（線画の線は太りません）。プリズムは、レイヤーに描いた形ごとに虹の6色（赤・緑・水色・青・紫・赤）で塗ってぼかし、合成モードを「覆い焼き（リニア）」にします。暗い色の細い葉のような形を別のレイヤーに描いてから使うと、絵の上に淡い虹の光の筋が入ります（「ぼかし量」は一般的なガウスぼかしと同じ尺度）。球体陰影は、楕円の光の内側を光色、外側を影色で、描いてあるところにだけ重ねます（光の位置・大きさはキャンバス上でもドラッグできます）。縁取りは元のレイヤーを書き換えず、縁どった内容だけを新規レイヤーへ描画します。眼鏡断層フィルターは、パネルの「ペン」「バケツ」でキャンバスに塗った範囲（「消しゴム」で修正）だけに、強い眼鏡レンズのような局所的な歪みをかけられます（選択範囲・選択レイヤーがあればその範囲から始まります）。キャンバスで選択範囲を作ってあると、描画フィルターはその中だけに適用されます。ドット絵は配色方式（色を指定しない・色を指定する・色数を指定する・パレットから選ぶ）も選べます。色を限るときは、1色では元の色から遠い所を、使える色のうち2〜3色を規則正しく並べて（ディザリング）元の色に近づけます。輪郭の所は混ぜずにくっきり保ちます。色数を指定すると、絵の多くを占める色から選ばれます。ディザリングはスイッチでオン・オフでき、オフにすると最も近い1色で塗ります。大きさは「ブロックサイズを指定」（1〜100の100段階）と「ドット数を指定」（横・縦のドット数のスライダー。左端で1、右端でキャンバスの画素数）を切り替えられ、縦横比を保ったまま横と縦が一緒に変わります。どちらの指定も連動します。どちらも正方形のドットのまま半透明の縁を作りません。 自動線画では適用前の一時的なベクター制御点を直接編集できます。点をドラッグするとその点だけを移動します。「適用」の右の「制御点追加」を選んで線をタップすると制御点を追加、「制御点削除」を選んで点をタップすると削除できます（どちらも選んでいないときに点をタップすると、確認してから削除します）。編集した形状がそのまま適用結果になり、制御点の移動・追加・削除もフィルター編集の元に戻す・やり直すで1つずつ戻せます。 トーンカーブは曲線の何もない所をタップすると点を追加、点をドラッグで移動、長押しで削除でき、R・G・Bの色ごとのカーブはRGBのカーブの後にかかります。レベル補正もR・G・Bごとに調整でき、ガンマで中間の明るさを変えられます。縁取りは「内側への食い込み」で元の輪郭の内側まで縁を広げられ、縁取りの新規レイヤーは元のレイヤーの直下に作られます。色収差は、ずれをX（横）・Y（縦）・Z（中心から外向き）へどれだけ振り分けるかを指定できます。魚眼レンズの中心と半径は、キャンバス上の＋と円のつまみをドラッグしても変えられます。周辺減光はキャンバス全体の四隅をぼんやり暗くします（描いていない透明な所にも影がかかります）。「範囲」で四隅から中心へ向かってどこまで暗くするか、「濃さ」で四隅の暗さを調整できます。眼鏡断層は本物の度の強い眼鏡のように、レンズ越しの景色をレンズの中心へ向かって一様に縮め（負の値・近視用）、または広げ（正の値・遠視用）、レンズの縁で輪郭が段になってずれます。墨溜まりは線が「最大角度」以下で出会う所（初期値の90°では鋭角と直角：V字・交差の狭い側・T字・四角い角など）の角の内側にだけ溜まり、それより広い角には溜まりません。出会う点で線の縁から「中央の太さ」、そこから「範囲」の端に向かってまっすぐ細くなって、端で0pxになり、なめらかにとがって消えます。「中央の太さ」を大きくしても、両側の墨溜まりの端どうしを結ぶ直線より外へはふくらまず、いちばん太くても中央は平らになります。範囲の途中で線が途切れているときは、その線ではそこを終点として0pxまで細くなります（線ごとに長さが変わります）。そのときも2つの墨溜まりは角の真ん中で、どちらの線からも同じ太さで出会います（長い方の線の墨溜まりは、そこから範囲の端まで細くなります）。自動線画は下描きの線の中心をなぞって細い線にします。近くに並んだ線も間が少しでも空いていれば2本のまま描き、線の中の小さな白い点（かすれ）だけを埋めます。2本の線が近づいてくっついている所は、真ん中に1本の線を引くのではなく、下描きと同じように2本の線が徐々に近づいて合わさります。線が交差したり重なったりしている所も、下描きのとおりにそれぞれの線がそのまま続きます（交点で折れ曲がったり、重なった2本が1本に融けたりしません）。斜めに浅く交わる線もまっすぐ交差したまま続き、触れ合うだけの線（頭に沿って描いた髪の輪郭など）は、それぞれ自分の側を通る別々の線のままです。目のような点は塗りつぶした点のまま描きます。「対象ラフ線幅」より短い枝分かれは描きません。「入り抜き」はスイッチでオン・オフでき、オフにすると線の端まで同じ太さになります。背景馴染ませは、背景の光と影を合成モード「ハードライト」で重ねます（影の色は黒や灰色ではなく、背景の影の部分の色を暗くしたもの）。周りの色は「オーバーレイ」で全体に重ねて色の方向を合わせ、下からの照り返しや周りからの反射は「スクリーン」で、ネオンのような強い有色光は「加算・発光」で輪郭に入れます。「明るさ・色みを背景に合わせる」は、描いた色が背景より明るすぎたり鮮やかすぎたりする所を背景の範囲へ寄せ、暗い所・中間・明るい所をそれぞれ背景の同じ明るさの色みへ寄せます（線画の黒はそのまま）。「ぼかし具合」は色を拾う背景をぼかす量です。",
+      "featuresPage.editing.title": "編集",
+      "featuresPage.editing.lead": "納得がいくまで描き直せる、編集の自由さ。",
       "fd.autofill.before": "自動塗りの前（パーツごとのレイヤーに描いた線）",
       "fd.autofill.result": "自動塗りのあと",
+      "featuresPage.editing.item3.title": "許容値",
+      "featuresPage.editing.item3.body":
+        "塗りつぶし範囲の許容値を調整できます。",
+      "featuresPage.editing.item8.title": "自由変形・メッシュ変形",
+      "featuresPage.editing.item8.body":
+        "描いた絵を自由変形やメッシュ変形で、狙った形へ細かく調整できます。メッシュ変形では、最大10×10の格子を使って、レイヤーを自由に変形できます。",
       "help.entry20.title": "レイヤー",
       "help.entry20.desc":
         "1枚のキャンバスを複数の透明な「層」に分けて描画できる仕組みです。線画・色塗り・背景などを別々のレイヤーに分けて描くことで、後から色だけをやり直したり、線画を消さずに背景を差し替えたりできます。画面上では上に重なっているレイヤーほど手前に表示されます。各レイヤー行のアイコンからワンタップで削除・下のレイヤーとの結合ができ、レイヤーパネル上部のアイコンから表示中の全レイヤーを一括結合することもできます。",
@@ -7427,6 +7098,23 @@ export const PAGE_TRANSLATIONS = {
       "help.entry27.title": "グラデーション塗り（自動塗り設定）",
       "help.entry27.desc":
         "自動塗り設定の各パーツには単色だけでなくグラデーションも設定できます。ドラッグで移動できる対称ハンドルにより、直感的にグラデーションの範囲・角度を調整できます。 各パーツには「指定色で縁取り」も設定できます。チェックを入れると、塗り範囲の一番外側（線画に接する部分）に指定した色・太さのラインが引かれます。縁取り色はカラーピッカーで自由に選べ、太さはスライダー・±ボタン・数値タップでの直接入力のいずれでも調整できます。設定項目のすぐ上にプレビューが表示されるため、実際に自動塗りを実行する前に色と太さを確認できます。",
+      "featuresPage.animation.title": "アニメーション",
+      "featuresPage.animation.lead":
+        "フレームを重ね、タイムラインで動きを組み立てます。",
+      "featuresPage.animation.item2.title": "タイムライン",
+      "featuresPage.animation.item2.body":
+        "フレームだけでなく、画像・動画・音声・共通レイヤー・カメラキーフレームなどを一つのタイムラインで管理できます。シーンを分けて作品を整理することもできます。",
+      "featuresPage.animation.item3.title": "フレーム編集",
+      "featuresPage.animation.item3.body":
+        "任意のフレームを選び、描き直せます。",
+      "featuresPage.animation.item4.title": "アニメーションプレビュー",
+      "featuresPage.animation.item4.body":
+        "制作中の動きを、いつでも確認できます。",
+      "featuresPage.audio.title": "音声",
+      "featuresPage.audio.lead": "作品に音を添える、基本的な音声機能。",
+      "featuresPage.audio.item3.title": "開始フレーム",
+      "featuresPage.audio.item3.body":
+        "音声を再生し始めるフレームを指定できます。",
       "help.entry28.title": "シーン操作",
       "help.entry28.desc":
         "タイムラインのシーンタブでは、シーンの追加・複製・削除・名前変更・並び替えができます。複数選択モードにすると複数シーンをまとめて移動・複製・削除することも可能です。",
@@ -7466,6 +7154,15 @@ export const PAGE_TRANSLATIONS = {
       "help.entry50.title": "レイヤーグループ（複数パーツをまとめて動かす）",
       "help.entry50.desc":
         "複数のレイヤーをまとめて1つのキーフレームストリームで動かす機能です。例えば「腕」が肌・袖の2枚の自動塗りパーツで構成されている場合、この2枚をグループ化しておけば、1回のキーフレーム操作でまとめて動かせます。レイヤーパネルで複数選択（チェックボックス）した状態で下部バーの「グループ化」アイコンから作成します。グループの動きは各レイヤー自身のキーフレーム（設定されていれば）に重ねて適用されるため、グループ全体の動き＋個別レイヤーの微調整、という組み合わせも可能です。1つのレイヤーは同時に1つのグループにのみ所属できます。",
+      "featuresPage.save.title": "保存・データ管理",
+      "featuresPage.save.lead":
+        "作品を守り、育て、別の端末へも届ける。柔軟な保存のしくみ。",
+      "featuresPage.save.item2.title": "セーブスロット",
+      "featuresPage.save.item2.body":
+        "決まった数のスロットに保存し、好きなタイミングで呼び出せます。",
+      "featuresPage.save.item3.title": "セーブツリー",
+      "featuresPage.save.item3.body":
+        "保存回数の制限なく、枝分かれした履歴として制作過程を残せます。",
       "help.entry52.title": "自動保存",
       "help.entry52.desc":
         "編集中の内容を自動で記録し、最大3件残します。作品ファイルが壊れている場合は、読み込める最新の自動保存から自動で復旧します。保存データの一覧では、自動保存と手動保存（セーブスロット・セーブツリー）を切り替えて、読み込むデータを選べます。",
@@ -7496,8 +7193,28 @@ export const PAGE_TRANSLATIONS = {
       "help.entry67.title": "プロジェクト詳細画面",
       "help.entry67.desc":
         "プロジェクト名・サムネイル・お気に入り登録・使用する自動塗り設定の絞り込みなど、プロジェクト単位の設定をまとめて確認・編集できる画面です。セーブツリーへの入り口もここにあります。",
+      "featuresPage.export.title": "書き出し",
+      "featuresPage.export.lead": "完成した作品を、動画として届けます。",
+      "featuresPage.export.item4.title": "書き出し形式",
+      "fd.formatMp4Subtitle": "完成した動画を投稿・共有する",
+      "fd.formatGifSubtitle": "音のない短いアニメをくり返し再生する",
+      "fd.formatWebm": "透過WebM",
+      "fd.formatWebmSubtitle": "背景を透明にして、別の映像に重ねる",
+      "fd.formatAviSubtitle":
+        "AVI対応の編集ソフトで使う（Motion JPEG・背景あり）",
+      "featuresPage.export.item1.title": "解像度",
+      "featuresPage.export.item1.body":
+        "最大1920×1920までの解像度で書き出せます。",
+      "featuresPage.export.item2.title": "縦横比",
+      "featuresPage.export.item2.body": "縦横比を自由に設定できます。",
+      "featuresPage.export.item3.title": "書き出した作品の保存先と共有",
+      "featuresPage.export.item3.body":
+        "書き出した作品はホームの「作品一覧」でプロジェクト名から探せます。写真アプリに保存したり、ほかのアプリで開いたりするには「共有」を選んでください。",
       "featuresPage.export.filenameExample":
         "はじめてのアニメ 20261120-143000.gif",
+      "featuresPage.export.item5.title": "制作・書き出し時間の上限",
+      "featuresPage.export.item5.body":
+        "無料では1作品90秒まで。プレミアムまたは最大尺の特典で、最長2時間まで制作・書き出しできます。特典がない場合も、長い作品の先頭90秒を書き出せます。作品数に上限はありません。",
       "coins.toPremiumCta": "プレミアムの料金を見る",
       "help.entry51.title": "エンドマーク",
       "help.entry51.desc":
@@ -7529,6 +7246,30 @@ export const PAGE_TRANSLATIONS = {
       "help.entry83.title": "オパール・特典",
       "help.entry83.desc":
         "ミッションの達成や広告の視聴でオパールを貯め、特典と交換できます。ホーム画面の右上のメニュー（三本線）から「オパール・特典」を開きます。残高を見たりオパールを獲得したりするには、Googleアカウントでのログインが必要です。プレミアム会員もオパールを貯められます。\n「ミッション」タブでは達成したミッションを「受け取る」または「まとめて受け取る」で受け取ります。「累計ログインボーナス」では毎日のオパールと、累計ログイン日数に応じたボーナスを受け取れます。「ウィークリー・マンスリーミッション」は週・月にログインした日数で達成し、「作品広場の滞在ミッション」は作品広場を開いている時間を日本時間で集計します（再生や操作は必要ありません）。ほかに、作品の投稿、ブックマーク、リポスト、フォロワー、ブックマークランキングのミッションがあります。\n「広告を見てオパールGET」タブではリワード広告を見てオパールを貯められます。再生できる回数は広告の在庫などによって変わります。「特典交換」タブでは特典と期間を選ぶと必要なオパールの合計が表示され、「オパールと引き換え」で交換できます。「コンプリートパック（プレミアム会員と同内容）」も選べます。交換の前に「重複・有効期限を確認」で、特典の重なりと有効期限を確かめられます。オパールの出入りは残高の欄の「取引履歴」で見られます。\n「広告を見てオパールGET」と「特典交換」のタブの残高の欄では、「残高を更新」で残高を読み直せます。「クーポンコードを入力」からクーポンコードを入力すると、オパールを受け取れます（大文字と小文字、空白、ハイフンは区別しません）。「プレゼントボックス」では運営からのプレゼントを受け取れます。",
+      "featuresPage.workspace.title": "作業環境",
+      "featuresPage.workspace.lead":
+        "利き手や操作スタイルに合わせて、UIそのものをカスタマイズできます。",
+      "featuresPage.workspace.item1.title": "ワークスペース",
+      "featuresPage.workspace.item1.body":
+        "左手モードやPC・DeXモードなどの設定をまとめて名前を付けて保存でき、アニメ用・線画用・背景用など、用途ごとに切り替えられます。",
+      "featuresPage.workspace.item4.title": "テーマ・外観",
+      "featuresPage.workspace.item4.body":
+        "パステル調やくすみカラーなど、多彩なプリセットを収録。それだけでなく、アクセントカラーから文字色・パネル背景・選択色・更新マークまで、アプリのほぼすべての色をカラーピッカーで自由に組み合わせ、自分だけのテーマに編集できます。",
+      "featuresPage.widget.title": "ホーム画面ウィジェット",
+      "featuresPage.widget.lead":
+        "自分の作品を、スマホのホーム画面に置いておけます。",
+      "featuresPage.widget.item1.title": "起動画面ウィジェット",
+      "featuresPage.widget.item1.body":
+        "タップするとNIARIMが起動します。見た目は、アプリのテーマの色・選んだ色・好きな作品のフレーム1枚から選べます。",
+      "featuresPage.widget.item2.title": "作品をつくるウィジェット",
+      "featuresPage.widget.item2.body":
+        "タップすると「新規プロジェクト」画面が開きます。見た目は、アプリのテーマの色・選んだ色・好きな作品のフレーム1枚から選べます。",
+      "featuresPage.widget.item3.title": "作品広場ウィジェット",
+      "featuresPage.widget.item3.body":
+        "タップすると「作品広場」が開きます。見た目は、アプリのテーマの色・選んだ色・好きな作品のフレーム1枚から選べます。",
+      "featuresPage.widget.item4.title": "静止画で表示",
+      "featuresPage.widget.item4.body":
+        "ホーム画面ウィジェットは動画を再生できないため、選んだ作品の1コマを静止画として表示します。ウィジェットの追加自体はホーム画面の長押しから行ってください。",
       "help.entry68.title": "テーマ設定",
       "help.entry68.desc":
         "テーマ一覧からアプリ全体の配色を選べます。カラーカスタマイズでは6つの基本色を調整でき、色の詳細設定ではメニューや選択中の色などを個別に指定できます。見出し・項目名用フォントと説明文用フォントが分かれており、視認性を保ちながら着せ替えを楽しめます。",
@@ -7582,7 +7323,6 @@ export const PAGE_TRANSLATIONS = {
       "a11y.openMenu": "メニューを開く",
       "help.clearSearch": "検索をやめる",
       "a11y.categoryList": "カテゴリ一覧",
-      "help.featureNavLabel": "機能の概要",
       "img.autofill-before":
         "/assets/images/app-captures/autofill-before-ja.webp",
       "fd.autofill.beforeAlt":
@@ -7625,50 +7365,13 @@ export const PAGE_TRANSLATIONS = {
       "help.category.community": "Community",
       "help.category.premium": "Premium",
       "help.category.settings": "Settings",
-      "featuresPage.eyebrow": "Features",
-      "featuresPage.title": "What You Can Do with NIARIM",
-      "featuresPage.lead":
-        "From drawing to animating to exporting — NIARIM supports every step of the creation process.",
-      "featuresPage.nav.drawing": "Drawing",
-      "featuresPage.nav.animation": "Animation",
-      "featuresPage.nav.editing": "Editing",
-      "featuresPage.nav.advanced": "Drawing Aids",
-      "featuresPage.nav.audio": "Audio",
-      "featuresPage.nav.save": "Save & Share",
-      "featuresPage.nav.workspace": "Workspace",
-      "featuresPage.nav.widget": "Widgets",
-      "featuresPage.nav.export": "Export",
+      "help.detailsHeading": "Detailed how-to guides",
       "featuresPage.drawing.title": "Drawing",
       "featuresPage.drawing.lead":
         "Multiple brushes and drawing settings for every purpose.",
-      "narrative.drawing.1.heading": "Draw exactly what you have in mind.",
-      "narrative.drawing.1.body":
-        "Draw with a pen. Erase. Fill. Select. Transform. Switch between the tools you need to finish a single piece.",
-      "narrative.drawing.2.heading": "Build a drawing feel that’s yours.",
-      "narrative.drawing.2.body":
-        "Beyond switching between brushes like the G-pen, pen, and airbrush, you can fine-tune the brushes themselves.",
-      "narrative.drawing.3.heading": "Brush settings",
-      "narrative.drawing.3.body":
-        "Adjust thickness and opacity, of course, plus fade, stroke decay, color mixing, and more. Blend colors together like watercolor, or fade out the end of a line. Adjust the feel of your strokes to match the way you draw.",
-      "narrative.drawing.4.heading": "Pressure and tilt support",
-      "narrative.drawing.4.body":
-        "Pen tablets and pen displays let you use pressure and tilt. Adjust the pressure curve so a light touch can still draw a thick line, tailoring the feel of drawing to your own habits. You can also assign actions like eraser or eyedropper to your pen’s buttons.",
-      "featuresPage.drawing.item1.title": "G-pen",
-      "featuresPage.drawing.item1.body":
-        "A pressure-sensitive pen well suited to outlines.",
-      "featuresPage.drawing.item2.title": "Pen",
-      "featuresPage.drawing.item2.body":
-        "A standard pen that draws even, uniform lines.",
-      "featuresPage.drawing.item3.title": "Airbrush",
-      "featuresPage.drawing.item3.body": "Create soft gradients.",
-      "featuresPage.drawing.item4.title": "User pen",
-      "featuresPage.drawing.item4.body":
-        "Fine-tune the feel to match your own style.",
       "featuresPage.drawing.item5.title": "Color & transparent color",
       "featuresPage.drawing.item5.body":
         "Free color picking, plus an eraser-like transparent color.",
-      "featuresPage.drawing.item6.title": "Opacity",
-      "featuresPage.drawing.item6.body": "Fine-tune brush opacity.",
       "featuresPage.drawing.item7.title": "Zoom & pan",
       "featuresPage.drawing.item7.body": "Zoom in for fine detail work.",
       "featuresPage.drawing.item8.title": "Eraser",
@@ -7689,339 +7392,9 @@ export const PAGE_TRANSLATIONS = {
       "featuresPage.drawing.item13.title": "Shape tool",
       "featuresPage.drawing.item13.body":
         "Draw clean lines, circles, and rectangles with a single tap.",
-      "featuresPage.drawing.item14.title": "Detailed brush settings",
-      "featuresPage.drawing.item14.body":
-        "Fine-tune your brush feel with fade, stroke decay, color mixing, pressure curves, and more.",
       "featuresPage.drawing.item15.title": "Tag search for assets",
       "featuresPage.drawing.item15.body":
         "Brushes, tones and stamps carry tags such as line art, fill, blur, analog, pixel art and halftone, so you can narrow things down by tag even when you can’t remember a name. One tap switches between keyword and tag search, and you can tag your own assets yourself.",
-      "featuresPage.animation.title": "Animation",
-      "featuresPage.animation.lead":
-        "Stack frames and build motion on a timeline.",
-      "narrative.animation.1.heading": "Let’s make a hand-drawn animation!",
-      "narrative.animation.1.body":
-        "Draw one picture at a time and stack the frames. Check the onion skin to see the frames before and after, and refine how the motion connects. Organize frames and scenes on the timeline, and time the drawings to the sound. From the first stroke to the moment it moves, it’s all done in NIARIM.",
-      "narrative.animation.3.heading":
-        "Not just hand-drawn. There’s more than one way to express yourself.",
-      "narrative.animation.4.heading": "Animate with keyframes",
-      "narrative.animation.4.body":
-        "Set a layer’s position, scale, and rotation with keyframes. The frames in between are interpolated automatically, so you can create motion animation by moving parts. You can also group multiple layers together and move them as one. Camera keyframes let you set up camera work like pans and zooms, too.",
-      "narrative.animation.5.heading": "Use images and video",
-      "narrative.animation.5.body":
-        "Place image or video material on the timeline and combine it with your hand-drawn art.",
-      "narrative.animation.6.heading": "Stop motion, too",
-      "narrative.animation.6.body":
-        "Arrange images as frames to create stop-motion-style work as well. With hand-drawn animation at its core, you can combine a wide range of expressive techniques.",
-      "fd.projectName": "Project name",
-      "featuresPage.animation.item1.title": "Frames",
-      "featuresPage.animation.item1.body":
-        "Add frames one at a time, building up your artwork.",
-      "featuresPage.animation.item2.title": "Timeline",
-      "featuresPage.animation.item2.body":
-        "Manage more than just frames on one timeline — images, video, audio, common layers, and camera keyframes all live there too. You can also split your work into scenes to keep it organized.",
-      "featuresPage.animation.item3.title": "Frame editing",
-      "featuresPage.animation.item3.body": "Select any frame and redraw it.",
-      "featuresPage.animation.item4.title": "Animation preview",
-      "featuresPage.animation.item4.body":
-        "Check your motion at any point while you work.",
-      "featuresPage.animation.item5.title": "Camera work (keyframe animation)",
-      "featuresPage.animation.item5.body":
-        "Set position, zoom, and rotation as keyframes, and the app smoothly interpolates the camera movement for you — no need to redraw the layer itself.",
-      "featuresPage.animation.item6.title": "Layer groups",
-      "featuresPage.animation.item6.body":
-        "Group multiple layers together and move them all at once with a single keyframe.",
-      "featuresPage.editing.title": "Editing",
-      "featuresPage.editing.lead":
-        "The freedom to redo your work until it feels right.",
-      "narrative.editing.1.heading":
-        "Refine every detail, right to the finish.",
-      "narrative.editing.1.body":
-        "Adjustments after drawing happen right inside NIARIM, too.",
-      "narrative.editing.2.heading": "Layers",
-      "narrative.editing.2.body":
-        "Manage line art, color, and backgrounds as separate layers. Organize them into layer folders, or use clipping to keep strokes from spilling over. A wide range of blend modes is available, too — use multiply, screen, overlay, add, subtract, and more to create light and shadow.",
-      "narrative.editing.3.heading": "Make animation more efficient.",
-      "narrative.editing.4.heading": "Common layers",
-      "narrative.editing.4.body":
-        "A layer that shows the same content across multiple frames or scenes. You don’t need to redraw fixed elements like backgrounds on every frame. You can even turn a character into a common layer while keeping just the mouth on a regular layer — the character stays put while only the mouth is redrawn frame by frame, giving you lip-sync.",
-      "narrative.editing.5.heading": "Autofill",
-      "narrative.editing.5.body":
-        "Colors in each part automatically, using colors and tones you set in advance, based on the line art. For hand-drawn animation where the same character is drawn again and again, this greatly reduces the coloring workload. It also supports gradients, outlines, and color trace that blends into the line art. Note: autofill is not a generative-AI feature. It colors things in based on rules you set.",
-      "fd.layerPanelTitle": "Layers",
-      "fd.newLayer": "New layer",
-      "fd.newFolder": "New folder",
-      "fd.addLayer": "Add",
-      "fd.importImage": "Import image",
-      "fd.layer4": "Layer 4 (Autofill, sketch)",
-      "fd.layer3": "Layer 3 (Autofill)",
-      "fd.layer2": "Layer 2 (Common layer)",
-      "fd.layer1": "Layer 1",
-      "featuresPage.editing.item1.title": "Redraw freely with separate layers",
-      "featuresPage.editing.item1.body":
-        "Keep line art, color, and backgrounds on separate layers, so you can redo just the coloring without touching the line art.",
-      "featuresPage.editing.item2.title": "Fill",
-      "featuresPage.editing.item2.body": "Quickly fill in enclosed areas.",
-      "featuresPage.editing.item3.title": "Tolerance",
-      "featuresPage.editing.item3.body":
-        "Adjust the tolerance used for fill areas.",
-      "featuresPage.editing.item4.title": "Layers",
-      "featuresPage.editing.item4.body":
-        "Manage elements separately with layers.",
-      "featuresPage.editing.item5.title": "Common layers",
-      "featuresPage.editing.item5.body":
-        "Keep artwork you reuse across multiple frames — like a background — on one shared layer, and any change reflects automatically across every frame.",
-      "featuresPage.editing.item6.title": "Blend modes",
-      "featuresPage.editing.item6.body":
-        "Change how layers combine, with modes like multiply and screen, to broaden your range of expression.",
-      "featuresPage.editing.item7.title": "Clipping",
-      "featuresPage.editing.item7.body":
-        "Restrict a layer’s drawing to the shape of the layer beneath it.",
-      "featuresPage.editing.item8.title": "Free & mesh transform",
-      "featuresPage.editing.item8.body":
-        "Fine-tune the shape of your artwork with free transform and mesh transform. Mesh transform uses a grid of up to 10×10 to freely reshape a layer.",
-      "featuresPage.advanced.title": "Drawing Aids",
-      "featuresPage.advanced.lead":
-        "A step further for drawing and finishing work.",
-      "narrative.advanced.1.heading": "Make your everyday work smoother.",
-      "narrative.advanced.2.heading": "Quick-switch tools",
-      "narrative.advanced.2.body":
-        "Register combinations of brushes and tools you use often, and switch between them with a single button. Build your own workflow for line art, coloring, finishing touches, and more.",
-      "narrative.advanced.3.heading": "Favorites",
-      "narrative.advanced.3.body":
-        "Register the brushes, stamps, and more you use often as favorites. Pull up just what you need, instantly.",
-      "narrative.advanced.4.heading": "Color picker",
-      "narrative.advanced.4.body":
-        "Switch between HSV and RGB to pick a color. Save colors you use often to a palette.",
-      "narrative.advanced.5.heading":
-        "Expand your expression with tones and stamps.",
-      "narrative.advanced.6.heading": "Tones",
-      "narrative.advanced.6.body":
-        "A tone carries no color information of its own, so it draws its pattern in whatever color you currently have selected. Combine dot patterns, line patterns, and more to finish your work.",
-      "narrative.advanced.7.heading": "Stamps",
-      "narrative.advanced.7.body":
-        "A stamp’s image carries its own color information. That means it’s drawn in the stamp’s own colors, regardless of what’s selected on the color chip. Register effect lines, background patterns, props, and more, and place them instantly whenever you need them. Rotation and scaling are supported, too.",
-      "narrative.advanced.8.heading": "Pixel mode",
-      "narrative.advanced.8.body":
-        "Apply pixel mode to brushes, fonts, and stamps. It removes anti-aliasing for a crisp, pixel-art look. You can even process a stamp in pixel mode to use it as pixel-art-style material.",
-      "narrative.advanced.9.heading": "Draw filters",
-      "narrative.advanced.9.body":
-        "Apply a filter to each layer. Blur, sharpen, unsharp mask, tone curve, levels, vignette, noise, retro anime, CRT, monitor screen, anime-style, outline, pixel art, fisheye lens, texture, background blend, and more. The Lens Distortion filter can even reproduce how the view through a lens looks distorted, depending on the strength of the lens.",
-      "narrative.advanced.10.heading": "Effect filters",
-      "narrative.advanced.10.body":
-        "These are visual effects you can apply per frame or per scene. Since multiple frames can be processed together, you can add the same effect across an entire piece or a single scene. Layer on effects like noise, rain, Monitor Screen (which makes the picture look as if seen on a screen), or Texture (which adds a holographic or metallic sheen) to finish the mood of the whole piece. Use a draw filter when you want to work on a layer directly; use an effect filter when you want to direct a whole frame or scene. Pick whichever fits what you’re doing.",
-      "fd.prevFrame": "Previous frame",
-      "fd.nextFrame": "Next frame",
-      "featuresPage.advanced.item1.title": "Onion skin",
-      "featuresPage.advanced.item1.body":
-        "Overlay previous and next frames semi-transparently, so you can check them while you draw and keep the motion connected. Adjust how many frames show, plus their color and opacity.",
-      "featuresPage.advanced.item2.title": "Tone",
-      "featuresPage.advanced.item2.body":
-        "Apply manga-style screentones, using dot patterns to render shading and gradients — a different role from stamps, which place artwork itself.",
-      "featuresPage.advanced.item3.title": "Stamps",
-      "featuresPage.advanced.item3.body":
-        "Register frequently used artwork as stamps and place them repeatedly. Unlike tones, which render shading with dot patterns, stamps place the artwork itself.",
-      "featuresPage.advanced.item4.title": "Ruler",
-      "featuresPage.advanced.item4.body":
-        "Use straight-line, circle and ellipse rulers to draw precise lines.",
-      "featuresPage.advanced.item5.title": "Text",
-      "featuresPage.advanced.item5.body":
-        "Place dialogue or text elements in your work, choosing from available fonts.",
-      "featuresPage.advanced.item6.title": "Filters",
-      "featuresPage.advanced.item6.body":
-        "Adjust the finished texture with effect and color-correction filters.",
-      "featuresPage.advanced.item7.title": "Font library",
-      "featuresPage.advanced.item7.body":
-        "Beyond the bundled fonts, browse and add free fonts from the settings screen.",
-      "featuresPage.advanced.item8.title": "Watermark",
-      "featuresPage.advanced.item8.body":
-        "Add an image or text watermark to your work (a premium feature).",
-      "featuresPage.advanced.item9.title": "Pixel mode",
-      "featuresPage.advanced.item9.body":
-        "A mode for creating pixel-art-style work, dot by dot. You can create and save your own dot-art palettes, then pick from them while drawing or when applying the dot-art filter. Palettes can be exported and imported as .niapixelpalette files to share with others.",
-      "featuresPage.advanced.item10.title": "Color picker",
-      "featuresPage.advanced.item10.body":
-        "Pick your drawing color intuitively by hue, saturation, and brightness.",
-      "featuresPage.advanced.item11.title": "Quick-switch tools & favorites",
-      "featuresPage.advanced.item11.body":
-        "Register your favorite combinations of pen, brush, and size, then cycle through them with a single tap.",
-      "featuresPage.advanced.item12.title": "Draw filters vs. effect filters",
-      "featuresPage.advanced.item12.body":
-        "Two kinds of filters: “draw filters” applied directly to a layer, and “effect filters” you can time to a start and end frame — across a whole scene or just a batch of selected frames. Layer on cinematic touches — blur, color correction, glow, rain, film-like grain, and more.",
-      "featuresPage.audio.title": "Audio",
-      "featuresPage.audio.lead":
-        "Basic audio features to add sound to your work.",
-      "narrative.audio.1.heading": "Time your drawings to the sound",
-      "narrative.audio.1.body":
-        "Place audio on the timeline and adjust volume and fade-in/fade-out. Each audio clip shows a faint waveform overlay, so you can see the sound’s loudness while adjusting its placement. You can also drop timestamps as markers to check lip-sync or movement timing against the sound.",
-      "fd.audioClip": "Audio clip",
-      "fd.volume": "Volume",
-      "featuresPage.audio.item1.title": "Add audio",
-      "featuresPage.audio.item1.body": "Add an audio file to your project.",
-      "featuresPage.audio.item2.title": "Volume",
-      "featuresPage.audio.item2.body": "Adjust the volume.",
-      "featuresPage.audio.item3.title": "Start frame",
-      "featuresPage.audio.item3.body":
-        "Specify which frame the audio starts playing from.",
-      "featuresPage.audio.item4.title": "Fade in & fade out",
-      "featuresPage.audio.item4.body":
-        "Smooth out the start and end of your audio.",
-      "featuresPage.audio.item5.title": "Timestamps",
-      "featuresPage.audio.item5.body":
-        "Drop a commented marker on a specific frame — handy as a reference point for lip-syncing or timing movement to sound.",
-      "featuresPage.audio.item6.title": "Waveform display",
-      "featuresPage.audio.item6.body":
-        "Audio clips show a faint waveform overlay, letting you adjust their placement on the timeline while seeing the sound’s loudness.",
-      "featuresPage.save.title": "Saving & Data Management",
-      "featuresPage.save.lead":
-        "Protect your work, grow it over time, and bring it to another device — a flexible way to save.",
-      "narrative.save.1.heading":
-        "Keep your work light. Keep creating comfortably.",
-      "narrative.save.1.body":
-        "In animation production, data grows larger as frame and layer counts increase. NIARIM provides a range of mechanisms to help you keep creating for the long haul.",
-      "narrative.save.2.heading": "Quality settings",
-      "narrative.save.2.body":
-        "Choose from Low, Medium, or High quality, or use a custom setting. Fine-tune things like the save method, undo count, onion skin, and tilt detection to match your device’s storage and specs. Whether you want to prioritize storage space, lighten performance, or keep more undo history, you can tune your own environment to fit.",
-      "narrative.save.3.heading": "Autosave",
-      "narrative.save.3.body":
-        "When you open the editor, your work resumes where you left off. If the project file is damaged, NIARIM recovers it from an autosave.",
-      "narrative.save.4.heading": "Save slots",
-      "narrative.save.4.body":
-        "Choose important states yourself and save them.",
-      "narrative.save.5.heading": "Save tree",
-      "narrative.save.5.body":
-        'Branch off from a saved state to try a different creative direction. It’s handy whenever you think, "I want to go back to this point and try something different."',
-      "narrative.save.6.heading": "Send your work to another device.",
-      "narrative.save.6.body":
-        "Export your project as a .niashare file to move it to another device or share it with someone else. The project itself is always included. You can choose whether to include images, video, audio, and fonts separately. When you receive a .niashare file, you can duplicate it as your own project.",
-      "narrative.save.7.heading": "Carry your whole setup with you.",
-      "narrative.save.7.body":
-        "Use .niatra to migrate your app environment. When switching to a new device, the .niatra transfer feature has you covered. Beyond settings and materials, you can migrate brushes, autofill settings, themes, and palettes all together, and optionally include in-progress projects too. Pick exactly which items to carry over using checkboxes.",
-      "narrative.save.8.body":
-        "Use .niashare to hand off a piece of work; use .niatra to carry over your production environment. Pick whichever fits what you need.",
-      "fd.saveSlotsLabel": "Save slots (up to 10)",
-      "fd.slot1": "Slot 1",
-      "fd.slot2": "Slot 2",
-      "fd.saveTreeLabel": "Save tree (unlimited saves)",
-      "fd.treeNode1": "First draft",
-      "fd.treeNode2": "Line art fix",
-      "fd.treeNode3b": "Colors B",
-      "fd.treeNode3a": "Colors A",
-      "featuresPage.save.item1.title": "Autosave",
-      "featuresPage.save.item1.body":
-        "Switch between autosaves and manual saves in the save list. If a work file is damaged, NIARIM recovers it from the latest readable autosave.",
-      "featuresPage.save.item2.title": "Save slots",
-      "featuresPage.save.item2.body":
-        "Save to a fixed number of slots and load any of them whenever you like.",
-      "featuresPage.save.item3.title": "Save tree",
-      "featuresPage.save.item3.body":
-        "Keep a branching history of your work in progress, with no limit on how many times you save.",
-      "featuresPage.save.item4.title": "Share your work (.niashare)",
-      "featuresPage.save.item4.body":
-        "A share file format that bundles the materials and fonts you used, so it opens exactly as-is on another device.",
-      "featuresPage.save.item5.title": "Carry your setup over (.niatra)",
-      "featuresPage.save.item5.body":
-        "Bundle just the items you choose — settings, brushes, tones, stamps, autofill presets, themes, palettes (color picker and pixel-art) — and move them to another device. You can also choose to include in-progress projects.",
-      "featuresPage.workspace.title": "Workspace",
-      "featuresPage.workspace.lead":
-        "Customize the UI itself to match your dominant hand and your way of working.",
-      "narrative.workspace.1.heading": "A workspace that fits you.",
-      "narrative.workspace.2.heading": "Theme & appearance settings",
-      "narrative.workspace.2.body":
-        "Customize the app’s overall theme and accent color to your liking. It’s an app you use every day, so make it look the way that works for you.",
-      "narrative.workspace.3.heading": "Workspace settings",
-      "narrative.workspace.3.body":
-        "Switch between PC/DeX mode and adjust settings to fit your working style. Left-handed mode is supported, too. Note: left-handed mode is a PC/DeX mode–only feature.",
-      "narrative.workspace.4.heading": "Gesture settings",
-      "narrative.workspace.4.body":
-        "Assign actions like undo, redo, frame navigation, or the eyedropper to two-finger tap, three-finger tap, swipe, long-press, and more. Customize the gestures you use often to fit your own hand.",
-      "fd.leftHandedMode": "Left-handed mode",
-      "fd.gestureTwoTap": "Two-finger tap",
-      "fd.gestureUndo": "Undo",
-      "fd.gestureThreeTap": "Three-finger tap",
-      "fd.gestureRedo": "Redo",
-      "fd.gestureTwoSwipe": "Two-finger swipe",
-      "fd.gestureFrameMove": "Move frame",
-      "fd.gestureLongPress": "Long press",
-      "fd.gestureEyedropper": "Eyedropper",
-      "featuresPage.workspace.item1.title": "Workspaces",
-      "featuresPage.workspace.item1.body":
-        "Save settings like left-handed mode and PC/DeX mode together under a name, then switch between them for different purposes — animation, line art, backgrounds, and more.",
-      "featuresPage.workspace.item2.title": "Left-handed mode",
-      "featuresPage.workspace.item2.body":
-        "Flip the UI layout so it’s just as comfortable to use if you’re left-handed. Note: this setting isn’t available in Smartphone mode, where the toolbar is docked to the bottom of the screen.",
-      "featuresPage.workspace.item3.title": "Gesture settings",
-      "featuresPage.workspace.item3.body":
-        "Assign actions like undo, redo, frame move, and eyedropper to gestures such as a two-finger tap, three-finger tap, two-finger swipe, or long press.",
-      "featuresPage.workspace.item4.title": "Themes & appearance",
-      "featuresPage.workspace.item4.body":
-        "A wide range of presets is included, from pastel to muted tones. But you can go further: accent color, text color, panel background, selection color, even the update-mark color — almost every color in the app can be freely combined with a color picker to build your own theme.",
-      "featuresPage.widget.title": "Home Screen Widgets",
-      "featuresPage.widget.lead":
-        "Keep your own work on your phone’s home screen.",
-      "narrative.widget.1.heading":
-        "Your home screen becomes a place for your own work.",
-      "narrative.widget.1.body":
-        "With NIARIM you choose the work, the frame and the background color yourself. Having a frame you drew on your home screen is itself a reason to go back and draw the next one.",
-      "narrative.widget.2.heading": "Choose right down to the frame",
-      "narrative.widget.2.body":
-        "Pick a work, pick a scene, then pick a single frame inside it. The frame picker shows fully composited previews, so you can choose the finished look without exporting anything first.",
-      "narrative.widget.3.heading": "Color each one however you like",
-      "narrative.widget.3.body":
-        'For the "Create an Animation" and "Work Plaza" widgets the background can either follow the app theme or use any color you choose. Colors are kept separately per widget, so all three can sit side by side and still be told apart at a glance.',
-      "fd.widgetLaunch": "Launch",
-      "fd.widgetFrameLabel": "Frame 3",
-      "fd.widgetCreate": "Create",
-      "fd.widgetColorTheme": "Follow the app theme",
-      "fd.widgetPlaza": "Work Plaza",
-      "fd.widgetColorCustom": "Pick a color",
-      "featuresPage.widget.item1.title": "Launch screen widget",
-      "featuresPage.widget.item1.body":
-        "Tapping it opens NIARIM. Its look can follow the app theme, use colors you pick, or show a frame from one of your works.",
-      "featuresPage.widget.item2.title": "Create an Animation widget",
-      "featuresPage.widget.item2.body":
-        "Tapping it opens the “New Project” screen. Its look can follow the app theme, use colors you pick, or show a frame from one of your works.",
-      "featuresPage.widget.item3.title": "Work Plaza widget",
-      "featuresPage.widget.item3.body":
-        "Tapping it opens the Work Plaza. Its look can follow the app theme, use colors you pick, or show a frame from one of your works.",
-      "featuresPage.widget.item4.title": "Shown as a still image",
-      "featuresPage.widget.item4.body":
-        "Home screen widgets cannot play video, so a single frame of the chosen work is shown as a still image. Adding the widget itself is done by long-pressing your home screen.",
-      "featuresPage.export.title": "Export",
-      "featuresPage.export.lead": "Deliver your finished work as a video.",
-      "narrative.export.1.heading": "Share your work with more people.",
-      "narrative.export.1.body":
-        "Choose from four formats when exporting a finished animation. To save one frame as an image, export it from the timeline as a PNG or JPEG.",
-      "fd.sectionPreset": "Preset",
-      "fd.presetStandard": "Standard",
-      "fd.presetHighQuality": "High quality",
-      "fd.presetCustom": "Custom",
-      "fd.sectionFormat": "Format",
-      "fd.formatMp4Subtitle": "Share or post a finished video.",
-      "fd.formatGifSubtitle": "Loop a short animation without sound.",
-      "fd.formatWebm": "Transparent WebM",
-      "fd.formatWebmSubtitle":
-        "Layer the animation over another video with a transparent background.",
-      "fd.formatAviSubtitle":
-        "Use in an editor that accepts Motion JPEG AVI. The background is opaque.",
-      "fd.exportStart": "Start export",
-      "featuresPage.export.item1.title": "Resolution",
-      "featuresPage.export.item1.body":
-        "Export at resolutions up to 1920×1920.",
-      "featuresPage.export.item2.title": "Aspect ratio",
-      "featuresPage.export.item2.body": "Set the aspect ratio freely.",
-      "featuresPage.export.item3.title": "Find and share an exported file",
-      "featuresPage.export.item3.body":
-        "Find your export by its project name in Works on the home screen. Choose Share to save it to a photo app or open it in another app.",
-      "featuresPage.export.item4.title": "Export formats",
-      "featuresPage.export.item4.body":
-        "Supports MP4, WebM, GIF, and AVI. Transparent WebM lets you use your work as animation material with a see-through background.",
-      "featuresPage.export.item5.title": "Time limit per work",
-      "featuresPage.export.item5.body":
-        "The free limit is 90 seconds per project. Premium or the extended duration benefit raises this to 2 hours for creation and export. Without either, you can still export the first 90 seconds of a longer project. You can create as many projects as you like.",
-      "featuresPage.export.item6.title": "Still image export",
-      "featuresPage.export.item6.body":
-        "Save the frame currently displayed in the timeline as a PNG or JPEG image.",
-      "help.detailsHeading": "Detailed how-to guides",
       "help.entry0.title": "Basic controls (tap, long-press, swipe)",
       "help.entry0.desc":
         "A single tap on a toolbar icon switches to that tool. Long-press the same icon, or swipe up on it, to open its detailed settings. Behind that long-press or swipe you will find: brush / screentone / stamp / lasso fill for the pen, solid vs. screentone for the bucket, rectangle / lasso / magic wand for the selection tool, blur vs. mosaic for the finger tool, and the registered tool list for the quick-swap tool. Double-tapping an icon shows a short description at the bottom of the screen.\nOn the canvas, pinch with two fingers to zoom, drag with two fingers to pan, tap with two fingers to undo and with three fingers to redo. Double-tap the left or right edge of the screen to move to the previous or next frame.\nWith a mouse or pen tablet connected, the wheel zooms and dragging with the middle button pans.",
@@ -8106,6 +7479,27 @@ export const PAGE_TRANSLATIONS = {
       "help.entry72.title": "Tilt detection",
       "help.entry72.desc":
         "A setting that uses tilt data from a supported stylus to thicken or thin the line as you lay the pen tip down, recreating a feel closer to a real drawing tool. Toggle it on/off from performance settings.",
+      "featuresPage.advanced.title": "Drawing Aids",
+      "featuresPage.advanced.lead":
+        "A step further for drawing and finishing work.",
+      "featuresPage.advanced.item1.title": "Onion skin",
+      "featuresPage.advanced.item1.body":
+        "Overlay previous and next frames semi-transparently, so you can check them while you draw and keep the motion connected. Adjust how many frames show, plus their color and opacity.",
+      "featuresPage.advanced.item4.title": "Ruler",
+      "featuresPage.advanced.item4.body":
+        "Use straight-line, circle and ellipse rulers to draw precise lines.",
+      "featuresPage.advanced.item5.title": "Text",
+      "featuresPage.advanced.item5.body":
+        "Place dialogue or text elements in your work, choosing from available fonts.",
+      "featuresPage.advanced.item7.title": "Font library",
+      "featuresPage.advanced.item7.body":
+        "Beyond the bundled fonts, browse and add free fonts from the settings screen.",
+      "featuresPage.advanced.item8.title": "Watermark",
+      "featuresPage.advanced.item8.body":
+        "Add an image or text watermark to your work (a premium feature).",
+      "featuresPage.advanced.item9.title": "Pixel mode",
+      "featuresPage.advanced.item9.body":
+        "A mode for creating pixel-art-style work, dot by dot. You can create and save your own dot-art palettes, then pick from them while drawing or when applying the dot-art filter. Palettes can be exported and imported as .niapixelpalette files to share with others.",
       "help.entry30.title": "Ruler",
       "help.entry30.desc":
         "A guide for drawing precise lines that are hard to achieve freehand, including straight, circle, ellipse, and perspective rulers (using vanishing points for perspective drawing). The pen tip automatically snaps to the placed ruler, making even compositions with challenging depth easier to draw than without a ruler. Rulers can be moved, rotated, and resized using their handles. The fisheye perspective ruler is a curvilinear (five-point) perspective: horizontal and vertical lines bend into arcs within the lens circle and depth lines meet at the center. Each stroke follows the line that matches the direction you start drawing in; drag the handles to move the center, change the radius (the dot on the right of the circle) and tilt it (the dot at the top).",
@@ -8124,9 +7518,18 @@ export const PAGE_TRANSLATIONS = {
       "help.entry47.title": "Draw filters",
       "help.entry47.desc":
         "Filters applied directly to the selected layer (as opposed to effect filters, which apply across the whole timeline or a scene, draw filters work per layer). The 27 included filters are Gaussian Blur, Lens Blur, Anime Style, Tone Curve, Levels, Outline, Sharpen, Unsharp Mask, Vignette, Retro Anime, CRT, Threshold, Fisheye Lens, Chromatic Aberration, Lens Distortion, Pixel Art, Texture, Background Blend, Ink Pooling, Auto Line Art, Prism, Invert colors, Mosaic, Noise, Sphere Shading, Watercolor Edge, and Monitor Screen. Watercolor Edge only adds color gathered along the edges of what is painted on the working layer, deepening them like dried watercolor (inside the edges the paint stays as it was painted; with “Also at color borders”, borders between neighboring colors get an edge too). Monitor Screen makes the picture look as if seen on a screen. A small “Pixel size” gives the fine pixels of a PC monitor or TV, a large one the round dots of a giant LED screen at a live venue. The nearer the “Viewing distance”, the sharper the dots and the gaps between them; the farther, the more the dots blend together and the wider the light of bright areas spreads. Anime Style reduces the colors and draws a line of the “Border width” on the darker side of every border where neighboring colors differ by at least the “Color difference threshold” (line art doesn’t get thicker). Prism paints each shape on the layer with the six rainbow colors (red, green, cyan, blue, purple, red), blurs it and sets the layer to Linear Dodge. Draw small, slender leaf-like shapes in a dark color on their own layer first, and you get soft rainbow streaks of light over your picture (Blur amount is measured like an ordinary Gaussian blur). Sphere Shading lays a light color inside an elliptical light and a shadow color outside it, only where something is drawn (the light’s position and size can also be dragged on the canvas). Outline does not rewrite the original layer — it draws just the outlined result onto a new layer. Lens Distortion applies a localized warp, like looking through a strong eyeglass lens, only to the area painted on the canvas with the panel’s “Pen” and “Bucket” (corrected with “Eraser”; it starts from the selection or Selection layer if there is one). When the canvas has a selection, draw filters apply only inside it. Pixel Art also lets you choose a color mode (no limit, specify colors, specify color count, or choose from a palette). When colors are limited, areas no single allowed color comes close to are made of two or three allowed colors laid out in a regular pattern (dithering) that looks closer to the original; edges stay crisp. With a color count, the colors are taken from what most of the picture is made of. Dithering can be switched off, to fill each dot with the nearest single color. Its size can be set with the block size (100 steps, 1 to 100) or with sliders for the dots across and down (1 at the left end, the canvas size at the right); moving one moves the other, keeping the picture’s proportions, and the two ways of setting it stay in step. Either way the dots stay square, with no semi-transparent edge. Auto Line Art lets you edit temporary vector control points before applying the filter. Drag a point to move only that point. Choose “Add control point” next to Apply and tap a line to add a point, or choose “Delete control point” and tap a point to delete it (with neither chosen, tapping a point asks before deleting it). The edited geometry is used directly for the applied result, and moving, adding or deleting points can be undone and redone one at a time with the filter editor’s Undo and Redo. On the Tone Curve, tap an empty spot to add a point, drag a point to move it and long-press it to delete it; the R, G and B curves apply after the RGB curve. Levels can also be set for R, G and B on their own, and Gamma changes the midtones. The Outline’s “Reach inside” widens the edge into the original shape, and the outline’s new layer is placed right below the original layer. Chromatic Aberration lets you share the shift between X (sideways), Y (up and down) and Z (outward from the center). The Fisheye’s center and radius can also be dragged on the canvas, with the + and the knob on the circle. Vignette softly darkens the four corners of the whole canvas (transparent, undrawn areas get the shadow too). “Range” sets how far in from the corners it reaches, and “Density” how dark the corners get. Lens Distortion works like real strong glasses: what is seen through the lens shrinks evenly towards the lens center (negative values, for nearsightedness) or grows (positive values, for farsightedness), and the outline steps out of line at the lens rim. Ink Pooling collects only inside corners where lines meet at the “Max angle” or less (at the default 90°, acute and right angles: a V, the narrow side of a crossing, a T-junction, a square corner), never in wider ones: at the meeting point it is the “Center width” beyond the line’s edge, and it thins in a straight slope to nothing, a smooth point, at the end of the “Range” (however large the “Center width”, it never bulges past the straight line between the two pools’ ends: at its widest the middle is flat); where a line ends sooner, the pool along that line thins to nothing where the line ends, so each line can have its own length, and the two pools still meet in the middle of the corner, as thick from either line (the longer line’s pool thins on from there to the end of the range). Auto line art traces the center of the rough lines and draws them thin. Lines running close together stay separate lines as long as any gap shows between them; only tiny specks of paper inside a stroke are filled. Where two lines run into each other, they come together gradually as in the rough, rather than turning into one line down the middle. Where lines cross or lie over each other, each line carries on as drawn in the rough (it does not bend into the crossing, and two overlapping lines do not melt into one). Lines crossing at a shallow slant carry straight on through the crossing, and lines that only touch (such as a hair outline drawn along the head) stay separate lines, each on its own side. Dots such as eyes stay filled dots. Branches shorter than the “Rough line width” are left out. “Taper the ends” can be switched on or off; when off, lines keep the same width right to their ends. Background Blend lays the background’s light and shadow over the picture in the “Hard Light” blend mode (the shadow color is not black or gray but the color of the background’s own shadows, darkened). The surroundings’ color goes over the whole picture in “Overlay” to set its overall color, light bouncing up from below and reflected from around goes on in “Screen”, and a strong colored light such as neon glows along the outline in “Addition (Glow)”. “Match the background’s tones” brings colors brighter or more vivid than the background back into its range, and gives the dark, middle and light tones the color cast of the background’s tones of the same brightness (black line art stays as it is). “Blur amount” is how much the background is blurred before its colors are taken.",
+      "featuresPage.editing.title": "Editing",
+      "featuresPage.editing.lead":
+        "The freedom to redo your work until it feels right.",
       "fd.autofill.before":
         "Before autofill (the lines drawn on each part’s layer)",
       "fd.autofill.result": "After autofill",
+      "featuresPage.editing.item3.title": "Tolerance",
+      "featuresPage.editing.item3.body":
+        "Adjust the tolerance used for fill areas.",
+      "featuresPage.editing.item8.title": "Free & mesh transform",
+      "featuresPage.editing.item8.body":
+        "Fine-tune the shape of your artwork with free transform and mesh transform. Mesh transform uses a grid of up to 10×10 to freely reshape a layer.",
       "help.entry20.title": "Layers",
       "help.entry20.desc":
         "A system that lets you draw on a single canvas across multiple transparent “layers.” By drawing line art, coloring, and backgrounds on separate layers, you can redo just the coloring later or swap out the background without erasing the line art. Layers stacked higher appear in front on screen. Each layer row has one-tap buttons to delete it or merge it with the layer below, and a button at the top of the layer panel lets you merge all visible layers at once.",
@@ -8154,6 +7557,23 @@ export const PAGE_TRANSLATIONS = {
       "help.entry27.title": "Gradient fill (autofill settings)",
       "help.entry27.desc":
         "Each part in an autofill setting can use a gradient instead of a solid color. Symmetric handles you can drag let you intuitively adjust the gradient’s extent and angle. Each part can also enable “Outline with specified color”. When checked, a line of the chosen color and width is drawn around the very outer edge of the filled area (right up against the lineart). The outline color can be freely chosen from the color picker, and the width can be adjusted via the slider, the ± buttons, or by tapping the number to type it directly. A preview appears just above the settings, so you can check the color and width before actually running autofill.",
+      "featuresPage.animation.title": "Animation",
+      "featuresPage.animation.lead":
+        "Stack frames and build motion on a timeline.",
+      "featuresPage.animation.item2.title": "Timeline",
+      "featuresPage.animation.item2.body":
+        "Manage more than just frames on one timeline — images, video, audio, common layers, and camera keyframes all live there too. You can also split your work into scenes to keep it organized.",
+      "featuresPage.animation.item3.title": "Frame editing",
+      "featuresPage.animation.item3.body": "Select any frame and redraw it.",
+      "featuresPage.animation.item4.title": "Animation preview",
+      "featuresPage.animation.item4.body":
+        "Check your motion at any point while you work.",
+      "featuresPage.audio.title": "Audio",
+      "featuresPage.audio.lead":
+        "Basic audio features to add sound to your work.",
+      "featuresPage.audio.item3.title": "Start frame",
+      "featuresPage.audio.item3.body":
+        "Specify which frame the audio starts playing from.",
       "help.entry28.title": "Scene operations",
       "help.entry28.desc":
         "The timeline’s scene tab lets you add, duplicate, delete, rename, and reorder scenes. Multi-select mode lets you move, duplicate, or delete several scenes at once.",
@@ -8193,6 +7613,15 @@ export const PAGE_TRANSLATIONS = {
       "help.entry50.title": "Layer groups (moving multiple parts together)",
       "help.entry50.desc":
         "Moves several layers together with a single keyframe stream. For example, if an “arm” is made up of two autofill parts — skin and sleeve — grouping them lets you move both with one keyframe operation. Create a group by multi-selecting layers (checkboxes) in the layer panel and tapping the “Group” icon in the bottom bar. A group’s motion is layered on top of each member layer’s own keyframes (if set), so you can combine the group’s overall movement with per-layer fine adjustments. A layer can belong to only one group at a time.",
+      "featuresPage.save.title": "Saving & Data Management",
+      "featuresPage.save.lead":
+        "Protect your work, grow it over time, and bring it to another device — a flexible way to save.",
+      "featuresPage.save.item2.title": "Save slots",
+      "featuresPage.save.item2.body":
+        "Save to a fixed number of slots and load any of them whenever you like.",
+      "featuresPage.save.item3.title": "Save tree",
+      "featuresPage.save.item3.body":
+        "Keep a branching history of your work in progress, with no limit on how many times you save.",
       "help.entry52.title": "Auto Save",
       "help.entry52.desc":
         "NIARIM keeps up to 3 autosaves while you edit. If the project file is damaged, NIARIM automatically recovers it from the newest readable autosave. In the save list, switch between autosaves and manual saves (save slots or the save tree) to choose which version to load.",
@@ -8223,8 +7652,29 @@ export const PAGE_TRANSLATIONS = {
       "help.entry67.title": "Project details screen",
       "help.entry67.desc":
         "A screen for checking and editing per-project settings all in one place — name, thumbnail, favorite status, and which autofill settings are enabled. The entry point to the save tree is also here.",
+      "featuresPage.export.title": "Export",
+      "featuresPage.export.lead": "Deliver your finished work as a video.",
+      "featuresPage.export.item4.title": "Export formats",
+      "fd.formatMp4Subtitle": "Share or post a finished video.",
+      "fd.formatGifSubtitle": "Loop a short animation without sound.",
+      "fd.formatWebm": "Transparent WebM",
+      "fd.formatWebmSubtitle":
+        "Layer the animation over another video with a transparent background.",
+      "fd.formatAviSubtitle":
+        "Use in an editor that accepts Motion JPEG AVI. The background is opaque.",
+      "featuresPage.export.item1.title": "Resolution",
+      "featuresPage.export.item1.body":
+        "Export at resolutions up to 1920×1920.",
+      "featuresPage.export.item2.title": "Aspect ratio",
+      "featuresPage.export.item2.body": "Set the aspect ratio freely.",
+      "featuresPage.export.item3.title": "Find and share an exported file",
+      "featuresPage.export.item3.body":
+        "Find your export by its project name in Works on the home screen. Choose Share to save it to a photo app or open it in another app.",
       "featuresPage.export.filenameExample":
         "My first animation 20261120-143000.gif",
+      "featuresPage.export.item5.title": "Time limit per work",
+      "featuresPage.export.item5.body":
+        "The free limit is 90 seconds per project. Premium or the extended duration benefit raises this to 2 hours for creation and export. Without either, you can still export the first 90 seconds of a longer project. You can create as many projects as you like.",
       "coins.toPremiumCta": "See Premium plans",
       "help.entry51.title": "End Mark",
       "help.entry51.desc":
@@ -8256,6 +7706,30 @@ export const PAGE_TRANSLATIONS = {
       "help.entry83.title": "Opals & rewards",
       "help.entry83.desc":
         "Collect Opals by completing missions and watching ads, then exchange them for benefits. Open the menu (three lines) at the top right of Home and choose “Opals & rewards”. To see your balance and earn Opals, sign in with your Google account. Premium members can also earn Opals.\nOn the “Missions” tab, claim completed missions with “Claim” or “Claim all”. “Cumulative login bonuses” give you Opals every day and bonuses based on your total login days. “Weekly & monthly missions” are completed by the number of days you sign in during a week or month, and “Work Plaza open-time missions” count the time Work Plaza is open, in Japan time (no need to play videos or touch the screen). There are also missions for posting works, bookmarks, reposts, followers and the bookmark ranking.\nOn the “Watch ads for Opals” tab, watch rewarded ads to earn Opals. How many ads can be played depends on ad availability and other factors. On the “Redeem benefits” tab, choose benefits and a duration to see the total Opals required, then exchange with “Redeem Opals”. You can also choose the “Complete Benefits Pack (same as Premium membership)”. Before redeeming, “Check overlaps and expiry” lets you check overlapping benefits and expiry dates. “Opal history” in the balance area shows the Opals you received and spent.\nIn the balance area of the “Watch ads for Opals” and “Redeem benefits” tabs, “Refresh balance” reloads your balance. Use “Enter a coupon code” to enter a coupon code and receive Opals (case, spaces and hyphens do not matter). In the “Present box”, you can receive presents from the NIARIM team.",
+      "featuresPage.workspace.title": "Workspace",
+      "featuresPage.workspace.lead":
+        "Customize the UI itself to match your dominant hand and your way of working.",
+      "featuresPage.workspace.item1.title": "Workspaces",
+      "featuresPage.workspace.item1.body":
+        "Save settings like left-handed mode and PC/DeX mode together under a name, then switch between them for different purposes — animation, line art, backgrounds, and more.",
+      "featuresPage.workspace.item4.title": "Themes & appearance",
+      "featuresPage.workspace.item4.body":
+        "A wide range of presets is included, from pastel to muted tones. But you can go further: accent color, text color, panel background, selection color, even the update-mark color — almost every color in the app can be freely combined with a color picker to build your own theme.",
+      "featuresPage.widget.title": "Home Screen Widgets",
+      "featuresPage.widget.lead":
+        "Keep your own work on your phone’s home screen.",
+      "featuresPage.widget.item1.title": "Launch screen widget",
+      "featuresPage.widget.item1.body":
+        "Tapping it opens NIARIM. Its look can follow the app theme, use colors you pick, or show a frame from one of your works.",
+      "featuresPage.widget.item2.title": "Create an Animation widget",
+      "featuresPage.widget.item2.body":
+        "Tapping it opens the “New Project” screen. Its look can follow the app theme, use colors you pick, or show a frame from one of your works.",
+      "featuresPage.widget.item3.title": "Work Plaza widget",
+      "featuresPage.widget.item3.body":
+        "Tapping it opens the Work Plaza. Its look can follow the app theme, use colors you pick, or show a frame from one of your works.",
+      "featuresPage.widget.item4.title": "Shown as a still image",
+      "featuresPage.widget.item4.body":
+        "Home screen widgets cannot play video, so a single frame of the chosen work is shown as a still image. Adding the widget itself is done by long-pressing your home screen.",
       "help.entry68.title": "Theme settings",
       "help.entry68.desc":
         "Choose the app’s overall color scheme from the theme list. Customize six basic colors, or use Advanced color settings to set colors such as menu text and selection separately. Headings/labels and body text use separate fonts, so you can enjoy re-skinning the app while keeping it readable.",
@@ -8310,7 +7784,6 @@ export const PAGE_TRANSLATIONS = {
       "a11y.openMenu": "Open menu",
       "help.clearSearch": "Clear search",
       "a11y.categoryList": "Categories",
-      "help.featureNavLabel": "Feature overview",
       "img.autofill-before":
         "/assets/images/app-captures/autofill-before-en.webp",
       "fd.autofill.beforeAlt":
@@ -8353,46 +7826,12 @@ export const PAGE_TRANSLATIONS = {
       "help.category.community": "社区",
       "help.category.premium": "Premium",
       "help.category.settings": "设置",
-      "featuresPage.eyebrow": "Features",
-      "featuresPage.title": "NIARIM 能做什么",
-      "featuresPage.lead":
-        "从绘画到制作动作，再到导出成片，NIARIM 支持创作的每一个环节。",
-      "featuresPage.nav.drawing": "绘画",
-      "featuresPage.nav.animation": "动画",
-      "featuresPage.nav.editing": "编辑",
-      "featuresPage.nav.advanced": "进阶工具",
-      "featuresPage.nav.audio": "音频",
-      "featuresPage.nav.save": "保存、共享",
-      "featuresPage.nav.workspace": "工作环境",
-      "featuresPage.nav.widget": "小组件",
-      "featuresPage.nav.export": "导出",
+      "help.detailsHeading": "详细操作指南",
       "featuresPage.drawing.title": "绘画",
       "featuresPage.drawing.lead": "可根据用途选择的多种画笔与绘制设置。",
-      "narrative.drawing.1.heading": "把心中所想，如实画出来。",
-      "narrative.drawing.1.body":
-        "用笔绘制。擦除。填色。选取。变形。灵活运用各种工具，完成一幅画作。",
-      "narrative.drawing.2.heading": "打造属于自己的笔触。",
-      "narrative.drawing.2.body":
-        "除了可以切换G笔、笔、喷枪等多种画笔之外，还能细致调整画笔本身。",
-      "narrative.drawing.3.heading": "画笔设置",
-      "narrative.drawing.3.body":
-        "不仅可以设置粗细和不透明度，还能调整渐隐、笔画衰减、混色等参数。可以像水彩一样晕开颜色，也可以让线条末端产生飞白效果。根据自己的画法，调整出称心如意的笔触。",
-      "narrative.drawing.4.heading": "支持压感与倾斜",
-      "narrative.drawing.4.body":
-        "使用数位板、数位屏时可以利用压感与倾斜角度。调整压感曲线，可以让轻触也能画出粗线条，根据自己的习惯改变绘画手感。还可以为支持的触控笔按键分配橡皮擦、吸管等操作。",
-      "featuresPage.drawing.item1.title": "G 笔",
-      "featuresPage.drawing.item1.body": "带有笔压变化，适合勾勒轮廓线。",
-      "featuresPage.drawing.item2.title": "钢笔",
-      "featuresPage.drawing.item2.body": "可绘制均匀线条的标准画笔。",
-      "featuresPage.drawing.item3.title": "喷枪",
-      "featuresPage.drawing.item3.body": "可表现柔和的渐变效果。",
-      "featuresPage.drawing.item4.title": "自定义画笔",
-      "featuresPage.drawing.item4.body": "可调整为符合自己习惯的笔触。",
       "featuresPage.drawing.item5.title": "颜色选择、透明色",
       "featuresPage.drawing.item5.body":
         "支持自由选色，以及类似橡皮擦的透明色绘制。",
-      "featuresPage.drawing.item6.title": "不透明度",
-      "featuresPage.drawing.item6.body": "可精细调整画笔的不透明度。",
       "featuresPage.drawing.item7.title": "缩放、平移",
       "featuresPage.drawing.item7.body": "可放大画面，绘制细节部分。",
       "featuresPage.drawing.item8.title": "橡皮擦",
@@ -8413,317 +7852,9 @@ export const PAGE_TRANSLATIONS = {
       "featuresPage.drawing.item13.title": "图形工具",
       "featuresPage.drawing.item13.body":
         "一键绘制直线、圆形、矩形等规整图形。",
-      "featuresPage.drawing.item14.title": "画笔详细设置",
-      "featuresPage.drawing.item14.body":
-        "淡出、笔画衰减、混色、笔压曲线等，可细致调整画笔的绘画手感。",
       "featuresPage.drawing.item15.title": "素材标签搜索",
       "featuresPage.drawing.item15.body":
         "画笔、网点和图章都带有“线稿”“上色”“模糊”“仿手绘”“像素画”“网点”等标签，即使记不住名称也能按标签筛选查找。关键词搜索与标签搜索可一键切换，自制素材还能自行添加标签。",
-      "featuresPage.animation.title": "动画",
-      "featuresPage.animation.lead": "叠加帧画面，在时间轴上构建动作。",
-      "narrative.animation.1.heading": "一起来做手绘动画吧！",
-      "narrative.animation.1.body":
-        "一张一张地画画，把帧叠加起来。用洋葱皮功能确认前后帧，调整动作的连贯性。用时间轴整理帧和场景，配合声音让画面动起来。从落笔到画面动起来的全过程，用一个NIARIM就能完成。",
-      "narrative.animation.3.heading": "不止手绘。表现方式不止一种。",
-      "narrative.animation.4.heading": "用关键帧让画面动起来",
-      "narrative.animation.4.body":
-        "通过关键帧指定图层的位置、缩放、旋转。关键帧之间会自动补间，因此也能制作移动部件的运动动画。还可以将多个图层编组，一起移动。使用摄像机关键帧，还能设置摇镜、变焦等运镜效果。",
-      "narrative.animation.5.heading": "使用图像和视频",
-      "narrative.animation.5.body":
-        "将图像或视频素材放置到时间轴上，与手绘的画面组合在一起。",
-      "narrative.animation.6.heading": "定格动画也可以",
-      "narrative.animation.6.body":
-        "将图像按顺序排列为帧，也能制作出类似定格动画的作品。以手绘动画为核心，可以组合运用多种多样的表现方式。",
-      "fd.projectName": "项目名称",
-      "featuresPage.animation.item1.title": "帧画面",
-      "featuresPage.animation.item1.body": "逐帧添加画面，累积构成动作。",
-      "featuresPage.animation.item2.title": "时间轴",
-      "featuresPage.animation.item2.body":
-        "不仅是帧画面，图片、视频、音频、公共图层、摄像机关键帧等，都可以在同一条时间轴上统一管理。还可以将作品拆分为多个场景来整理。",
-      "featuresPage.animation.item3.title": "帧编辑",
-      "featuresPage.animation.item3.body": "选择任意一帧，重新绘制。",
-      "featuresPage.animation.item4.title": "动画预览",
-      "featuresPage.animation.item4.body": "随时确认制作中的动作效果。",
-      "featuresPage.animation.item5.title": "运镜（关键帧动画）",
-      "featuresPage.animation.item5.body":
-        "只需为位置、缩放、旋转设置关键帧，应用就会自动平滑插值生成运镜效果，无需重新绘制图层本身。",
-      "featuresPage.animation.item6.title": "图层组",
-      "featuresPage.animation.item6.body":
-        "将多个图层编成一组后，用一个关键帧即可将它们一起移动。",
-      "featuresPage.editing.title": "编辑",
-      "featuresPage.editing.lead": "可以反复修改，直到满意为止的编辑自由度。",
-      "narrative.editing.1.heading": "精益求精，直到完成为止。",
-      "narrative.editing.1.body": "作画之后的调整，也在NIARIM中完成。",
-      "narrative.editing.2.heading": "图层",
-      "narrative.editing.2.body":
-        "可以将线稿、颜色、背景等分开管理。用图层文件夹整理，或用剪贴功能防止溢出。图层的混合模式也十分丰富，通过正片叠底、滤色、叠加、加深、减淡等，营造光影效果。",
-      "narrative.editing.3.heading": "让动画制作更高效。",
-      "narrative.editing.4.heading": "公共图层",
-      "narrative.editing.4.body":
-        "一种可以在多个帧或场景中显示相同内容的图层。背景等固定不变的元素，无需每帧重新绘制。也可以将角色设为公共图层，只把嘴部分到普通图层中。这样角色本体保持不变，只需逐帧重新绘制嘴部，即可实现对口型效果。",
-      "narrative.editing.5.heading": "自动上色",
-      "narrative.editing.5.body":
-        "基于线稿，使用预先为各部位设置好的颜色或网点纸自动分区上色。对于需要反复绘制同一角色的手绘动画来说，能大幅减轻上色负担。同时支持渐变、描边，以及让颜色融入线稿的颜色描线。※自动上色并非使用生成式AI的功能，而是根据你设置的规则进行区域上色。",
-      "fd.layerPanelTitle": "图层",
-      "fd.newLayer": "新建图层",
-      "fd.newFolder": "新建文件夹",
-      "fd.addLayer": "添加",
-      "fd.importImage": "导入图片",
-      "fd.layer4": "图层4（自动上色、草稿）",
-      "fd.layer3": "图层3（自动上色）",
-      "fd.layer2": "图层2（公共图层）",
-      "fd.layer1": "图层1",
-      "featuresPage.editing.item1.title": "分图层，随时重新绘制",
-      "featuresPage.editing.item1.body":
-        "把线稿、颜色、背景等分在不同图层，即使只想重新上色，也无需改动线稿。",
-      "featuresPage.editing.item2.title": "填充",
-      "featuresPage.editing.item2.body": "快速填充封闭区域。",
-      "featuresPage.editing.item3.title": "容差",
-      "featuresPage.editing.item3.body": "调整填充范围的容差值。",
-      "featuresPage.editing.item4.title": "图层",
-      "featuresPage.editing.item4.body": "按元素分图层进行管理。",
-      "featuresPage.editing.item5.title": "共用图层",
-      "featuresPage.editing.item5.body":
-        "将想在多个帧中重复使用的图（如背景）整合到一张图层中，修改后会自动反映到所有帧。",
-      "featuresPage.editing.item6.title": "混合模式",
-      "featuresPage.editing.item6.body":
-        "通过正片叠底、滤色等混合模式，改变图层的叠加方式，拓展表现的可能性。",
-      "featuresPage.editing.item7.title": "剪贴蒙版",
-      "featuresPage.editing.item7.body":
-        "可让上方图层的绘制内容，仅限于下方图层的形状范围内。",
-      "featuresPage.editing.item8.title": "自由变形、网格变形",
-      "featuresPage.editing.item8.body":
-        "通过自由变形与网格变形，将画好的图细致地调整成想要的形状。网格变形最多可使用10×10的网格，自由地变形图层。",
-      "featuresPage.advanced.title": "进阶绘图工具",
-      "featuresPage.advanced.lead": "面向绘图与后期加工的进阶工具群。",
-      "narrative.advanced.1.heading": "让日常创作更顺畅。",
-      "narrative.advanced.2.heading": "快速切换工具",
-      "narrative.advanced.2.body":
-        "注册常用的画笔和工具组合，只需一个按钮即可切换。可以打造“线稿用”“上色用”“精修用”等专属于自己的工作方式。",
-      "narrative.advanced.3.heading": "星标",
-      "narrative.advanced.3.body":
-        "给常用的画笔、图章等加星标。可以只把需要的项目立即调出。",
-      "narrative.advanced.4.heading": "颜色选择器",
-      "narrative.advanced.4.body":
-        "可在HSV与RGB之间切换来选取颜色。常用的配色组合可以保存到调色板中。",
-      "narrative.advanced.5.heading": "用网点纸和图章，拓展表现力。",
-      "narrative.advanced.6.heading": "网点纸",
-      "narrative.advanced.6.body":
-        "网点纸本身不带有颜色信息，因此会以当前选中的颜色绘制出网点纸的图案。组合网点、线条等丰富多样的图案，来完成作品。",
-      "narrative.advanced.7.heading": "图章",
-      "narrative.advanced.7.body":
-        "图章的图像本身带有颜色信息。因此，无论色板当前选中的是什么颜色，图章都会以其自身固有的颜色绘制。可以注册效果线、背景图案、小道具等，需要时立即放置。同时支持旋转与缩放。",
-      "narrative.advanced.8.heading": "像素模式",
-      "narrative.advanced.8.body":
-        "可以为画笔、字体、图章应用像素模式。去除抗锯齿，呈现出清晰的像素画风格。也可以用像素模式处理图章，将其作为像素风格的素材使用。",
-      "narrative.advanced.9.heading": "绘图滤镜",
-      "narrative.advanced.9.body":
-        "可以为每个图层应用滤镜。模糊、锐化、USM锐化、色调曲线、色阶、暗角、噪点、复古动漫、老电视、显示器风格、动漫风格、描边、像素画、鱼眼镜头、质感变换、背景融入等等。此外，眼镜断层滤镜还能再现透过不同度数镜片观察景物时产生的畸变效果。",
-      "narrative.advanced.10.heading": "演出滤镜",
-      "narrative.advanced.10.body":
-        "这是一种可按帧或按场景应用的影像效果。由于可以一次性处理多个帧，因此能为整部作品或某个场景统一添加相同的演出效果。叠加噪点、下雨、让画面像隔着显示器观看的显示器风格，以及带来全息或金属般光泽的质感变换等演出效果，来完成整部作品的氛围。想直接加工图层，就用绘图滤镜；想为整个帧或场景增添演出效果，就用演出滤镜。可根据用途灵活选用。",
-      "fd.prevFrame": "前一帧",
-      "fd.nextFrame": "后一帧",
-      "featuresPage.advanced.item1.title": "洋葱皮（Onion Skin）",
-      "featuresPage.advanced.item1.body":
-        "以半透明方式显示前后帧。可以一边确认前后的画面一边作画，把握动作的连贯性。显示张数、颜色、透明度均可调整。",
-      "featuresPage.advanced.item2.title": "网点纸（Tone）",
-      "featuresPage.advanced.item2.body":
-        "可贴上漫画风格的网点纸，用网点图案表现阴影与渐变。与直接配置素材本身的图章功能不同。",
-      "featuresPage.advanced.item3.title": "图章（Stamp）",
-      "featuresPage.advanced.item3.body":
-        "可将常用素材注册为图章，反复配置使用。与用网点表现阴影的网点纸不同，图章是配置图案本身的功能。",
-      "featuresPage.advanced.item4.title": "标尺",
-      "featuresPage.advanced.item4.body":
-        "使用直线、圆形和椭圆标尺，可以准确地画出所需线条。",
-      "featuresPage.advanced.item5.title": "文字",
-      "featuresPage.advanced.item5.body":
-        "可选择字体，将对白或文字元素放置到作品中。",
-      "featuresPage.advanced.item6.title": "滤镜",
-      "featuresPage.advanced.item6.body":
-        "通过特效、色调调整等滤镜，调整作品的完成质感。",
-      "featuresPage.advanced.item7.title": "字体管理",
-      "featuresPage.advanced.item7.body":
-        "除内置字体外，还可从设置界面搜索并添加免费字体。",
-      "featuresPage.advanced.item8.title": "水印",
-      "featuresPage.advanced.item8.body":
-        "可为作品添加图片或文字水印（Premium 功能）。",
-      "featuresPage.advanced.item9.title": "像素模式",
-      "featuresPage.advanced.item9.body":
-        "可制作如像素画一般的点阵风格作品。可以创建并保存专用的像素画调色板，在绘制或应用像素画滤镜时选用。调色板可导出/导入为.niapixelpalette文件，与他人分享。",
-      "featuresPage.advanced.item10.title": "颜色选择器",
-      "featuresPage.advanced.item10.body":
-        "可通过色相、饱和度、明度直观地选择绘图颜色。",
-      "featuresPage.advanced.item11.title": "快速切换工具、星标",
-      "featuresPage.advanced.item11.body":
-        "预先注册常用的笔、画笔、尺寸组合，一键即可依次切换。",
-      "featuresPage.advanced.item12.title": "描绘滤镜与演出滤镜",
-      "featuresPage.advanced.item12.body":
-        "分为直接应用于图层的“描绘滤镜”，以及可指定开始、结束帧、按场景或按选中的多个帧批量应用的“演出滤镜”两种。可叠加模糊、色调校正、辉光、雨、类似胶片颗粒的噪点等富有影像感的演出效果。",
-      "featuresPage.audio.title": "音频",
-      "featuresPage.audio.lead": "为作品配上声音的基础音频功能。",
-      "narrative.audio.1.heading": "让画面配合声音动起来",
-      "narrative.audio.1.body":
-        "将音频放置到时间轴上，可以调整音量以及淡入淡出效果。音频片段上会淡淡地叠加显示波形，方便一边查看声音强弱一边调整位置。此外，打上时间戳后，还能作为对口型或动作节奏的参考标记，配合声音使用。",
-      "fd.audioClip": "音频片段",
-      "fd.volume": "音量",
-      "featuresPage.audio.item1.title": "添加音频",
-      "featuresPage.audio.item1.body": "可为作品添加音频文件。",
-      "featuresPage.audio.item2.title": "音量",
-      "featuresPage.audio.item2.body": "可调整音量大小。",
-      "featuresPage.audio.item3.title": "起始帧",
-      "featuresPage.audio.item3.body": "可指定音频开始播放的帧位置。",
-      "featuresPage.audio.item4.title": "淡入、淡出",
-      "featuresPage.audio.item4.body": "可以让音频的开头和结尾变得平滑。",
-      "featuresPage.audio.item5.title": "时间戳",
-      "featuresPage.audio.item5.body":
-        "可以在特定帧上打上带注释的标记，作为对口型或动作时机的参考点。",
-      "featuresPage.audio.item6.title": "波形显示",
-      "featuresPage.audio.item6.body":
-        "音频片段上会淡淡地叠加显示波形，方便一边查看声音强弱一边调整在时间轴上的位置。",
-      "featuresPage.save.title": "保存与数据管理",
-      "featuresPage.save.lead":
-        "守护你的作品，让它不断成长，也能带去其他设备。灵活的保存机制。",
-      "narrative.save.1.heading": "让作品更轻量，创作更舒适。",
-      "narrative.save.1.body":
-        "在动画制作中，帧数和图层数越多，数据也会越大。NIARIM提供了多种轻量化机制，帮助你长期持续创作。",
-      "narrative.save.2.heading": "画质设置",
-      "narrative.save.2.body":
-        "除了可以从低画质、中画质、高画质中选择外，还支持自定义设置。可以根据设备的容量和性能，细致调整保存方式、撤销次数、洋葱皮、倾斜检测等各项参数。无论是想优先节省容量、想让运行更轻快，还是想保留更多撤销记录，都能按照自己的使用方式调整环境设置。",
-      "narrative.save.3.heading": "自动保存",
-      "narrative.save.3.body":
-        "打开编辑器后可继续上次的工作。如果作品文件损坏，NIARIM 会从自动保存恢复。",
-      "narrative.save.4.heading": "存档槽",
-      "narrative.save.4.body": "由自己选择重要的状态进行保存。",
-      "narrative.save.5.heading": "存档树",
-      "narrative.save.5.body":
-        "可以从已保存的状态中分支出去，尝试不同的创作方向。当你想“回到这个时间点，尝试另一种展开”时会非常方便。",
-      "narrative.save.6.heading": "把作品发送到另一台设备。",
-      "narrative.save.6.body":
-        "将项目导出为 .niashare 文件，即可迁移到其他设备或分享给他人。文件始终包含项目本体。导出时可分别选择是否包含图像、视频、音频和字体。收到文件后，可以将它复制为自己的项目。",
-      "narrative.save.7.heading": "把整个环境，原样带走。",
-      "narrative.save.7.body":
-        "通过.niatra迁移应用环境。更换新设备时，可以使用.niatra格式的迁移功能。不仅是设置和素材，还能将画笔、自动上色设置、主题和调色板一并迁移，还可以选择性地一并包含制作中的项目。想要迁移的项目可以通过复选框逐一选择。",
-      "narrative.save.8.body":
-        "要传递作品，就用.niashare；要迁移创作环境，就用.niatra。可根据用途灵活选用。",
-      "fd.saveSlotsLabel": "存档槽（最多10个）",
-      "fd.slot1": "存档槽 1",
-      "fd.slot2": "存档槽 2",
-      "fd.saveTreeLabel": "存档树（保存次数不限）",
-      "fd.treeNode1": "初稿",
-      "fd.treeNode2": "线稿修正",
-      "fd.treeNode3b": "配色B",
-      "fd.treeNode3a": "配色A",
-      "featuresPage.save.item1.title": "自动保存",
-      "featuresPage.save.item1.body":
-        "可在保存列表中切换自动保存与手动保存。作品文件损坏时，会从最新的可读取自动保存恢复。",
-      "featuresPage.save.item2.title": "存档槽",
-      "featuresPage.save.item2.body":
-        "保存到固定数量的存档槽中，可在任意时刻调出。",
-      "featuresPage.save.item3.title": "存档树",
-      "featuresPage.save.item3.body":
-        "保存次数没有限制，可以像分支一样保留制作过程的历史记录。",
-      "featuresPage.save.item4.title": "分享作品（.niashare）",
-      "featuresPage.save.item4.body":
-        "一种会将所用素材、字体一并导出的共享文件格式，在其他设备上也能原样打开。",
-      "featuresPage.save.item5.title": "迁移环境（.niatra）",
-      "featuresPage.save.item5.body":
-        "可将设置、画笔、网点纸、图章、自动上色预设、主题、调色板（取色器、像素画专用）等，仅选择所需项目打包迁移到其他设备，还可以选择性地一并包含制作中的项目。",
-      "featuresPage.workspace.title": "工作环境",
-      "featuresPage.workspace.lead": "可根据惯用手与操作习惯，自定义整个界面。",
-      "narrative.workspace.1.heading": "打造属于自己的创作环境。",
-      "narrative.workspace.2.heading": "主题、外观设置",
-      "narrative.workspace.2.body":
-        "可以将应用整体的主题和强调色自定义为自己喜欢的样子。正因为是每天都要用的应用，才更要打造成自己用起来顺手的样子。",
-      "narrative.workspace.3.heading": "工作区设置",
-      "narrative.workspace.3.body":
-        "提供PC/DeX模式切换等适合不同工作方式的设置。同时也支持左手模式。※左手模式仅在 PC/DeX 模式下可用。",
-      "narrative.workspace.4.heading": "手势设置",
-      "narrative.workspace.4.body":
-        "可以为双指点按、三指点按、滑动、长按等手势分配撤销、重做、帧移动、吸管等操作。可以根据自己的使用习惯，自定义常用操作。",
-      "fd.leftHandedMode": "左手模式",
-      "fd.gestureTwoTap": "双指点击",
-      "fd.gestureUndo": "撤销",
-      "fd.gestureThreeTap": "三指点击",
-      "fd.gestureRedo": "重做",
-      "fd.gestureTwoSwipe": "双指滑动",
-      "fd.gestureFrameMove": "切换帧",
-      "fd.gestureLongPress": "长按",
-      "fd.gestureEyedropper": "吸管",
-      "featuresPage.workspace.item1.title": "工作区",
-      "featuresPage.workspace.item1.body":
-        "可将左手模式、PC/DeX 模式等设置整合并命名保存，按动画用、线稿用、背景用等不同用途切换使用。",
-      "featuresPage.workspace.item2.title": "左手模式",
-      "featuresPage.workspace.item2.body":
-        "可翻转界面布局，让惯用左手的用户也能顺手操作。※在工具栏固定于屏幕底部的手机模式下，此设置无法使用。",
-      "featuresPage.workspace.item3.title": "手势设置",
-      "featuresPage.workspace.item3.body":
-        "可为双指点击、三指点击、双指滑动、长按等手势，分配撤销、重做、切换帧、吸管等操作。",
-      "featuresPage.workspace.item4.title": "主题与外观",
-      "featuresPage.workspace.item4.body":
-        "内置马卡龙色调、莫兰迪色系等多种预设主题。不仅如此，主题色、文字颜色、面板背景、选中色，甚至更新标记颜色，几乎所有颜色都能用取色器自由组合，打造专属主题。",
-      "featuresPage.widget.title": "主屏幕小组件",
-      "featuresPage.widget.lead": "把自己的作品放在手机主屏幕上。",
-      "narrative.widget.1.heading": "让主屏幕成为自己作品的展示位。",
-      "narrative.widget.1.body":
-        "NIARIM的小组件，显示哪个作品、哪一帧、什么背景色都由你决定。主屏幕上有自己画的一帧，本身就是继续画下去的理由。",
-      "narrative.widget.2.heading": "连显示哪一帧都能自己选",
-      "narrative.widget.2.body":
-        "先选作品，再选场景，然后选其中的一帧。帧选择界面会排列实际合成后的预览，无需导出即可按成品效果挑选。",
-      "narrative.widget.3.heading": "颜色按种类自由设定",
-      "narrative.widget.3.body":
-        "“创作”与“作品广场”两种小组件，背景色可以跟随应用主题，也可以自由指定喜欢的颜色。颜色按种类独立保存，因此三种并排摆放也能一眼分辨。",
-      "fd.widgetLaunch": "启动页",
-      "fd.widgetFrameLabel": "第3帧",
-      "fd.widgetCreate": "创作",
-      "fd.widgetColorTheme": "跟随应用主题",
-      "fd.widgetPlaza": "作品广场",
-      "fd.widgetColorCustom": "选择颜色",
-      "featuresPage.widget.item1.title": "启动页小组件",
-      "featuresPage.widget.item1.body":
-        "点按即可打开 NIARIM。外观可以跟随应用主题、使用自选颜色，或显示所选作品的一帧画面。",
-      "featuresPage.widget.item2.title": "创作小组件",
-      "featuresPage.widget.item2.body":
-        "点按即可打开“新建项目”界面。外观可以跟随应用主题、使用自选颜色，或显示所选作品的一帧画面。",
-      "featuresPage.widget.item3.title": "作品广场小组件",
-      "featuresPage.widget.item3.body":
-        "点按即可打开“作品广场”。外观可以跟随应用主题、使用自选颜色，或显示所选作品的一帧画面。",
-      "featuresPage.widget.item4.title": "以静止图像显示",
-      "featuresPage.widget.item4.body":
-        "主屏幕小组件无法播放视频，因此以静止图像显示所选作品的一帧。添加小组件本身请长按主屏幕进行。",
-      "featuresPage.export.title": "导出",
-      "featuresPage.export.lead": "将完成的作品导出为视频。",
-      "narrative.export.1.heading": "让你的作品被更多人看到",
-      "narrative.export.1.body":
-        "按用途选择四种格式之一，导出完成的动画。要保存单帧图像，可从时间轴导出 PNG 或 JPEG。",
-      "fd.sectionPreset": "预设",
-      "fd.presetStandard": "标准",
-      "fd.presetHighQuality": "高画质",
-      "fd.presetCustom": "自定义",
-      "fd.sectionFormat": "格式",
-      "fd.formatMp4Subtitle": "发布或分享完成的视频。",
-      "fd.formatGifSubtitle": "循环播放一段无声短动画。",
-      "fd.formatWebm": "透明WebM",
-      "fd.formatWebmSubtitle": "保留透明背景，将动画叠加到其他视频上。",
-      "fd.formatAviSubtitle": "用于支持 Motion JPEG AVI 的编辑器，背景不透明。",
-      "fd.exportStart": "开始导出",
-      "featuresPage.export.item1.title": "分辨率",
-      "featuresPage.export.item1.body": "可导出最高1920×1920分辨率的视频。",
-      "featuresPage.export.item2.title": "画面比例",
-      "featuresPage.export.item2.body": "可自由设置画面比例。",
-      "featuresPage.export.item3.title": "查找和分享导出的作品",
-      "featuresPage.export.item3.body":
-        "在首页的“作品列表”中，可以按项目名称查找导出的文件。选择“分享”即可将文件保存到相册或用其他应用打开。",
-      "featuresPage.export.item4.title": "导出格式",
-      "featuresPage.export.item4.body":
-        "支持 MP4、WebM、GIF、AVI。透明 WebM 可作为背景透明的动画素材使用。",
-      "featuresPage.export.item5.title": "制作、导出时长上限",
-      "featuresPage.export.item5.body":
-        "免费版每部作品最长90秒。Premium 会员或时长延长权益可将制作与导出的上限提高至2小时。没有这些权益时，仍可导出较长作品的开头90秒。作品数量不限。",
-      "featuresPage.export.item6.title": "静态图片导出",
-      "featuresPage.export.item6.body":
-        "可从时间轴将当前显示的一帧保存为PNG或JPEG图片。",
-      "help.detailsHeading": "详细操作指南",
       "help.entry0.title": "基本操作（点击、长按、上滑）",
       "help.entry0.desc":
         "单击工具栏图标即可切换到该工具。长按同一图标或向上滑动，可打开详细设置。笔工具可切换画笔、网点、图章、套索填充，填充桶可切换纯色填充与网点填充，选择工具可切换矩形、套索、自动选择，手指工具可切换模糊与马赛克，快捷工具可编辑已登记的内容，这些都在长按或上滑之后。双击图标时，界面下方会显示该工具的简短说明。\n在画布上，双指捏合可缩放，双指拖动可平移，双指点击撤销，三指点击重做。双击画面左右边缘可移动到前后一帧。\n连接鼠标或数位板时，可用滚轮缩放、按住中键拖动平移。",
@@ -8808,6 +7939,26 @@ export const PAGE_TRANSLATIONS = {
       "help.entry72.title": "倾斜检测",
       "help.entry72.desc":
         "利用支持的触控笔的倾斜信息，在笔尖倾斜放倒时让线条变粗或变淡，重现更接近实际画具的书写手感的设置。可以在性能设置中开关。",
+      "featuresPage.advanced.title": "进阶绘图工具",
+      "featuresPage.advanced.lead": "面向绘图与后期加工的进阶工具群。",
+      "featuresPage.advanced.item1.title": "洋葱皮（Onion Skin）",
+      "featuresPage.advanced.item1.body":
+        "以半透明方式显示前后帧。可以一边确认前后的画面一边作画，把握动作的连贯性。显示张数、颜色、透明度均可调整。",
+      "featuresPage.advanced.item4.title": "标尺",
+      "featuresPage.advanced.item4.body":
+        "使用直线、圆形和椭圆标尺，可以准确地画出所需线条。",
+      "featuresPage.advanced.item5.title": "文字",
+      "featuresPage.advanced.item5.body":
+        "可选择字体，将对白或文字元素放置到作品中。",
+      "featuresPage.advanced.item7.title": "字体管理",
+      "featuresPage.advanced.item7.body":
+        "除内置字体外，还可从设置界面搜索并添加免费字体。",
+      "featuresPage.advanced.item8.title": "水印",
+      "featuresPage.advanced.item8.body":
+        "可为作品添加图片或文字水印（Premium 功能）。",
+      "featuresPage.advanced.item9.title": "像素模式",
+      "featuresPage.advanced.item9.body":
+        "可制作如像素画一般的点阵风格作品。可以创建并保存专用的像素画调色板，在绘制或应用像素画滤镜时选用。调色板可导出/导入为.niapixelpalette文件，与他人分享。",
       "help.entry30.title": "标尺",
       "help.entry30.desc":
         "直线、圆、椭圆、透视标尺（使用消失点的透视图法专用标尺）等，用于辅助绘制徒手难以画出的精确线条的功能。放置的标尺会使笔尖自动吸附，即使是没有标尺就难以绘制的具有纵深感的构图也会更容易画出。标尺可以通过操作控制柄进行移动、旋转、调整大小。鱼眼透视标尺是五点曲线透视：在镜头圆内，横线和竖线弯成圆弧，纵深方向的线汇聚到中心。笔画会沿着与开始绘制方向相符的线条，拖动控制柄可移动中心、改变半径（圆右侧的点）和倾斜（圆上方的点）。",
@@ -8826,8 +7977,15 @@ export const PAGE_TRANSLATIONS = {
       "help.entry47.title": "绘图滤镜",
       "help.entry47.desc":
         "直接应用于所选图层的滤镜（演出滤镜作用于整条时间轴或整个场景，而绘图滤镜按图层生效）。内置27种滤镜：高斯模糊、镜头模糊、动漫风格、色调曲线、色阶、描边、锐化、USM锐化、暗角、复古动漫、老电视、二值化、鱼眼镜头、色差、眼镜断层、像素画、质感变换、背景融入、积墨、自动线稿、棱镜、反色、马赛克、噪点、球体阴影、水彩边界和显示器风格。水彩边界只会让工作图层上涂色部分的边缘聚集颜色并加深，就像干了的水彩（边缘以内保持涂色时的样子；开启“颜色交界处也添加”后，相邻颜色的交界处也会出现边缘）。显示器风格会让画面看起来像隔着显示器观看。“像素大小”较小时为电脑显示器或电视的细密像素，较大时为演唱会现场大型LED屏幕的圆形光点。“观看距离”越近，光点与间隙越清晰；越远，光点越融为一体，明亮处的光扩散得越广。动漫风格会减少颜色数，并在相邻颜色之差达到“颜色差阈值”以上的边界上，于较暗的一侧画出“边界线粗细”的线（线稿的线条不会变粗）。棱镜会把图层上每个形状分别涂上彩虹六色（红、绿、青色、蓝、紫、红）并模糊，再把图层设为线性减淡。先在单独的图层上用深色画出细小的叶片状形状再使用，画面上就会出现柔和的彩虹光痕（模糊量与一般的高斯模糊采用相同标准）。球体阴影会在椭圆形光的内侧叠加光色、外侧叠加阴影色，且只加在已绘制的地方（光的位置和大小也可以在画布上拖动调整）。描边不会改写原图层，只会把结果绘制到新图层。眼镜断层只对用面板的“画笔”“填充桶”在画布上涂抹的范围（可用“橡皮擦”修改）施加类似强力眼镜镜片的局部变形（如果有选区或选择图层，会从该范围开始）。画布上有选区时，绘图滤镜只应用于选区内。像素画还可选择配色方式（不限制、指定颜色、指定颜色数或从调色板选择）。限制颜色时，单用一种颜色与原色相差较远的地方，会用可用颜色中的两到三种按规则排列（抖动），使其更接近原色；轮廓处不混色，保持清晰。指定颜色数时，会从占画面大部分的颜色中选取。抖动可以用开关打开或关闭，关闭后用最接近的一种颜色填充。大小可在“指定色块大小”（1～100共100级）和“指定点数”（横向、纵向点数滑块，最左为1，最右为画布尺寸）之间切换，横向和纵向会在保持画面宽高比的同时一起变化，两种指定方式也会联动。两种方式下点都保持正方形，不会产生半透明的边缘。 自动线稿可在应用滤镜前直接编辑临时矢量控制点。拖动控制点时只移动该点。选择“应用”右侧的“添加控制点”后点击线条可添加控制点，选择“删除控制点”后点击控制点可将其删除（两者都未选择时点击控制点，会先确认再删除）。编辑后的形状会直接用于最终应用结果，控制点的移动、添加和删除也可以用滤镜编辑的撤销、重做逐一恢复。 色调曲线中，轻点曲线上的空白处可添加点，拖动点可移动，长按可删除；R、G、B 各颜色的曲线在 RGB 曲线之后生效。色阶也可按 R、G、B 分别调整，伽马可改变中间调的亮度。描边的“向内延伸”可将边缘扩展到原轮廓内侧，描边的新图层会放在原图层的正下方。色差可指定将偏移分配到 X（横向）、Y（纵向）、Z（从中心向外）各多少。鱼眼镜头的中心和半径也可以在画布上拖动 ＋ 和圆上的手柄来更改。暗角会柔和地压暗整个画布的四个角（没有绘画的透明处也会有阴影）。可用“范围”调整从四角向中心压暗到多远，用“浓度”调整四角的暗度。眼镜断层像真正的高度数眼镜一样，让透过镜片看到的景物朝镜片中心均匀缩小（负值，近视用）或放大（正值，远视用），并在镜片边缘使轮廓错开成台阶状。积墨只积在线条以“最大角度”或更小角度相交处（初始值90°时为锐角和直角：V字、交叉的窄侧、T字、方角）的夹角内侧，更宽的角不积：在相交点从线条边缘起为“中央宽度”，再朝“范围”的末端笔直变细，末端为0px，平滑地收成尖端（即使加大“中央宽度”，也不会鼓出连接两侧积墨末端的直线之外，最宽时中间也是平的）；若线条在范围内中断，该线条上的积墨会以中断处为终点细到0px（每条线的长度可以不同），此时两处积墨仍会在夹角的正中相接，距两条线的宽度相同（较长线条的积墨从那里再细到范围的末端）。自动线稿沿草稿线条的中心描出细线。靠得很近的线条只要中间有一点空隙，就仍画成两条线，只填补线条内部的小白点。两条线靠拢并贴在一起的地方，不会在中间画成一条线，而是像草稿一样两条线逐渐靠近并合在一起。线条交叉或重叠的地方，也会像草稿一样让每条线照原样延续（不会在交点处折弯，重叠的两条线也不会融成一条）。以较浅角度斜向交叉的线也会笔直地穿过交叉处，仅相互接触的线（例如沿着头部画的头发轮廓）则各自留在自己的一侧，仍是分开的线。眼睛之类的点会画成实心的点。比“草稿线宽”短的分叉不绘制。“起笔收笔”可以用开关打开或关闭，关闭后线条直到末端都保持相同粗细。背景融入以混合模式“强光”叠加背景的光与影（影子的颜色不是黑色或灰色，而是把背景中阴影部分的颜色压暗后的颜色）。周围的颜色以“叠加”覆盖整幅画来统一色彩方向，从下方反上来的光和周围的反射光以“滤色”加入，霓虹灯之类的强烈有色光以“相加（发光）”加在轮廓上。“匹配背景的明暗与色调”会把比背景过亮或过于鲜艳的颜色拉回背景的范围，并让暗部、中间调、亮部分别带上背景中相同明度的色调（线稿的黑色保持不变）。“模糊程度”是取色前模糊背景的程度。",
+      "featuresPage.editing.title": "编辑",
+      "featuresPage.editing.lead": "可以反复修改，直到满意为止的编辑自由度。",
       "fd.autofill.before": "自动上色前（在各部分图层上画的线）",
       "fd.autofill.result": "自动上色后",
+      "featuresPage.editing.item3.title": "容差",
+      "featuresPage.editing.item3.body": "调整填充范围的容差值。",
+      "featuresPage.editing.item8.title": "自由变形、网格变形",
+      "featuresPage.editing.item8.body":
+        "通过自由变形与网格变形，将画好的图细致地调整成想要的形状。网格变形最多可使用10×10的网格，自由地变形图层。",
       "help.entry20.title": "图层",
       "help.entry20.desc":
         "将一块画布分成多个透明“图层”来绘制的机制。将线稿、上色、背景等分别绘制在不同图层上，之后可以只重做上色，或在不擦除线稿的情况下更换背景。画面中，叠得越靠上的图层显示在越靠前的位置。每个图层行的图标可一键删除或与下方图层合并，图层面板顶部的图标还可以一次性合并所有可见图层。",
@@ -8855,6 +8013,19 @@ export const PAGE_TRANSLATIONS = {
       "help.entry27.title": "渐变上色（自动上色设置）",
       "help.entry27.desc":
         "自动上色设置的每个部位不仅可以使用单色，还可以设置渐变。可拖动的对称控制点让你直观地调整渐变的范围和角度。每个部件还可以设置“用指定颜色描边”。勾选后，会在填色范围的最外侧（紧贴线稿的部分）画出指定颜色和粗细的线条。描边颜色可通过取色器自由选择，粗细可通过滑块、±按钮或点击数字直接输入来调整。设置项上方会显示预览，可以在实际执行自动上色之前确认颜色和粗细。",
+      "featuresPage.animation.title": "动画",
+      "featuresPage.animation.lead": "叠加帧画面，在时间轴上构建动作。",
+      "featuresPage.animation.item2.title": "时间轴",
+      "featuresPage.animation.item2.body":
+        "不仅是帧画面，图片、视频、音频、公共图层、摄像机关键帧等，都可以在同一条时间轴上统一管理。还可以将作品拆分为多个场景来整理。",
+      "featuresPage.animation.item3.title": "帧编辑",
+      "featuresPage.animation.item3.body": "选择任意一帧，重新绘制。",
+      "featuresPage.animation.item4.title": "动画预览",
+      "featuresPage.animation.item4.body": "随时确认制作中的动作效果。",
+      "featuresPage.audio.title": "音频",
+      "featuresPage.audio.lead": "为作品配上声音的基础音频功能。",
+      "featuresPage.audio.item3.title": "起始帧",
+      "featuresPage.audio.item3.body": "可指定音频开始播放的帧位置。",
       "help.entry28.title": "场景操作",
       "help.entry28.desc":
         "在时间轴的场景标签页中，可以新增、复制、删除、重命名、重新排序场景。切换到多选模式后，还可以一次性移动、复制、删除多个场景。",
@@ -8894,6 +8065,15 @@ export const PAGE_TRANSLATIONS = {
       "help.entry50.title": "图层分组（把多个部件一起移动）",
       "help.entry50.desc":
         "用同一组关键帧把多个图层一起移动的功能。例如“手臂”由皮肤、袖子两个自动上色部件组成时，把这两个图层分到同一组后，只需一次关键帧操作就能让它们一起移动。在图层面板中多选（勾选框）图层，再点击底部工具栏的“分组”图标即可创建。分组的运动会叠加在每个成员图层自身的关键帧（如果设置了的话）之上，因此可以把分组整体的运动和单个图层的微调结合起来使用。一个图层同一时间只能属于一个分组。",
+      "featuresPage.save.title": "保存与数据管理",
+      "featuresPage.save.lead":
+        "守护你的作品，让它不断成长，也能带去其他设备。灵活的保存机制。",
+      "featuresPage.save.item2.title": "存档槽",
+      "featuresPage.save.item2.body":
+        "保存到固定数量的存档槽中，可在任意时刻调出。",
+      "featuresPage.save.item3.title": "存档树",
+      "featuresPage.save.item3.body":
+        "保存次数没有限制，可以像分支一样保留制作过程的历史记录。",
       "help.entry52.title": "自动保存",
       "help.entry52.desc":
         "编辑时会自动保存，最多保留 3 个版本。作品文件损坏时，会自动从最新的可读取自动保存恢复。在保存列表中可切换自动保存与手动保存（存档槽或存档树），选择要读取的版本。",
@@ -8924,8 +8104,26 @@ export const PAGE_TRANSLATIONS = {
       "help.entry67.title": "项目详情页面",
       "help.entry67.desc":
         "可以在一个页面中集中查看、编辑项目名称、缩略图、星标状态、要启用的自动上色设置筛选等项目相关设置。存档树的入口也在这里。",
+      "featuresPage.export.title": "导出",
+      "featuresPage.export.lead": "将完成的作品导出为视频。",
+      "featuresPage.export.item4.title": "导出格式",
+      "fd.formatMp4Subtitle": "发布或分享完成的视频。",
+      "fd.formatGifSubtitle": "循环播放一段无声短动画。",
+      "fd.formatWebm": "透明WebM",
+      "fd.formatWebmSubtitle": "保留透明背景，将动画叠加到其他视频上。",
+      "fd.formatAviSubtitle": "用于支持 Motion JPEG AVI 的编辑器，背景不透明。",
+      "featuresPage.export.item1.title": "分辨率",
+      "featuresPage.export.item1.body": "可导出最高1920×1920分辨率的视频。",
+      "featuresPage.export.item2.title": "画面比例",
+      "featuresPage.export.item2.body": "可自由设置画面比例。",
+      "featuresPage.export.item3.title": "查找和分享导出的作品",
+      "featuresPage.export.item3.body":
+        "在首页的“作品列表”中，可以按项目名称查找导出的文件。选择“分享”即可将文件保存到相册或用其他应用打开。",
       "featuresPage.export.filenameExample":
         "我的第一部动画 20261120-143000.gif",
+      "featuresPage.export.item5.title": "制作、导出时长上限",
+      "featuresPage.export.item5.body":
+        "免费版每部作品最长90秒。Premium 会员或时长延长权益可将制作与导出的上限提高至2小时。没有这些权益时，仍可导出较长作品的开头90秒。作品数量不限。",
       "coins.toPremiumCta": "查看 Premium 方案",
       "help.entry51.title": "片尾标记",
       "help.entry51.desc":
@@ -8957,6 +8155,28 @@ export const PAGE_TRANSLATIONS = {
       "help.entry83.title": "欧泊与奖励",
       "help.entry83.desc":
         "完成任务、观看广告即可积攒欧泊，并用来兑换权益。从主页右上角的菜单（三条横线）打开“欧泊与奖励”。查看余额和获取欧泊需要使用 Google 账号登录。Premium 会员也能积攒欧泊。\n在“任务”标签页中，可通过“领取”或“全部领取”领取已达成任务的奖励。“累计登录奖励”可领取每日的欧泊，以及按累计登录天数发放的奖励。“每周·每月任务”按一周或一个月内的登录天数达成；“作品广场停留任务”按日本时间统计作品广场的打开时长（无需播放或操作）。此外还有发布作品、收藏、转发、关注者和收藏榜的任务。\n在“看广告赚欧泊”标签页中，可观看激励广告积攒欧泊。可播放的次数会因广告库存等而不同。在“兑换权益”标签页中选择权益和期限后，会显示所需欧泊的合计，点击“用欧泊兑换”即可兑换。也可以选择“全功能组合包（与 Premium 会员内容相同）”。兑换前可通过“查看重复与有效期”确认权益是否重复以及有效期。获得和使用的欧泊可在余额区域的“欧泊记录”中查看。\n在“看广告赚欧泊”和“兑换权益”标签页的余额区域，可用“刷新余额”重新读取余额。通过“输入兑换码”输入兑换码即可领取欧泊（不区分大小写、空格和连字符）。在“礼物箱”中可以领取运营方发放的礼物。",
+      "featuresPage.workspace.title": "工作环境",
+      "featuresPage.workspace.lead": "可根据惯用手与操作习惯，自定义整个界面。",
+      "featuresPage.workspace.item1.title": "工作区",
+      "featuresPage.workspace.item1.body":
+        "可将左手模式、PC/DeX 模式等设置整合并命名保存，按动画用、线稿用、背景用等不同用途切换使用。",
+      "featuresPage.workspace.item4.title": "主题与外观",
+      "featuresPage.workspace.item4.body":
+        "内置马卡龙色调、莫兰迪色系等多种预设主题。不仅如此，主题色、文字颜色、面板背景、选中色，甚至更新标记颜色，几乎所有颜色都能用取色器自由组合，打造专属主题。",
+      "featuresPage.widget.title": "主屏幕小组件",
+      "featuresPage.widget.lead": "把自己的作品放在手机主屏幕上。",
+      "featuresPage.widget.item1.title": "启动页小组件",
+      "featuresPage.widget.item1.body":
+        "点按即可打开 NIARIM。外观可以跟随应用主题、使用自选颜色，或显示所选作品的一帧画面。",
+      "featuresPage.widget.item2.title": "创作小组件",
+      "featuresPage.widget.item2.body":
+        "点按即可打开“新建项目”界面。外观可以跟随应用主题、使用自选颜色，或显示所选作品的一帧画面。",
+      "featuresPage.widget.item3.title": "作品广场小组件",
+      "featuresPage.widget.item3.body":
+        "点按即可打开“作品广场”。外观可以跟随应用主题、使用自选颜色，或显示所选作品的一帧画面。",
+      "featuresPage.widget.item4.title": "以静止图像显示",
+      "featuresPage.widget.item4.body":
+        "主屏幕小组件无法播放视频，因此以静止图像显示所选作品的一帧。添加小组件本身请长按主屏幕进行。",
       "help.entry68.title": "主题设置",
       "help.entry68.desc":
         "可以从主题列表中选择应用的整体配色。你可以调整六种基础颜色，也可以在高级颜色设置中单独设置菜单文字、选中状态等颜色。标题、项目名称用字体与说明文字用字体是分开的，能在保持可读性的同时享受换装乐趣。",
@@ -9009,7 +8229,6 @@ export const PAGE_TRANSLATIONS = {
       "a11y.openMenu": "打开菜单",
       "help.clearSearch": "清除搜索",
       "a11y.categoryList": "分类列表",
-      "help.featureNavLabel": "功能概览",
       "img.autofill-before":
         "/assets/images/app-captures/autofill-before-zh-Hans.webp",
       "fd.autofill.beforeAlt":
@@ -9052,46 +8271,12 @@ export const PAGE_TRANSLATIONS = {
       "help.category.community": "社群",
       "help.category.premium": "Premium",
       "help.category.settings": "設定",
-      "featuresPage.eyebrow": "Features",
-      "featuresPage.title": "NIARIM 能做什麼",
-      "featuresPage.lead":
-        "從繪畫到製作動作，再到匯出成片，NIARIM 支援創作的每一個環節。",
-      "featuresPage.nav.drawing": "繪畫",
-      "featuresPage.nav.animation": "動畫",
-      "featuresPage.nav.editing": "編輯",
-      "featuresPage.nav.advanced": "進階工具",
-      "featuresPage.nav.audio": "音訊",
-      "featuresPage.nav.save": "保存、共享",
-      "featuresPage.nav.workspace": "工作環境",
-      "featuresPage.nav.widget": "小工具",
-      "featuresPage.nav.export": "匯出",
+      "help.detailsHeading": "詳細操作指南",
       "featuresPage.drawing.title": "繪畫",
       "featuresPage.drawing.lead": "可依用途選擇的多種畫筆與繪製設定。",
-      "narrative.drawing.1.heading": "把心中所想，如實畫出來。",
-      "narrative.drawing.1.body":
-        "用筆繪製。擦除。填色。選取。變形。靈活運用各種工具，完成一幅畫作。",
-      "narrative.drawing.2.heading": "打造屬於自己的筆觸。",
-      "narrative.drawing.2.body":
-        "除了可以切換G筆、筆、噴槍等多種筆刷之外，還能細緻調整筆刷本身。",
-      "narrative.drawing.3.heading": "筆刷設定",
-      "narrative.drawing.3.body":
-        "不僅可以設定粗細和不透明度，還能調整淡出、筆畫衰減、混色等參數。可以像水彩一樣暈開顏色，也可以讓線條末端產生飛白效果。根據自己的畫法，調整出稱心如意的筆觸。",
-      "narrative.drawing.4.heading": "支援壓感與傾斜",
-      "narrative.drawing.4.body":
-        "使用繪圖板、繪圖螢幕時可以利用壓感與傾斜角度。調整壓感曲線，可以讓輕觸也能畫出粗線條，依照自己的習慣改變繪畫手感。還可以為支援的畫筆按鍵指定橡皮擦、滴管等操作。",
-      "featuresPage.drawing.item1.title": "G 筆",
-      "featuresPage.drawing.item1.body": "帶有筆壓變化，適合勾勒輪廓線。",
-      "featuresPage.drawing.item2.title": "鋼筆",
-      "featuresPage.drawing.item2.body": "可繪製均勻線條的標準畫筆。",
-      "featuresPage.drawing.item3.title": "噴槍",
-      "featuresPage.drawing.item3.body": "可表現柔和的漸層效果。",
-      "featuresPage.drawing.item4.title": "自訂畫筆",
-      "featuresPage.drawing.item4.body": "可調整為符合自己習慣的筆觸。",
       "featuresPage.drawing.item5.title": "顏色選擇、透明色",
       "featuresPage.drawing.item5.body":
         "支援自由選色，以及類似橡皮擦的透明色繪製。",
-      "featuresPage.drawing.item6.title": "不透明度",
-      "featuresPage.drawing.item6.body": "可精細調整畫筆的不透明度。",
       "featuresPage.drawing.item7.title": "縮放、平移",
       "featuresPage.drawing.item7.body": "可放大畫面，繪製細節部分。",
       "featuresPage.drawing.item8.title": "橡皮擦",
@@ -9112,318 +8297,9 @@ export const PAGE_TRANSLATIONS = {
       "featuresPage.drawing.item13.title": "圖形工具",
       "featuresPage.drawing.item13.body":
         "一鍵繪製直線、圓形、矩形等規整圖形。",
-      "featuresPage.drawing.item14.title": "筆刷詳細設定",
-      "featuresPage.drawing.item14.body":
-        "淡出、筆畫衰減、混色、筆壓曲線等，可細緻調整筆刷的繪畫手感。",
       "featuresPage.drawing.item15.title": "素材標籤搜尋",
       "featuresPage.drawing.item15.body":
         "筆刷、網點和印章都帶有「線稿」「上色」「模糊」「仿手繪」「像素畫」「網點」等標籤，即使記不住名稱也能依標籤篩選尋找。關鍵字搜尋與標籤搜尋可一鍵切換，自製素材還能自行加上標籤。",
-      "featuresPage.animation.title": "動畫",
-      "featuresPage.animation.lead": "疊加影格，在時間軸上構築動作。",
-      "narrative.animation.1.heading": "一起來做手繪動畫吧！",
-      "narrative.animation.1.body":
-        "一張一張地畫畫，把影格疊加起來。用洋蔥皮功能確認前後影格，調整動作的連貫性。用時間軸整理影格和場景，配合聲音讓畫面動起來。從落筆到畫面動起來的全過程，用一個NIARIM就能完成。",
-      "narrative.animation.3.heading": "不只手繪。表現方式不只一種。",
-      "narrative.animation.4.heading": "用關鍵影格讓畫面動起來",
-      "narrative.animation.4.body":
-        "透過關鍵影格指定圖層的位置、縮放、旋轉。關鍵影格之間會自動補間，因此也能製作移動零件的動態動畫。還可以將多個圖層編組，一起移動。使用攝影機關鍵影格，還能設定運鏡、變焦等鏡頭運動。",
-      "narrative.animation.5.heading": "使用圖像和影片",
-      "narrative.animation.5.body":
-        "將圖像或影片素材放置到時間軸上，與手繪的畫面組合在一起。",
-      "narrative.animation.6.heading": "定格動畫也可以",
-      "narrative.animation.6.body":
-        "將圖像依序排列為影格，也能製作出類似定格動畫的作品。以手繪動畫為核心，可以組合運用多種多樣的表現方式。",
-      "fd.projectName": "專案名稱",
-      "featuresPage.animation.item1.title": "影格",
-      "featuresPage.animation.item1.body": "逐格新增畫面，累積構成動作。",
-      "featuresPage.animation.item2.title": "時間軸",
-      "featuresPage.animation.item2.body":
-        "不僅是影格，圖片、影片、音訊、共用圖層、攝影機關鍵影格等，都可以在同一條時間軸上統一管理。也可以將作品拆分為多個場景來整理。",
-      "featuresPage.animation.item3.title": "影格編輯",
-      "featuresPage.animation.item3.body": "選擇任意一格，重新繪製。",
-      "featuresPage.animation.item4.title": "動畫預覽",
-      "featuresPage.animation.item4.body": "隨時確認製作中的動作效果。",
-      "featuresPage.animation.item5.title": "運鏡（關鍵影格動畫）",
-      "featuresPage.animation.item5.body":
-        "只需為位置、縮放、旋轉設定關鍵影格，應用程式就會自動平滑內插產生運鏡效果，不需要重新繪製圖層本身。",
-      "featuresPage.animation.item6.title": "圖層群組",
-      "featuresPage.animation.item6.body":
-        "將多個圖層編成一組後，用一個關鍵影格即可將它們一起移動。",
-      "featuresPage.editing.title": "編輯",
-      "featuresPage.editing.lead": "可以反覆修改，直到滿意為止的編輯自由度。",
-      "narrative.editing.1.heading": "精益求精，直到完成為止。",
-      "narrative.editing.1.body": "作畫之後的調整，也在NIARIM中完成。",
-      "narrative.editing.2.heading": "圖層",
-      "narrative.editing.2.body":
-        "可以將線稿、顏色、背景等分開管理。用圖層資料夾整理，或用剪裁功能防止溢出。圖層的混合模式也十分豐富，透過色彩增值、濾色、覆蓋、加深、減淡等，營造光影效果。",
-      "narrative.editing.3.heading": "讓動畫製作更有效率。",
-      "narrative.editing.4.heading": "共用圖層",
-      "narrative.editing.4.body":
-        "一種可以在多個影格或場景中顯示相同內容的圖層。背景等固定不變的元素，不需要每個影格重新繪製。也可以將角色設為共用圖層，只把嘴巴分到一般圖層中。這樣角色本體保持不變，只需逐格重新繪製嘴巴，即可實現對嘴型效果。",
-      "narrative.editing.5.heading": "自動上色",
-      "narrative.editing.5.body":
-        "根據線稿，使用預先為各部件設定好的顏色或網點紙自動分區上色。對於需要反覆繪製同一角色的手繪動畫來說，能大幅減輕上色負擔。同時支援漸層、描邊，以及讓顏色融入線稿的顏色描線。※自動上色並非使用生成式AI的功能，而是根據你設定的規則進行區域上色。",
-      "fd.layerPanelTitle": "圖層",
-      "fd.newLayer": "新增圖層",
-      "fd.newFolder": "新增資料夾",
-      "fd.addLayer": "新增",
-      "fd.importImage": "匯入圖片",
-      "fd.layer4": "圖層4（自動上色、草稿）",
-      "fd.layer3": "圖層3（自動上色）",
-      "fd.layer2": "圖層2（共用圖層）",
-      "fd.layer1": "圖層1",
-      "featuresPage.editing.item1.title": "分圖層，隨時重新繪製",
-      "featuresPage.editing.item1.body":
-        "把線稿、顏色、背景等分在不同圖層，即使只想重新上色，也不需要改動線稿。",
-      "featuresPage.editing.item2.title": "填色",
-      "featuresPage.editing.item2.body": "快速填滿封閉區域。",
-      "featuresPage.editing.item3.title": "容許值",
-      "featuresPage.editing.item3.body": "調整填色範圍的容許值。",
-      "featuresPage.editing.item4.title": "圖層",
-      "featuresPage.editing.item4.body": "依元素分圖層進行管理。",
-      "featuresPage.editing.item5.title": "共用圖層",
-      "featuresPage.editing.item5.body":
-        "將想在多個影格中重複使用的圖（如背景）整合到一張圖層中，修改後會自動反映到所有影格。",
-      "featuresPage.editing.item6.title": "混合模式",
-      "featuresPage.editing.item6.body":
-        "透過色彩增值、濾色等混合模式，改變圖層的疊加方式，拓展表現的可能性。",
-      "featuresPage.editing.item7.title": "剪裁遮罩",
-      "featuresPage.editing.item7.body":
-        "可讓上方圖層的繪製內容，僅限於下方圖層的形狀範圍內。",
-      "featuresPage.editing.item8.title": "自由變形、網格變形",
-      "featuresPage.editing.item8.body":
-        "透過自由變形與網格變形，將畫好的圖細緻地調整成想要的形狀。網格變形最多可使用10×10的網格，自由地變形圖層。",
-      "featuresPage.advanced.title": "進階繪圖工具",
-      "featuresPage.advanced.lead": "從作畫到後製加工，更進一步的工具群。",
-      "narrative.advanced.1.heading": "讓日常創作更順暢。",
-      "narrative.advanced.2.heading": "快速切換工具",
-      "narrative.advanced.2.body":
-        "註冊常用的筆刷和工具組合，只需一個按鈕即可切換。可以打造「線稿用」「上色用」「精修用」等專屬於自己的工作方式。",
-      "narrative.advanced.3.heading": "我的最愛",
-      "narrative.advanced.3.body":
-        "將常用的筆刷、印章等加入我的最愛。需要的項目可以立即叫出。",
-      "narrative.advanced.4.heading": "顏色選擇器",
-      "narrative.advanced.4.body":
-        "可在HSV與RGB之間切換來選取顏色。常用的配色組合可以儲存到調色盤中。",
-      "narrative.advanced.5.heading": "用網點紙和印章，拓展表現力。",
-      "narrative.advanced.6.heading": "網點紙",
-      "narrative.advanced.6.body":
-        "網點紙本身不帶有顏色資訊，因此會以目前選中的顏色繪製出網點紙的圖案。組合網點、線條等豐富多樣的圖案，來完成作品。",
-      "narrative.advanced.7.heading": "印章",
-      "narrative.advanced.7.body":
-        "印章的圖像本身帶有顏色資訊。因此，無論色板目前選中的是什麼顏色，印章都會以其自身固有的顏色繪製。可以登錄效果線、背景圖案、小道具等，需要時立即放置。同時支援旋轉與縮放。",
-      "narrative.advanced.8.heading": "像素模式",
-      "narrative.advanced.8.body":
-        "可以為筆刷、字型、印章套用像素模式。去除反鋸齒，呈現出清晰的像素畫風格。也可以用像素模式處理印章，將其作為像素風格的素材使用。",
-      "narrative.advanced.9.heading": "繪圖濾鏡",
-      "narrative.advanced.9.body":
-        "可以為每個圖層套用濾鏡。模糊、銳化、USM銳化、色調曲線、色階、暗角、雜訊、復古動漫、老電視、螢幕風格、動漫風格、描邊、像素畫、魚眼鏡頭、質感變換、背景融入等等。此外，眼鏡斷層濾鏡還能重現透過不同度數鏡片觀察景物時產生的扭曲效果。",
-      "narrative.advanced.10.heading": "特效濾鏡",
-      "narrative.advanced.10.body":
-        "這是一種可依影格或依場景套用的影像效果。由於可以一次處理多個影格，因此能為整部作品或某個場景統一加上相同的特效。疊加雜訊、下雨、讓畫面像隔著螢幕觀看的螢幕風格，以及能呈現全息或金屬般光澤的質感變換等特效，來完成整部作品的氛圍。想直接加工圖層，就用繪圖濾鏡；想為整個影格或場景增添特效，就用特效濾鏡。可依用途靈活選用。",
-      "fd.prevFrame": "前一影格",
-      "fd.nextFrame": "後一影格",
-      "featuresPage.advanced.item1.title": "洋蔥皮（Onion Skin）",
-      "featuresPage.advanced.item1.body":
-        "以半透明方式顯示前後影格。可以一邊確認前後的畫面一邊作畫，掌握動作的連貫性。顯示張數、顏色、透明度皆可調整。",
-      "featuresPage.advanced.item2.title": "網點紙（Tone）",
-      "featuresPage.advanced.item2.body":
-        "可貼上漫畫風格的網點紙，用網點圖案表現陰影與漸層。與直接配置素材本身的圖章功能不同。",
-      "featuresPage.advanced.item3.title": "圖章（Stamp）",
-      "featuresPage.advanced.item3.body":
-        "可將常用素材註冊為圖章，反覆配置使用。與用網點表現陰影的網點紙不同，圖章是配置圖案本身的功能。",
-      "featuresPage.advanced.item4.title": "尺規",
-      "featuresPage.advanced.item4.body":
-        "使用直線、圓形和橢圓尺規，可以準確畫出所需線條。",
-      "featuresPage.advanced.item5.title": "文字",
-      "featuresPage.advanced.item5.body":
-        "可選擇字型，將對白或文字元素配置到作品中。",
-      "featuresPage.advanced.item6.title": "濾鏡",
-      "featuresPage.advanced.item6.body":
-        "透過特效、色調調整等濾鏡，調整作品的完成質感。",
-      "featuresPage.advanced.item7.title": "字型管理",
-      "featuresPage.advanced.item7.body":
-        "除內建字型外，還可從設定畫面搜尋並新增免費字型。",
-      "featuresPage.advanced.item8.title": "浮水印",
-      "featuresPage.advanced.item8.body":
-        "可為作品新增圖片或文字浮水印（Premium 功能）。",
-      "featuresPage.advanced.item9.title": "像素模式",
-      "featuresPage.advanced.item9.body":
-        "可製作如像素畫一般的點陣風格作品。可以建立並儲存專用的像素畫調色盤，在繪製或套用像素畫濾鏡時選用。調色盤可匯出/匯入為.niapixelpalette檔案，與他人分享。",
-      "featuresPage.advanced.item10.title": "顏色選擇器",
-      "featuresPage.advanced.item10.body":
-        "可透過色相、飽和度、明度直覺地選擇繪圖顏色。",
-      "featuresPage.advanced.item11.title": "快速切換工具、收藏",
-      "featuresPage.advanced.item11.body":
-        "預先註冊常用的筆、畫筆、尺寸組合，點一下即可依序切換。",
-      "featuresPage.advanced.item12.title": "描繪濾鏡與特效濾鏡",
-      "featuresPage.advanced.item12.body":
-        "分為直接套用於圖層的「描繪濾鏡」，以及可指定開始、結束影格、依場景或依所選的多個影格批次套用的「特效濾鏡」兩種。可疊加模糊、色調校正、光暈、雨、類似底片顆粒的雜訊等富有影像感的特效。",
-      "featuresPage.audio.title": "音訊",
-      "featuresPage.audio.lead": "為作品配上聲音的基礎音訊功能。",
-      "narrative.audio.1.heading": "讓畫面配合聲音動起來",
-      "narrative.audio.1.body":
-        "將音訊放置到時間軸上，可以調整音量以及淡入淡出效果。音訊片段上會淡淡地疊加顯示波形，方便一邊查看聲音強弱一邊調整位置。此外，打上時間戳記後，還能作為對嘴型或動作節奏的參考標記，配合聲音使用。",
-      "fd.audioClip": "音訊片段",
-      "fd.volume": "音量",
-      "featuresPage.audio.item1.title": "新增音訊",
-      "featuresPage.audio.item1.body": "可為作品新增音訊檔案。",
-      "featuresPage.audio.item2.title": "音量",
-      "featuresPage.audio.item2.body": "可調整音量大小。",
-      "featuresPage.audio.item3.title": "起始影格",
-      "featuresPage.audio.item3.body": "可指定音訊開始播放的影格位置。",
-      "featuresPage.audio.item4.title": "淡入、淡出",
-      "featuresPage.audio.item4.body": "可以讓音訊的開頭和結尾變得平滑。",
-      "featuresPage.audio.item5.title": "時間戳記",
-      "featuresPage.audio.item5.body":
-        "可以在特定影格上打上帶註解的標記，作為對嘴型或動作時機的參考點。",
-      "featuresPage.audio.item6.title": "波形顯示",
-      "featuresPage.audio.item6.body":
-        "音訊片段上會淡淡地疊加顯示波形，方便一邊查看聲音強弱一邊調整在時間軸上的位置。",
-      "featuresPage.save.title": "保存與資料管理",
-      "featuresPage.save.lead":
-        "守護你的作品，讓它不斷成長，也能帶去其他裝置。靈活的保存機制。",
-      "narrative.save.1.heading": "讓作品更輕量，創作更舒適。",
-      "narrative.save.1.body":
-        "在動畫製作中，影格數和圖層數越多，資料也會越大。NIARIM提供了多種輕量化機制，幫助你長期持續創作。",
-      "narrative.save.2.heading": "畫質設定",
-      "narrative.save.2.body":
-        "除了可以從低畫質、中畫質、高畫質中選擇外，還支援自訂設定。可以根據裝置的容量和效能，細緻調整儲存方式、復原次數、洋蔥皮、傾斜偵測等各項參數。無論是想優先節省容量、想讓運作更輕快，還是想保留更多復原紀錄，都能依照自己的使用方式調整環境設定。",
-      "narrative.save.3.heading": "自動儲存",
-      "narrative.save.3.body":
-        "開啟編輯器後可繼續上次的工作。如果作品檔案損毀，NIARIM 會從自動儲存復原。",
-      "narrative.save.4.heading": "存檔槽",
-      "narrative.save.4.body": "由自己選擇重要的狀態進行儲存。",
-      "narrative.save.5.heading": "存檔樹",
-      "narrative.save.5.body":
-        "可以從已儲存的狀態中分支出去，嘗試不同的創作方向。當你想「回到這個時間點，嘗試另一種展開」時會非常方便。",
-      "narrative.save.6.heading": "把作品傳送到另一台裝置。",
-      "narrative.save.6.body":
-        "將專案匯出為 .niashare 檔案，即可移到其他裝置或分享給他人。檔案一律包含專案本體。匯出時可分別選擇是否包含圖像、影片、音訊和字型。收到檔案後，可以將它複製為自己的專案。",
-      "narrative.save.7.heading": "把整個環境，原封不動帶走。",
-      "narrative.save.7.body":
-        "透過.niatra轉移應用程式環境。更換新裝置時，可以使用.niatra格式的轉移功能。不僅是設定和素材，還能將筆刷、自動上色設定、主題和調色盤一併轉移，還可以選擇性地一併包含製作中的專案。想要轉移的項目可以透過核取方塊逐一選擇。",
-      "narrative.save.8.body":
-        "要傳遞作品，就用.niashare；要轉移創作環境，就用.niatra。可依用途靈活選用。",
-      "fd.saveSlotsLabel": "存檔槽（最多10個）",
-      "fd.slot1": "存檔槽 1",
-      "fd.slot2": "存檔槽 2",
-      "fd.saveTreeLabel": "存檔樹（保存次數不限）",
-      "fd.treeNode1": "初稿",
-      "fd.treeNode2": "線稿修正",
-      "fd.treeNode3b": "配色B",
-      "fd.treeNode3a": "配色A",
-      "featuresPage.save.item1.title": "自動保存",
-      "featuresPage.save.item1.body":
-        "可在儲存列表中切換自動儲存與手動儲存。作品檔案損毀時，會從最新可讀取的自動儲存復原。",
-      "featuresPage.save.item2.title": "存檔槽",
-      "featuresPage.save.item2.body":
-        "儲存到固定數量的存檔槽中，可在任意時刻叫出。",
-      "featuresPage.save.item3.title": "存檔樹",
-      "featuresPage.save.item3.body":
-        "保存次數沒有限制，可以像分支一樣保留製作過程的歷史紀錄。",
-      "featuresPage.save.item4.title": "分享作品（.niashare）",
-      "featuresPage.save.item4.body":
-        "一種會將使用的素材、字型一併匯出的共享檔案格式，在其他裝置上也能原樣開啟。",
-      "featuresPage.save.item5.title": "轉移環境（.niatra）",
-      "featuresPage.save.item5.body":
-        "可將設定、筆刷、網點紙、圖章、自動上色設定、主題、調色盤（取色器、像素畫專用）等，僅選擇所需項目打包轉移到其他裝置，還可以選擇性地一併包含製作中的專案。",
-      "featuresPage.workspace.title": "工作環境",
-      "featuresPage.workspace.lead": "可依慣用手與操作習慣，自訂整個介面。",
-      "narrative.workspace.1.heading": "打造屬於自己的創作環境。",
-      "narrative.workspace.2.heading": "主題、外觀設定",
-      "narrative.workspace.2.body":
-        "可以將應用程式整體的主題和強調色自訂為自己喜歡的樣子。正因為是每天都要用的應用程式，才更要打造成自己用起來順手的樣子。",
-      "narrative.workspace.3.heading": "工作區設定",
-      "narrative.workspace.3.body":
-        "提供PC/DeX模式切換等適合不同工作方式的設定。同時也支援左手模式。※左手模式僅在 PC/DeX 模式下可用。",
-      "narrative.workspace.4.heading": "手勢設定",
-      "narrative.workspace.4.body":
-        "可以為雙指點按、三指點按、滑動、長按等手勢指定復原、重做、影格移動、滴管等操作。可以依照自己的使用習慣，自訂常用操作。",
-      "fd.leftHandedMode": "左手模式",
-      "fd.gestureTwoTap": "雙指點擊",
-      "fd.gestureUndo": "復原",
-      "fd.gestureThreeTap": "三指點擊",
-      "fd.gestureRedo": "重做",
-      "fd.gestureTwoSwipe": "雙指滑動",
-      "fd.gestureFrameMove": "切換影格",
-      "fd.gestureLongPress": "長按",
-      "fd.gestureEyedropper": "滴管",
-      "featuresPage.workspace.item1.title": "工作區",
-      "featuresPage.workspace.item1.body":
-        "可將左手模式、PC/DeX 模式等設定整合並命名保存，依動畫用、線稿用、背景用等不同用途切換使用。",
-      "featuresPage.workspace.item2.title": "左手模式",
-      "featuresPage.workspace.item2.body":
-        "可翻轉介面配置，讓慣用左手的使用者也能順手操作。※在工具列固定於畫面下方的手機模式下，此設定無法使用。",
-      "featuresPage.workspace.item3.title": "手勢設定",
-      "featuresPage.workspace.item3.body":
-        "可為雙指點擊、三指點擊、雙指滑動、長按等手勢，指定復原、重做、切換影格、吸管等操作。",
-      "featuresPage.workspace.item4.title": "主題與外觀",
-      "featuresPage.workspace.item4.body":
-        "內建粉彩色調、莫蘭迪色系等多種主題預設集。不僅如此，主題色、文字顏色、面板背景、選取色，甚至更新標記顏色，幾乎所有顏色都能用取色器自由組合，打造專屬主題。",
-      "featuresPage.widget.title": "主畫面小工具",
-      "featuresPage.widget.lead": "把自己的作品放在手機主畫面上。",
-      "narrative.widget.1.heading": "讓主畫面成為自己作品的展示位。",
-      "narrative.widget.1.body":
-        "NIARIM的小工具，顯示哪個作品、哪一格、什麼背景色都由你決定。主畫面上有自己畫的一格，本身就是繼續畫下去的理由。",
-      "narrative.widget.2.heading": "連顯示哪一格都能自己選",
-      "narrative.widget.2.body":
-        "先選作品，再選場景，然後選其中的一格。選格畫面會排列實際合成後的預覽，不必先匯出就能依成品效果挑選。",
-      "narrative.widget.3.heading": "顏色依種類自由設定",
-      "narrative.widget.3.body":
-        "「創作」與「作品廣場」兩種小工具，背景色可以跟隨應用程式主題，也可以自由指定喜歡的顏色。顏色依種類獨立保存，因此三種並排擺放也能一眼分辨。",
-      "fd.widgetLaunch": "啟動頁",
-      "fd.widgetFrameLabel": "第3格",
-      "fd.widgetCreate": "創作",
-      "fd.widgetColorTheme": "跟隨應用程式主題",
-      "fd.widgetPlaza": "作品廣場",
-      "fd.widgetColorCustom": "選擇顏色",
-      "featuresPage.widget.item1.title": "啟動頁小工具",
-      "featuresPage.widget.item1.body":
-        "點按即可開啟 NIARIM。外觀可以跟隨應用程式主題、使用自選顏色，或顯示所選作品的一格畫面。",
-      "featuresPage.widget.item2.title": "創作小工具",
-      "featuresPage.widget.item2.body":
-        "點按即可開啟「新增專案」畫面。外觀可以跟隨應用程式主題、使用自選顏色，或顯示所選作品的一格畫面。",
-      "featuresPage.widget.item3.title": "作品廣場小工具",
-      "featuresPage.widget.item3.body":
-        "點按即可開啟「作品廣場」。外觀可以跟隨應用程式主題、使用自選顏色，或顯示所選作品的一格畫面。",
-      "featuresPage.widget.item4.title": "以靜止影像顯示",
-      "featuresPage.widget.item4.body":
-        "主畫面小工具無法播放影片，因此以靜止影像顯示所選作品的一格畫面。新增小工具本身請長按主畫面進行。",
-      "featuresPage.export.title": "匯出",
-      "featuresPage.export.lead": "將完成的作品匯出為影片。",
-      "narrative.export.1.heading": "讓你的作品被更多人看到",
-      "narrative.export.1.body":
-        "依用途從四種格式中選擇，匯出完成的動畫。要儲存單格影像，可從時間軸匯出 PNG 或 JPEG。",
-      "fd.sectionPreset": "預設集",
-      "fd.presetStandard": "標準",
-      "fd.presetHighQuality": "高畫質",
-      "fd.presetCustom": "自訂",
-      "fd.sectionFormat": "格式",
-      "fd.formatMp4Subtitle": "發布或分享完成的影片。",
-      "fd.formatGifSubtitle": "循環播放一段無聲短動畫。",
-      "fd.formatWebm": "透明WebM",
-      "fd.formatWebmSubtitle": "保留透明背景，將動畫疊加到其他影片上。",
-      "fd.formatAviSubtitle":
-        "用於支援 Motion JPEG AVI 的剪輯軟體，背景不透明。",
-      "fd.exportStart": "開始匯出",
-      "featuresPage.export.item1.title": "解析度",
-      "featuresPage.export.item1.body": "可匯出最高1920×1920解析度的影片。",
-      "featuresPage.export.item2.title": "畫面比例",
-      "featuresPage.export.item2.body": "可自由設定畫面比例。",
-      "featuresPage.export.item3.title": "尋找與分享匯出的作品",
-      "featuresPage.export.item3.body":
-        "在首頁的「作品列表」可用專案名稱搜尋匯出的檔案。選取「分享」即可存到相簿或用其他應用程式開啟。",
-      "featuresPage.export.item4.title": "匯出格式",
-      "featuresPage.export.item4.body":
-        "支援 MP4、WebM、GIF、AVI。透明 WebM 可作為背景透明的動畫素材使用。",
-      "featuresPage.export.item5.title": "製作、匯出時長上限",
-      "featuresPage.export.item5.body":
-        "免費版每部作品最長90秒。Premium 或延長片長權益可將製作與匯出的上限提高至2小時。沒有這些權益時，仍可匯出較長作品的開頭90秒。作品數量不限。",
-      "featuresPage.export.item6.title": "靜態圖片匯出",
-      "featuresPage.export.item6.body":
-        "可從時間軸將目前顯示的一個影格儲存為PNG或JPEG圖片。",
-      "help.detailsHeading": "詳細操作指南",
       "help.entry0.title": "基本操作（點擊、長按、上滑）",
       "help.entry0.desc":
         "單擊工具列圖示即可切換到該工具。長按同一圖示或向上滑動，可開啟詳細設定。筆工具可切換筆刷、網點、印章、套索填色，油漆桶可切換純色填色與網點填色，選取工具可切換矩形、套索、自動選取，手指工具可切換模糊與馬賽克，快速切換工具可編輯已登記的內容，這些都在長按或上滑之後。雙擊圖示時，畫面下方會顯示該工具的簡短說明。\n在畫布上，雙指捏合可縮放，雙指拖曳可平移，雙指點擊復原，三指點擊重做。雙擊畫面左右邊緣可移動到前後一格。\n連接滑鼠或繪圖板時，可用滾輪縮放、按住中鍵拖曳平移。",
@@ -9508,6 +8384,26 @@ export const PAGE_TRANSLATIONS = {
       "help.entry72.title": "傾斜偵測",
       "help.entry72.desc":
         "利用支援的觸控筆的傾斜資訊，在筆尖傾斜放倒時讓線條變粗或變淡，重現更接近實際畫具的書寫手感的設定。可以在效能設定中開關。",
+      "featuresPage.advanced.title": "進階繪圖工具",
+      "featuresPage.advanced.lead": "從作畫到後製加工，更進一步的工具群。",
+      "featuresPage.advanced.item1.title": "洋蔥皮（Onion Skin）",
+      "featuresPage.advanced.item1.body":
+        "以半透明方式顯示前後影格。可以一邊確認前後的畫面一邊作畫，掌握動作的連貫性。顯示張數、顏色、透明度皆可調整。",
+      "featuresPage.advanced.item4.title": "尺規",
+      "featuresPage.advanced.item4.body":
+        "使用直線、圓形和橢圓尺規，可以準確畫出所需線條。",
+      "featuresPage.advanced.item5.title": "文字",
+      "featuresPage.advanced.item5.body":
+        "可選擇字型，將對白或文字元素配置到作品中。",
+      "featuresPage.advanced.item7.title": "字型管理",
+      "featuresPage.advanced.item7.body":
+        "除內建字型外，還可從設定畫面搜尋並新增免費字型。",
+      "featuresPage.advanced.item8.title": "浮水印",
+      "featuresPage.advanced.item8.body":
+        "可為作品新增圖片或文字浮水印（Premium 功能）。",
+      "featuresPage.advanced.item9.title": "像素模式",
+      "featuresPage.advanced.item9.body":
+        "可製作如像素畫一般的點陣風格作品。可以建立並儲存專用的像素畫調色盤，在繪製或套用像素畫濾鏡時選用。調色盤可匯出/匯入為.niapixelpalette檔案，與他人分享。",
       "help.entry30.title": "尺規",
       "help.entry30.desc":
         "直線、圓、橢圓、透視尺規（使用消失點的透視圖法專用尺規）等，用於輔助繪製徒手難以畫出的精確線條的功能。放置的尺規會使筆尖自動吸附，即使是沒有尺規就難以繪製的具有縱深感的構圖也會更容易畫出。尺規可以透過操作控制點進行移動、旋轉、調整大小。魚眼透視尺規是五點曲線透視：在鏡頭圓內，橫線和豎線彎成圓弧，縱深方向的線匯聚到中心。筆畫會沿著與開始繪製方向相符的線條，拖曳控制點可移動中心、改變半徑（圓右側的點）和傾斜（圓上方的點）。",
@@ -9526,8 +8422,15 @@ export const PAGE_TRANSLATIONS = {
       "help.entry47.title": "繪圖濾鏡",
       "help.entry47.desc":
         "直接套用於所選圖層的濾鏡（特效濾鏡作用於整條時間軸或整個場景，而繪圖濾鏡按圖層生效）。內建27種濾鏡：高斯模糊、鏡頭模糊、動漫風格、色調曲線、色階、描邊、銳化、USM銳化、暗角、復古動漫、老電視、二值化、魚眼鏡頭、色差、眼鏡斷層、像素畫、質感變換、背景融入、積墨、自動線稿、稜鏡、色彩反轉、馬賽克、雜訊、球體陰影、水彩邊界和螢幕風格。水彩邊界只會讓作業圖層上塗色部分的邊緣聚集顏色並加深，就像乾了的水彩（邊緣以內保持塗色時的樣子；開啟「顏色交界處也添加」後，相鄰顏色的交界處也會出現邊緣）。螢幕風格會讓畫面看起來像隔著螢幕觀看。「像素大小」較小時為電腦螢幕或電視的細密像素，較大時為演唱會現場大型LED螢幕的圓形光點。「觀看距離」越近，光點與間隙越清晰；越遠，光點越融為一體，明亮處的光擴散得越廣。動漫風格會減少顏色數，並在相鄰顏色之差達到「顏色差閾值」以上的邊界上，於較暗的一側畫出「邊界線粗細」的線（線稿的線條不會變粗）。稜鏡會把圖層上每個形狀分別塗上彩虹六色（紅、綠、青色、藍、紫、紅）並模糊，再把圖層設為線性加亮。先在單獨的圖層上用深色畫出細小的葉片狀形狀再使用，畫面上就會出現柔和的彩虹光痕（模糊量與一般的高斯模糊採用相同標準）。球體陰影會在橢圓形光的內側疊加光色、外側疊加陰影色，且只加在已繪製的地方（也可以在畫布上拖曳光）。描邊不會改寫原圖層，只會把結果繪製到新圖層。眼鏡斷層只對用面板的「畫筆」「油漆桶」在畫布上塗抹的範圍（可用「橡皮擦」修改）套用類似強力眼鏡鏡片的局部變形（如果有選取範圍或選取圖層，會從該範圍開始）。畫布上有選取範圍時，繪圖濾鏡只套用於選取範圍內。像素畫還可選擇配色方式（不限制、指定顏色、指定顏色數或從調色盤選擇）。限制顏色時，單用一種顏色與原色相差較遠的地方，會用可用顏色中的兩到三種按規則排列（混色抖動），使其更接近原色；輪廓處不混色，保持清晰。指定顏色數時，會從佔畫面大部分的顏色中選取。混色抖動可以用開關開啟或關閉，關閉後用最接近的一種顏色填色。大小可在「指定色塊大小」（1～100共100級）和「指定點數」（橫向、縱向點數滑桿，最左為1，最右為畫布尺寸）之間切換，橫向和縱向會在維持畫面長寬比的同時一起變化，兩種指定方式也會連動。兩種方式下點都維持正方形，不會產生半透明的邊緣。 自動線稿可在套用濾鏡前直接編輯暫時向量控制點。拖曳控制點時只移動該點。選擇「套用」右側的「新增控制點」後點擊線條可新增控制點，選擇「刪除控制點」後點擊控制點可將其刪除（兩者都未選擇時點擊控制點，會先確認再刪除）。編輯後的形狀會直接用於最終套用結果，控制點的移動、新增和刪除也可以用濾鏡編輯的復原、重做逐一還原。 色調曲線中，輕點曲線上的空白處可新增點，拖曳點可移動，長按可刪除；R、G、B 各顏色的曲線在 RGB 曲線之後套用。色階也可按 R、G、B 分別調整，伽瑪可改變中間調的亮度。描邊的「向內延伸」可將邊緣擴展到原輪廓內側，描邊的新圖層會放在原圖層的正下方。色差可指定將偏移分配到 X（橫向）、Y（縱向）、Z（從中心向外）各多少。魚眼鏡頭的中心和半徑也可以在畫布上拖曳 ＋ 和圓上的控點來變更。暗角會柔和地壓暗整個畫布的四個角（沒有繪畫的透明處也會有陰影）。可用「範圍」調整從四角向中心壓暗到多遠，用「濃度」調整四角的暗度。眼鏡斷層像真正的高度數眼鏡一樣，讓透過鏡片看到的景物朝鏡片中心均勻縮小（負值，近視用）或放大（正值，遠視用），並在鏡片邊緣使輪廓錯開成台階狀。積墨只積在線條以「最大角度」或更小角度相交處（初始值90°時為銳角和直角：V字、交叉的窄側、T字、方角）的夾角內側，更寬的角不積：在相交點從線條邊緣起為「中央寬度」，再朝「範圍」的末端筆直變細，末端為0px，平滑地收成尖端（即使加大「中央寬度」，也不會鼓出連接兩側積墨末端的直線之外，最寬時中間也是平的）；若線條在範圍內中斷，該線條上的積墨會以中斷處為終點細到0px（每條線的長度可以不同），此時兩處積墨仍會在夾角的正中相接，距兩條線的寬度相同（較長線條的積墨從那裡再細到範圍的末端）。自動線稿沿草稿線條的中心描出細線。靠得很近的線條只要中間有一點空隙，就仍畫成兩條線，只填補線條內部的小白點。兩條線靠攏並貼在一起的地方，不會在中間畫成一條線，而是像草稿一樣兩條線逐漸靠近並合在一起。線條交叉或重疊的地方，也會像草稿一樣讓每條線照原樣延續（不會在交點處折彎，重疊的兩條線也不會融成一條）。以較淺角度斜向交叉的線也會筆直地穿過交叉處，僅相互接觸的線（例如沿著頭部畫的頭髮輪廓）則各自留在自己的一側，仍是分開的線。眼睛之類的點會畫成實心的點。比「草稿線寬」短的分岔不繪製。「起筆收筆」可以用開關開啟或關閉，關閉後線條直到末端都保持相同粗細。背景融入以混合模式「實光」疊加背景的光與影（影子的顏色不是黑色或灰色，而是把背景中陰影部分的顏色壓暗後的顏色）。周圍的顏色以「覆蓋」疊在整幅畫上來統一色彩方向，從下方反上來的光和周圍的反射光以「濾色」加入，霓虹燈之類的強烈有色光以「相加（發光）」加在輪廓上。「匹配背景的明暗與色調」會把比背景過亮或過於鮮豔的顏色拉回背景的範圍，並讓暗部、中間調、亮部分別帶上背景中相同明度的色調（線稿的黑色保持不變）。「模糊程度」是取色前模糊背景的程度。",
+      "featuresPage.editing.title": "編輯",
+      "featuresPage.editing.lead": "可以反覆修改，直到滿意為止的編輯自由度。",
       "fd.autofill.before": "自動上色前（在各部分圖層上畫的線）",
       "fd.autofill.result": "自動上色後",
+      "featuresPage.editing.item3.title": "容許值",
+      "featuresPage.editing.item3.body": "調整填色範圍的容許值。",
+      "featuresPage.editing.item8.title": "自由變形、網格變形",
+      "featuresPage.editing.item8.body":
+        "透過自由變形與網格變形，將畫好的圖細緻地調整成想要的形狀。網格變形最多可使用10×10的網格，自由地變形圖層。",
       "help.entry20.title": "圖層",
       "help.entry20.desc":
         "將一塊畫布分成多個透明「圖層」來繪製的機制。將線稿、上色、背景等分別繪製在不同圖層上，之後可以只重做上色，或在不擦除線稿的情況下更換背景。畫面中，疊得越靠上的圖層顯示在越靠前的位置。每個圖層行的圖示可一鍵刪除或與下方圖層合併，圖層面板頂部的圖示還可以一次性合併所有可見圖層。",
@@ -9555,6 +8458,19 @@ export const PAGE_TRANSLATIONS = {
       "help.entry27.title": "漸層上色（自動上色設定）",
       "help.entry27.desc":
         "自動上色設定的每個部件不僅可以使用單色，還可以設定漸層。可拖曳的對稱控制點讓你直覺地調整漸層的範圍和角度。每個部件還可以設定「用指定顏色描邊」。勾選後，會在填色範圍的最外側（緊貼線稿的部分）畫出指定顏色和粗細的線條。描邊顏色可透過取色器自由選擇，粗細可透過滑桿、±按鈕或點擊數字直接輸入來調整。設定項上方會顯示預覽，可以在實際執行自動上色之前確認顏色和粗細。",
+      "featuresPage.animation.title": "動畫",
+      "featuresPage.animation.lead": "疊加影格，在時間軸上構築動作。",
+      "featuresPage.animation.item2.title": "時間軸",
+      "featuresPage.animation.item2.body":
+        "不僅是影格，圖片、影片、音訊、共用圖層、攝影機關鍵影格等，都可以在同一條時間軸上統一管理。也可以將作品拆分為多個場景來整理。",
+      "featuresPage.animation.item3.title": "影格編輯",
+      "featuresPage.animation.item3.body": "選擇任意一格，重新繪製。",
+      "featuresPage.animation.item4.title": "動畫預覽",
+      "featuresPage.animation.item4.body": "隨時確認製作中的動作效果。",
+      "featuresPage.audio.title": "音訊",
+      "featuresPage.audio.lead": "為作品配上聲音的基礎音訊功能。",
+      "featuresPage.audio.item3.title": "起始影格",
+      "featuresPage.audio.item3.body": "可指定音訊開始播放的影格位置。",
       "help.entry28.title": "場景操作",
       "help.entry28.desc":
         "在時間軸的場景標籤頁中，可以新增、複製、刪除、重新命名、重新排序場景。切換到多選模式後，還可以一次移動、複製、刪除多個場景。",
@@ -9594,6 +8510,15 @@ export const PAGE_TRANSLATIONS = {
       "help.entry50.title": "圖層群組（把多個部件一起移動）",
       "help.entry50.desc":
         "用同一組關鍵影格把多個圖層一起移動的功能。例如「手臂」由皮膚、袖子兩個自動上色部件組成時，把這兩個圖層分到同一群組後，只需一次關鍵影格操作就能讓它們一起移動。在圖層面板中多選（勾選框）圖層，再點擊底部工具列的「群組化」圖示即可建立。群組的運動會疊加在每個成員圖層自身的關鍵影格（如果設定了的話）之上，因此可以把群組整體的運動和單一圖層的微調結合起來使用。一個圖層同時只能屬於一個群組。",
+      "featuresPage.save.title": "保存與資料管理",
+      "featuresPage.save.lead":
+        "守護你的作品，讓它不斷成長，也能帶去其他裝置。靈活的保存機制。",
+      "featuresPage.save.item2.title": "存檔槽",
+      "featuresPage.save.item2.body":
+        "儲存到固定數量的存檔槽中，可在任意時刻叫出。",
+      "featuresPage.save.item3.title": "存檔樹",
+      "featuresPage.save.item3.body":
+        "保存次數沒有限制，可以像分支一樣保留製作過程的歷史紀錄。",
       "help.entry52.title": "自動儲存",
       "help.entry52.desc":
         "編輯時會自動儲存，最多保留 3 個版本。作品檔案損毀時，會自動從最新可讀取的自動儲存復原。在儲存列表中可切換自動儲存與手動儲存（存檔槽或存檔樹），選擇要讀取的版本。",
@@ -9624,8 +8549,27 @@ export const PAGE_TRANSLATIONS = {
       "help.entry67.title": "專案詳情畫面",
       "help.entry67.desc":
         "可以在一個畫面中集中檢視、編輯專案名稱、縮圖、是否加入我的最愛、要啟用的自動上色設定篩選等專案相關設定。存檔樹的入口也在這裡。",
+      "featuresPage.export.title": "匯出",
+      "featuresPage.export.lead": "將完成的作品匯出為影片。",
+      "featuresPage.export.item4.title": "匯出格式",
+      "fd.formatMp4Subtitle": "發布或分享完成的影片。",
+      "fd.formatGifSubtitle": "循環播放一段無聲短動畫。",
+      "fd.formatWebm": "透明WebM",
+      "fd.formatWebmSubtitle": "保留透明背景，將動畫疊加到其他影片上。",
+      "fd.formatAviSubtitle":
+        "用於支援 Motion JPEG AVI 的剪輯軟體，背景不透明。",
+      "featuresPage.export.item1.title": "解析度",
+      "featuresPage.export.item1.body": "可匯出最高1920×1920解析度的影片。",
+      "featuresPage.export.item2.title": "畫面比例",
+      "featuresPage.export.item2.body": "可自由設定畫面比例。",
+      "featuresPage.export.item3.title": "尋找與分享匯出的作品",
+      "featuresPage.export.item3.body":
+        "在首頁的「作品列表」可用專案名稱搜尋匯出的檔案。選取「分享」即可存到相簿或用其他應用程式開啟。",
       "featuresPage.export.filenameExample":
         "我的第一部動畫 20261120-143000.gif",
+      "featuresPage.export.item5.title": "製作、匯出時長上限",
+      "featuresPage.export.item5.body":
+        "免費版每部作品最長90秒。Premium 或延長片長權益可將製作與匯出的上限提高至2小時。沒有這些權益時，仍可匯出較長作品的開頭90秒。作品數量不限。",
       "coins.toPremiumCta": "查看 Premium 方案",
       "help.entry51.title": "片尾標記",
       "help.entry51.desc":
@@ -9657,6 +8601,28 @@ export const PAGE_TRANSLATIONS = {
       "help.entry83.title": "歐泊與獎勵",
       "help.entry83.desc":
         "完成任務、觀看廣告即可累積歐泊，並用來兌換權益。從首頁右上角的選單（三條橫線）開啟「歐泊與獎勵」。查看餘額和獲得歐泊需要使用 Google 帳號登入。Premium 會員也能累積歐泊。\n在「任務」分頁中，可透過「領取」或「全部領取」領取已達成任務的獎勵。「累計登入獎勵」可領取每日的歐泊，以及依累計登入天數發放的獎勵。「每週·每月任務」依一週或一個月內的登入天數達成；「作品廣場停留任務」依日本時間統計作品廣場的開啟時長（無需播放或操作）。此外還有發佈作品、收藏、轉發、追蹤者和收藏榜的任務。\n在「看廣告賺歐泊」分頁中，可觀看獎勵廣告累積歐泊。可播放的次數會因廣告庫存等而不同。在「兌換權益」分頁中選擇權益和期間後，會顯示所需歐泊的合計，點擊「用歐泊兌換」即可兌換。也可以選擇「全功能組合包（與Premium會員內容相同）」。兌換前可透過「查看重複與有效期限」確認權益是否重複以及有效期限。獲得和使用的歐泊可在餘額區域的「歐泊紀錄」中查看。\n在「看廣告賺歐泊」和「兌換權益」分頁的餘額區域，可用「重新整理餘額」重新讀取餘額。透過「輸入兌換碼」輸入兌換碼即可領取歐泊（不區分大小寫、空格和連字號）。在「禮物箱」中可以領取營運團隊發放的禮物。",
+      "featuresPage.workspace.title": "工作環境",
+      "featuresPage.workspace.lead": "可依慣用手與操作習慣，自訂整個介面。",
+      "featuresPage.workspace.item1.title": "工作區",
+      "featuresPage.workspace.item1.body":
+        "可將左手模式、PC/DeX 模式等設定整合並命名保存，依動畫用、線稿用、背景用等不同用途切換使用。",
+      "featuresPage.workspace.item4.title": "主題與外觀",
+      "featuresPage.workspace.item4.body":
+        "內建粉彩色調、莫蘭迪色系等多種主題預設集。不僅如此，主題色、文字顏色、面板背景、選取色，甚至更新標記顏色，幾乎所有顏色都能用取色器自由組合，打造專屬主題。",
+      "featuresPage.widget.title": "主畫面小工具",
+      "featuresPage.widget.lead": "把自己的作品放在手機主畫面上。",
+      "featuresPage.widget.item1.title": "啟動頁小工具",
+      "featuresPage.widget.item1.body":
+        "點按即可開啟 NIARIM。外觀可以跟隨應用程式主題、使用自選顏色，或顯示所選作品的一格畫面。",
+      "featuresPage.widget.item2.title": "創作小工具",
+      "featuresPage.widget.item2.body":
+        "點按即可開啟「新增專案」畫面。外觀可以跟隨應用程式主題、使用自選顏色，或顯示所選作品的一格畫面。",
+      "featuresPage.widget.item3.title": "作品廣場小工具",
+      "featuresPage.widget.item3.body":
+        "點按即可開啟「作品廣場」。外觀可以跟隨應用程式主題、使用自選顏色，或顯示所選作品的一格畫面。",
+      "featuresPage.widget.item4.title": "以靜止影像顯示",
+      "featuresPage.widget.item4.body":
+        "主畫面小工具無法播放影片，因此以靜止影像顯示所選作品的一格畫面。新增小工具本身請長按主畫面進行。",
       "help.entry68.title": "主題設定",
       "help.entry68.desc":
         "可以從主題清單選擇 App 的整體配色。你可以調整六種基本色，也可以在進階色彩設定中個別設定選單文字、選取狀態等色彩。標題、項目名稱用字型與說明文字用字型是分開的，能在保持可讀性的同時享受換裝樂趣。",
@@ -9709,7 +8675,6 @@ export const PAGE_TRANSLATIONS = {
       "a11y.openMenu": "開啟選單",
       "help.clearSearch": "清除搜尋",
       "a11y.categoryList": "分類列表",
-      "help.featureNavLabel": "功能總覽",
       "img.autofill-before":
         "/assets/images/app-captures/autofill-before-zh-Hant.webp",
       "fd.autofill.beforeAlt":
@@ -9752,52 +8717,13 @@ export const PAGE_TRANSLATIONS = {
       "help.category.community": "커뮤니티",
       "help.category.premium": "Premium",
       "help.category.settings": "설정",
-      "featuresPage.eyebrow": "Features",
-      "featuresPage.title": "NIARIM으로 할 수 있는 것",
-      "featuresPage.lead":
-        "그리는 과정부터 움직이고 내보내는 과정까지, NIARIM이 제작의 모든 과정을 지원합니다.",
-      "featuresPage.nav.drawing": "드로잉",
-      "featuresPage.nav.animation": "애니메이션",
-      "featuresPage.nav.editing": "편집",
-      "featuresPage.nav.advanced": "전문 도구",
-      "featuresPage.nav.audio": "오디오",
-      "featuresPage.nav.save": "저장·공유",
-      "featuresPage.nav.workspace": "작업 환경",
-      "featuresPage.nav.widget": "위젯",
-      "featuresPage.nav.export": "내보내기",
+      "help.detailsHeading": "자세한 사용 방법",
       "featuresPage.drawing.title": "드로잉",
       "featuresPage.drawing.lead":
         "목적에 맞게 선택할 수 있는 다양한 브러시와 드로잉 설정.",
-      "narrative.drawing.1.heading": "그리고 싶은 것을, 생각한 대로.",
-      "narrative.drawing.1.body":
-        "펜으로 그린다. 지운다. 칠한다. 선택한다. 변형한다. 필요한 도구를 자유자재로 사용하며 한 장의 그림을 완성해 갈 수 있습니다.",
-      "narrative.drawing.2.heading": "나만의 그림 느낌을 만든다.",
-      "narrative.drawing.2.body":
-        "G펜·펜·에어브러시 등 브러시를 골라 쓰는 것뿐 아니라, 브러시 자체를 세밀하게 조정할 수 있습니다.",
-      "narrative.drawing.3.heading": "브러시 설정",
-      "narrative.drawing.3.body":
-        "굵기나 불투명도는 물론, 페이드나 스트로크 감쇠, 혼색 등도 설정할 수 있습니다. 수채화처럼 색을 번지게 하거나, 선 끝을 갈라지게 할 수도 있습니다. 그리는 방식에 맞춰 자신만의 그림 느낌으로 조정할 수 있습니다.",
-      "narrative.drawing.4.heading": "필압과 기울기에도 대응",
-      "narrative.drawing.4.body":
-        "펜 태블릿·펜 디스플레이에서는 필압과 기울기를 활용할 수 있습니다. 필압 곡선을 조정하면 약한 힘으로도 굵게 그릴 수 있도록 하는 등, 자신의 손버릇에 맞춰 그리는 느낌을 바꿀 수 있습니다. 대응하는 펜 버튼에는 지우개나 스포이트 같은 조작을 할당할 수도 있습니다.",
-      "featuresPage.drawing.item1.title": "G펜",
-      "featuresPage.drawing.item1.body":
-        "강약이 있는, 윤곽선에 적합한 펜입니다.",
-      "featuresPage.drawing.item2.title": "펜",
-      "featuresPage.drawing.item2.body":
-        "균일한 선을 그릴 수 있는 표준 펜입니다.",
-      "featuresPage.drawing.item3.title": "에어브러시",
-      "featuresPage.drawing.item3.body":
-        "부드러운 그러데이션을 표현할 수 있습니다.",
-      "featuresPage.drawing.item4.title": "사용자 펜",
-      "featuresPage.drawing.item4.body":
-        "자신에게 맞는 필기감으로 조정할 수 있습니다.",
       "featuresPage.drawing.item5.title": "색상 선택·투명색",
       "featuresPage.drawing.item5.body":
         "자유로운 색상 선택과, 지우개처럼 사용할 수 있는 투명색을 지원합니다.",
-      "featuresPage.drawing.item6.title": "불투명도",
-      "featuresPage.drawing.item6.body":
-        "브러시의 불투명도를 세밀하게 조절할 수 있습니다.",
       "featuresPage.drawing.item7.title": "확대·이동",
       "featuresPage.drawing.item7.body": "세부까지 확대하여 그릴 수 있습니다.",
       "featuresPage.drawing.item8.title": "지우개",
@@ -9818,335 +8744,9 @@ export const PAGE_TRANSLATIONS = {
       "featuresPage.drawing.item13.title": "도형 도구",
       "featuresPage.drawing.item13.body":
         "직선·원·사각형 등 깔끔한 도형을 한 번에 그릴 수 있습니다.",
-      "featuresPage.drawing.item14.title": "브러시 세부 설정",
-      "featuresPage.drawing.item14.body":
-        "페이드·스트로크 감쇠·혼색·필압 곡선 등 브러시의 그리는 느낌을 세밀하게 조정할 수 있습니다.",
       "featuresPage.drawing.item15.title": "소재 태그 검색",
       "featuresPage.drawing.item15.body":
         "브러시·톤·스탬프에는 “선화”, “채색”, “흐림”, “아날로그풍”, “픽셀 아트”, “망점” 같은 태그가 붙어 있어, 이름이 기억나지 않아도 태그로 좁혀 찾을 수 있습니다. 키워드 검색과 태그 검색은 한 번의 탭으로 전환되며, 직접 만든 소재에는 스스로 태그를 붙일 수 있습니다.",
-      "featuresPage.animation.title": "애니메이션",
-      "featuresPage.animation.lead":
-        "프레임을 쌓아 타임라인에서 움직임을 구성합니다.",
-      "narrative.animation.1.heading": "손그림 애니메이션을 만들어 보자!",
-      "narrative.animation.1.body":
-        "한 장 한 장 그림을 그리고, 프레임을 쌓아간다. 어니언 스킨으로 앞뒤 프레임을 확인하며 움직임의 연결을 조정한다. 타임라인에서 프레임과 씬을 정리하고, 소리에 타이밍을 맞춰 그림을 움직인다. 그린 그림이 움직이기 시작하는 순간까지, NIARIM 하나로 완결됩니다.",
-      "narrative.animation.3.heading":
-        "손그림만이 아닙니다. 표현 방법은 하나가 아닙니다.",
-      "narrative.animation.4.heading": "키프레임으로 움직인다",
-      "narrative.animation.4.body":
-        "레이어의 위치·확대축소·회전을 키프레임으로 지정. 키프레임 사이는 자동으로 보간되므로, 파츠를 움직인 모션 애니메이션도 만들 수 있습니다. 여러 레이어를 그룹화해 함께 움직일 수도 있습니다. 카메라 키프레임을 사용하면 팬이나 줌 같은 카메라 워크도 설정할 수 있습니다.",
-      "narrative.animation.5.heading": "이미지나 동영상을 사용한다",
-      "narrative.animation.5.body":
-        "이미지나 동영상 소재를 타임라인에 배치해 손그림과 조합할 수 있습니다.",
-      "narrative.animation.6.heading": "스톱모션도",
-      "narrative.animation.6.body":
-        "이미지를 프레임으로 나열하면 스톱모션 같은 작품도 제작할 수 있습니다. 손그림 애니메이션을 중심으로, 다양한 표현 방법을 조합할 수 있습니다.",
-      "fd.projectName": "프로젝트 이름",
-      "featuresPage.animation.item1.title": "프레임",
-      "featuresPage.animation.item1.body":
-        "한 장씩 프레임을 추가해 그림을 쌓아갑니다.",
-      "featuresPage.animation.item2.title": "타임라인",
-      "featuresPage.animation.item2.body":
-        "프레임뿐 아니라 이미지·동영상·음성·공통 레이어·카메라 키프레임 등을 하나의 타임라인에서 관리할 수 있습니다. 장면(씬)을 나누어 작품을 정리할 수도 있습니다.",
-      "featuresPage.animation.item3.title": "프레임 편집",
-      "featuresPage.animation.item3.body":
-        "원하는 프레임을 선택해 다시 그릴 수 있습니다.",
-      "featuresPage.animation.item4.title": "애니메이션 미리보기",
-      "featuresPage.animation.item4.body":
-        "제작 중인 움직임을 언제든지 확인할 수 있습니다.",
-      "featuresPage.animation.item5.title": "카메라 워크(키프레임 애니메이션)",
-      "featuresPage.animation.item5.body":
-        "위치·확대·회전을 키프레임으로 지정하면, 부드러운 카메라 워크를 자동으로 보간해 줍니다. 레이어 자체를 다시 그릴 필요가 없습니다.",
-      "featuresPage.animation.item6.title": "레이어 그룹",
-      "featuresPage.animation.item6.body":
-        "여러 레이어를 그룹으로 묶으면, 하나의 키프레임으로 한꺼번에 움직일 수 있습니다.",
-      "featuresPage.editing.title": "편집",
-      "featuresPage.editing.lead":
-        "만족할 때까지 다시 그릴 수 있는 편집의 자유로움.",
-      "narrative.editing.1.heading": "마무리까지, 확실하게 신경 쓴다.",
-      "narrative.editing.1.body": "그린 후의 조정도 NIARIM 안에서.",
-      "narrative.editing.2.heading": "레이어",
-      "narrative.editing.2.body":
-        "선화·색·배경 등을 나누어 관리할 수 있습니다. 레이어 폴더로 정리하거나, 클리핑으로 삐져나오는 것을 방지할 수 있습니다. 레이어의 블렌드 모드도 다양하게 준비되어 있어, 곱하기·스크린·오버레이·더하기·빼기 등을 사용해 빛과 그림자를 표현할 수 있습니다.",
-      "narrative.editing.3.heading": "애니메이션을 더 효율적으로.",
-      "narrative.editing.4.heading": "공통 레이어",
-      "narrative.editing.4.body":
-        "여러 프레임이나 씬에서 같은 내용을 표시할 수 있는 레이어입니다. 배경 같은 고정된 요소를 매 프레임 다시 그릴 필요가 없습니다. 캐릭터를 공통 레이어로 하고, 입만 일반 레이어로 분리할 수도 있습니다. 캐릭터 본체는 그대로 표시하면서 입만 프레임마다 다시 그려 립싱크를 표현할 수도 있습니다.",
-      "narrative.editing.5.heading": "자동 채색",
-      "narrative.editing.5.body":
-        "선화를 바탕으로, 미리 설정한 부위별 색이나 톤을 사용해 자동으로 나누어 칠합니다. 같은 캐릭터를 몇 번이고 그리는 손그림 애니메이션에서는 채색 부담을 크게 줄일 수 있습니다. 그러데이션이나 테두리, 선화에 자연스럽게 스며드는 색 트레이스에도 대응합니다. ※자동 채색은 생성형 AI를 사용한 기능이 아닙니다. 설정한 규칙에 따라 색을 나누어 칠합니다.",
-      "fd.layerPanelTitle": "레이어",
-      "fd.newLayer": "새 레이어",
-      "fd.newFolder": "새 폴더",
-      "fd.addLayer": "추가",
-      "fd.importImage": "이미지 불러오기",
-      "fd.layer4": "레이어4(자동 채색·밑그림)",
-      "fd.layer3": "레이어3(자동 채색)",
-      "fd.layer2": "레이어2(공통 레이어)",
-      "fd.layer1": "레이어1",
-      "featuresPage.editing.item1.title":
-        "레이어를 나누면 언제든 다시 그릴 수 있어요",
-      "featuresPage.editing.item1.body":
-        "선화·색·배경 등을 레이어로 나눠두면, 색만 다시 칠하고 싶을 때도 선화를 건드리지 않고 조정할 수 있습니다.",
-      "featuresPage.editing.item2.title": "채우기",
-      "featuresPage.editing.item2.body": "닫힌 영역을 빠르게 채울 수 있습니다.",
-      "featuresPage.editing.item3.title": "허용값",
-      "featuresPage.editing.item3.body":
-        "채우기 범위의 허용값을 조절할 수 있습니다.",
-      "featuresPage.editing.item4.title": "레이어",
-      "featuresPage.editing.item4.body":
-        "요소별로 레이어를 나누어 관리할 수 있습니다.",
-      "featuresPage.editing.item5.title": "공통 레이어",
-      "featuresPage.editing.item5.body":
-        "배경 등 여러 프레임에서 재사용하고 싶은 그림을 한 장으로 모아두면, 변경 사항이 모든 프레임에 자동으로 반영됩니다.",
-      "featuresPage.editing.item6.title": "블렌드 모드",
-      "featuresPage.editing.item6.body":
-        "곱하기·스크린 등 레이어끼리 겹치는 방식을 바꿔 표현의 폭을 넓힐 수 있습니다.",
-      "featuresPage.editing.item7.title": "클리핑",
-      "featuresPage.editing.item7.body":
-        "아래 레이어의 형태에 맞춰, 위 레이어의 그리기를 그 범위로만 제한할 수 있습니다.",
-      "featuresPage.editing.item8.title": "자유 변형·메시 변형",
-      "featuresPage.editing.item8.body":
-        "그린 그림을 자유 변형과 메시 변형으로 원하는 형태로 세밀하게 조정할 수 있습니다. 메시 변형은 최대 10×10 격자를 사용해 레이어를 자유롭게 변형합니다.",
-      "featuresPage.advanced.title": "작화 지원 도구",
-      "featuresPage.advanced.lead":
-        "작화·마무리 작업을 고려한 한 단계 앞선 도구들.",
-      "narrative.advanced.1.heading": "평소 작업을 더 수월하게.",
-      "narrative.advanced.2.heading": "빠른 전환 도구",
-      "narrative.advanced.2.body":
-        "자주 쓰는 브러시나 도구 조합을 등록해 버튼 하나로 전환. “선화용”, “채색용”, “마무리용” 등 나만의 작업 환경을 만들 수 있습니다.",
-      "narrative.advanced.3.heading": "즐겨찾기",
-      "narrative.advanced.3.body":
-        "자주 쓰는 브러시나 스탬프 등을 즐겨찾기로 등록. 필요한 것만 바로 불러올 수 있습니다.",
-      "narrative.advanced.4.heading": "색상 선택기",
-      "narrative.advanced.4.body":
-        "HSV와 RGB를 전환해 색을 선택. 자주 쓰는 색상 조합은 팔레트에 저장할 수 있습니다.",
-      "narrative.advanced.5.heading": "톤과 스탬프로, 표현을 넓힌다.",
-      "narrative.advanced.6.heading": "톤",
-      "narrative.advanced.6.body":
-        "톤은 색 정보를 가지고 있지 않기 때문에, 그때 지정한 색으로 톤의 무늬를 그릴 수 있습니다. 망점이나 라인 패턴 등 다양한 패턴을 조합해 작품을 완성할 수 있습니다.",
-      "narrative.advanced.7.heading": "스탬프",
-      "narrative.advanced.7.body":
-        "스탬프는 이미지 자체가 색 정보를 가지고 있습니다. 그렇기 때문에 컬러칩에서 지정한 색과 관계없이 스탬프 고유의 색으로 그려집니다. 효과선·배경 패턴·소품 등을 등록해 필요할 때 바로 배치할 수 있습니다. 회전이나 확대축소에도 대응합니다.",
-      "narrative.advanced.8.heading": "픽셀 모드",
-      "narrative.advanced.8.body":
-        "브러시·폰트·스탬프에 픽셀 모드를 적용할 수 있습니다. 안티에일리어싱을 제거해 또렷한 픽셀 아트풍 표현으로. 스탬프를 픽셀 모드로 가공해 픽셀 아트풍 소재로 사용할 수도 있습니다.",
-      "narrative.advanced.9.heading": "그리기 필터",
-      "narrative.advanced.9.body":
-        "레이어별로 필터를 적용할 수 있습니다. 흐림, 샤프, 언샤프 마스크, 톤 커브, 레벨 보정, 비네트, 노이즈, 레트로 애니메, 브라운관, 모니터 화면, 애니메 스타일, 테두리, 픽셀 아트, 어안 렌즈, 질감 변경, 배경 어우러짐 등. 게다가 안경 렌즈 왜곡 필터에서는 렌즈 도수에 따라 렌즈 너머의 풍경이 어떻게 왜곡되어 보이는지를 재현할 수 있습니다.",
-      "narrative.advanced.10.heading": "연출 필터",
-      "narrative.advanced.10.body":
-        "이쪽은 프레임이나 씬 단위로 적용할 수 있는 영상 효과입니다. 여러 프레임을 한 번에 처리할 수 있어, 작품 전체나 하나의 씬에 같은 연출을 더할 수도 있습니다. 노이즈나 비, 모니터 너머로 보는 듯한 질감을 내는 모니터 화면, 홀로그램이나 금속 같은 광택을 입히는 질감 변경 등의 연출을 겹쳐 작품 전체의 분위기를 완성할 수 있습니다. 레이어를 직접 가공하려면 그리기 필터. 프레임이나 씬 전체를 연출하려면 연출 필터. 용도에 맞춰 구분해 사용할 수 있습니다.",
-      "fd.prevFrame": "이전 프레임",
-      "fd.nextFrame": "다음 프레임",
-      "featuresPage.advanced.item1.title": "어니언 스킨",
-      "featuresPage.advanced.item1.body":
-        "앞뒤 프레임을 반투명하게 표시합니다. 앞 그림이나 뒤 그림을 확인하며 그릴 수 있어 움직임의 연결을 확인하며 작화할 수 있습니다. 표시 매수나 색상, 투명도도 조정할 수 있습니다.",
-      "featuresPage.advanced.item2.title": "톤(스크린톤)",
-      "featuresPage.advanced.item2.body":
-        "만화 같은 스크린톤을 붙일 수 있습니다. 망점 패턴으로 음영과 그러데이션을 표현하는 기능으로, 소재 자체를 배치하는 스탬프와는 역할이 다릅니다.",
-      "featuresPage.advanced.item3.title": "스탬프",
-      "featuresPage.advanced.item3.body":
-        "자주 쓰는 소재를 스탬프로 등록해 반복해서 배치할 수 있습니다. 망점으로 음영을 표현하는 톤과 달리, 스탬프는 그림이나 무늬 자체를 배치하는 기능입니다.",
-      "featuresPage.advanced.item4.title": "자(눈금자)",
-      "featuresPage.advanced.item4.body":
-        "직선, 원, 타원 자를 사용해 원하는 선을 정확하게 그릴 수 있습니다.",
-      "featuresPage.advanced.item5.title": "텍스트",
-      "featuresPage.advanced.item5.body":
-        "대사나 문자 요소를 원하는 글꼴로 작품에 배치할 수 있습니다.",
-      "featuresPage.advanced.item6.title": "필터",
-      "featuresPage.advanced.item6.body":
-        "이펙트·색조 보정 등 필터로 완성 질감을 조정할 수 있습니다.",
-      "featuresPage.advanced.item7.title": "글꼴 관리",
-      "featuresPage.advanced.item7.body":
-        "기본 제공 글꼴 외에도 설정 화면에서 추가 무료 글꼴을 찾아 사용할 수 있습니다.",
-      "featuresPage.advanced.item8.title": "워터마크",
-      "featuresPage.advanced.item8.body":
-        "이미지 또는 텍스트 워터마크를 작품에 추가할 수 있습니다(프리미엄 기능).",
-      "featuresPage.advanced.item9.title": "픽셀 모드",
-      "featuresPage.advanced.item9.body":
-        "픽셀 아트처럼 픽셀로 표현한 작품을 만들 수 있는 모드입니다. 전용 픽셀 아트 팔레트를 만들고 저장해 두었다가, 그리거나 픽셀 아트 필터를 적용할 때 골라 쓸 수 있습니다. 팔레트는 .niapixelpalette 파일로 내보내기·가져오기할 수 있어 다른 사람과 공유할 수도 있습니다.",
-      "featuresPage.advanced.item10.title": "색상 선택기",
-      "featuresPage.advanced.item10.body":
-        "색상·채도·명도로 그리기 색을 직관적으로 선택할 수 있습니다.",
-      "featuresPage.advanced.item11.title": "빠른 전환 도구·즐겨찾기",
-      "featuresPage.advanced.item11.body":
-        "자주 쓰는 펜·브러시·크기 조합을 등록해두고, 한 번의 탭으로 순서대로 전환할 수 있습니다.",
-      "featuresPage.advanced.item12.title": "드로잉 필터와 연출 필터",
-      "featuresPage.advanced.item12.body":
-        "레이어에 직접 적용하는 “드로잉 필터”와, 시작·종료 프레임을 지정해 장면 단위 또는 선택한 여러 프레임에 한꺼번에 적용할 수 있는 “연출 필터” 두 가지를 탑재. 흐림·색조 보정·글로우·비·필름 같은 입자 노이즈 등 영상적인 연출을 더할 수 있습니다.",
-      "featuresPage.audio.title": "오디오",
-      "featuresPage.audio.lead": "작품에 소리를 더하는 기본적인 오디오 기능.",
-      "narrative.audio.1.heading": "소리에 타이밍을 맞춰 그림을 움직인다",
-      "narrative.audio.1.body":
-        "음성을 타임라인에 배치해 음량이나 페이드인·페이드아웃을 조정할 수 있습니다. 음성 클립에는 파형이 옅게 겹쳐 표시되어, 소리의 강약을 보면서 배치를 조정할 수 있습니다. 또한 타임스탬프를 찍으면 소리에 맞춘 립싱크나 움직임의 타이밍을 확인하는 표시로 사용할 수 있습니다.",
-      "fd.audioClip": "오디오 클립",
-      "fd.volume": "음량",
-      "featuresPage.audio.item1.title": "오디오 추가",
-      "featuresPage.audio.item1.body":
-        "작품에 오디오 파일을 추가할 수 있습니다.",
-      "featuresPage.audio.item2.title": "음량",
-      "featuresPage.audio.item2.body": "음량을 조절할 수 있습니다.",
-      "featuresPage.audio.item3.title": "시작 프레임",
-      "featuresPage.audio.item3.body":
-        "오디오 재생을 시작할 프레임을 지정할 수 있습니다.",
-      "featuresPage.audio.item4.title": "페이드 인·페이드 아웃",
-      "featuresPage.audio.item4.body":
-        "음성의 시작과 끝을 부드럽게 조정할 수 있습니다.",
-      "featuresPage.audio.item5.title": "타임스탬프",
-      "featuresPage.audio.item5.body":
-        "특정 프레임에 코멘트가 달린 표시를 남길 수 있습니다. 소리에 맞춘 입 모양이나 동작 타이밍을 확인하는 표시로 사용할 수 있습니다.",
-      "featuresPage.audio.item6.title": "파형 표시",
-      "featuresPage.audio.item6.body":
-        "음성 클립에는 파형이 옅게 겹쳐 표시되어, 소리의 강약을 보면서 타임라인 상의 배치를 조정할 수 있습니다.",
-      "featuresPage.save.title": "저장·데이터 관리",
-      "featuresPage.save.lead":
-        "작품을 지키고, 발전시키고, 다른 기기로도 전달한다. 유연한 저장 구조.",
-      "narrative.save.1.heading": "작품을 가볍게. 제작을 쾌적하게.",
-      "narrative.save.1.body":
-        "애니메이션 제작에서는 프레임 수나 레이어 수가 늘어날수록 데이터도 커집니다. NIARIM에서는 오래도록 제작을 계속할 수 있도록 다양한 경량화 장치를 마련해 두었습니다.",
-      "narrative.save.2.heading": "품질 설정",
-      "narrative.save.2.body":
-        "저품질·중품질·고품질 중에서 고를 수 있을 뿐만 아니라, 커스텀 설정에도 대응합니다. 저장 방식이나 실행 취소 횟수, 어니언 스킨, 기울기 감지 등을 기기의 용량이나 사양에 맞춰 세세하게 조정할 수 있습니다. “용량을 우선하고 싶다”, “동작을 가볍게 하고 싶다”, “실행 취소를 더 남기고 싶다”, 이런 사용 방식에 맞춰 자신의 환경을 조정할 수 있습니다.",
-      "narrative.save.3.heading": "자동 저장",
-      "narrative.save.3.body":
-        "편집기를 열면 이전 작업을 이어서 할 수 있습니다. 작품 파일이 손상되면 자동 저장본에서 복구합니다.",
-      "narrative.save.4.heading": "세이브 슬롯",
-      "narrative.save.4.body": "중요한 상태를 스스로 골라 저장.",
-      "narrative.save.5.heading": "세이브 트리",
-      "narrative.save.5.body":
-        "저장한 상태에서 갈라져 나와 다른 제작 패턴을 시도할 수 있습니다. “이 시점으로 돌아가 다른 전개를 시도해 보고 싶다” 할 때도 편리합니다.",
-      "narrative.save.6.heading": "작품을, 다른 기기로.",
-      "narrative.save.6.body":
-        "프로젝트를 다른 기기로 옮기거나 다른 사람에게 공유하려면 .niashare 파일로 내보내세요. 프로젝트 자체는 항상 포함됩니다. 이미지, 동영상, 오디오, 글꼴은 유형별로 포함 여부를 선택할 수 있습니다. 받은 파일은 내 프로젝트로 복제해 사용할 수 있습니다.",
-      "narrative.save.7.heading": "환경을 통째로, 이어받는다.",
-      "narrative.save.7.body":
-        ".niatra로 앱 환경을 이전. 새 기기로 바꿀 때는 .niatra 형식의 이전 기능을 사용할 수 있습니다. 설정이나 소재뿐 아니라 브러시·자동 채색 설정·테마·팔레트까지 한꺼번에 이전할 수 있으며, 제작 중인 프로젝트도 선택해서 포함할 수 있습니다. 이어받고 싶은 항목은 체크박스에서 개별적으로 선택할 수 있습니다.",
-      "narrative.save.8.body":
-        "작품을 넘겨줄 때는 .niashare. 제작 환경을 이어받을 때는 .niatra. 용도에 맞춰 구분해 사용할 수 있습니다.",
-      "fd.saveSlotsLabel": "세이브 슬롯(최대 10개)",
-      "fd.slot1": "슬롯 1",
-      "fd.slot2": "슬롯 2",
-      "fd.saveTreeLabel": "세이브 트리(저장 횟수 제한 없음)",
-      "fd.treeNode1": "초안",
-      "fd.treeNode2": "선화 수정",
-      "fd.treeNode3b": "색상 B",
-      "fd.treeNode3a": "색상 A",
-      "featuresPage.save.item1.title": "자동 저장",
-      "featuresPage.save.item1.body":
-        "저장 목록에서 자동 저장과 수동 저장을 전환할 수 있습니다. 작품 파일이 손상되면 읽을 수 있는 최신 자동 저장본에서 복구합니다.",
-      "featuresPage.save.item2.title": "세이브 슬롯",
-      "featuresPage.save.item2.body":
-        "정해진 수의 슬롯에 저장해두고, 원하는 시점에 불러올 수 있습니다.",
-      "featuresPage.save.item3.title": "세이브 트리",
-      "featuresPage.save.item3.body":
-        "저장 횟수 제한 없이, 가지가 갈라지는 이력으로 제작 과정을 남길 수 있습니다.",
-      "featuresPage.save.item4.title": "작품 공유(.niashare)",
-      "featuresPage.save.item4.body":
-        "사용한 소재·글꼴까지 함께 내보낼 수 있는 공유 파일 형식으로, 다른 기기에서도 그대로 열 수 있습니다.",
-      "featuresPage.save.item5.title": "환경 이전(.niatra)",
-      "featuresPage.save.item5.body":
-        "설정·브러시·톤·스탬프·오토필 프리셋·테마·팔레트(컬러 피커·도트 그림 전용) 등 원하는 항목만 골라 다른 기기로 한 번에 옮길 수 있으며, 제작 중인 프로젝트도 선택해서 포함할 수 있습니다.",
-      "featuresPage.workspace.title": "작업 환경",
-      "featuresPage.workspace.lead":
-        "주로 쓰는 손과 조작 스타일에 맞춰 UI 자체를 커스터마이즈할 수 있습니다.",
-      "narrative.workspace.1.heading": "나에게 맞는 제작 환경으로.",
-      "narrative.workspace.2.heading": "테마·외관 설정",
-      "narrative.workspace.2.body":
-        "앱 전체의 테마나 포인트 컬러를 취향대로 커스터마이즈할 수 있습니다. 매일 사용하는 앱이기에, 자신이 쓰기 편한 모습으로.",
-      "narrative.workspace.3.heading": "작업 공간 설정",
-      "narrative.workspace.3.body":
-        "PC·DeX 모드 전환 등 작업 방식에 맞춘 설정을 준비했습니다. 왼손 모드에도 대응합니다. ※왼손 모드는 PC·DeX 모드 전용 기능입니다.",
-      "narrative.workspace.4.heading": "제스처 설정",
-      "narrative.workspace.4.body":
-        "두 손가락 탭, 세 손가락 탭, 스와이프, 길게 누르기 등에 실행 취소·다시 실행·프레임 이동·스포이트 같은 조작을 할당할 수 있습니다. 자주 쓰는 조작을 자신의 손에 맞춰 커스터마이즈할 수 있습니다.",
-      "fd.leftHandedMode": "왼손 모드",
-      "fd.gestureTwoTap": "두 손가락 탭",
-      "fd.gestureUndo": "실행 취소",
-      "fd.gestureThreeTap": "세 손가락 탭",
-      "fd.gestureRedo": "다시 실행",
-      "fd.gestureTwoSwipe": "두 손가락 스와이프",
-      "fd.gestureFrameMove": "프레임 이동",
-      "fd.gestureLongPress": "길게 누르기",
-      "fd.gestureEyedropper": "스포이트",
-      "featuresPage.workspace.item1.title": "작업 공간",
-      "featuresPage.workspace.item1.body":
-        "왼손 모드나 PC·DeX 모드 등의 설정을 한데 모아 이름을 붙여 저장하고, 애니메이션용·선화용·배경용 등 용도별로 전환할 수 있습니다.",
-      "featuresPage.workspace.item2.title": "왼손 모드",
-      "featuresPage.workspace.item2.body":
-        "왼손잡이도 편하게 조작할 수 있도록 UI 레이아웃을 반전할 수 있습니다. ※툴바가 화면 하단에 고정되는 스마트폰 모드에서는 이 설정을 사용할 수 없습니다.",
-      "featuresPage.workspace.item3.title": "제스처 설정",
-      "featuresPage.workspace.item3.body":
-        "두 손가락 탭·세 손가락 탭·두 손가락 스와이프·길게 누르기 등에 실행 취소·다시 실행·프레임 이동·스포이드 같은 동작을 할당할 수 있습니다.",
-      "featuresPage.workspace.item4.title": "테마·외관",
-      "featuresPage.workspace.item4.body":
-        "파스텔 톤이나 뮤트 톤 등 다양한 프리셋을 기본 제공합니다. 그뿐 아니라 포인트 컬러·글자색·패널 배경·선택색, 업데이트 표시 색까지 앱의 거의 모든 색을 컬러 피커로 자유롭게 조합해 나만의 테마로 만들 수 있습니다.",
-      "featuresPage.widget.title": "홈 화면 위젯",
-      "featuresPage.widget.lead":
-        "자신의 작품을 스마트폰 홈 화면에 둘 수 있습니다.",
-      "narrative.widget.1.heading": "홈 화면이 내 작품을 두는 자리가 됩니다.",
-      "narrative.widget.1.body":
-        "NIARIM의 위젯은 어떤 작품을, 어떤 컷을, 어떤 배경색으로 보여줄지 직접 정합니다. 내가 그린 한 컷이 홈 화면에 있다는 것 자체가 다음 컷을 그릴 이유가 됩니다.",
-      "narrative.widget.2.heading": "표시할 컷까지 직접 선택",
-      "narrative.widget.2.body":
-        "작품을 고르고, 씬을 고르고, 그 안의 프레임 하나를 고르는 흐름으로 표시할 내용을 정합니다. 프레임 선택 화면에는 실제로 합성한 미리보기가 나열되므로, 내보내지 않아도 완성된 모습 그대로 고를 수 있습니다.",
-      "narrative.widget.3.heading": "색은 종류별로 자유롭게",
-      "narrative.widget.3.body":
-        "“작품 만들기”와 “작품 광장” 두 종류는 배경색을 앱 테마에 맞추거나 원하는 색을 직접 정할 수 있습니다. 색은 종류별로 따로 저장되므로 세 가지를 나란히 두어도 한눈에 구별됩니다.",
-      "fd.widgetLaunch": "시작 화면",
-      "fd.widgetFrameLabel": "3번째 컷",
-      "fd.widgetCreate": "작품 만들기",
-      "fd.widgetColorTheme": "앱 테마에 맞추기",
-      "fd.widgetPlaza": "작품 광장",
-      "fd.widgetColorCustom": "색 선택",
-      "featuresPage.widget.item1.title": "시작 화면 위젯",
-      "featuresPage.widget.item1.body":
-        "누르면 NIARIM이 실행됩니다. 모양은 앱 테마에 맞추기, 직접 고른 색, 좋아하는 작품의 한 컷 중에서 고를 수 있습니다.",
-      "featuresPage.widget.item2.title": "작품 만들기 위젯",
-      "featuresPage.widget.item2.body":
-        "누르면 “새 프로젝트” 화면이 열립니다. 모양은 앱 테마에 맞추기, 직접 고른 색, 좋아하는 작품의 한 컷 중에서 고를 수 있습니다.",
-      "featuresPage.widget.item3.title": "작품 광장 위젯",
-      "featuresPage.widget.item3.body":
-        "누르면 “작품 광장”이 열립니다. 모양은 앱 테마에 맞추기, 직접 고른 색, 좋아하는 작품의 한 컷 중에서 고를 수 있습니다.",
-      "featuresPage.widget.item4.title": "정지 화상으로 표시",
-      "featuresPage.widget.item4.body":
-        "홈 화면 위젯은 동영상을 재생할 수 없으므로, 선택한 작품의 한 컷을 정지 화상으로 표시합니다. 위젯 추가 자체는 홈 화면을 길게 눌러 진행해 주세요.",
-      "featuresPage.export.title": "내보내기",
-      "featuresPage.export.lead": "완성한 작품을 영상으로 전달합니다.",
-      "narrative.export.1.heading": "만든 작품을, 더 널리 전하자",
-      "narrative.export.1.body":
-        "완성한 애니메이션은 용도에 맞게 네 가지 형식 중에서 선택해 내보낼 수 있습니다. 한 프레임만 이미지로 저장하려면 타임라인에서 PNG 또는 JPEG로 내보내세요.",
-      "fd.sectionPreset": "프리셋",
-      "fd.presetStandard": "표준",
-      "fd.presetHighQuality": "고화질",
-      "fd.presetCustom": "커스텀",
-      "fd.sectionFormat": "형식",
-      "fd.formatMp4Subtitle": "완성한 영상을 게시하거나 공유할 때",
-      "fd.formatGifSubtitle": "소리 없는 짧은 애니메이션을 반복 재생할 때",
-      "fd.formatWebm": "투명 WebM",
-      "fd.formatWebmSubtitle": "배경을 투명하게 유지해 다른 영상 위에 겹칠 때",
-      "fd.formatAviSubtitle":
-        "Motion JPEG AVI를 지원하는 편집기에서 사용할 때 (불투명 배경)",
-      "fd.exportStart": "내보내기 시작",
-      "featuresPage.export.item1.title": "해상도",
-      "featuresPage.export.item1.body":
-        "최대 1920×1920까지의 해상도로 내보낼 수 있습니다.",
-      "featuresPage.export.item2.title": "화면 비율",
-      "featuresPage.export.item2.body":
-        "화면 비율을 자유롭게 설정할 수 있습니다.",
-      "featuresPage.export.item3.title": "내보낸 작품 찾기 및 공유",
-      "featuresPage.export.item3.body":
-        "홈 화면의 작품 목록에서 프로젝트 이름으로 내보낸 파일을 찾을 수 있습니다. 사진 앱에 저장하거나 다른 앱에서 열려면 공유를 선택하세요.",
-      "featuresPage.export.item4.title": "내보내기 형식",
-      "featuresPage.export.item4.body":
-        "MP4·WebM·GIF·AVI를 지원합니다. 투명 WebM을 사용하면 배경을 투명하게 한 애니메이션 소재로 활용할 수 있습니다.",
-      "featuresPage.export.item5.title": "제작·내보내기 시간 상한",
-      "featuresPage.export.item5.body":
-        "무료로는 작품당 90초까지 제작하고 내보낼 수 있습니다. 프리미엄이나 최대 길이 혜택을 이용하면 최대 2시간까지 가능합니다. 혜택이 없어도 긴 작품의 처음 90초를 내보낼 수 있습니다. 작품 수에는 제한이 없습니다.",
-      "featuresPage.export.item6.title": "스틸 이미지 내보내기",
-      "featuresPage.export.item6.body":
-        "타임라인에 현재 표시된 프레임 한 장을 PNG 또는 JPEG 이미지로 저장할 수 있습니다.",
-      "help.detailsHeading": "자세한 사용 방법",
       "help.entry0.title": "기본 조작(탭·길게 누르기·쓸어올리기)",
       "help.entry0.desc":
         "도구 모음의 아이콘은 한 번 탭하면 해당 도구로 전환됩니다. 같은 아이콘을 길게 누르거나 위로 쓸어올리면 세부 설정이 열립니다. 펜은 브러시·스크린톤·스탬프·올가미 채우기 전환, 페인트통은 단색과 스크린톤 채우기 전환, 선택 도구는 사각형·올가미·자동 선택 전환, 손가락 도구는 흐림과 모자이크 전환, 빠른 전환 도구는 등록 내용 편집이 각각 길게 누르기·위로 쓸어올리기 뒤에 있습니다. 아이콘을 두 번 탭하면 그 도구의 간단한 설명이 화면 아래에 표시됩니다.\n캔버스에서는 두 손가락으로 오므리면 확대·축소, 두 손가락으로 끌면 이동, 두 손가락 탭으로 실행 취소, 세 손가락 탭으로 다시 실행입니다. 화면 좌우 끝을 두 번 탭하면 앞뒤 프레임으로 이동합니다.\n마우스나 펜 태블릿을 연결한 경우에는 휠로 확대·축소, 가운데 버튼 드래그로 이동할 수 있습니다.",
@@ -10231,6 +8831,27 @@ export const PAGE_TRANSLATIONS = {
       "help.entry72.title": "기울기 감지",
       "help.entry72.desc":
         "지원 스타일러스의 기울기 정보를 사용해, 펜촉을 눕혔을 때 선을 굵게·얇게 하는 등 실제 필기구에 가까운 필기감을 재현하는 설정입니다. 성능 설정에서 켜고 끌 수 있습니다.",
+      "featuresPage.advanced.title": "작화 지원 도구",
+      "featuresPage.advanced.lead":
+        "작화·마무리 작업을 고려한 한 단계 앞선 도구들.",
+      "featuresPage.advanced.item1.title": "어니언 스킨",
+      "featuresPage.advanced.item1.body":
+        "앞뒤 프레임을 반투명하게 표시합니다. 앞 그림이나 뒤 그림을 확인하며 그릴 수 있어 움직임의 연결을 확인하며 작화할 수 있습니다. 표시 매수나 색상, 투명도도 조정할 수 있습니다.",
+      "featuresPage.advanced.item4.title": "자(눈금자)",
+      "featuresPage.advanced.item4.body":
+        "직선, 원, 타원 자를 사용해 원하는 선을 정확하게 그릴 수 있습니다.",
+      "featuresPage.advanced.item5.title": "텍스트",
+      "featuresPage.advanced.item5.body":
+        "대사나 문자 요소를 원하는 글꼴로 작품에 배치할 수 있습니다.",
+      "featuresPage.advanced.item7.title": "글꼴 관리",
+      "featuresPage.advanced.item7.body":
+        "기본 제공 글꼴 외에도 설정 화면에서 추가 무료 글꼴을 찾아 사용할 수 있습니다.",
+      "featuresPage.advanced.item8.title": "워터마크",
+      "featuresPage.advanced.item8.body":
+        "이미지 또는 텍스트 워터마크를 작품에 추가할 수 있습니다(프리미엄 기능).",
+      "featuresPage.advanced.item9.title": "픽셀 모드",
+      "featuresPage.advanced.item9.body":
+        "픽셀 아트처럼 픽셀로 표현한 작품을 만들 수 있는 모드입니다. 전용 픽셀 아트 팔레트를 만들고 저장해 두었다가, 그리거나 픽셀 아트 필터를 적용할 때 골라 쓸 수 있습니다. 팔레트는 .niapixelpalette 파일로 내보내기·가져오기할 수 있어 다른 사람과 공유할 수도 있습니다.",
       "help.entry30.title": "자",
       "help.entry30.desc":
         "직선·원·타원·투시자(소실점을 이용한 투시도법용 자) 등, 프리핸드로는 그리기 어려운 정확한 선을 보조하는 기능입니다. 배치한 자를 따라 펜 끝이 자동으로 스냅되므로, 자가 없으면 어려운 원근감 있는 구도도 그리기 쉬워집니다. 자는 핸들을 조작하여 이동·회전·크기 변경을 할 수 있습니다. 어안 투시자는 렌즈 원 안에서 가로·세로 선이 호를 그리고 깊이 방향의 선이 중심으로 모이는 5점 곡선 투시입니다. 그리기 시작한 방향에 맞는 선을 따라 그려지며, 핸들로 중심 이동·반경 변경(원 오른쪽의 점)·기울기 변경(원 위쪽의 점)을 할 수 있습니다.",
@@ -10249,8 +8870,17 @@ export const PAGE_TRANSLATIONS = {
       "help.entry47.title": "그리기 필터",
       "help.entry47.desc":
         "선택한 레이어에 직접 적용하는 필터입니다(연출 필터가 타임라인 전체나 씬 단위로 적용되는 것과 달리 그리기 필터는 레이어 단위로 작동합니다). 제공되는 27종은 가우시안 흐림, 렌즈 흐림, 애니메 스타일, 톤 커브, 레벨 보정, 테두리, 선명하게, 언샤프 마스크, 비네트, 레트로 애니메, 브라운관, 이진화, 어안 렌즈, 색수차, 안경 렌즈 왜곡, 픽셀 아트, 질감 변경, 배경 어우러짐, 먹물 고임, 자동 선화, 프리즘, 색상 반전, 모자이크, 노이즈, 구체 음영, 수채 경계, 모니터 화면입니다. 수채 경계는 작업 레이어에 칠한 부분의 가장자리에만 색을 고이게 해 진하게 하여, 마른 수채화처럼 만듭니다(가장자리 안쪽은 칠한 그대로입니다. “색 경계에도 적용”을 켜면 이웃한 색의 경계에도 가장자리가 생깁니다). 모니터 화면은 그림을 모니터 너머로 보는 듯한 질감으로 만듭니다. “픽셀 크기”가 작으면 PC 모니터나 TV의 촘촘한 픽셀, 크면 라이브 공연장 대형 LED 전광판의 둥근 알갱이가 됩니다. “보는 거리”가 가까울수록 알갱이와 그 사이의 틈이 또렷하게 보이고, 멀수록 알갱이가 어우러지며 밝은 곳의 빛이 넓게 번집니다. 애니메 스타일은 색 수를 줄이고, 이웃한 색의 차이가 “색 차이 임계값” 이상인 경계에 “경계선 굵기”의 선을 어두운 쪽으로 긋습니다(선화의 선은 굵어지지 않습니다). 프리즘은 레이어에 그린 모양마다 무지개 6색(빨강·초록·하늘색·파랑·보라·빨강)으로 칠해 흐리게 하고, 레이어를 선형 닷지로 바꿉니다. 어두운 색의 가늘고 작은 잎 같은 모양을 별도의 레이어에 먼저 그린 뒤 사용하면 그림 위에 은은한 무지갯빛 줄기가 들어갑니다(블러 양은 일반적인 가우시안 흐림과 같은 기준). 구체 음영은 타원형 빛의 안쪽에 빛 색을, 바깥쪽에 그림자 색을 그려진 곳에만 겹칩니다(빛의 위치·크기는 캔버스 위에서도 드래그해 바꿀 수 있습니다). 테두리는 원본 레이어를 다시 쓰지 않고 결과만 새 레이어에 그립니다. 안경 렌즈 왜곡은 패널의 “펜”, “페인트통”으로 캔버스에 칠한 범위(“지우개”로 수정)에만 강한 안경 렌즈 같은 국소 왜곡을 적용합니다(선택 범위나 선택 레이어가 있으면 그 범위에서 시작합니다). 캔버스에 선택 범위가 있으면 그리기 필터는 그 안에만 적용됩니다. 픽셀 아트는 배색 방식(제한 없음, 색 지정, 색 수 지정, 팔레트 선택)도 고를 수 있습니다. 색을 제한하면, 한 가지 색으로는 원래 색과 먼 곳을 사용할 수 있는 색 중 두세 가지를 규칙적으로 배치해(디더링) 원래 색에 가깝게 합니다. 윤곽 부분은 섞지 않고 또렷하게 유지합니다. 색 수를 지정하면 그림의 많은 부분을 차지하는 색에서 고릅니다. 디더링은 스위치로 켜고 끌 수 있으며, 끄면 가장 가까운 한 가지 색으로 칠합니다. 크기는 “블록 크기 지정”(1~100의 100단계)과 “도트 수 지정”(가로·세로 도트 수 슬라이더. 왼쪽 끝은 1, 오른쪽 끝은 캔버스 크기) 중에서 바꿀 수 있으며, 그림의 가로세로 비율을 유지한 채 가로와 세로가 함께 바뀝니다. 두 지정 방식도 서로 연동됩니다. 어느 쪽이든 도트는 정사각형 그대로이고 반투명한 테두리가 생기지 않습니다. 자동 선화에서는 필터를 적용하기 전에 임시 벡터 제어점을 직접 편집할 수 있습니다. 점을 드래그하면 해당 점만 이동합니다. “적용” 오른쪽의 “제어점 추가”를 고르고 선을 탭하면 제어점을 추가하고, “제어점 삭제”를 고르고 점을 탭하면 삭제할 수 있습니다(둘 다 고르지 않았을 때 점을 탭하면 확인한 뒤 삭제합니다). 편집한 형상이 그대로 적용 결과에 사용되며, 제어점의 이동·추가·삭제도 필터 편집의 실행 취소·다시 실행으로 하나씩 되돌릴 수 있습니다. 톤 커브는 곡선의 빈 곳을 탭하면 점을 추가하고, 점을 드래그하면 이동하며, 길게 누르면 삭제할 수 있습니다. R·G·B 색마다의 곡선은 RGB 곡선 다음에 적용됩니다. 레벨 보정도 R·G·B마다 따로 조정할 수 있고, 감마로 중간 밝기를 바꿀 수 있습니다. 테두리의 “안쪽으로 파고들기”로 원래 윤곽의 안쪽까지 테두리를 넓힐 수 있으며, 테두리의 새 레이어는 원래 레이어 바로 아래에 만들어집니다. 색수차는 어긋남을 X(가로)·Y(세로)·Z(중심에서 바깥쪽)에 얼마나 나눌지 지정할 수 있습니다. 어안 렌즈의 중심과 반지름은 캔버스 위의 ＋와 원의 손잡이를 드래그해서도 바꿀 수 있습니다. 비네트는 캔버스 전체의 네 모서리를 부드럽게 어둡게 합니다(그리지 않은 투명한 곳에도 그림자가 집니다). “범위”로 네 모서리에서 중심 쪽으로 어디까지 어둡게 할지, “농도”로 네 모서리의 어두운 정도를 조정할 수 있습니다. 안경 렌즈 왜곡은 실제 도수가 높은 안경처럼, 렌즈 너머의 풍경을 렌즈 중심 쪽으로 고르게 줄이거나(음수 값, 근시용) 넓히며(양수 값, 원시용), 렌즈 가장자리에서 윤곽이 계단처럼 어긋납니다. 먹물 고임은 선이 “최대 각도” 이하로 만나는 곳(초기값 90°에서는 예각과 직각: V자, 교차의 좁은 쪽, T자, 네모난 모서리)의 각 안쪽에만 고이며, 그보다 넓은 각에는 고이지 않습니다. 만나는 점에서 선의 가장자리로부터 “중앙 두께”, 그로부터 “범위” 끝을 향해 곧게 가늘어져 끝에서 0px이 되며 매끄럽게 뾰족해집니다. “중앙 두께”를 크게 해도 양쪽 먹물 고임의 끝을 잇는 직선 바깥으로는 부풀지 않으며, 가장 두꺼워도 가운데는 평평합니다. 범위 도중에 선이 끊기면 그 선에서는 끊긴 곳을 끝으로 삼아 0px까지 가늘어집니다(선마다 길이가 달라집니다). 이때도 두 먹물 고임은 각의 한가운데에서 어느 선으로부터나 같은 두께로 만납니다(긴 쪽 선의 먹물 고임은 거기서부터 범위 끝까지 가늘어집니다). 자동 선화는 밑그림 선의 중심을 따라 가는 선으로 그립니다. 가까이 붙은 선도 사이가 조금이라도 비어 있으면 두 줄 그대로 그리고, 선 안의 작은 흰 점만 메웁니다. 두 선이 가까워져 붙는 곳은 가운데에 한 줄을 긋지 않고, 밑그림처럼 두 선이 서서히 가까워지며 합쳐집니다. 선이 교차하거나 겹친 곳도 밑그림 그대로 각 선이 이어집니다(교차점으로 꺾이거나, 겹친 두 선이 한 줄로 녹아들지 않습니다). 비스듬히 얕게 교차하는 선도 교차한 채 곧게 이어지며, 맞닿기만 하는 선(머리를 따라 그린 머리카락 윤곽 등)은 각자 자기 쪽을 지나는 별개의 선으로 남습니다. 눈 같은 점은 채운 점 그대로 그립니다. “러프 선 굵기”보다 짧은 가지는 그리지 않습니다. “선 끝 테이퍼”는 스위치로 켜고 끌 수 있으며, 끄면 선 끝까지 같은 굵기가 됩니다. 배경 어우러짐은 배경의 빛과 그림자를 블렌드 모드 “하드 라이트”로 겹칩니다(그림자 색은 검정이나 회색이 아니라 배경의 그림자 부분 색을 어둡게 한 것). 주변의 색은 “오버레이”로 전체에 겹쳐 색의 방향을 맞추고, 아래에서 올라오는 반사광과 주변의 반사는 “스크린”으로, 네온 같은 강한 색광은 “더하기(발광)”로 윤곽에 넣습니다. “배경의 밝기·색감에 맞추기”는 배경보다 너무 밝거나 선명한 색을 배경의 범위로 가져오고, 어두운 곳·중간·밝은 곳을 각각 같은 밝기의 배경 색감 쪽으로 맞춥니다(선화의 검정은 그대로). “흐림 정도”는 색을 가져올 배경을 흐리게 하는 양입니다.",
+      "featuresPage.editing.title": "편집",
+      "featuresPage.editing.lead":
+        "만족할 때까지 다시 그릴 수 있는 편집의 자유로움.",
       "fd.autofill.before": "자동 채색 전(파츠별 레이어에 그린 선)",
       "fd.autofill.result": "자동 채색 후",
+      "featuresPage.editing.item3.title": "허용값",
+      "featuresPage.editing.item3.body":
+        "채우기 범위의 허용값을 조절할 수 있습니다.",
+      "featuresPage.editing.item8.title": "자유 변형·메시 변형",
+      "featuresPage.editing.item8.body":
+        "그린 그림을 자유 변형과 메시 변형으로 원하는 형태로 세밀하게 조정할 수 있습니다. 메시 변형은 최대 10×10 격자를 사용해 레이어를 자유롭게 변형합니다.",
       "help.entry20.title": "레이어",
       "help.entry20.desc":
         "하나의 캔버스를 여러 개의 투명한 “층”으로 나누어 그릴 수 있는 구조입니다. 선화·채색·배경 등을 각각 다른 레이어에 나누어 그리면, 나중에 색만 다시 칠하거나 선화를 지우지 않고 배경만 교체할 수 있습니다. 화면상에서는 위에 겹쳐진 레이어일수록 앞쪽에 표시됩니다. 각 레이어 행의 아이콘에서 원탭으로 삭제·아래 레이어와의 결합을 할 수 있으며, 레이어 패널 상단 아이콘에서 표시 중인 모든 레이어를 한꺼번에 결합할 수도 있습니다.",
@@ -10278,6 +8908,23 @@ export const PAGE_TRANSLATIONS = {
       "help.entry27.title": "그라데이션 채색(자동 채색 설정)",
       "help.entry27.desc":
         "자동 채색 설정의 각 부위에는 단색뿐 아니라 그라데이션도 설정할 수 있습니다. 드래그로 이동할 수 있는 대칭 핸들로 그라데이션의 범위·각도를 직관적으로 조정할 수 있습니다. 각 부위에는 “지정 색상으로 테두리”도 설정할 수 있습니다. 체크하면 채색 범위의 가장 바깥쪽(선화와 맞닿는 부분)에 지정한 색상·두께의 선이 그려집니다. 테두리 색은 컬러 피커로 자유롭게 선택할 수 있고, 두께는 슬라이더·±버튼·숫자 직접 입력 중 어느 방법으로도 조정할 수 있습니다. 설정 항목 바로 위에 미리보기가 표시되어, 실제로 자동 채색을 실행하기 전에 색상과 두께를 확인할 수 있습니다.",
+      "featuresPage.animation.title": "애니메이션",
+      "featuresPage.animation.lead":
+        "프레임을 쌓아 타임라인에서 움직임을 구성합니다.",
+      "featuresPage.animation.item2.title": "타임라인",
+      "featuresPage.animation.item2.body":
+        "프레임뿐 아니라 이미지·동영상·음성·공통 레이어·카메라 키프레임 등을 하나의 타임라인에서 관리할 수 있습니다. 장면(씬)을 나누어 작품을 정리할 수도 있습니다.",
+      "featuresPage.animation.item3.title": "프레임 편집",
+      "featuresPage.animation.item3.body":
+        "원하는 프레임을 선택해 다시 그릴 수 있습니다.",
+      "featuresPage.animation.item4.title": "애니메이션 미리보기",
+      "featuresPage.animation.item4.body":
+        "제작 중인 움직임을 언제든지 확인할 수 있습니다.",
+      "featuresPage.audio.title": "오디오",
+      "featuresPage.audio.lead": "작품에 소리를 더하는 기본적인 오디오 기능.",
+      "featuresPage.audio.item3.title": "시작 프레임",
+      "featuresPage.audio.item3.body":
+        "오디오 재생을 시작할 프레임을 지정할 수 있습니다.",
       "help.entry28.title": "씬 조작",
       "help.entry28.desc":
         "타임라인의 씬 탭에서는 씬 추가·복제·삭제·이름 변경·순서 바꾸기를 할 수 있습니다. 다중 선택 모드로 하면 여러 씬을 한꺼번에 이동·복제·삭제하는 것도 가능합니다.",
@@ -10317,6 +8964,15 @@ export const PAGE_TRANSLATIONS = {
       "help.entry50.title": "레이어 그룹(여러 파츠를 한꺼번에 움직이기)",
       "help.entry50.desc":
         "여러 레이어를 하나의 키프레임 흐름으로 한꺼번에 움직이는 기능입니다. 예를 들어 “팔”이 피부·소매 2장의 자동 채색 파츠로 이루어져 있다면, 이 2장을 그룹화해두면 한 번의 키프레임 조작으로 함께 움직일 수 있습니다. 레이어 패널에서 여러 개를 선택(체크박스)한 상태로 하단 바의 “그룹화” 아이콘에서 만듭니다. 그룹의 움직임은 각 레이어 자체의 키프레임(설정되어 있다면)에 겹쳐서 적용되므로, 그룹 전체의 움직임과 개별 레이어의 미세 조정을 함께 사용할 수도 있습니다. 하나의 레이어는 동시에 하나의 그룹에만 속할 수 있습니다.",
+      "featuresPage.save.title": "저장·데이터 관리",
+      "featuresPage.save.lead":
+        "작품을 지키고, 발전시키고, 다른 기기로도 전달한다. 유연한 저장 구조.",
+      "featuresPage.save.item2.title": "세이브 슬롯",
+      "featuresPage.save.item2.body":
+        "정해진 수의 슬롯에 저장해두고, 원하는 시점에 불러올 수 있습니다.",
+      "featuresPage.save.item3.title": "세이브 트리",
+      "featuresPage.save.item3.body":
+        "저장 횟수 제한 없이, 가지가 갈라지는 이력으로 제작 과정을 남길 수 있습니다.",
       "help.entry52.title": "자동 저장",
       "help.entry52.desc":
         "편집 중 자동 저장본을 최대 3개까지 보관합니다. 작품 파일이 손상되면 읽을 수 있는 최신 자동 저장본에서 자동으로 복구합니다. 저장 목록에서 자동 저장과 수동 저장(세이브 슬롯 또는 세이브 트리)을 전환해 불러올 버전을 선택할 수 있습니다.",
@@ -10347,8 +9003,29 @@ export const PAGE_TRANSLATIONS = {
       "help.entry67.title": "프로젝트 상세 화면",
       "help.entry67.desc":
         "프로젝트 이름·썸네일·즐겨찾기 등록·사용할 자동 채색 설정의 필터링 등 프로젝트별 설정을 한곳에서 확인·편집할 수 있는 화면입니다. 세이브 트리로 가는 입구도 여기에 있습니다.",
+      "featuresPage.export.title": "내보내기",
+      "featuresPage.export.lead": "완성한 작품을 영상으로 전달합니다.",
+      "featuresPage.export.item4.title": "내보내기 형식",
+      "fd.formatMp4Subtitle": "완성한 영상을 게시하거나 공유할 때",
+      "fd.formatGifSubtitle": "소리 없는 짧은 애니메이션을 반복 재생할 때",
+      "fd.formatWebm": "투명 WebM",
+      "fd.formatWebmSubtitle": "배경을 투명하게 유지해 다른 영상 위에 겹칠 때",
+      "fd.formatAviSubtitle":
+        "Motion JPEG AVI를 지원하는 편집기에서 사용할 때 (불투명 배경)",
+      "featuresPage.export.item1.title": "해상도",
+      "featuresPage.export.item1.body":
+        "최대 1920×1920까지의 해상도로 내보낼 수 있습니다.",
+      "featuresPage.export.item2.title": "화면 비율",
+      "featuresPage.export.item2.body":
+        "화면 비율을 자유롭게 설정할 수 있습니다.",
+      "featuresPage.export.item3.title": "내보낸 작품 찾기 및 공유",
+      "featuresPage.export.item3.body":
+        "홈 화면의 작품 목록에서 프로젝트 이름으로 내보낸 파일을 찾을 수 있습니다. 사진 앱에 저장하거나 다른 앱에서 열려면 공유를 선택하세요.",
       "featuresPage.export.filenameExample":
         "나의 애니메이션 20261120-143000.gif",
+      "featuresPage.export.item5.title": "제작·내보내기 시간 상한",
+      "featuresPage.export.item5.body":
+        "무료로는 작품당 90초까지 제작하고 내보낼 수 있습니다. 프리미엄이나 최대 길이 혜택을 이용하면 최대 2시간까지 가능합니다. 혜택이 없어도 긴 작품의 처음 90초를 내보낼 수 있습니다. 작품 수에는 제한이 없습니다.",
       "coins.toPremiumCta": "Premium 요금제 보기",
       "help.entry51.title": "엔드마크",
       "help.entry51.desc":
@@ -10380,6 +9057,30 @@ export const PAGE_TRANSLATIONS = {
       "help.entry83.title": "오팔·혜택",
       "help.entry83.desc":
         "미션을 달성하거나 광고를 보고 오팔을 모아 혜택과 교환할 수 있습니다. 홈 화면 오른쪽 위의 메뉴(줄 세 개)에서 “오팔·혜택”을 엽니다. 잔액을 확인하거나 오팔을 획득하려면 Google 계정으로 로그인해야 합니다. Premium 회원도 오팔을 모을 수 있습니다.\n“미션” 탭에서는 달성한 미션을 “받기” 또는 “모두 받기”로 받습니다. “누적 로그인 보너스”에서는 매일 받는 오팔과 누적 로그인 일수에 따른 보너스를 받을 수 있습니다. “주간 및 월간 미션”은 한 주·한 달 동안 로그인한 일수로 달성하며, “작품 광장 체류 미션”은 작품 광장을 열어 둔 시간을 일본 시간 기준으로 집계합니다(재생이나 조작은 필요 없습니다). 그 밖에 작품 게시, 북마크, 리포스트, 팔로워, 북마크 순위 미션이 있습니다.\n“광고 보고 오팔 받기” 탭에서는 보상형 광고를 보고 오팔을 모을 수 있습니다. 재생할 수 있는 횟수는 광고 재고 등에 따라 달라집니다. “혜택 교환” 탭에서는 혜택과 기간을 선택하면 필요한 오팔 합계가 표시되며, “오팔로 교환”으로 교환할 수 있습니다. “혜택 컴플리트 팩 (Premium 회원과 동일한 구성)”도 선택할 수 있습니다. 교환하기 전에 “중복·만료 확인”으로 혜택의 중복과 만료일을 확인할 수 있습니다. 받은 오팔과 사용한 오팔은 잔액 영역의 “오팔 거래 내역”에서 볼 수 있습니다.\n“광고 보고 오팔 받기”와 “혜택 교환” 탭의 잔액 영역에서는 “잔액 새로고침”으로 잔액을 다시 불러올 수 있습니다. “쿠폰 코드 입력”에서 쿠폰 코드를 입력하면 오팔을 받을 수 있습니다(대문자와 소문자, 공백, 하이픈은 구분하지 않습니다). “선물함”에서는 운영자가 보낸 선물을 받을 수 있습니다.",
+      "featuresPage.workspace.title": "작업 환경",
+      "featuresPage.workspace.lead":
+        "주로 쓰는 손과 조작 스타일에 맞춰 UI 자체를 커스터마이즈할 수 있습니다.",
+      "featuresPage.workspace.item1.title": "작업 공간",
+      "featuresPage.workspace.item1.body":
+        "왼손 모드나 PC·DeX 모드 등의 설정을 한데 모아 이름을 붙여 저장하고, 애니메이션용·선화용·배경용 등 용도별로 전환할 수 있습니다.",
+      "featuresPage.workspace.item4.title": "테마·외관",
+      "featuresPage.workspace.item4.body":
+        "파스텔 톤이나 뮤트 톤 등 다양한 프리셋을 기본 제공합니다. 그뿐 아니라 포인트 컬러·글자색·패널 배경·선택색, 업데이트 표시 색까지 앱의 거의 모든 색을 컬러 피커로 자유롭게 조합해 나만의 테마로 만들 수 있습니다.",
+      "featuresPage.widget.title": "홈 화면 위젯",
+      "featuresPage.widget.lead":
+        "자신의 작품을 스마트폰 홈 화면에 둘 수 있습니다.",
+      "featuresPage.widget.item1.title": "시작 화면 위젯",
+      "featuresPage.widget.item1.body":
+        "누르면 NIARIM이 실행됩니다. 모양은 앱 테마에 맞추기, 직접 고른 색, 좋아하는 작품의 한 컷 중에서 고를 수 있습니다.",
+      "featuresPage.widget.item2.title": "작품 만들기 위젯",
+      "featuresPage.widget.item2.body":
+        "누르면 “새 프로젝트” 화면이 열립니다. 모양은 앱 테마에 맞추기, 직접 고른 색, 좋아하는 작품의 한 컷 중에서 고를 수 있습니다.",
+      "featuresPage.widget.item3.title": "작품 광장 위젯",
+      "featuresPage.widget.item3.body":
+        "누르면 “작품 광장”이 열립니다. 모양은 앱 테마에 맞추기, 직접 고른 색, 좋아하는 작품의 한 컷 중에서 고를 수 있습니다.",
+      "featuresPage.widget.item4.title": "정지 화상으로 표시",
+      "featuresPage.widget.item4.body":
+        "홈 화면 위젯은 동영상을 재생할 수 없으므로, 선택한 작품의 한 컷을 정지 화상으로 표시합니다. 위젯 추가 자체는 홈 화면을 길게 눌러 진행해 주세요.",
       "help.entry68.title": "테마 설정",
       "help.entry68.desc":
         "테마 목록에서 앱 전체의 색 구성을 선택할 수 있습니다. 기본 색 6개를 조정하거나 색상 상세 설정에서 메뉴 글자와 선택 표시 등의 색을 따로 지정할 수 있습니다.제목·항목명용 폰트와 설명문용 폰트가 나뉘어 있어, 가독성을 유지하면서 꾸미기를 즐길 수 있습니다.",
@@ -10432,7 +9133,6 @@ export const PAGE_TRANSLATIONS = {
       "a11y.openMenu": "메뉴 열기",
       "help.clearSearch": "검색 지우기",
       "a11y.categoryList": "카테고리 목록",
-      "help.featureNavLabel": "기능 개요",
       "img.autofill-before":
         "/assets/images/app-captures/autofill-before-ko.webp",
       "fd.autofill.beforeAlt":
@@ -10475,54 +9175,13 @@ export const PAGE_TRANSLATIONS = {
       "help.category.community": "Communauté",
       "help.category.premium": "Premium",
       "help.category.settings": "Réglages",
-      "featuresPage.eyebrow": "Features",
-      "featuresPage.title": "Ce que vous pouvez faire avec NIARIM",
-      "featuresPage.lead":
-        "Du dessin à l’animation jusqu’à l’export : NIARIM accompagne chaque étape de la création.",
-      "featuresPage.nav.drawing": "Dessin",
-      "featuresPage.nav.animation": "Animation",
-      "featuresPage.nav.editing": "Édition",
-      "featuresPage.nav.advanced": "Outils pro",
-      "featuresPage.nav.audio": "Audio",
-      "featuresPage.nav.save": "Enregistrer et partager",
-      "featuresPage.nav.workspace": "Espace de travail",
-      "featuresPage.nav.widget": "Widgets",
-      "featuresPage.nav.export": "Export",
+      "help.detailsHeading": "Guides d’utilisation détaillés",
       "featuresPage.drawing.title": "Dessin",
       "featuresPage.drawing.lead":
         "Plusieurs pinceaux et réglages de dessin pour chaque usage.",
-      "narrative.drawing.1.heading":
-        "Dessinez exactement ce que vous avez en tête.",
-      "narrative.drawing.1.body":
-        "Dessinez à la plume. Effacez. Remplissez. Sélectionnez. Transformez. Alternez entre les outils dont vous avez besoin pour finaliser une œuvre.",
-      "narrative.drawing.2.heading":
-        "Créez un ressenti de dessin qui vous ressemble.",
-      "narrative.drawing.2.body":
-        "Au-delà d’alterner entre pinceaux comme la plume G, la plume et l’aérographe, vous pouvez affiner les pinceaux eux-mêmes en détail.",
-      "narrative.drawing.3.heading": "Réglages des pinceaux",
-      "narrative.drawing.3.body":
-        "Réglez bien sûr l’épaisseur et l’opacité, ainsi que le fondu, l’atténuation du trait, le mélange de couleurs, et plus encore. Fondez les couleurs entre elles comme à l’aquarelle, ou estompez l’extrémité d’un trait. Ajustez le ressenti de votre trait selon votre façon de dessiner.",
-      "narrative.drawing.4.heading":
-        "Prise en charge de la pression et de l’inclinaison",
-      "narrative.drawing.4.body":
-        "Les tablettes graphiques et écrans-tablettes permettent d’utiliser la pression et l’inclinaison. Ajustez la courbe de pression pour qu’un trait léger puisse quand même produire une ligne épaisse, en adaptant le ressenti du dessin à vos propres habitudes. Vous pouvez aussi assigner des actions comme la gomme ou la pipette aux boutons de votre stylet.",
-      "featuresPage.drawing.item1.title": "Stylo G",
-      "featuresPage.drawing.item1.body":
-        "Un stylo sensible à la pression, adapté aux contours.",
-      "featuresPage.drawing.item2.title": "Stylo",
-      "featuresPage.drawing.item2.body":
-        "Un stylo standard qui trace des lignes régulières.",
-      "featuresPage.drawing.item3.title": "Aérographe",
-      "featuresPage.drawing.item3.body": "Créez des dégradés doux.",
-      "featuresPage.drawing.item4.title": "Pinceau personnalisé",
-      "featuresPage.drawing.item4.body":
-        "Ajustez la sensation de trait selon votre style.",
       "featuresPage.drawing.item5.title": "Couleur et couleur transparente",
       "featuresPage.drawing.item5.body":
         "Choix de couleur libre, plus une couleur transparente façon gomme.",
-      "featuresPage.drawing.item6.title": "Opacité",
-      "featuresPage.drawing.item6.body":
-        "Ajustez finement l’opacité du pinceau.",
       "featuresPage.drawing.item7.title": "Zoom et panoramique",
       "featuresPage.drawing.item7.body": "Zoomez pour travailler les détails.",
       "featuresPage.drawing.item8.title": "Gomme",
@@ -10544,356 +9203,9 @@ export const PAGE_TRANSLATIONS = {
       "featuresPage.drawing.item13.title": "Outil formes",
       "featuresPage.drawing.item13.body":
         "Tracez lignes droites, cercles et rectangles nets d’un simple geste.",
-      "featuresPage.drawing.item14.title": "Réglages détaillés du pinceau",
-      "featuresPage.drawing.item14.body":
-        "Affinez le rendu de votre pinceau avec le fondu, l’atténuation du trait, le mélange des couleurs, la courbe de pression, et plus encore.",
       "featuresPage.drawing.item15.title": "Recherche par étiquette",
       "featuresPage.drawing.item15.body":
         "Les pinceaux, les trames et les tampons portent des étiquettes comme « Trait », « Peinture », « Flou », « Analogique », « Pixel art » ou « Trame » : vous filtrez par étiquette même sans vous rappeler d’un nom. Un appui bascule entre recherche par mot-clé et par étiquette, et vous étiquetez vous-même vos propres ressources.",
-      "featuresPage.animation.title": "Animation",
-      "featuresPage.animation.lead":
-        "Empilez des images et construisez le mouvement sur une timeline.",
-      "narrative.animation.1.heading":
-        "Créons une animation dessinée à la main !",
-      "narrative.animation.1.body":
-        "Dessinez une image à la fois et empilez les images. Grâce au papier calque, voyez les images précédentes et suivantes, et affinez la façon dont le mouvement s’enchaîne. Organisez images et scènes sur la timeline, et synchronisez les dessins avec le son. Du premier trait jusqu’au moment où ça bouge, tout se fait dans NIARIM.",
-      "narrative.animation.3.heading":
-        "Pas seulement dessiné à la main. Il y a plus d’une façon de s’exprimer.",
-      "narrative.animation.4.heading": "Animer avec des images clés",
-      "narrative.animation.4.body":
-        "Définissez la position, l’échelle et la rotation d’un calque avec des images clés. Les images intermédiaires sont interpolées automatiquement, ce qui permet de créer une animation de mouvement en déplaçant des éléments. Vous pouvez aussi grouper plusieurs calques et les déplacer comme un seul. Les images clés de caméra permettent de configurer des mouvements de caméra comme des travellings et des zooms.",
-      "narrative.animation.5.heading": "Utiliser des images et des vidéos",
-      "narrative.animation.5.body":
-        "Placez des images ou des vidéos sur la timeline et combinez-les avec votre dessin fait main.",
-      "narrative.animation.6.heading": "Le stop motion aussi",
-      "narrative.animation.6.body":
-        "Disposez des images fixes en tant qu’images de l’animation pour créer aussi des œuvres de style stop motion. Avec l’animation dessinée à la main au cœur du processus, vous pouvez combiner un large éventail de techniques expressives.",
-      "fd.projectName": "Nom du projet",
-      "featuresPage.animation.item1.title": "Images",
-      "featuresPage.animation.item1.body":
-        "Ajoutez les images une à une pour construire le dessin.",
-      "featuresPage.animation.item2.title": "Timeline",
-      "featuresPage.animation.item2.body":
-        "Gérez sur une seule timeline bien plus que les images de l’animation : images importées, vidéos, audio, calques communs et images clés de caméra y trouvent aussi leur place. Vous pouvez aussi découper votre œuvre en scènes pour l’organiser.",
-      "featuresPage.animation.item3.title": "Édition d’image",
-      "featuresPage.animation.item3.body":
-        "Sélectionnez n’importe quelle image et redessinez-la.",
-      "featuresPage.animation.item4.title": "Aperçu de l’animation",
-      "featuresPage.animation.item4.body":
-        "Vérifiez le mouvement à tout moment pendant le travail.",
-      "featuresPage.animation.item5.title":
-        "Mouvement de caméra (animation par images clés)",
-      "featuresPage.animation.item5.body":
-        "Définissez la position, le zoom et la rotation sous forme d’images clés : l’application interpole en douceur le mouvement de caméra, sans avoir à redessiner le calque lui-même.",
-      "featuresPage.animation.item6.title": "Groupes de calques",
-      "featuresPage.animation.item6.body":
-        "Regroupez plusieurs calques pour les déplacer tous ensemble avec une seule image clé.",
-      "featuresPage.editing.title": "Édition",
-      "featuresPage.editing.lead":
-        "La liberté de recommencer jusqu’à ce que ce soit parfait.",
-      "narrative.editing.1.heading": "Peaufinez chaque détail, jusqu’à la fin.",
-      "narrative.editing.1.body":
-        "Les ajustements après le dessin se font aussi directement dans NIARIM.",
-      "narrative.editing.2.heading": "Calques",
-      "narrative.editing.2.body":
-        "Gérez le trait, la couleur et les arrière-plans comme des calques séparés. Organisez-les en dossiers de calques, ou utilisez le masque d’écrêtage pour éviter les débordements. Un large éventail de modes de fusion est disponible aussi : utilisez produit, écran, incrustation, addition, soustraction et plus pour créer lumière et ombre.",
-      "narrative.editing.3.heading": "Rendez l’animation plus efficace.",
-      "narrative.editing.4.heading": "Calques communs",
-      "narrative.editing.4.body":
-        "Un calque qui affiche le même contenu sur plusieurs images ou scènes. Vous n’avez pas besoin de redessiner des éléments fixes comme les arrière-plans à chaque image. Vous pouvez même transformer un personnage en calque commun tout en gardant juste la bouche sur un calque normal — le personnage reste en place pendant que seule la bouche est redessinée image par image, ce qui donne une synchro labiale.",
-      "narrative.editing.5.heading": "Remplissage automatique",
-      "narrative.editing.5.body":
-        "Colorie automatiquement chaque partie à partir du trait, en utilisant les couleurs et les trames que vous avez définies à l’avance. Pour une animation dessinée à la main où le même personnage est redessiné encore et encore, cela réduit considérablement la charge de coloriage. Prend aussi en charge les dégradés, les contours, et la trace de couleur, qui fond le trait dans les couleurs. Remarque : le remplissage automatique n’est pas une fonctionnalité d’IA générative. Il colorie selon des règles que vous définissez.",
-      "fd.layerPanelTitle": "Calques",
-      "fd.newLayer": "Nouveau calque",
-      "fd.newFolder": "Nouveau dossier",
-      "fd.addLayer": "Ajouter",
-      "fd.importImage": "Importer une image",
-      "fd.layer4": "Calque 4 (remplissage auto, ébauche)",
-      "fd.layer3": "Calque 3 (remplissage auto)",
-      "fd.layer2": "Calque 2 (calque commun)",
-      "fd.layer1": "Calque 1",
-      "featuresPage.editing.item1.title":
-        "Redessinez librement grâce aux calques séparés",
-      "featuresPage.editing.item1.body":
-        "Gardez le trait, la couleur et les arrière-plans sur des calques séparés, pour pouvoir refaire juste la coloration sans toucher au trait.",
-      "featuresPage.editing.item2.title": "Remplissage",
-      "featuresPage.editing.item2.body":
-        "Remplissez rapidement les zones fermées.",
-      "featuresPage.editing.item3.title": "Tolérance",
-      "featuresPage.editing.item3.body":
-        "Ajustez la tolérance utilisée pour le remplissage.",
-      "featuresPage.editing.item4.title": "Calques",
-      "featuresPage.editing.item4.body":
-        "Gérez les éléments séparément grâce aux calques.",
-      "featuresPage.editing.item5.title": "Calques communs",
-      "featuresPage.editing.item5.body":
-        "Regroupez sur un seul calque ce que vous réutilisez d’une image à l’autre (un décor, par exemple) : toute modification se répercute automatiquement sur toutes les images.",
-      "featuresPage.editing.item6.title": "Modes de fusion",
-      "featuresPage.editing.item6.body":
-        "Changez la façon dont les calques se superposent (produit, écran, etc.) pour élargir vos possibilités d’expression.",
-      "featuresPage.editing.item7.title": "Écrêtage (clipping)",
-      "featuresPage.editing.item7.body":
-        "Limitez le dessin d’un calque à la forme du calque situé en dessous.",
-      "featuresPage.editing.item8.title":
-        "Transformation libre et par maillage",
-      "featuresPage.editing.item8.body":
-        "Ajustez finement la forme de votre dessin avec la transformation libre et la transformation par maillage. Celle-ci utilise une grille pouvant aller jusqu’à 10×10 pour déformer librement un calque.",
-      "featuresPage.advanced.title": "Outils avancés",
-      "featuresPage.advanced.lead":
-        "Un cran au-dessus pour le dessin et la finition.",
-      "narrative.advanced.1.heading":
-        "Rendez votre travail quotidien plus fluide.",
-      "narrative.advanced.2.heading": "Outils à changement rapide",
-      "narrative.advanced.2.body":
-        "Enregistrez des combinaisons de pinceaux et d’outils que vous utilisez souvent, et basculez entre eux d’un seul bouton. Construisez votre propre flux de travail pour le trait, la coloration, les finitions, et plus encore.",
-      "narrative.advanced.3.heading": "Favoris",
-      "narrative.advanced.3.body":
-        "Enregistrez en favoris les pinceaux, tampons et autres que vous utilisez souvent. Rappelez instantanément exactement ce dont vous avez besoin.",
-      "narrative.advanced.4.heading": "Sélecteur de couleur",
-      "narrative.advanced.4.body":
-        "Basculez entre TSV et RVB pour choisir une couleur. Enregistrez les couleurs que vous utilisez souvent dans une palette.",
-      "narrative.advanced.5.heading":
-        "Élargissez votre expression avec les trames et les tampons.",
-      "narrative.advanced.6.heading": "Trames",
-      "narrative.advanced.6.body":
-        "Une trame ne porte aucune information de couleur propre, elle dessine donc son motif dans la couleur actuellement sélectionnée. Combinez motifs à points, motifs linéaires et plus pour finaliser votre œuvre.",
-      "narrative.advanced.7.heading": "Tampons",
-      "narrative.advanced.7.body":
-        "L’image d’un tampon porte sa propre information de couleur. Cela signifie qu’il est dessiné dans les couleurs propres du tampon, quelle que soit la couleur sélectionnée sur la puce de couleur. Enregistrez des lignes d’effet, motifs d’arrière-plan, accessoires et plus, et placez-les instantanément dès que nécessaire. La rotation et la mise à l’échelle sont prises en charge aussi.",
-      "narrative.advanced.8.heading": "Mode pixel",
-      "narrative.advanced.8.body":
-        "Appliquez le mode pixel aux pinceaux, polices et tampons. Il supprime l’anticrénelage pour un rendu pixel art net. Vous pouvez même traiter un tampon en mode pixel pour l’utiliser comme matériau de style pixel art.",
-      "narrative.advanced.9.heading": "Filtres de dessin",
-      "narrative.advanced.9.body":
-        "Appliquez des filtres calque par calque. Flou, netteté, masque flou, courbe de tons, niveaux, vignettage, bruit, anime rétro, CRT, écran de moniteur, style anime, contour, pixel art, objectif fisheye, changement de texture, fondu avec l’arrière-plan, et plus. Le filtre de distorsion de lentille peut même reproduire la façon dont une scène se déforme lorsqu’elle est vue à travers des verres de différentes puissances.",
-      "narrative.advanced.10.heading": "Filtres d’effet",
-      "narrative.advanced.10.body":
-        "Ce sont des effets visuels que vous pouvez appliquer par image ou par scène. Comme plusieurs images peuvent être traitées ensemble, vous pouvez ajouter le même effet sur une œuvre entière ou une seule scène. Superposez des effets comme le bruit, la pluie, l’écran de moniteur (une image vue à travers un écran) ou le changement de texture, qui donne un éclat holographique ou métallique, pour finaliser l’ambiance de toute l’œuvre. Utilisez un filtre de dessin quand vous voulez travailler directement sur un calque ; utilisez un filtre d’effet quand vous voulez mettre en scène une image ou une scène entière. Choisissez celui qui convient à ce que vous faites.",
-      "fd.prevFrame": "Image précédente",
-      "fd.nextFrame": "Image suivante",
-      "featuresPage.advanced.item1.title": "Papier calque (pelure d’oignon)",
-      "featuresPage.advanced.item1.body":
-        "Affichez les images précédentes et suivantes en semi-transparence : vérifiez-les tout en dessinant pour garder la continuité du mouvement. Réglez le nombre d’images affichées, ainsi que leur couleur et leur opacité.",
-      "featuresPage.advanced.item2.title": "Trames (tone)",
-      "featuresPage.advanced.item2.body":
-        "Appliquez des trames façon manga, qui rendent ombres et dégradés avec des motifs de points — un rôle différent des tampons, qui placent l’illustration elle-même.",
-      "featuresPage.advanced.item3.title": "Tampons",
-      "featuresPage.advanced.item3.body":
-        "Enregistrez des éléments fréquemment utilisés comme tampons et replacez-les facilement. Contrairement aux trames, qui rendent l’ombre avec des points, les tampons placent l’illustration elle-même.",
-      "featuresPage.advanced.item4.title": "Règle",
-      "featuresPage.advanced.item4.body":
-        "Tracez des lignes précises avec les règles pour droites, cercles et ellipses.",
-      "featuresPage.advanced.item5.title": "Texte",
-      "featuresPage.advanced.item5.body":
-        "Placez des dialogues ou du texte dans votre œuvre, en choisissant la police.",
-      "featuresPage.advanced.item6.title": "Filtres",
-      "featuresPage.advanced.item6.body":
-        "Ajustez le rendu final avec des filtres d’effet et de correction des couleurs.",
-      "featuresPage.advanced.item7.title": "Bibliothèque de polices",
-      "featuresPage.advanced.item7.body":
-        "En plus des polices intégrées, parcourez et ajoutez des polices gratuites depuis l’écran des paramètres.",
-      "featuresPage.advanced.item8.title": "Filigrane",
-      "featuresPage.advanced.item8.body":
-        "Ajoutez un filigrane (image ou texte) à votre œuvre (fonctionnalité premium).",
-      "featuresPage.advanced.item9.title": "Mode pixel",
-      "featuresPage.advanced.item9.body":
-        "Un mode pour créer des œuvres façon pixel art. Créez et enregistrez vos propres palettes de pixel art, puis choisissez-les en dessinant ou en appliquant le filtre pixel art. Les palettes peuvent être exportées/importées sous forme de fichiers .niapixelpalette pour être partagées.",
-      "featuresPage.advanced.item10.title": "Sélecteur de couleur",
-      "featuresPage.advanced.item10.body":
-        "Choisissez votre couleur de dessin intuitivement par teinte, saturation et luminosité.",
-      "featuresPage.advanced.item11.title":
-        "Outils à changement rapide & favoris",
-      "featuresPage.advanced.item11.body":
-        "Enregistrez vos combinaisons favorites de stylo, pinceau et taille, puis passez de l’une à l’autre d’un seul geste.",
-      "featuresPage.advanced.item12.title":
-        "Filtres de dessin et filtres d’effet",
-      "featuresPage.advanced.item12.body":
-        "Deux types de filtres : les « filtres de dessin », appliqués directement à un calque, et les « filtres d’effet », que vous pouvez caler sur une image de début et de fin — sur une scène entière ou sur un lot d’images sélectionnées. Superposez des touches cinématographiques : flou, correction des couleurs, lueur, pluie, grain façon pellicule, et plus encore.",
-      "featuresPage.audio.title": "Audio",
-      "featuresPage.audio.lead":
-        "Des fonctions audio de base pour sonoriser votre œuvre.",
-      "narrative.audio.1.heading": "Synchronisez vos dessins avec le son",
-      "narrative.audio.1.body":
-        "Placez un fichier audio sur la timeline et réglez le volume ainsi que les fondus d’entrée et de sortie. Chaque clip audio affiche une forme d’onde en surimpression légère, pour voir l’intensité du son tout en ajustant son placement. Vous pouvez aussi placer des horodatages comme repères pour vérifier la synchro labiale ou le timing des mouvements par rapport au son.",
-      "fd.audioClip": "Clip audio",
-      "fd.volume": "Volume",
-      "featuresPage.audio.item1.title": "Ajouter un son",
-      "featuresPage.audio.item1.body":
-        "Ajoutez un fichier audio à votre projet.",
-      "featuresPage.audio.item2.title": "Volume",
-      "featuresPage.audio.item2.body": "Ajustez le volume.",
-      "featuresPage.audio.item3.title": "Image de départ",
-      "featuresPage.audio.item3.body":
-        "Indiquez à partir de quelle image l’audio commence à jouer.",
-      "featuresPage.audio.item4.title": "Fondu d’entrée et de sortie",
-      "featuresPage.audio.item4.body":
-        "Adoucissez le début et la fin de votre piste audio.",
-      "featuresPage.audio.item5.title": "Horodatages",
-      "featuresPage.audio.item5.body":
-        "Placez un repère commenté sur une image précise — pratique pour synchroniser un mouvement de bouche ou une action avec le son.",
-      "featuresPage.audio.item6.title": "Affichage de la forme d’onde",
-      "featuresPage.audio.item6.body":
-        "Les clips audio affichent une forme d’onde en surimpression légère, pour ajuster leur placement sur la timeline tout en voyant l’intensité du son.",
-      "featuresPage.save.title": "Sauvegarde et gestion des données",
-      "featuresPage.save.lead":
-        "Protégez votre travail, faites-le grandir, et emportez-le sur un autre appareil — un système d’enregistrement flexible.",
-      "narrative.save.1.heading":
-        "Gardez votre travail léger. Continuez à créer confortablement.",
-      "narrative.save.1.body":
-        "Dans la production d’animation, les données grossissent à mesure que le nombre d’images et de calques augmente. NIARIM fournit toute une série de mécanismes pour vous aider à créer sur la durée.",
-      "narrative.save.2.heading": "Réglages de qualité",
-      "narrative.save.2.body":
-        "Choisissez entre qualité basse, moyenne ou haute, ou utilisez un réglage personnalisé. Ajustez finement des éléments comme la méthode de sauvegarde, le nombre d’annulations, le papier calque et la détection d’inclinaison pour correspondre au stockage et aux caractéristiques de votre appareil. Que vous souhaitiez privilégier l’espace de stockage, rendre l’application plus légère, ou conserver plus d’historique d’annulation, vous pouvez ajuster votre propre environnement en conséquence.",
-      "narrative.save.3.heading": "Sauvegarde automatique",
-      "narrative.save.3.body":
-        "En ouvrant l’éditeur, vous reprenez là où vous en étiez. Si le fichier du projet est endommagé, NIARIM le récupère depuis une sauvegarde automatique.",
-      "narrative.save.4.heading": "Emplacements de sauvegarde",
-      "narrative.save.4.body":
-        "Choisissez vous-même les états importants et enregistrez-les.",
-      "narrative.save.5.heading": "Arbre de sauvegardes",
-      "narrative.save.5.body":
-        "Ramifiez-vous à partir d’un état sauvegardé pour essayer une direction créative différente. C’est pratique chaque fois que vous pensez : « je veux revenir à ce point et essayer autre chose ».",
-      "narrative.save.6.heading":
-        "Envoyez votre travail vers un autre appareil.",
-      "narrative.save.6.body":
-        "Exportez votre projet au format .niashare pour le transférer sur un autre appareil ou le partager. Le fichier contient toujours le projet. À l’export, vous pouvez choisir séparément d’inclure les images, les vidéos, les fichiers audio et les polices. Vous pouvez dupliquer un fichier .niashare reçu pour en faire votre propre projet.",
-      "narrative.save.7.heading":
-        "Emportez toute votre configuration avec vous.",
-      "narrative.save.7.body":
-        "Utilisez .niatra pour migrer votre environnement d’application. Lors du passage à un nouvel appareil, la fonction de transfert .niatra s’en charge. Au-delà des réglages et des éléments, vous pouvez migrer pinceaux, réglages de remplissage automatique, thèmes, et palettes, tous ensemble, et inclure en option des projets en cours. Choisissez exactement quels éléments transférer à l’aide de cases à cocher.",
-      "narrative.save.8.body":
-        "Utilisez .niashare pour transmettre une œuvre ; utilisez .niatra pour transférer votre environnement de production. Choisissez celui qui correspond à votre besoin.",
-      "fd.saveSlotsLabel": "Emplacements de sauvegarde (jusqu’à 10)",
-      "fd.slot1": "Emplacement 1",
-      "fd.slot2": "Emplacement 2",
-      "fd.saveTreeLabel": "Arbre de sauvegardes (illimité)",
-      "fd.treeNode1": "Premier jet",
-      "fd.treeNode2": "Retouche du trait",
-      "fd.treeNode3b": "Couleurs B",
-      "fd.treeNode3a": "Couleurs A",
-      "featuresPage.save.item1.title": "Sauvegarde automatique",
-      "featuresPage.save.item1.body":
-        "Passez des sauvegardes automatiques aux sauvegardes manuelles dans la liste. Si le fichier du projet est endommagé, NIARIM le récupère depuis la sauvegarde automatique lisible la plus récente.",
-      "featuresPage.save.item2.title": "Emplacements de sauvegarde",
-      "featuresPage.save.item2.body":
-        "Enregistrez dans un nombre fixe d’emplacements et rappelez-les quand vous le souhaitez.",
-      "featuresPage.save.item3.title": "Arbre de sauvegardes",
-      "featuresPage.save.item3.body":
-        "Conservez l’historique de votre travail sous forme d’arbre ramifié, sans limite du nombre d’enregistrements.",
-      "featuresPage.save.item4.title": "Partager votre œuvre (.niashare)",
-      "featuresPage.save.item4.body":
-        "Un format de fichier de partage qui embarque aussi les éléments et polices utilisés, pour s’ouvrir tel quel sur un autre appareil.",
-      "featuresPage.save.item5.title":
-        "Transférer votre configuration (.niatra)",
-      "featuresPage.save.item5.body":
-        "Regroupez uniquement les éléments que vous choisissez — réglages, pinceaux, trames, tampons, préréglages de remplissage automatique, thèmes, palettes (sélecteur de couleurs et pixel art) — pour les transférer vers un autre appareil. Vous pouvez aussi choisir d’inclure des projets en cours.",
-      "featuresPage.workspace.title": "Espace de travail",
-      "featuresPage.workspace.lead":
-        "Personnalisez l’interface elle-même selon votre main directrice et votre façon de travailler.",
-      "narrative.workspace.1.heading":
-        "Un espace de travail qui vous correspond.",
-      "narrative.workspace.2.heading": "Réglages de thème et d’apparence",
-      "narrative.workspace.2.body":
-        "Personnalisez le thème général et la couleur d’accent de l’application à votre goût. C’est une application que vous utilisez tous les jours, alors donnez-lui l’apparence qui vous convient.",
-      "narrative.workspace.3.heading": "Réglages de l’espace de travail",
-      "narrative.workspace.3.body":
-        "Passez en mode PC/DeX et ajustez les réglages selon votre style de travail. Le mode gaucher est pris en charge aussi. Remarque : le mode gaucher est une fonctionnalité exclusive au mode PC/DeX.",
-      "narrative.workspace.4.heading": "Réglages de gestes",
-      "narrative.workspace.4.body":
-        "Assignez des actions comme annuler, rétablir, navigation d’image ou pipette à l’appui à deux doigts, à l’appui à trois doigts, au glissement, à l’appui long, et plus. Personnalisez les gestes que vous utilisez souvent selon votre propre main.",
-      "fd.leftHandedMode": "Mode gaucher",
-      "fd.gestureTwoTap": "Appui à deux doigts",
-      "fd.gestureUndo": "Annuler",
-      "fd.gestureThreeTap": "Appui à trois doigts",
-      "fd.gestureRedo": "Rétablir",
-      "fd.gestureTwoSwipe": "Balayage à deux doigts",
-      "fd.gestureFrameMove": "Changer d’image",
-      "fd.gestureLongPress": "Appui long",
-      "fd.gestureEyedropper": "Pipette",
-      "featuresPage.workspace.item1.title": "Espaces de travail",
-      "featuresPage.workspace.item1.body":
-        "Enregistrez sous un nom des réglages comme le mode gaucher ou le mode PC/DeX, puis passez de l’un à l’autre selon l’usage : animation, trait, décor, etc.",
-      "featuresPage.workspace.item2.title": "Mode gaucher",
-      "featuresPage.workspace.item2.body":
-        "Inversez la disposition de l’interface pour une utilisation tout aussi confortable si vous êtes gaucher. Remarque : ce réglage n’est pas disponible en mode Smartphone, où la barre d’outils reste fixée en bas de l’écran.",
-      "featuresPage.workspace.item3.title": "Réglages de gestes",
-      "featuresPage.workspace.item3.body":
-        "Associez des actions comme annuler, rétablir, changer d’image ou la pipette à des gestes tels que le tap à deux doigts, à trois doigts, le balayage à deux doigts ou l’appui long.",
-      "featuresPage.workspace.item4.title": "Thèmes et apparence",
-      "featuresPage.workspace.item4.body":
-        "De nombreux préréglages sont inclus, des tons pastel aux tons sourds. Mais vous pouvez aller plus loin : couleur d’accent, couleur du texte, fond des panneaux, couleur de sélection, et même la couleur du repère de mise à jour — presque toutes les couleurs de l’application peuvent être librement combinées via un sélecteur de couleurs pour créer votre propre thème.",
-      "featuresPage.widget.title": "Widgets de l’écran d’accueil",
-      "featuresPage.widget.lead":
-        "Gardez vos propres œuvres sur l’écran d’accueil de votre téléphone.",
-      "narrative.widget.1.heading":
-        "Votre écran d’accueil devient la place de vos œuvres.",
-      "narrative.widget.1.body":
-        "Avec NIARIM, vous choisissez l’œuvre, l’image et la couleur de fond. Avoir sous les yeux une image que vous avez dessinée est déjà une raison de dessiner la suivante.",
-      "narrative.widget.2.heading": "Choisissez jusqu’à l’image près",
-      "narrative.widget.2.body":
-        "Choisissez une œuvre, puis une scène, puis une seule image à l’intérieur. Le sélecteur affiche des aperçus réellement composités : vous choisissez le rendu final sans rien exporter au préalable.",
-      "narrative.widget.3.heading": "Une couleur par type, à votre goût",
-      "narrative.widget.3.body":
-        "Pour les widgets « Créer une animation » et « Place des œuvres », le fond suit le thème de l’application ou prend la couleur de votre choix. Les couleurs sont mémorisées séparément pour chaque type : les trois peuvent voisiner et rester reconnaissables d’un coup d’œil.",
-      "fd.widgetLaunch": "Démarrage",
-      "fd.widgetFrameLabel": "Image 3",
-      "fd.widgetCreate": "Créer",
-      "fd.widgetColorTheme": "Suivre le thème",
-      "fd.widgetPlaza": "Place des œuvres",
-      "fd.widgetColorCustom": "Choisir une couleur",
-      "featuresPage.widget.item1.title": "Widget d’écran de démarrage",
-      "featuresPage.widget.item1.body":
-        "Un appui ouvre NIARIM. Son apparence peut suivre le thème de l’application, utiliser les couleurs de votre choix ou afficher une image d’une de vos œuvres.",
-      "featuresPage.widget.item2.title": "Widget « Créer une animation »",
-      "featuresPage.widget.item2.body":
-        "Un appui ouvre l’écran « Nouveau projet ». Son apparence peut suivre le thème de l’application, utiliser les couleurs de votre choix ou afficher une image d’une de vos œuvres.",
-      "featuresPage.widget.item3.title": "Widget « Place des œuvres »",
-      "featuresPage.widget.item3.body":
-        "Un appui ouvre la Place des œuvres. Son apparence peut suivre le thème de l’application, utiliser les couleurs de votre choix ou afficher une image d’une de vos œuvres.",
-      "featuresPage.widget.item4.title": "Affiché en image fixe",
-      "featuresPage.widget.item4.body":
-        "Les widgets de l’écran d’accueil ne peuvent pas lire de vidéo : une image de l’œuvre choisie est affichée en fixe. L’ajout du widget lui-même se fait par un appui long sur l’écran d’accueil.",
-      "featuresPage.export.title": "Export",
-      "featuresPage.export.lead":
-        "Livrez votre travail terminé sous forme de vidéo.",
-      "narrative.export.1.heading":
-        "Partagez votre travail avec plus de monde.",
-      "narrative.export.1.body":
-        "Choisissez parmi quatre formats pour exporter votre animation. Pour enregistrer une seule image, exportez-la depuis la timeline au format PNG ou JPEG.",
-      "fd.sectionPreset": "Préréglage",
-      "fd.presetStandard": "Standard",
-      "fd.presetHighQuality": "Haute qualité",
-      "fd.presetCustom": "Personnalisé",
-      "fd.sectionFormat": "Format",
-      "fd.formatMp4Subtitle": "Publier ou partager une vidéo terminée.",
-      "fd.formatGifSubtitle": "Lire une courte animation en boucle, sans son.",
-      "fd.formatWebm": "WebM transparent",
-      "fd.formatWebmSubtitle":
-        "Superposer une animation à une autre vidéo sur fond transparent.",
-      "fd.formatAviSubtitle":
-        "Pour les logiciels de montage qui acceptent les AVI Motion JPEG. Le fond est opaque.",
-      "fd.exportStart": "Démarrer l’export",
-      "featuresPage.export.item1.title": "Résolution",
-      "featuresPage.export.item1.body":
-        "Exportez jusqu’à une résolution de 1920×1920.",
-      "featuresPage.export.item2.title": "Rapport d’aspect",
-      "featuresPage.export.item2.body":
-        "Définissez librement le rapport d’aspect.",
-      "featuresPage.export.item3.title":
-        "Retrouver et partager un fichier exporté",
-      "featuresPage.export.item3.body":
-        "Dans Œuvres, sur l’écran d’accueil, recherchez le fichier par le nom du projet. Choisissez Partager pour l’enregistrer dans Photos ou l’ouvrir dans une autre application.",
-      "featuresPage.export.item4.title": "Formats d’export",
-      "featuresPage.export.item4.body":
-        "Prend en charge MP4, WebM, GIF et AVI. Le WebM transparent permet d’utiliser votre œuvre comme élément d’animation à fond transparent.",
-      "featuresPage.export.item5.title": "Limite de durée par œuvre",
-      "featuresPage.export.item5.body":
-        "La limite gratuite est de 90 secondes par projet. Premium ou l’avantage de durée étendue permet de créer et d’exporter jusqu’à 2 heures par projet. Sans cet avantage, vous pouvez exporter les 90 premières secondes d’un projet plus long. Le nombre de projets est illimité.",
-      "featuresPage.export.item6.title": "Export d’image fixe",
-      "featuresPage.export.item6.body":
-        "Enregistrez l’image actuellement affichée dans la timeline au format PNG ou JPEG.",
-      "help.detailsHeading": "Guides d’utilisation détaillés",
       "help.entry0.title": "Commandes de base (appui, appui long, balayage)",
       "help.entry0.desc":
         "Une simple pression sur une icône de la barre d’outils bascule vers cet outil. Appuyez longuement sur cette icône, ou faites-la glisser vers le haut, pour ouvrir ses réglages détaillés. Derrière cet appui long ou ce balayage se trouvent : pinceau, trame, tampon ou remplissage au lasso pour la plume ; remplissage uni ou tramé pour le pot ; rectangle, lasso ou sélection automatique pour l’outil de sélection ; flou ou mosaïque pour l’outil doigt ; et la modification des outils enregistrés pour l’outil rapide. Un double appui sur une icône affiche une brève description en bas de l’écran.\nSur le canevas, pincez à deux doigts pour zoomer, faites glisser à deux doigts pour vous déplacer, touchez à deux doigts pour annuler et à trois doigts pour rétablir. Appuyez deux fois sur le bord gauche ou droit de l’écran pour passer à l’image précédente ou suivante.\nAvec une souris ou une tablette graphique, la molette zoome et le glissement avec le bouton central déplace la vue.",
@@ -10979,6 +9291,27 @@ export const PAGE_TRANSLATIONS = {
       "help.entry72.title": "Détection d’inclinaison",
       "help.entry72.desc":
         "Un réglage qui utilise les données d’inclinaison d’un stylet compatible pour épaissir ou affiner le trait quand vous couchez la pointe, reproduisant une sensation plus proche d’un vrai outil de dessin. Activez-le ou désactivez-le depuis les réglages de performance.",
+      "featuresPage.advanced.title": "Outils avancés",
+      "featuresPage.advanced.lead":
+        "Un cran au-dessus pour le dessin et la finition.",
+      "featuresPage.advanced.item1.title": "Papier calque (pelure d’oignon)",
+      "featuresPage.advanced.item1.body":
+        "Affichez les images précédentes et suivantes en semi-transparence : vérifiez-les tout en dessinant pour garder la continuité du mouvement. Réglez le nombre d’images affichées, ainsi que leur couleur et leur opacité.",
+      "featuresPage.advanced.item4.title": "Règle",
+      "featuresPage.advanced.item4.body":
+        "Tracez des lignes précises avec les règles pour droites, cercles et ellipses.",
+      "featuresPage.advanced.item5.title": "Texte",
+      "featuresPage.advanced.item5.body":
+        "Placez des dialogues ou du texte dans votre œuvre, en choisissant la police.",
+      "featuresPage.advanced.item7.title": "Bibliothèque de polices",
+      "featuresPage.advanced.item7.body":
+        "En plus des polices intégrées, parcourez et ajoutez des polices gratuites depuis l’écran des paramètres.",
+      "featuresPage.advanced.item8.title": "Filigrane",
+      "featuresPage.advanced.item8.body":
+        "Ajoutez un filigrane (image ou texte) à votre œuvre (fonctionnalité premium).",
+      "featuresPage.advanced.item9.title": "Mode pixel",
+      "featuresPage.advanced.item9.body":
+        "Un mode pour créer des œuvres façon pixel art. Créez et enregistrez vos propres palettes de pixel art, puis choisissez-les en dessinant ou en appliquant le filtre pixel art. Les palettes peuvent être exportées/importées sous forme de fichiers .niapixelpalette pour être partagées.",
       "help.entry30.title": "Règle",
       "help.entry30.desc":
         "Un guide pour dessiner des lignes précises difficiles à réaliser à main levée, y compris des règles droites, circulaires, elliptiques et de perspective (utilisant des points de fuite pour le dessin en perspective). La pointe du stylet s’aligne automatiquement sur la règle placée, rendant même les compositions avec une profondeur difficile plus faciles à dessiner que sans règle. Les règles peuvent être déplacées, pivotées et redimensionnées à l’aide de leurs poignées. La règle de perspective fish-eye est une perspective curviligne à cinq points : les lignes horizontales et verticales se courbent en arcs dans le cercle de l’objectif et les lignes de profondeur se rejoignent au centre. Chaque trait suit la ligne qui correspond à la direction dans laquelle vous commencez à dessiner ; faites glisser les poignées pour déplacer le centre, changer le rayon (le point à droite du cercle) et l’incliner (le point du haut).",
@@ -10997,9 +9330,19 @@ export const PAGE_TRANSLATIONS = {
       "help.entry47.title": "Filtres de dessin",
       "help.entry47.desc":
         "Filtres appliqués directement au calque sélectionné (contrairement aux filtres d’effet, qui s’appliquent à toute la timeline ou à une scène, les filtres de dessin agissent par calque). Les 27 filtres inclus sont Flou gaussien, Flou d’objectif, Style anime, Courbe de tons, Niveaux, Contour, Netteté, Masque flou, Vignettage, Anime rétro, Tube cathodique, Seuil, Œil de poisson, Aberration chromatique, Distorsion de lentille, Pixel art, Changement de texture, Fondu d’arrière-plan, Accumulation d’encre, Encrage automatique, Prisme, Inverser les couleurs, Mosaïque, Bruit, Ombrage sphérique, Bord aquarelle et Écran de moniteur. Bord aquarelle accumule la couleur uniquement sur les bords de ce qui est peint sur le calque de travail et les intensifie, comme une aquarelle sèche (à l’intérieur des bords, la peinture reste telle quelle. Avec « Aussi aux limites de couleur », les limites entre couleurs voisines reçoivent aussi un bord). Écran de moniteur donne au dessin l’aspect d’une image vue à travers un écran. Avec une « Taille des pixels » petite, on voit les pixels fins d’un écran de PC ou d’un téléviseur, et avec une grande, les points ronds d’un grand écran LED de salle de concert. Plus la « Distance d’observation » est courte, plus les points et les espaces entre eux sont nets ; plus elle est longue, plus les points se fondent et plus la lumière des zones claires s’étend. Style anime réduit les couleurs et trace un trait de l’« Épaisseur de bordure » du côté le plus sombre de chaque limite où les couleurs voisines diffèrent d’au moins le « Seuil de différence de couleur » (les traits du dessin ne s’épaississent pas). Prisme peint chaque forme du calque avec les six couleurs de l’arc-en-ciel (rouge, vert, cyan, bleu, violet, rouge), la floute et passe le calque en mode Densité linéaire -. Dessinez d’abord sur leur propre calque de petites formes fines comme des feuilles, d’une couleur sombre : vous obtenez de doux reflets arc-en-ciel sur votre dessin (l’Intensité du flou se mesure comme un flou gaussien ordinaire). L’Ombrage sphérique applique une couleur de lumière à l’intérieur d’une lumière elliptique et une couleur d’ombre à l’extérieur, uniquement sur le dessin (la position et la taille de la lumière se règlent aussi en la faisant glisser sur le canevas). Contour ne réécrit pas le calque d’origine : il dessine seulement le résultat sur un nouveau calque. Distorsion de lentille applique une déformation localisée, comme à travers un verre de lunettes puissant, uniquement sur la zone peinte sur le canevas avec le « Pinceau » et le « Pot de peinture » du panneau (corrigée avec la « Gomme » ; elle part de la sélection ou du calque de sélection s’il y en a un). Lorsque le canevas comporte une sélection, les filtres de dessin ne s’appliquent qu’à l’intérieur. Pixel art permet aussi de choisir un mode de couleur (sans limite, couleurs définies, nombre de couleurs ou palette). Quand les couleurs sont limitées, les zones dont aucune couleur permise n’est proche sont faites de deux ou trois couleurs permises disposées selon un motif régulier (tramage) qui se rapproche davantage de l’original ; les contours restent nets. Avec un nombre de couleurs, celles-ci sont prises parmi ce qui compose la plus grande partie de l’image. Le tramage peut être désactivé pour remplir chaque point de la couleur la plus proche. Sa taille se règle par la taille des blocs (100 crans, de 1 à 100) ou par des curseurs de points en largeur et en hauteur (1 tout à gauche, la taille du canevas tout à droite) ; déplacer l’un déplace l’autre en gardant les proportions du dessin, et les deux réglages restent liés. Dans les deux cas, les points restent carrés, sans bord semi-transparent. L’Encrage automatique permet de modifier les points de contrôle vectoriels temporaires avant d’appliquer le filtre. Faites glisser un point pour déplacer uniquement ce point. Choisissez « Ajouter un point de contrôle » à côté d’Appliquer et touchez une ligne pour ajouter un point, ou choisissez « Supprimer un point de contrôle » et touchez un point pour le supprimer (sans aucun des deux choisi, toucher un point demande confirmation avant de le supprimer). La géométrie modifiée est utilisée directement dans le résultat appliqué, et le déplacement, l’ajout ou la suppression de points peuvent être annulés et rétablis un par un avec Annuler et Rétablir de l’éditeur de filtres. Sur la Courbe de tons, touchez une zone vide pour ajouter un point, faites glisser un point pour le déplacer et appuyez longuement dessus pour le supprimer ; les courbes R, G et B s’appliquent après la courbe RGB. Les Niveaux se règlent aussi séparément pour R, G et B, et le Gamma modifie les tons moyens. L’« Empiètement vers l’intérieur » du contour élargit le bord vers l’intérieur de la forme d’origine, et le nouveau calque du contour est placé juste sous le calque d’origine. L’aberration chromatique permet de répartir le décalage entre X (horizontal), Y (vertical) et Z (vers l’extérieur depuis le centre). Le centre et le rayon de l’œil de poisson se déplacent aussi sur le canevas, avec le + et la poignée du cercle. Vignettage assombrit doucement les quatre coins de tout le canevas (les zones transparentes non dessinées reçoivent aussi l’ombre). La « Portée » règle jusqu’où il s’étend des coins vers le centre, et l’« Intensité » à quel point les coins s’assombrissent. Distorsion de lentille fonctionne comme de vraies lunettes à forte correction : ce que l’on voit à travers le verre rétrécit uniformément vers son centre (valeurs négatives, pour la myopie) ou s’agrandit (valeurs positives, pour l’hypermétropie), et le contour se décale en marche au bord du verre. Accumulation d’encre ne se forme qu’à l’intérieur des angles où les traits se rejoignent à l’« Angle maximal » ou moins (à 90°, la valeur initiale, les angles aigus et droits : un V, le côté étroit d’un croisement, une jonction en T, un coin carré), jamais dans les angles plus ouverts : au point de rencontre elle a l’« Épaisseur centrale » depuis le bord du trait, puis s’affine en ligne droite jusqu’à disparaître en une pointe douce au bout de la « Plage » (même avec une grande « Épaisseur centrale », elle ne bombe jamais au-delà de la droite qui relie les extrémités des deux accumulations : au maximum, le milieu reste plat) ; si un trait s’arrête avant, l’accumulation le long de ce trait s’affine jusqu’à disparaître là où il s’arrête, si bien que chaque trait peut avoir sa propre longueur, et les deux accumulations se rejoignent tout de même au milieu de l’angle, aussi épaisses depuis l’un que depuis l’autre trait (celle du trait le plus long continue ensuite de s’affiner jusqu’au bout de la plage). Encrage automatique suit le milieu des traits du brouillon et les dessine fins. Les traits proches l’un de l’autre restent des traits distincts tant qu’un espace les sépare ; seules les petites taches de papier à l’intérieur d’un trait sont comblées. Là où deux traits se rejoignent, ils se rapprochent peu à peu comme dans le brouillon, au lieu de devenir un seul trait au milieu. Là où des traits se croisent ou se superposent, chacun continue comme dans le brouillon (il ne se plie pas vers le croisement et deux traits superposés ne se fondent pas en un seul). Les traits qui se croisent en biais continuent tout droit à travers le croisement, et ceux qui ne font que se toucher (comme le contour des cheveux tracé le long de la tête) restent des traits distincts, chacun de son côté. Les points, comme les yeux, restent des points pleins. Les branches plus courtes que l’« Épaisseur du brouillon » ne sont pas dessinées. « Effiler les extrémités » peut être activé ou désactivé ; désactivé, les traits gardent la même épaisseur jusqu’à leurs extrémités. Fondu d’arrière-plan superpose la lumière et l’ombre de l’arrière-plan avec le mode de fusion « Lumière crue » (la couleur de l’ombre n’est ni noire ni grise, mais celle des ombres de l’arrière-plan lui-même, assombrie). La couleur de l’environnement est superposée à tout le dessin en « Incrustation » pour en fixer la teinte générale, la lumière renvoyée par le sol et par les alentours s’ajoute en « Écran », et une lumière colorée intense comme un néon brille le long du contour en « Addition (lueur) ». « Accorder aux tons de l’arrière-plan » ramène dans sa plage les couleurs plus claires ou plus vives que l’arrière-plan, et donne aux tons sombres, moyens et clairs la dominante des tons de l’arrière-plan de même luminosité (le noir du trait ne change pas). « Intensité du flou » indique combien l’arrière-plan est flouté avant d’en prendre les couleurs.",
+      "featuresPage.editing.title": "Édition",
+      "featuresPage.editing.lead":
+        "La liberté de recommencer jusqu’à ce que ce soit parfait.",
       "fd.autofill.before":
         "Avant le remplissage automatique (les traits tracés sur le calque de chaque partie)",
       "fd.autofill.result": "Après le remplissage automatique",
+      "featuresPage.editing.item3.title": "Tolérance",
+      "featuresPage.editing.item3.body":
+        "Ajustez la tolérance utilisée pour le remplissage.",
+      "featuresPage.editing.item8.title":
+        "Transformation libre et par maillage",
+      "featuresPage.editing.item8.body":
+        "Ajustez finement la forme de votre dessin avec la transformation libre et la transformation par maillage. Celle-ci utilise une grille pouvant aller jusqu’à 10×10 pour déformer librement un calque.",
       "help.entry20.title": "Calques",
       "help.entry20.desc":
         "Un système qui permet de dessiner sur un même canevas réparti en plusieurs « calques » transparents. En dessinant l’encrage, la coloration et les arrière-plans sur des calques séparés, vous pouvez refaire uniquement la coloration plus tard ou changer l’arrière-plan sans effacer l’encrage. Les calques empilés plus haut apparaissent devant à l’écran. Chaque ligne de calque dispose de boutons en un geste pour le supprimer ou le fusionner avec le calque du dessous, et un bouton en haut du panneau des calques permet de fusionner tous les calques visibles à la fois.",
@@ -11029,6 +9372,24 @@ export const PAGE_TRANSLATIONS = {
         "Remplissage en dégradé (réglages de remplissage automatique)",
       "help.entry27.desc":
         "Chaque partie d’un réglage de remplissage automatique peut utiliser un dégradé au lieu d’une couleur unie. Des poignées symétriques déplaçables par glisser permettent d’ajuster intuitivement l’étendue et l’angle du dégradé. Chaque partie peut aussi activer « Contour avec une couleur définie ». Une fois coché, un trait de la couleur et de l’épaisseur choisies est dessiné tout au bord extérieur de la zone remplie (juste contre le dessin au trait). La couleur du contour se choisit librement dans le sélecteur de couleur, et l’épaisseur s’ajuste via le curseur, les boutons ± ou en touchant le nombre pour le saisir directement. Un aperçu s’affiche juste au-dessus des réglages, permettant de vérifier la couleur et l’épaisseur avant d’exécuter le remplissage automatique.",
+      "featuresPage.animation.title": "Animation",
+      "featuresPage.animation.lead":
+        "Empilez des images et construisez le mouvement sur une timeline.",
+      "featuresPage.animation.item2.title": "Timeline",
+      "featuresPage.animation.item2.body":
+        "Gérez sur une seule timeline bien plus que les images de l’animation : images importées, vidéos, audio, calques communs et images clés de caméra y trouvent aussi leur place. Vous pouvez aussi découper votre œuvre en scènes pour l’organiser.",
+      "featuresPage.animation.item3.title": "Édition d’image",
+      "featuresPage.animation.item3.body":
+        "Sélectionnez n’importe quelle image et redessinez-la.",
+      "featuresPage.animation.item4.title": "Aperçu de l’animation",
+      "featuresPage.animation.item4.body":
+        "Vérifiez le mouvement à tout moment pendant le travail.",
+      "featuresPage.audio.title": "Audio",
+      "featuresPage.audio.lead":
+        "Des fonctions audio de base pour sonoriser votre œuvre.",
+      "featuresPage.audio.item3.title": "Image de départ",
+      "featuresPage.audio.item3.body":
+        "Indiquez à partir de quelle image l’audio commence à jouer.",
       "help.entry28.title": "Opérations sur les scènes",
       "help.entry28.desc":
         "L’onglet scènes de la timeline permet d’ajouter, dupliquer, supprimer, renommer et réorganiser les scènes. Le mode sélection multiple permet de déplacer, dupliquer ou supprimer plusieurs scènes à la fois.",
@@ -11070,6 +9431,15 @@ export const PAGE_TRANSLATIONS = {
         "Groupes de calques (déplacer plusieurs parties ensemble)",
       "help.entry50.desc":
         "Déplace plusieurs calques ensemble avec un seul flux d’images clés. Par exemple, si un « bras » est composé de deux parties de remplissage automatique — peau et manche —, les grouper permet de déplacer les deux avec une seule opération d’image clé. Créez un groupe en sélectionnant plusieurs calques (cases à cocher) dans le panneau des calques puis en appuyant sur l’icône « Grouper » de la barre inférieure. Le mouvement du groupe se superpose aux images clés propres à chaque calque membre (si elles existent), ce qui permet de combiner le mouvement global du groupe avec des ajustements fins par calque. Un calque ne peut appartenir qu’à un seul groupe à la fois.",
+      "featuresPage.save.title": "Sauvegarde et gestion des données",
+      "featuresPage.save.lead":
+        "Protégez votre travail, faites-le grandir, et emportez-le sur un autre appareil — un système d’enregistrement flexible.",
+      "featuresPage.save.item2.title": "Emplacements de sauvegarde",
+      "featuresPage.save.item2.body":
+        "Enregistrez dans un nombre fixe d’emplacements et rappelez-les quand vous le souhaitez.",
+      "featuresPage.save.item3.title": "Arbre de sauvegardes",
+      "featuresPage.save.item3.body":
+        "Conservez l’historique de votre travail sous forme d’arbre ramifié, sans limite du nombre d’enregistrements.",
       "help.entry52.title": "Enregistrement automatique",
       "help.entry52.desc":
         "NIARIM conserve jusqu’à 3 sauvegardes automatiques pendant le montage. Si le fichier du projet est endommagé, NIARIM le récupère automatiquement depuis la sauvegarde automatique lisible la plus récente. Dans la liste, passez des sauvegardes automatiques aux sauvegardes manuelles (emplacements ou arbre) pour choisir la version à charger.",
@@ -11100,8 +9470,32 @@ export const PAGE_TRANSLATIONS = {
       "help.entry67.title": "Écran des détails du projet",
       "help.entry67.desc":
         "Un écran pour consulter et modifier au même endroit les réglages propres au projet — nom, miniature, statut favori, et quels réglages de remplissage automatique sont activés. L’accès à l’arbre de sauvegarde se trouve aussi ici.",
+      "featuresPage.export.title": "Export",
+      "featuresPage.export.lead":
+        "Livrez votre travail terminé sous forme de vidéo.",
+      "featuresPage.export.item4.title": "Formats d’export",
+      "fd.formatMp4Subtitle": "Publier ou partager une vidéo terminée.",
+      "fd.formatGifSubtitle": "Lire une courte animation en boucle, sans son.",
+      "fd.formatWebm": "WebM transparent",
+      "fd.formatWebmSubtitle":
+        "Superposer une animation à une autre vidéo sur fond transparent.",
+      "fd.formatAviSubtitle":
+        "Pour les logiciels de montage qui acceptent les AVI Motion JPEG. Le fond est opaque.",
+      "featuresPage.export.item1.title": "Résolution",
+      "featuresPage.export.item1.body":
+        "Exportez jusqu’à une résolution de 1920×1920.",
+      "featuresPage.export.item2.title": "Rapport d’aspect",
+      "featuresPage.export.item2.body":
+        "Définissez librement le rapport d’aspect.",
+      "featuresPage.export.item3.title":
+        "Retrouver et partager un fichier exporté",
+      "featuresPage.export.item3.body":
+        "Dans Œuvres, sur l’écran d’accueil, recherchez le fichier par le nom du projet. Choisissez Partager pour l’enregistrer dans Photos ou l’ouvrir dans une autre application.",
       "featuresPage.export.filenameExample":
         "Ma première animation 20261120-143000.gif",
+      "featuresPage.export.item5.title": "Limite de durée par œuvre",
+      "featuresPage.export.item5.body":
+        "La limite gratuite est de 90 secondes par projet. Premium ou l’avantage de durée étendue permet de créer et d’exporter jusqu’à 2 heures par projet. Sans cet avantage, vous pouvez exporter les 90 premières secondes d’un projet plus long. Le nombre de projets est illimité.",
       "coins.toPremiumCta": "Voir les offres Premium",
       "help.entry51.title": "Marque de fin",
       "help.entry51.desc":
@@ -11133,6 +9527,30 @@ export const PAGE_TRANSLATIONS = {
       "help.entry83.title": "Opales et bonus",
       "help.entry83.desc":
         "Gagnez des opales en accomplissant des missions et en regardant des publicités, puis échangez-les contre des avantages. Ouvrez le menu (trois traits) en haut à droite de l’accueil et choisissez « Opales et bonus ». Pour voir votre solde et gagner des opales, connectez-vous avec votre compte Google. Les abonnés Premium peuvent aussi cumuler des opales.\nDans l’onglet « Missions », récupérez les missions accomplies avec « Réclamer » ou « Tout réclamer ». Les « Bonus de connexion cumulés » donnent des opales chaque jour et des bonus selon le total de vos jours de connexion. Les « Missions de la semaine et du mois » s’accomplissent selon le nombre de jours où vous vous connectez dans la semaine ou le mois, et les « Missions de temps sur la Place des œuvres » comptent le temps passé avec la Place des œuvres ouverte, à l’heure du Japon (aucune lecture ni action requise). Il existe aussi des missions pour la publication d’œuvres, les favoris, les repartages, les abonnés et le classement des favoris.\nDans l’onglet « Voir des pubs pour des opales », regardez des publicités récompensées pour gagner des opales. Le nombre de publicités pouvant être lues dépend notamment de leur disponibilité. Dans l’onglet « Échanger des avantages », choisissez des avantages et une durée pour voir le total d’opales nécessaires, puis échangez-les avec « Échanger les opales ». Vous pouvez aussi choisir le « Pack complet d’avantages (comme l’abonnement Premium) ». Avant l’échange, « Vérifier les doublons et l’expiration » permet de vérifier les avantages qui se recoupent et les dates d’expiration. « Historique des opales », dans la zone du solde, montre les opales reçues et dépensées.\nDans la zone du solde des onglets « Voir des pubs pour des opales » et « Échanger des avantages », « Actualiser le solde » recharge votre solde. « Saisir un code promo » permet de saisir un code promo pour recevoir des opales (majuscules, minuscules, espaces et tirets sont ignorés). La « Boîte à cadeaux » permet de recevoir les cadeaux de l’équipe NIARIM.",
+      "featuresPage.workspace.title": "Espace de travail",
+      "featuresPage.workspace.lead":
+        "Personnalisez l’interface elle-même selon votre main directrice et votre façon de travailler.",
+      "featuresPage.workspace.item1.title": "Espaces de travail",
+      "featuresPage.workspace.item1.body":
+        "Enregistrez sous un nom des réglages comme le mode gaucher ou le mode PC/DeX, puis passez de l’un à l’autre selon l’usage : animation, trait, décor, etc.",
+      "featuresPage.workspace.item4.title": "Thèmes et apparence",
+      "featuresPage.workspace.item4.body":
+        "De nombreux préréglages sont inclus, des tons pastel aux tons sourds. Mais vous pouvez aller plus loin : couleur d’accent, couleur du texte, fond des panneaux, couleur de sélection, et même la couleur du repère de mise à jour — presque toutes les couleurs de l’application peuvent être librement combinées via un sélecteur de couleurs pour créer votre propre thème.",
+      "featuresPage.widget.title": "Widgets de l’écran d’accueil",
+      "featuresPage.widget.lead":
+        "Gardez vos propres œuvres sur l’écran d’accueil de votre téléphone.",
+      "featuresPage.widget.item1.title": "Widget d’écran de démarrage",
+      "featuresPage.widget.item1.body":
+        "Un appui ouvre NIARIM. Son apparence peut suivre le thème de l’application, utiliser les couleurs de votre choix ou afficher une image d’une de vos œuvres.",
+      "featuresPage.widget.item2.title": "Widget « Créer une animation »",
+      "featuresPage.widget.item2.body":
+        "Un appui ouvre l’écran « Nouveau projet ». Son apparence peut suivre le thème de l’application, utiliser les couleurs de votre choix ou afficher une image d’une de vos œuvres.",
+      "featuresPage.widget.item3.title": "Widget « Place des œuvres »",
+      "featuresPage.widget.item3.body":
+        "Un appui ouvre la Place des œuvres. Son apparence peut suivre le thème de l’application, utiliser les couleurs de votre choix ou afficher une image d’une de vos œuvres.",
+      "featuresPage.widget.item4.title": "Affiché en image fixe",
+      "featuresPage.widget.item4.body":
+        "Les widgets de l’écran d’accueil ne peuvent pas lire de vidéo : une image de l’œuvre choisie est affichée en fixe. L’ajout du widget lui-même se fait par un appui long sur l’écran d’accueil.",
       "help.entry68.title": "Réglages de thème",
       "help.entry68.desc":
         "Choisissez la palette de l’application dans la liste des thèmes. Personnalisez six couleurs de base ou utilisez les réglages avancés pour définir séparément la couleur du texte des menus, de la sélection et d’autres éléments. Les titres/libellés et le texte courant utilisent des polices distinctes, ce qui permet de changer l’apparence de l’app tout en gardant une bonne lisibilité.",
@@ -11188,7 +9606,6 @@ export const PAGE_TRANSLATIONS = {
       "a11y.openMenu": "Ouvrir le menu",
       "help.clearSearch": "Effacer la recherche",
       "a11y.categoryList": "Catégories",
-      "help.featureNavLabel": "Aperçu des fonctionnalités",
       "img.autofill-before":
         "/assets/images/app-captures/autofill-before-fr.webp",
       "fd.autofill.beforeAlt":
@@ -11231,52 +9648,13 @@ export const PAGE_TRANSLATIONS = {
       "help.category.community": "Comunidad",
       "help.category.premium": "Premium",
       "help.category.settings": "Ajustes",
-      "featuresPage.eyebrow": "Features",
-      "featuresPage.title": "Qué puedes hacer con NIARIM",
-      "featuresPage.lead":
-        "Desde el dibujo hasta la animación y la exportación: NIARIM acompaña cada paso de la creación.",
-      "featuresPage.nav.drawing": "Dibujo",
-      "featuresPage.nav.animation": "Animación",
-      "featuresPage.nav.editing": "Edición",
-      "featuresPage.nav.advanced": "Herramientas pro",
-      "featuresPage.nav.audio": "Audio",
-      "featuresPage.nav.save": "Guardar y compartir",
-      "featuresPage.nav.workspace": "Espacio de trabajo",
-      "featuresPage.nav.widget": "Widgets",
-      "featuresPage.nav.export": "Exportar",
+      "help.detailsHeading": "Guías de uso detalladas",
       "featuresPage.drawing.title": "Dibujo",
       "featuresPage.drawing.lead":
         "Varios pinceles y ajustes de dibujo para cada propósito.",
-      "narrative.drawing.1.heading":
-        "Dibuja exactamente lo que tienes en mente.",
-      "narrative.drawing.1.body":
-        "Dibuja con la pluma. Borra. Rellena. Selecciona. Transforma. Alterna entre las herramientas que necesitas para terminar una obra.",
-      "narrative.drawing.2.heading": "Crea un trazo que sea tuyo.",
-      "narrative.drawing.2.body":
-        "Además de alternar entre pinceles como la plumilla G, la pluma y el aerógrafo, puedes ajustar los pinceles mismos con precisión.",
-      "narrative.drawing.3.heading": "Ajustes de pincel",
-      "narrative.drawing.3.body":
-        "Ajusta el grosor y la opacidad, por supuesto, además del desvanecido, la atenuación del trazo, la mezcla de color y más. Combina colores como en acuarela, o desvanece el extremo de una línea. Ajusta la sensación de tu trazo según tu forma de dibujar.",
-      "narrative.drawing.4.heading": "Compatible con presión e inclinación",
-      "narrative.drawing.4.body":
-        "Las tabletas gráficas y las pantallas con lápiz permiten usar presión e inclinación. Ajusta la curva de presión para que un toque suave siga dibujando una línea gruesa, adaptando la sensación de dibujo a tus propios hábitos. También puedes asignar acciones como la goma de borrar o el cuentagotas a los botones de tu lápiz.",
-      "featuresPage.drawing.item1.title": "Lápiz G",
-      "featuresPage.drawing.item1.body":
-        "Un lápiz sensible a la presión, ideal para contornos.",
-      "featuresPage.drawing.item2.title": "Lápiz",
-      "featuresPage.drawing.item2.body":
-        "Un lápiz estándar que dibuja líneas uniformes.",
-      "featuresPage.drawing.item3.title": "Aerógrafo",
-      "featuresPage.drawing.item3.body": "Crea degradados suaves.",
-      "featuresPage.drawing.item4.title": "Pincel personalizado",
-      "featuresPage.drawing.item4.body":
-        "Ajusta la sensación del trazo a tu propio estilo.",
       "featuresPage.drawing.item5.title": "Color y color transparente",
       "featuresPage.drawing.item5.body":
         "Selección de color libre, además de un color transparente tipo goma de borrar.",
-      "featuresPage.drawing.item6.title": "Opacidad",
-      "featuresPage.drawing.item6.body":
-        "Ajusta con precisión la opacidad del pincel.",
       "featuresPage.drawing.item7.title": "Zoom y desplazamiento",
       "featuresPage.drawing.item7.body": "Haz zoom para trabajar los detalles.",
       "featuresPage.drawing.item8.title": "Goma de borrar",
@@ -11297,348 +9675,9 @@ export const PAGE_TRANSLATIONS = {
       "featuresPage.drawing.item13.title": "Herramienta de formas",
       "featuresPage.drawing.item13.body":
         "Dibuja líneas rectas, círculos y rectángulos limpios de un solo toque.",
-      "featuresPage.drawing.item14.title": "Ajustes detallados del pincel",
-      "featuresPage.drawing.item14.body":
-        "Afina la sensación de tu pincel con desvanecido, atenuación del trazo, mezcla de color, curva de presión y más.",
       "featuresPage.drawing.item15.title": "Búsqueda por etiquetas",
       "featuresPage.drawing.item15.body":
         "Los pinceles, las tramas y los sellos llevan etiquetas como línea, relleno, desenfoque, analógico, pixel art o semitono, así que puedes filtrar por etiqueta aunque no recuerdes un nombre. Un toque alterna entre búsqueda por palabra clave y por etiqueta, y puedes etiquetar tú mismo tus recursos.",
-      "featuresPage.animation.title": "Animación",
-      "featuresPage.animation.lead":
-        "Apila fotogramas y construye el movimiento en una línea de tiempo.",
-      "narrative.animation.1.heading":
-        "¡Hagamos una animación dibujada a mano!",
-      "narrative.animation.1.body":
-        "Dibuja una imagen a la vez y apila los fotogramas. Revisa el papel cebolla para ver los fotogramas anterior y siguiente, y ajusta cómo se conecta el movimiento. Organiza fotogramas y escenas en la línea de tiempo, y sincroniza los dibujos con el sonido. Desde el primer trazo hasta el momento en que se mueve, todo se hace en NIARIM.",
-      "narrative.animation.3.heading":
-        "No solo a mano. Hay más de una forma de expresarte.",
-      "narrative.animation.4.heading": "Animar con fotogramas clave",
-      "narrative.animation.4.body":
-        "Define la posición, escala y rotación de una capa con fotogramas clave. Los fotogramas intermedios se interpolan automáticamente, así que puedes crear animación de movimiento moviendo partes. También puedes agrupar varias capas y moverlas como una sola. Los fotogramas clave de cámara permiten configurar movimientos de cámara como paneos y zooms.",
-      "narrative.animation.5.heading": "Usa imágenes y vídeo",
-      "narrative.animation.5.body":
-        "Coloca material de imagen o vídeo en la línea de tiempo y combínalo con tu arte dibujado a mano.",
-      "narrative.animation.6.heading": "Stop motion, también",
-      "narrative.animation.6.body":
-        "Organiza imágenes como fotogramas para crear también obras al estilo stop motion. Con la animación dibujada a mano en su núcleo, puedes combinar una amplia variedad de técnicas expresivas.",
-      "fd.projectName": "Nombre del proyecto",
-      "featuresPage.animation.item1.title": "Cuadros",
-      "featuresPage.animation.item1.body":
-        "Añade cuadros uno a uno, construyendo tu dibujo.",
-      "featuresPage.animation.item2.title": "Línea de tiempo",
-      "featuresPage.animation.item2.body":
-        "Gestiona en una sola línea de tiempo mucho más que fotogramas: imágenes, vídeo, audio, capas comunes y fotogramas clave de cámara también tienen su lugar ahí. También puedes dividir tu obra en escenas para organizarla.",
-      "featuresPage.animation.item3.title": "Edición de fotogramas",
-      "featuresPage.animation.item3.body":
-        "Selecciona cualquier fotograma y vuelve a dibujarlo.",
-      "featuresPage.animation.item4.title": "Vista previa de animación",
-      "featuresPage.animation.item4.body":
-        "Comprueba el movimiento en cualquier momento mientras trabajas.",
-      "featuresPage.animation.item5.title":
-        "Movimiento de cámara (animación por fotogramas clave)",
-      "featuresPage.animation.item5.body":
-        "Define posición, zoom y rotación como fotogramas clave, y la app interpola suavemente el movimiento de cámara por ti, sin necesidad de volver a dibujar la capa.",
-      "featuresPage.animation.item6.title": "Grupos de capas",
-      "featuresPage.animation.item6.body":
-        "Agrupa varias capas para moverlas todas juntas con un solo fotograma clave.",
-      "featuresPage.editing.title": "Edición",
-      "featuresPage.editing.lead":
-        "La libertad de rehacer tu trabajo hasta que quede como quieres.",
-      "narrative.editing.1.heading":
-        "Perfecciona cada detalle, hasta el final.",
-      "narrative.editing.1.body":
-        "Los ajustes después de dibujar también se hacen dentro de NIARIM.",
-      "narrative.editing.2.heading": "Capas",
-      "narrative.editing.2.body":
-        "Gestiona el trazo, el color y los fondos como capas separadas. Organízalas en carpetas de capas, o usa el recorte para evitar que el trazo se salga. También hay una amplia variedad de modos de fusión disponibles: usa multiplicar, pantalla, superponer, suma, resta y más para crear luces y sombras.",
-      "narrative.editing.3.heading": "Haz la animación más eficiente.",
-      "narrative.editing.4.heading": "Capas comunes",
-      "narrative.editing.4.body":
-        "Una capa que muestra el mismo contenido en varios fotogramas o escenas. No necesitas volver a dibujar elementos fijos como los fondos en cada fotograma. Incluso puedes convertir un personaje en una capa común mientras dejas solo la boca en una capa normal: el personaje permanece igual mientras solo la boca se redibuja fotograma a fotograma, logrando así la sincronización labial.",
-      "narrative.editing.5.heading": "Relleno automático",
-      "narrative.editing.5.body":
-        "Colorea automáticamente cada parte usando los colores y tonos que definiste de antemano, a partir del dibujo lineal. Para animación dibujada a mano donde el mismo personaje se dibuja una y otra vez, esto reduce enormemente la carga de coloreado. También admite degradados, contornos y trazado de color que se funde con el dibujo lineal. Nota: el relleno automático no es una función de IA generativa. Colorea según reglas que tú defines.",
-      "fd.layerPanelTitle": "Capas",
-      "fd.newLayer": "Nueva capa",
-      "fd.newFolder": "Nueva carpeta",
-      "fd.addLayer": "Añadir",
-      "fd.importImage": "Importar imagen",
-      "fd.layer4": "Capa 4 (relleno automático, boceto)",
-      "fd.layer3": "Capa 3 (relleno automático)",
-      "fd.layer2": "Capa 2 (capa común)",
-      "fd.layer1": "Capa 1",
-      "featuresPage.editing.item1.title":
-        "Redibuja con libertad gracias a las capas separadas",
-      "featuresPage.editing.item1.body":
-        "Mantén el dibujo lineal, el color y los fondos en capas separadas, para poder rehacer solo el coloreado sin tocar el dibujo lineal.",
-      "featuresPage.editing.item2.title": "Relleno",
-      "featuresPage.editing.item2.body": "Rellena rápidamente áreas cerradas.",
-      "featuresPage.editing.item3.title": "Tolerancia",
-      "featuresPage.editing.item3.body":
-        "Ajusta la tolerancia utilizada para el relleno.",
-      "featuresPage.editing.item4.title": "Capas",
-      "featuresPage.editing.item4.body":
-        "Gestiona los elementos por separado con capas.",
-      "featuresPage.editing.item5.title": "Capas comunes",
-      "featuresPage.editing.item5.body":
-        "Reúne en una sola capa lo que reutilizas en varios fotogramas, como un fondo, y cualquier cambio se refleja automáticamente en todos ellos.",
-      "featuresPage.editing.item6.title": "Modos de fusión",
-      "featuresPage.editing.item6.body":
-        "Cambia cómo se combinan las capas con modos como multiplicar o trama, para ampliar tus posibilidades de expresión.",
-      "featuresPage.editing.item7.title": "Recorte (clipping)",
-      "featuresPage.editing.item7.body":
-        "Limita el dibujo de una capa a la forma de la capa que tiene debajo.",
-      "featuresPage.editing.item8.title": "Transformación libre y por malla",
-      "featuresPage.editing.item8.body":
-        "Ajusta con precisión la forma de tu dibujo con la transformación libre y la transformación por malla. Esta última usa una cuadrícula de hasta 10×10 para deformar libremente una capa.",
-      "featuresPage.advanced.title": "Herramientas avanzadas",
-      "featuresPage.advanced.lead":
-        "Un paso más allá para el dibujo y el acabado.",
-      "narrative.advanced.1.heading": "Haz tu trabajo diario más fluido.",
-      "narrative.advanced.2.heading": "Herramientas de cambio rápido",
-      "narrative.advanced.2.body":
-        "Registra combinaciones de pinceles y herramientas que usas a menudo, y alterna entre ellas con un solo botón. Crea tu propio flujo de trabajo para dibujo lineal, coloreado, retoques finales y más.",
-      "narrative.advanced.3.heading": "Favoritos",
-      "narrative.advanced.3.body":
-        "Registra como favoritos los pinceles, sellos y más que usas a menudo. Recupera al instante justo lo que necesitas.",
-      "narrative.advanced.4.heading": "Selector de color",
-      "narrative.advanced.4.body":
-        "Alterna entre HSV y RGB para elegir un color. Guarda los colores que usas a menudo en una paleta.",
-      "narrative.advanced.5.heading":
-        "Amplía tu expresión con tramas y sellos.",
-      "narrative.advanced.6.heading": "Tramas",
-      "narrative.advanced.6.body":
-        "Una trama no lleva información de color propia, así que dibuja su patrón en el color que tengas seleccionado en ese momento. Combina patrones de puntos, patrones de líneas y más para terminar tu obra.",
-      "narrative.advanced.7.heading": "Sellos",
-      "narrative.advanced.7.body":
-        "La imagen de un sello lleva su propia información de color. Eso significa que se dibuja con los colores propios del sello, sin importar lo que esté seleccionado en la muestra de color. Registra líneas de efecto, patrones de fondo, accesorios y más, y colócalos al instante cuando los necesites. La rotación y el escalado también son compatibles.",
-      "narrative.advanced.8.heading": "Modo píxel",
-      "narrative.advanced.8.body":
-        "Aplica el modo píxel a pinceles, fuentes y sellos. Elimina el suavizado para lograr un look de pixel art nítido. Incluso puedes procesar un sello en modo píxel para usarlo como material de estilo pixel art.",
-      "narrative.advanced.9.heading": "Filtros de dibujo",
-      "narrative.advanced.9.body":
-        "Aplica un filtro a cada capa. Desenfoque, nitidez, máscara de enfoque, curva de tonos, niveles, viñeta, ruido, anime retro, tubo de rayos catódicos, pantalla de monitor, estilo anime, contorno, pixel art, lente ojo de pez, cambio de textura, mimetismo de fondo, y más. Además, el filtro Distorsión de lente puede reproducir cómo se distorsiona el paisaje visto a través de una lente según su graduación.",
-      "narrative.advanced.10.heading": "Filtros de efecto",
-      "narrative.advanced.10.body":
-        "Estos son efectos visuales que puedes aplicar por fotograma o por escena. Como se pueden procesar varios fotogramas juntos, puedes añadir el mismo efecto a toda una obra o a una sola escena. Superpón efectos como ruido, lluvia, la pantalla de monitor (una imagen vista a través de una pantalla) o el cambio de textura, que envuelve la imagen en un brillo holográfico o metálico, para terminar el ambiente de toda la pieza. Usa un filtro de dibujo cuando quieras trabajar directamente sobre una capa; usa un filtro de efecto cuando quieras dirigir un fotograma o una escena completa. Elige el que se ajuste a lo que estás haciendo.",
-      "fd.prevFrame": "Fotograma anterior",
-      "fd.nextFrame": "Fotograma siguiente",
-      "featuresPage.advanced.item1.title": "Papel cebolla (onion skin)",
-      "featuresPage.advanced.item1.body":
-        "Muestra los fotogramas anterior y siguiente en semitransparencia: compruébalos mientras dibujas para mantener la continuidad del movimiento. Ajusta cuántos fotogramas se muestran, además de su color y opacidad.",
-      "featuresPage.advanced.item2.title": "Tramas (tone)",
-      "featuresPage.advanced.item2.body":
-        "Aplica tramas al estilo manga, que representan sombras y degradados con patrones de puntos: una función distinta de los sellos, que colocan la ilustración en sí.",
-      "featuresPage.advanced.item3.title": "Sellos",
-      "featuresPage.advanced.item3.body":
-        "Registra elementos de uso frecuente como sellos y colócalos repetidamente. A diferencia de las tramas, que representan sombras con puntos, los sellos colocan la ilustración en sí.",
-      "featuresPage.advanced.item4.title": "Regla",
-      "featuresPage.advanced.item4.body":
-        "Traza líneas con precisión mediante reglas de recta, círculo y elipse.",
-      "featuresPage.advanced.item5.title": "Texto",
-      "featuresPage.advanced.item5.body":
-        "Coloca diálogos o elementos de texto en tu obra eligiendo la fuente.",
-      "featuresPage.advanced.item6.title": "Filtros",
-      "featuresPage.advanced.item6.body":
-        "Ajusta el acabado final con filtros de efectos y corrección de color.",
-      "featuresPage.advanced.item7.title": "Biblioteca de fuentes",
-      "featuresPage.advanced.item7.body":
-        "Además de las fuentes incluidas, busca y añade fuentes gratuitas desde la pantalla de ajustes.",
-      "featuresPage.advanced.item8.title": "Marca de agua",
-      "featuresPage.advanced.item8.body":
-        "Añade una marca de agua de imagen o texto a tu obra (función premium).",
-      "featuresPage.advanced.item9.title": "Modo píxel",
-      "featuresPage.advanced.item9.body":
-        "Un modo para crear obras al estilo pixel art. Puedes crear y guardar tus propias paletas de pixel art, y elegirlas mientras dibujas o al aplicar el filtro de pixel art. Las paletas se pueden exportar e importar como archivos .niapixelpalette para compartirlas con otras personas.",
-      "featuresPage.advanced.item10.title": "Selector de color",
-      "featuresPage.advanced.item10.body":
-        "Elige tu color de dibujo de forma intuitiva por tono, saturación y brillo.",
-      "featuresPage.advanced.item11.title":
-        "Cambio rápido de herramientas y favoritos",
-      "featuresPage.advanced.item11.body":
-        "Registra tus combinaciones favoritas de pluma, pincel y tamaño, y cámbialas en orden con un solo toque.",
-      "featuresPage.advanced.item12.title":
-        "Filtros de dibujo y filtros de efecto",
-      "featuresPage.advanced.item12.body":
-        "Dos tipos de filtros: los «filtros de dibujo», aplicados directamente a una capa, y los «filtros de efecto», que puedes ajustar a un fotograma de inicio y fin, ya sea para toda una escena o para un lote de fotogramas seleccionados. Añade toques cinematográficos: desenfoque, corrección de color, resplandor, lluvia, grano tipo película y más.",
-      "featuresPage.audio.title": "Audio",
-      "featuresPage.audio.lead":
-        "Funciones básicas de audio para sonorizar tu obra.",
-      "narrative.audio.1.heading": "Sincroniza tus dibujos con el sonido",
-      "narrative.audio.1.body":
-        "Coloca audio en la línea de tiempo y ajusta el volumen y los fundidos de entrada y salida. Cada clip de audio muestra una forma de onda superpuesta tenue, para que puedas ver la intensidad del sonido mientras ajustas su posición. También puedes colocar marcas de tiempo como marcadores para verificar la sincronización labial o el timing del movimiento con el sonido.",
-      "fd.audioClip": "Clip de audio",
-      "fd.volume": "Volumen",
-      "featuresPage.audio.item1.title": "Añadir audio",
-      "featuresPage.audio.item1.body":
-        "Añade un archivo de audio a tu proyecto.",
-      "featuresPage.audio.item2.title": "Volumen",
-      "featuresPage.audio.item2.body": "Ajusta el volumen.",
-      "featuresPage.audio.item3.title": "Fotograma de inicio",
-      "featuresPage.audio.item3.body":
-        "Especifica desde qué fotograma empieza a reproducirse el audio.",
-      "featuresPage.audio.item4.title": "Fundido de entrada y salida",
-      "featuresPage.audio.item4.body":
-        "Suaviza el inicio y el final de tu audio.",
-      "featuresPage.audio.item5.title": "Marcas de tiempo",
-      "featuresPage.audio.item5.body":
-        "Coloca una marca con comentario en un fotograma concreto: útil como referencia para sincronizar labios o movimientos con el sonido.",
-      "featuresPage.audio.item6.title": "Visualización de forma de onda",
-      "featuresPage.audio.item6.body":
-        "Los clips de audio muestran una forma de onda superpuesta tenue, para ajustar su posición en la línea de tiempo mientras ves la intensidad del sonido.",
-      "featuresPage.save.title": "Guardado y gestión de datos",
-      "featuresPage.save.lead":
-        "Protege tu obra, hazla crecer y llévala a otro dispositivo: un sistema de guardado flexible.",
-      "narrative.save.1.heading":
-        "Mantén tu trabajo ligero. Sigue creando cómodamente.",
-      "narrative.save.1.body":
-        "En la producción de animación, los datos crecen a medida que aumentan los fotogramas y las capas. NIARIM ofrece una variedad de mecanismos para ayudarte a seguir creando a largo plazo.",
-      "narrative.save.2.heading": "Ajustes de calidad",
-      "narrative.save.2.body":
-        "Elige entre calidad baja, media o alta, o usa un ajuste personalizado. Ajusta con precisión cosas como el método de guardado, el número de deshacer, el papel cebolla y la detección de inclinación para adaptarse al almacenamiento y las especificaciones de tu dispositivo. Ya sea que quieras priorizar el espacio de almacenamiento, aligerar el rendimiento o conservar más historial de deshacer, puedes ajustar tu propio entorno para que se adapte.",
-      "narrative.save.3.heading": "Guardado automático",
-      "narrative.save.3.body":
-        "Al abrir el editor, retomas el trabajo donde lo dejaste. Si el archivo del proyecto está dañado, NIARIM lo recupera desde un guardado automático.",
-      "narrative.save.4.heading": "Ranuras de guardado",
-      "narrative.save.4.body":
-        "Elige tú mismo los estados importantes y guárdalos.",
-      "narrative.save.5.heading": "Árbol de guardado",
-      "narrative.save.5.body":
-        "Ramifícate desde un estado guardado para probar una dirección creativa diferente. Es útil cada vez que piensas: «quiero volver a este punto y probar algo distinto».",
-      "narrative.save.6.heading": "Envía tu trabajo a otro dispositivo.",
-      "narrative.save.6.body":
-        "Exporta tu proyecto en formato .niashare para llevarlo a otro dispositivo o compartirlo. El archivo siempre incluye el proyecto. Al exportar puedes elegir por separado si incluyes las imágenes, los vídeos, el audio y las fuentes. Puedes duplicar un archivo .niashare recibido como proyecto propio.",
-      "narrative.save.7.heading": "Llévate toda tu configuración contigo.",
-      "narrative.save.7.body":
-        "Usa .niatra para migrar tu entorno de aplicación. Al cambiar a un dispositivo nuevo, la función de transferencia .niatra te cubre. Más allá de ajustes y materiales, puedes migrar pinceles, ajustes de relleno automático, temas, y paletas, todo junto, e incluir opcionalmente proyectos en curso. Elige exactamente qué elementos transferir usando casillas de verificación.",
-      "narrative.save.8.body":
-        "Usa .niashare para entregar una obra; usa .niatra para transferir tu entorno de producción. Elige el que se ajuste a lo que necesitas.",
-      "fd.saveSlotsLabel": "Ranuras de guardado (hasta 10)",
-      "fd.slot1": "Ranura 1",
-      "fd.slot2": "Ranura 2",
-      "fd.saveTreeLabel": "Árbol de guardado (ilimitado)",
-      "fd.treeNode1": "Primer borrador",
-      "fd.treeNode2": "Ajuste de líneas",
-      "fd.treeNode3b": "Colores B",
-      "fd.treeNode3a": "Colores A",
-      "featuresPage.save.item1.title": "Guardado automático",
-      "featuresPage.save.item1.body":
-        "Alterna entre los guardados automáticos y los manuales en la lista. Si el archivo del proyecto está dañado, NIARIM lo recupera desde el guardado automático más reciente que se pueda leer.",
-      "featuresPage.save.item2.title": "Ranuras de guardado",
-      "featuresPage.save.item2.body":
-        "Guarda en un número fijo de ranuras y recupéralas cuando quieras.",
-      "featuresPage.save.item3.title": "Árbol de guardado",
-      "featuresPage.save.item3.body":
-        "Conserva el historial de tu trabajo como un árbol ramificado, sin límite en el número de guardados.",
-      "featuresPage.save.item4.title": "Comparte tu obra (.niashare)",
-      "featuresPage.save.item4.body":
-        "Un formato de archivo para compartir que incluye también los materiales y fuentes usados, así se abre tal cual en otro dispositivo.",
-      "featuresPage.save.item5.title": "Traslada tu configuración (.niatra)",
-      "featuresPage.save.item5.body":
-        "Agrupa solo los elementos que elijas: ajustes, pinceles, tramas, sellos, preajustes de relleno automático, temas, paletas (selector de color y pixel art), y llévalos a otro dispositivo. También puedes optar por incluir proyectos en curso.",
-      "featuresPage.workspace.title": "Espacio de trabajo",
-      "featuresPage.workspace.lead":
-        "Personaliza la propia interfaz según tu mano dominante y tu forma de trabajar.",
-      "narrative.workspace.1.heading": "Un espacio de trabajo a tu medida.",
-      "narrative.workspace.2.heading": "Ajustes de tema y apariencia",
-      "narrative.workspace.2.body":
-        "Personaliza el tema general y el color de acento de la app a tu gusto. Es una app que usas todos los días, así que dale el aspecto que te funcione.",
-      "narrative.workspace.3.heading": "Ajustes del espacio de trabajo",
-      "narrative.workspace.3.body":
-        "Cambia entre el modo PC/DeX y ajusta la configuración según tu estilo de trabajo. El modo zurdo también es compatible. Nota: el modo zurdo es una función exclusiva del modo PC/DeX.",
-      "narrative.workspace.4.heading": "Ajustes de gestos",
-      "narrative.workspace.4.body":
-        "Asigna acciones como deshacer, rehacer, navegación de fotogramas o el cuentagotas al toque con dos dedos, toque con tres dedos, deslizar, mantener presionado, y más. Personaliza los gestos que usas a menudo según tu propia mano.",
-      "fd.leftHandedMode": "Modo zurdo",
-      "fd.gestureTwoTap": "Toque con dos dedos",
-      "fd.gestureUndo": "Deshacer",
-      "fd.gestureThreeTap": "Toque con tres dedos",
-      "fd.gestureRedo": "Rehacer",
-      "fd.gestureTwoSwipe": "Deslizamiento con dos dedos",
-      "fd.gestureFrameMove": "Mover de fotograma",
-      "fd.gestureLongPress": "Pulsación larga",
-      "fd.gestureEyedropper": "Cuentagotas",
-      "featuresPage.workspace.item1.title": "Espacios de trabajo",
-      "featuresPage.workspace.item1.body":
-        "Guarda con un nombre ajustes como el modo zurdo o el modo PC/DeX, y cámbialos según el uso: animación, línea, fondos, y más.",
-      "featuresPage.workspace.item2.title": "Modo zurdo",
-      "featuresPage.workspace.item2.body":
-        "Invierte la disposición de la interfaz para que sea igual de cómoda si eres zurdo. Nota: este ajuste no está disponible en el modo Smartphone, donde la barra de herramientas queda fija en la parte inferior de la pantalla.",
-      "featuresPage.workspace.item3.title": "Ajustes de gestos",
-      "featuresPage.workspace.item3.body":
-        "Asigna acciones como deshacer, rehacer, mover de fotograma o el cuentagotas a gestos como el toque con dos dedos, con tres dedos, el deslizamiento con dos dedos o la pulsación larga.",
-      "featuresPage.workspace.item4.title": "Temas y apariencia",
-      "featuresPage.workspace.item4.body":
-        "Se incluye una amplia variedad de ajustes preestablecidos, de tonos pastel a tonos apagados. Pero puedes ir más allá: color de acento, color de texto, fondo de paneles, color de selección e incluso el color de la marca de actualización, casi todos los colores de la app se pueden combinar libremente con un selector de color para crear tu propio tema.",
-      "featuresPage.widget.title": "Widgets de la pantalla de inicio",
-      "featuresPage.widget.lead":
-        "Ten tus propias obras en la pantalla de inicio del teléfono.",
-      "narrative.widget.1.heading":
-        "Tu pantalla de inicio se convierte en el sitio de tus obras.",
-      "narrative.widget.1.body":
-        "En NIARIM eliges tú la obra, el fotograma y el color de fondo. Tener a la vista un fotograma que dibujaste es, por sí solo, un motivo para dibujar el siguiente.",
-      "narrative.widget.2.heading": "Eliges hasta el fotograma",
-      "narrative.widget.2.body":
-        "Eliges una obra, luego una escena y después un solo fotograma dentro de ella. El selector muestra vistas previas realmente compuestas, así que eliges el resultado final sin exportar nada antes.",
-      "narrative.widget.3.heading": "Un color por tipo, a tu gusto",
-      "narrative.widget.3.body":
-        "En los widgets «Crear una animación» y «Plaza de Obras» el fondo puede seguir el tema de la aplicación o tomar el color que prefieras. Los colores se guardan por separado para cada tipo, así que los tres pueden convivir y distinguirse de un vistazo.",
-      "fd.widgetLaunch": "Arranque",
-      "fd.widgetFrameLabel": "Fotograma 3",
-      "fd.widgetCreate": "Crear",
-      "fd.widgetColorTheme": "Seguir el tema",
-      "fd.widgetPlaza": "Plaza de Obras",
-      "fd.widgetColorCustom": "Elegir un color",
-      "featuresPage.widget.item1.title": "Widget de arranque",
-      "featuresPage.widget.item1.body":
-        "Al tocarlo se abre NIARIM. Su aspecto puede seguir el tema de la app, usar los colores que elijas o mostrar un fotograma de una de tus obras.",
-      "featuresPage.widget.item2.title": "Widget «Crear una animación»",
-      "featuresPage.widget.item2.body":
-        "Al tocarlo se abre la pantalla «Nuevo proyecto». Su aspecto puede seguir el tema de la app, usar los colores que elijas o mostrar un fotograma de una de tus obras.",
-      "featuresPage.widget.item3.title": "Widget «Plaza de Obras»",
-      "featuresPage.widget.item3.body":
-        "Al tocarlo se abre la Plaza de Obras. Su aspecto puede seguir el tema de la app, usar los colores que elijas o mostrar un fotograma de una de tus obras.",
-      "featuresPage.widget.item4.title": "Se muestra como imagen fija",
-      "featuresPage.widget.item4.body":
-        "Los widgets de la pantalla de inicio no pueden reproducir vídeo, así que se muestra un fotograma de la obra como imagen fija. El widget se añade manteniendo pulsada la pantalla de inicio.",
-      "featuresPage.export.title": "Exportar",
-      "featuresPage.export.lead": "Entrega tu trabajo terminado como vídeo.",
-      "narrative.export.1.heading": "Comparte tu trabajo con más gente.",
-      "narrative.export.1.body":
-        "Elige entre cuatro formatos para exportar tu animación. Para guardar un solo fotograma, expórtalo desde la línea de tiempo en PNG o JPEG.",
-      "fd.sectionPreset": "Preajuste",
-      "fd.presetStandard": "Estándar",
-      "fd.presetHighQuality": "Alta calidad",
-      "fd.presetCustom": "Personalizado",
-      "fd.sectionFormat": "Formato",
-      "fd.formatMp4Subtitle": "Publica o comparte un vídeo terminado.",
-      "fd.formatGifSubtitle": "Repite una animación corta sin sonido.",
-      "fd.formatWebm": "WebM transparente",
-      "fd.formatWebmSubtitle":
-        "Superpón la animación a otro vídeo con un fondo transparente.",
-      "fd.formatAviSubtitle":
-        "Para editores que admiten AVI con Motion JPEG. El fondo es opaco.",
-      "fd.exportStart": "Iniciar exportación",
-      "featuresPage.export.item1.title": "Resolución",
-      "featuresPage.export.item1.body":
-        "Exporta hasta una resolución de 1920×1920.",
-      "featuresPage.export.item2.title": "Relación de aspecto",
-      "featuresPage.export.item2.body":
-        "Define la relación de aspecto libremente.",
-      "featuresPage.export.item3.title":
-        "Encuentra y comparte un archivo exportado",
-      "featuresPage.export.item3.body":
-        "Busca el archivo por el nombre del proyecto en Obras, en la pantalla de inicio. Elige Compartir para guardarlo en Fotos o abrirlo en otra aplicación.",
-      "featuresPage.export.item4.title": "Formatos de exportación",
-      "featuresPage.export.item4.body":
-        "Compatible con MP4, WebM, GIF y AVI. Con WebM transparente puedes usar tu obra como material de animación con fondo transparente.",
-      "featuresPage.export.item5.title": "Límite de duración por obra",
-      "featuresPage.export.item5.body":
-        "El límite gratuito es de 90 segundos por proyecto. Con Premium o la ventaja de duración ampliada puedes crear y exportar hasta 2 horas por proyecto. Sin esa ventaja, puedes exportar los primeros 90 segundos de un proyecto más largo. No hay límite de proyectos.",
-      "featuresPage.export.item6.title": "Exportación de imagen fija",
-      "featuresPage.export.item6.body":
-        "Guarda el fotograma mostrado actualmente en la línea de tiempo como imagen PNG o JPEG.",
-      "help.detailsHeading": "Guías de uso detalladas",
       "help.entry0.title":
         "Controles básicos (toque, pulsación larga, deslizamiento)",
       "help.entry0.desc":
@@ -11725,6 +9764,27 @@ export const PAGE_TRANSLATIONS = {
       "help.entry72.title": "Detección de inclinación",
       "help.entry72.desc":
         "Un ajuste que usa los datos de inclinación de un lápiz compatible para engrosar o afinar la línea al tumbar la punta, recreando una sensación más cercana a una herramienta de dibujo real. Actívalo o desactívalo desde los ajustes de rendimiento.",
+      "featuresPage.advanced.title": "Herramientas avanzadas",
+      "featuresPage.advanced.lead":
+        "Un paso más allá para el dibujo y el acabado.",
+      "featuresPage.advanced.item1.title": "Papel cebolla (onion skin)",
+      "featuresPage.advanced.item1.body":
+        "Muestra los fotogramas anterior y siguiente en semitransparencia: compruébalos mientras dibujas para mantener la continuidad del movimiento. Ajusta cuántos fotogramas se muestran, además de su color y opacidad.",
+      "featuresPage.advanced.item4.title": "Regla",
+      "featuresPage.advanced.item4.body":
+        "Traza líneas con precisión mediante reglas de recta, círculo y elipse.",
+      "featuresPage.advanced.item5.title": "Texto",
+      "featuresPage.advanced.item5.body":
+        "Coloca diálogos o elementos de texto en tu obra eligiendo la fuente.",
+      "featuresPage.advanced.item7.title": "Biblioteca de fuentes",
+      "featuresPage.advanced.item7.body":
+        "Además de las fuentes incluidas, busca y añade fuentes gratuitas desde la pantalla de ajustes.",
+      "featuresPage.advanced.item8.title": "Marca de agua",
+      "featuresPage.advanced.item8.body":
+        "Añade una marca de agua de imagen o texto a tu obra (función premium).",
+      "featuresPage.advanced.item9.title": "Modo píxel",
+      "featuresPage.advanced.item9.body":
+        "Un modo para crear obras al estilo pixel art. Puedes crear y guardar tus propias paletas de pixel art, y elegirlas mientras dibujas o al aplicar el filtro de pixel art. Las paletas se pueden exportar e importar como archivos .niapixelpalette para compartirlas con otras personas.",
       "help.entry30.title": "Regla",
       "help.entry30.desc":
         "Una guía para dibujar líneas precisas difíciles de lograr a mano alzada, incluidas reglas rectas, circulares, elípticas y de perspectiva (que usan puntos de fuga para el dibujo en perspectiva). La punta del lápiz se ajusta automáticamente a la regla colocada, facilitando incluso composiciones con profundidad difícil de dibujar sin regla. Las reglas se pueden mover, rotar y redimensionar usando sus controladores. La regla de perspectiva de ojo de pez es una perspectiva curvilínea de cinco puntos: las líneas horizontales y verticales se curvan en arcos dentro del círculo de la lente y las líneas de profundidad se juntan en el centro. Cada trazo sigue la línea que coincide con la dirección en la que empiezas a dibujar; arrastra los controladores para mover el centro, cambiar el radio (el punto a la derecha del círculo) e inclinarla (el punto de arriba).",
@@ -11743,9 +9803,18 @@ export const PAGE_TRANSLATIONS = {
       "help.entry47.title": "Filtros de dibujo",
       "help.entry47.desc":
         "Filtros aplicados directamente a la capa seleccionada (a diferencia de los filtros de efecto, que se aplican a toda la línea de tiempo o a una escena, los filtros de dibujo actúan por capa). Los 27 filtros incluidos son Desenfoque gaussiano, Desenfoque de lente, Estilo anime, Curva de tonos, Niveles, Contorno, Enfoque, Máscara de enfoque, Viñeta, Anime retro, Tubo de rayos catódicos, Umbral, Ojo de pez, Aberración cromática, Distorsión de lente, Pixel art, Cambio de textura, Mimetismo de fondo, Acumulación de tinta, Entintado automático, Prisma, Invertir colores, Mosaico, Ruido, Sombreado esférico, Borde de acuarela y Pantalla de monitor. Borde de acuarela solo acumula color en los bordes de lo pintado en la capa de trabajo y los intensifica, como una acuarela seca (dentro de los bordes, lo pintado queda tal cual; con «También en los límites de color», los límites entre colores vecinos también reciben un borde). Pantalla de monitor da al dibujo el aspecto de una imagen vista a través de una pantalla. Con un «Tamaño de píxel» pequeño se ven los píxeles finos de un monitor de PC o un televisor, y con uno grande, los puntos redondos de una gran pantalla LED de un concierto. Cuanto más cerca es la «Distancia de visión», más nítidos se ven los puntos y los huecos entre ellos; cuanto más lejos, más se funden los puntos y más se extiende la luz de las zonas claras. Estilo anime reduce los colores y traza una línea del «Grosor del borde» por el lado más oscuro de cada borde donde los colores vecinos difieren al menos el «Umbral de diferencia de color» (las líneas del dibujo no se engrosan). Prisma pinta cada forma de la capa con los seis colores del arcoíris (rojo, verde, cian, azul, morado, rojo), la desenfoca y pone la capa en Sobreexposición lineal. Dibuja antes en su propia capa formas pequeñas y finas como hojas en un color oscuro y obtendrás suaves destellos de arcoíris sobre tu dibujo (la Cantidad de desenfoque se mide como un desenfoque gaussiano normal). Sombreado esférico aplica un color de luz dentro de una luz elíptica y un color de sombra fuera de ella, solo donde hay dibujo (la luz también se puede arrastrar en el lienzo). Contorno no reescribe la capa original: dibuja solo el resultado en una capa nueva. Distorsión de lente aplica una deformación localizada, como a través de una lente de gafas potente, únicamente al área pintada en el lienzo con el «Pincel» y el «Bote de pintura» del panel (se corrige con la «Goma de borrar»; parte de la selección o de la capa de selección si la hay). Cuando el lienzo tiene una selección, los filtros de dibujo se aplican solo dentro de ella. Pixel art también permite elegir un modo de color (sin límite, colores específicos, número de colores o paleta). Cuando los colores están limitados, las zonas a las que ningún color permitido se acerca se forman con dos o tres colores permitidos dispuestos en un patrón regular (tramado) que se parece más al original; los bordes se mantienen nítidos. Con un número de colores, estos se toman de lo que forma la mayor parte de la imagen. El tramado se puede desactivar para rellenar cada punto con el color más cercano. Su tamaño puede fijarse con el tamaño de bloque (100 pasos, de 1 a 100) o con controles deslizantes de puntos a lo ancho y a lo alto (1 en el extremo izquierdo, el tamaño del lienzo en el derecho); al mover uno, el otro cambia conservando las proporciones del dibujo, y ambas formas de ajuste van a la par. En ambos casos los puntos siguen siendo cuadrados y sin bordes semitransparentes. En Entintado automático puedes editar los puntos de control vectoriales temporales antes de aplicar el filtro. Arrastra un punto para mover solo ese punto. Elige «Añadir punto de control» junto a Aplicar y toca una línea para añadir un punto, o elige «Eliminar punto de control» y toca un punto para eliminarlo (sin ninguno elegido, tocar un punto pide confirmación antes de eliminarlo). La geometría editada se usa directamente en el resultado aplicado, y mover, añadir o eliminar puntos se puede deshacer y rehacer de uno en uno con Deshacer y Rehacer del editor de filtros. En la Curva de tonos, toca una zona vacía para añadir un punto, arrastra un punto para moverlo y mantenlo pulsado para eliminarlo; las curvas R, G y B se aplican después de la curva RGB. Los Niveles también se pueden ajustar por separado para R, G y B, y la Gamma cambia los tonos medios. El «Alcance hacia dentro» del contorno extiende el borde hacia el interior de la forma original, y la nueva capa del contorno se coloca justo debajo de la capa original. La aberración cromática permite repartir el desplazamiento entre X (horizontal), Y (vertical) y Z (hacia fuera desde el centro). El centro y el radio del ojo de pez también se pueden arrastrar en el lienzo, con la + y el tirador del círculo. Viñeta oscurece suavemente las cuatro esquinas de todo el lienzo (las zonas transparentes sin dibujar también reciben la sombra). «Alcance» fija hasta dónde llega desde las esquinas hacia el centro, e «Intensidad», lo oscuras que quedan las esquinas. Distorsión de lente funciona como unas gafas graduadas reales: lo que se ve a través de la lente se encoge por igual hacia su centro (valores negativos, para la miopía) o se agranda (valores positivos, para la hipermetropía), y el contorno se desplaza en escalón en el borde de la lente. Acumulación de tinta se acumula solo en el interior de los ángulos donde las líneas se juntan con el «Ángulo máximo» o menos (con los 90° iniciales, los agudos y rectos: una V, el lado estrecho de un cruce, una unión en T, una esquina cuadrada), nunca en ángulos más abiertos: en el punto de encuentro tiene el «Grosor central» desde el borde de la línea y se afina en línea recta hasta desaparecer en una punta suave al final del «Rango» (por mucho que se aumente el «Grosor central», nunca se abomba más allá de la recta que une los extremos de las dos acumulaciones: en su máximo, el centro queda plano); si una línea termina antes, la acumulación a lo largo de esa línea se afina hasta desaparecer donde termina, así que cada línea puede tener su propio largo, y aun así las dos acumulaciones se encuentran en el centro del ángulo con el mismo grosor desde cada línea (la de la línea más larga sigue afinándose desde allí hasta el final del rango). Entintado automático sigue el centro de las líneas del boceto y las dibuja finas. Las líneas próximas entre sí siguen siendo líneas separadas mientras quede algún hueco entre ellas; solo se rellenan las pequeñas motas de papel dentro de un trazo. Donde dos líneas se juntan, se van acercando poco a poco como en el boceto, en lugar de convertirse en una sola línea por el centro. Donde las líneas se cruzan o se superponen, cada una sigue tal como está en el boceto (no se dobla hacia el cruce y dos líneas superpuestas no se funden en una). Las líneas que se cruzan en un ángulo poco pronunciado siguen rectas a través del cruce, y las que solo se tocan (como el contorno del pelo dibujado junto a la cabeza) quedan como líneas separadas, cada una por su lado. Los puntos, como los ojos, se dibujan como puntos rellenos. Las ramas más cortas que el «Grosor del boceto» no se dibujan. «Afinar los extremos» se puede activar o desactivar; si se desactiva, las líneas mantienen el mismo grosor hasta sus extremos. Mimetismo de fondo superpone la luz y la sombra del fondo en el modo de fusión «Luz fuerte» (el color de la sombra no es negro ni gris, sino el color de las sombras del propio fondo, oscurecido). El color del entorno se superpone a todo el dibujo en «Superponer» para fijar su tono general, la luz que rebota desde abajo y la que se refleja alrededor se añaden en «Pantalla», y una luz de color intensa, como un neón, brilla en el contorno en «Suma (brillo)». «Ajustar a los tonos del fondo» lleva los colores más claros o más vivos que el fondo de vuelta a su rango y da a los tonos oscuros, medios y claros el matiz de los tonos del fondo con la misma luminosidad (el negro del dibujo de líneas no cambia). «Intensidad de desenfoque» es cuánto se desenfoca el fondo antes de tomar sus colores.",
+      "featuresPage.editing.title": "Edición",
+      "featuresPage.editing.lead":
+        "La libertad de rehacer tu trabajo hasta que quede como quieres.",
       "fd.autofill.before":
         "Antes del relleno automático (las líneas trazadas en la capa de cada parte)",
       "fd.autofill.result": "Después del relleno automático",
+      "featuresPage.editing.item3.title": "Tolerancia",
+      "featuresPage.editing.item3.body":
+        "Ajusta la tolerancia utilizada para el relleno.",
+      "featuresPage.editing.item8.title": "Transformación libre y por malla",
+      "featuresPage.editing.item8.body":
+        "Ajusta con precisión la forma de tu dibujo con la transformación libre y la transformación por malla. Esta última usa una cuadrícula de hasta 10×10 para deformar libremente una capa.",
       "help.entry20.title": "Capas",
       "help.entry20.desc":
         "Un sistema que te permite dibujar en un mismo lienzo repartido en varias «capas» transparentes. Al dibujar el lineart, el coloreado y los fondos en capas separadas, puedes rehacer solo el color más tarde o cambiar el fondo sin borrar el lineart. Las capas apiladas más arriba aparecen delante en pantalla. Cada fila de capa tiene botones de un toque para eliminarla o combinarla con la capa de abajo, y un botón en la parte superior del panel de capas permite combinar todas las capas visibles a la vez.",
@@ -11773,6 +9842,24 @@ export const PAGE_TRANSLATIONS = {
       "help.entry27.title": "Relleno degradado (ajustes de relleno automático)",
       "help.entry27.desc":
         "Cada parte de un ajuste de relleno automático puede usar un degradado en lugar de un color sólido. Los tiradores simétricos que puedes arrastrar permiten ajustar de forma intuitiva el alcance y el ángulo del degradado. Cada parte también puede activar «Contorno con color especificado». Al marcarlo, se dibuja una línea del color y grosor elegidos justo en el borde más exterior del área rellenada (pegada al dibujo lineal). El color del contorno se puede elegir libremente con el selector de color, y el grosor se puede ajustar con el deslizador, los botones ± o tocando el número para escribirlo directamente. Justo encima de los ajustes aparece una vista previa, para poder comprobar el color y el grosor antes de ejecutar el relleno automático.",
+      "featuresPage.animation.title": "Animación",
+      "featuresPage.animation.lead":
+        "Apila fotogramas y construye el movimiento en una línea de tiempo.",
+      "featuresPage.animation.item2.title": "Línea de tiempo",
+      "featuresPage.animation.item2.body":
+        "Gestiona en una sola línea de tiempo mucho más que fotogramas: imágenes, vídeo, audio, capas comunes y fotogramas clave de cámara también tienen su lugar ahí. También puedes dividir tu obra en escenas para organizarla.",
+      "featuresPage.animation.item3.title": "Edición de fotogramas",
+      "featuresPage.animation.item3.body":
+        "Selecciona cualquier fotograma y vuelve a dibujarlo.",
+      "featuresPage.animation.item4.title": "Vista previa de animación",
+      "featuresPage.animation.item4.body":
+        "Comprueba el movimiento en cualquier momento mientras trabajas.",
+      "featuresPage.audio.title": "Audio",
+      "featuresPage.audio.lead":
+        "Funciones básicas de audio para sonorizar tu obra.",
+      "featuresPage.audio.item3.title": "Fotograma de inicio",
+      "featuresPage.audio.item3.body":
+        "Especifica desde qué fotograma empieza a reproducirse el audio.",
       "help.entry28.title": "Operaciones con escenas",
       "help.entry28.desc":
         "La pestaña de escenas de la línea de tiempo permite añadir, duplicar, eliminar, renombrar y reordenar escenas. El modo de selección múltiple permite mover, duplicar o eliminar varias escenas a la vez.",
@@ -11813,6 +9900,15 @@ export const PAGE_TRANSLATIONS = {
       "help.entry50.title": "Grupos de capas (mover varias partes juntas)",
       "help.entry50.desc":
         "Mueve varias capas juntas con un único flujo de fotogramas clave. Por ejemplo, si un «brazo» está formado por dos partes de relleno automático —piel y manga—, agruparlas permite mover ambas con una sola operación de fotograma clave. Crea un grupo seleccionando varias capas (casillas) en el panel de capas y tocando el icono «Agrupar» en la barra inferior. El movimiento del grupo se superpone a los fotogramas clave propios de cada capa miembro (si los tiene), por lo que puedes combinar el movimiento general del grupo con ajustes finos por capa. Una capa solo puede pertenecer a un grupo a la vez.",
+      "featuresPage.save.title": "Guardado y gestión de datos",
+      "featuresPage.save.lead":
+        "Protege tu obra, hazla crecer y llévala a otro dispositivo: un sistema de guardado flexible.",
+      "featuresPage.save.item2.title": "Ranuras de guardado",
+      "featuresPage.save.item2.body":
+        "Guarda en un número fijo de ranuras y recupéralas cuando quieras.",
+      "featuresPage.save.item3.title": "Árbol de guardado",
+      "featuresPage.save.item3.body":
+        "Conserva el historial de tu trabajo como un árbol ramificado, sin límite en el número de guardados.",
       "help.entry52.title": "Guardado automático",
       "help.entry52.desc":
         "NIARIM conserva hasta 3 guardados automáticos mientras editas. Si el archivo del proyecto está dañado, NIARIM lo recupera automáticamente desde el guardado automático más reciente que se pueda leer. En la lista, alterna entre los guardados automáticos y los manuales (ranuras o árbol de guardados) para elegir qué versión cargar.",
@@ -11843,8 +9939,31 @@ export const PAGE_TRANSLATIONS = {
       "help.entry67.title": "Pantalla de detalles del proyecto",
       "help.entry67.desc":
         "Una pantalla para consultar y editar en un solo lugar los ajustes de cada proyecto: nombre, miniatura, estado de favorito y qué ajustes de relleno automático están activados. El acceso al árbol de guardado también está aquí.",
+      "featuresPage.export.title": "Exportar",
+      "featuresPage.export.lead": "Entrega tu trabajo terminado como vídeo.",
+      "featuresPage.export.item4.title": "Formatos de exportación",
+      "fd.formatMp4Subtitle": "Publica o comparte un vídeo terminado.",
+      "fd.formatGifSubtitle": "Repite una animación corta sin sonido.",
+      "fd.formatWebm": "WebM transparente",
+      "fd.formatWebmSubtitle":
+        "Superpón la animación a otro vídeo con un fondo transparente.",
+      "fd.formatAviSubtitle":
+        "Para editores que admiten AVI con Motion JPEG. El fondo es opaco.",
+      "featuresPage.export.item1.title": "Resolución",
+      "featuresPage.export.item1.body":
+        "Exporta hasta una resolución de 1920×1920.",
+      "featuresPage.export.item2.title": "Relación de aspecto",
+      "featuresPage.export.item2.body":
+        "Define la relación de aspecto libremente.",
+      "featuresPage.export.item3.title":
+        "Encuentra y comparte un archivo exportado",
+      "featuresPage.export.item3.body":
+        "Busca el archivo por el nombre del proyecto en Obras, en la pantalla de inicio. Elige Compartir para guardarlo en Fotos o abrirlo en otra aplicación.",
       "featuresPage.export.filenameExample":
         "Mi primera animación 20261120-143000.gif",
+      "featuresPage.export.item5.title": "Límite de duración por obra",
+      "featuresPage.export.item5.body":
+        "El límite gratuito es de 90 segundos por proyecto. Con Premium o la ventaja de duración ampliada puedes crear y exportar hasta 2 horas por proyecto. Sin esa ventaja, puedes exportar los primeros 90 segundos de un proyecto más largo. No hay límite de proyectos.",
       "coins.toPremiumCta": "Ver planes Premium",
       "help.entry51.title": "Marca final",
       "help.entry51.desc":
@@ -11876,6 +9995,30 @@ export const PAGE_TRANSLATIONS = {
       "help.entry83.title": "Ópalos y premios",
       "help.entry83.desc":
         "Consigue ópalos completando misiones y viendo anuncios, y canjéalos por ventajas. Abre el menú (tres líneas) de arriba a la derecha de Inicio y elige «Ópalos y premios». Para ver tu saldo y ganar ópalos, inicia sesión con tu cuenta de Google. Los miembros Premium también pueden acumular ópalos.\nEn la pestaña «Misiones», recoge las misiones completadas con «Reclamar» o «Reclamar todo». Los «Bonos de acceso acumulado» dan ópalos cada día y bonos según el total de días con sesión iniciada. Las «Misiones semanales y mensuales» se completan según los días en que inicias sesión en una semana o un mes, y las «Misiones de tiempo en la Plaza de Obras» cuentan el tiempo con la Plaza de Obras abierta, en hora de Japón (no hace falta reproducir ni tocar nada). También hay misiones de publicación de obras, marcadores, republicaciones, seguidores y el ranking de marcadores.\nEn la pestaña «Ver anuncios por ópalos», mira anuncios con recompensa para ganar ópalos. El número de anuncios que se pueden reproducir depende de su disponibilidad, entre otras cosas. En la pestaña «Canjear ventajas», elige ventajas y una duración para ver el total de ópalos necesarios, y canjéalos con «Canjear ópalos». También puedes elegir el «Paquete completo (igual que Premium)». Antes de canjear, «Revisar solapes y vigencia» te permite comprobar las ventajas que se solapan y las fechas de vencimiento. «Historial de ópalos», en la zona del saldo, muestra los ópalos recibidos y gastados.\nEn la zona del saldo de las pestañas «Ver anuncios por ópalos» y «Canjear ventajas», «Actualizar saldo» vuelve a cargar el saldo. Con «Introducir un código de cupón» puedes introducir un código de cupón y recibir ópalos (no importan las mayúsculas, los espacios ni los guiones). En el «Buzón de regalos» puedes recibir los regalos del equipo de NIARIM.",
+      "featuresPage.workspace.title": "Espacio de trabajo",
+      "featuresPage.workspace.lead":
+        "Personaliza la propia interfaz según tu mano dominante y tu forma de trabajar.",
+      "featuresPage.workspace.item1.title": "Espacios de trabajo",
+      "featuresPage.workspace.item1.body":
+        "Guarda con un nombre ajustes como el modo zurdo o el modo PC/DeX, y cámbialos según el uso: animación, línea, fondos, y más.",
+      "featuresPage.workspace.item4.title": "Temas y apariencia",
+      "featuresPage.workspace.item4.body":
+        "Se incluye una amplia variedad de ajustes preestablecidos, de tonos pastel a tonos apagados. Pero puedes ir más allá: color de acento, color de texto, fondo de paneles, color de selección e incluso el color de la marca de actualización, casi todos los colores de la app se pueden combinar libremente con un selector de color para crear tu propio tema.",
+      "featuresPage.widget.title": "Widgets de la pantalla de inicio",
+      "featuresPage.widget.lead":
+        "Ten tus propias obras en la pantalla de inicio del teléfono.",
+      "featuresPage.widget.item1.title": "Widget de arranque",
+      "featuresPage.widget.item1.body":
+        "Al tocarlo se abre NIARIM. Su aspecto puede seguir el tema de la app, usar los colores que elijas o mostrar un fotograma de una de tus obras.",
+      "featuresPage.widget.item2.title": "Widget «Crear una animación»",
+      "featuresPage.widget.item2.body":
+        "Al tocarlo se abre la pantalla «Nuevo proyecto». Su aspecto puede seguir el tema de la app, usar los colores que elijas o mostrar un fotograma de una de tus obras.",
+      "featuresPage.widget.item3.title": "Widget «Plaza de Obras»",
+      "featuresPage.widget.item3.body":
+        "Al tocarlo se abre la Plaza de Obras. Su aspecto puede seguir el tema de la app, usar los colores que elijas o mostrar un fotograma de una de tus obras.",
+      "featuresPage.widget.item4.title": "Se muestra como imagen fija",
+      "featuresPage.widget.item4.body":
+        "Los widgets de la pantalla de inicio no pueden reproducir vídeo, así que se muestra un fotograma de la obra como imagen fija. El widget se añade manteniendo pulsada la pantalla de inicio.",
       "help.entry68.title": "Ajustes de tema",
       "help.entry68.desc":
         "Elige la paleta general de la aplicación en la lista de temas. Personaliza seis colores básicos o usa los ajustes avanzados de color para definir por separado colores como el texto de los menús y la selección. Los títulos/etiquetas y el texto de cuerpo usan fuentes distintas, así que puedes cambiar el aspecto de la app manteniendo la legibilidad.",
@@ -11930,7 +10073,6 @@ export const PAGE_TRANSLATIONS = {
       "a11y.openMenu": "Abrir el menú",
       "help.clearSearch": "Borrar búsqueda",
       "a11y.categoryList": "Categorías",
-      "help.featureNavLabel": "Resumen de funciones",
       "img.autofill-before":
         "/assets/images/app-captures/autofill-before-es.webp",
       "fd.autofill.beforeAlt":
@@ -12245,7 +10387,7 @@ export const PAGE_TRANSLATIONS = {
         "ログインした日数が積み重なると、節目ごとのボーナスを楽しめます。毎日続けられなくても、これまでの累計ログイン日数はそのままです。",
       "coins.bonusMilestoneTitle": "ログイン日数",
       "coins.bonusMilestoneIntro":
-        "下の累計日数に達するとボーナスを受け取れます。連続でログインしなくても日数は消えません。",
+        "下の累計日数に達するとさらに追加ボーナスを受け取れます。連続でログインしなくても日数は消えません。",
       "coins.daySuffix": "日",
       "coins.loginFootnote":
         "次のボーナスまであとどれくらいか、受け取れるオパールとあわせてアプリ内でチェックできます。",
@@ -12406,7 +10548,7 @@ export const PAGE_TRANSLATIONS = {
         "Enjoy bonuses as your total sign-in days reach new milestones. Missing a day does not erase your progress.",
       "coins.bonusMilestoneTitle": "Cumulative sign-in days",
       "coins.bonusMilestoneIntro":
-        "Reach these total sign-in days to unlock bonuses. They do not have to be consecutive.",
+        "Reach these total sign-in days to unlock additional bonuses. They do not have to be consecutive.",
       "coins.daySuffix": " days",
       "coins.loginFootnote":
         "Check the app to see your next milestone and the Opals available to collect.",
@@ -12564,7 +10706,7 @@ export const PAGE_TRANSLATIONS = {
         "累计登录天数达到新的节点，就能享受对应奖励。即使中断几天，累计天数也不会清零。",
       "coins.bonusMilestoneTitle": "累计登录天数",
       "coins.bonusMilestoneIntro":
-        "累计登录达到以下天数即可领取奖励，无须连续登录。",
+        "累计登录达到以下天数即可再领取额外奖励，无须连续登录。",
       "coins.daySuffix": "天",
       "coins.loginFootnote": "在应用内查看下一次奖励及可领取的欧泊。",
       "coins.earningCaution": "欧泊数量与领取条件请以应用内显示为准。",
@@ -12713,7 +10855,7 @@ export const PAGE_TRANSLATIONS = {
         "累計登入日數達到新目標，就能享受對應獎勵。即使中斷幾天，累計日數也不會歸零。",
       "coins.bonusMilestoneTitle": "累計登入日數",
       "coins.bonusMilestoneIntro":
-        "累計登入達以下日數即可領取獎勵，不必連續登入。",
+        "累計登入達以下日數即可再領取額外獎勵，不必連續登入。",
       "coins.daySuffix": "天",
       "coins.loginFootnote": "在應用程式內查看下一個目標與可領取的歐泊。",
       "coins.earningCaution": "歐泊數量與領取條件以應用程式內顯示為準。",
@@ -12866,7 +11008,7 @@ export const PAGE_TRANSLATIONS = {
         "누적 로그인 일수가 목표에 도달하면 추가 보너스를 즐길 수 있어요. 하루 쉬어도 누적 기록은 사라지지 않아요.",
       "coins.bonusMilestoneTitle": "누적 로그인 일수",
       "coins.bonusMilestoneIntro":
-        "아래 누적 로그인 일수에 도달하면 보너스를 받을 수 있어요. 연속으로 로그인하지 않아도 일수는 사라지지 않아요.",
+        "아래 누적 로그인 일수에 도달하면 추가 보너스를 받을 수 있어요. 연속으로 로그인하지 않아도 일수는 사라지지 않아요.",
       "coins.daySuffix": "일",
       "coins.loginFootnote":
         "다음 보너스와 받을 수 있는 오팔은 앱에서 확인하세요.",
@@ -13026,7 +11168,7 @@ export const PAGE_TRANSLATIONS = {
         "Des bonus vous attendent à certains paliers de connexions cumulées. Une journée manquée n’efface pas vos progrès.",
       "coins.bonusMilestoneTitle": "Jours de connexion cumulés",
       "coins.bonusMilestoneIntro":
-        "Atteignez ces paliers de connexions cumulées pour obtenir un bonus. Pas besoin de jours consécutifs.",
+        "Atteignez ces paliers de connexions cumulées pour obtenir un bonus supplémentaire. Pas besoin de jours consécutifs.",
       "coins.daySuffix": " jours",
       "coins.loginFootnote":
         "Consultez l’application pour voir votre prochain palier et les opales proposées.",
@@ -13188,7 +11330,7 @@ export const PAGE_TRANSLATIONS = {
         "Consigue bonificaciones al alcanzar hitos de inicios de sesión. Saltarte un día no borra tu progreso.",
       "coins.bonusMilestoneTitle": "Días de inicio de sesión acumulados",
       "coins.bonusMilestoneIntro":
-        "Alcanza estos hitos de días acumulados para obtener bonificaciones. No hace falta entrar en días consecutivos.",
+        "Alcanza estos hitos de días acumulados para obtener bonificaciones adicionales. No hace falta entrar en días consecutivos.",
       "coins.daySuffix": " días",
       "coins.loginFootnote":
         "Consulta en la app el próximo hito y los ópalos que puedes obtener.",
