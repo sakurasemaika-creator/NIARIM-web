@@ -550,9 +550,15 @@ table {
   white-space: nowrap;
 }
 
+/* The sheet scrolls sideways (.coins-scroll is overflow-x: auto, which
+   makes it a scroll container in both axes), so a sticky top here is
+   measured from the sheet's own top edge, not the viewport: the site
+   header's height pushed the header row 72px down over the first rows.
+   top: 0 keeps the header row at the top of the sheet; only the perk
+   names stick, to the left edge. */
 #main .coins-table thead th {
   position: sticky;
-  top: var(--header-height);
+  top: 0;
   z-index: 2;
   background: var(--sheet);
   border-bottom-color: var(--rule-strong);
