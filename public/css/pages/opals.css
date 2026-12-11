@@ -490,14 +490,19 @@ table {
   }
 }
 
-/* The sheet scrolls sideways inside its own frame when the page is too
-   narrow for six columns; the perk names stay in view at the left edge. */
+/* The sheet scrolls inside its own frame, both ways: sideways when the
+   page is too narrow for six columns, and downwards through the rows.
+   The frame is capped below the viewport height so the frozen panes
+   below have somewhere to stick — the period row stays at the top of
+   the frame and the perk names at its left edge, whichever way the
+   sheet is scrolled. */
 #main .coins-scroll {
-  overflow-x: auto;
+  overflow: auto;
+  max-height: min(72dvh, 44rem);
   margin: clamp(24px, 3vw, 32px) 0 0;
   border: 1px solid var(--rule);
   border-radius: var(--radius-sheet);
-  overscroll-behavior-x: contain;
+  overscroll-behavior: contain;
   /* Shadows at the edges say that more columns are off to the side. */
   background:
     linear-gradient(to right, var(--sheet) 30%, transparent) left / 32px 100%
@@ -550,27 +555,23 @@ table {
   white-space: nowrap;
 }
 
-/* The sheet scrolls sideways (.coins-scroll is overflow-x: auto, which
-   makes it a scroll container in both axes), so a sticky top here is
-   measured from the sheet's own top edge, not the viewport: the site
-   header's height pushed the header row 72px down over the first rows.
-   top: 0 keeps the header row at the top of the sheet; only the perk
-   names stick, to the left edge. */
+/* Frozen top pane: the period row sticks to the top of the frame while
+   the rows scroll under it. The sticky top is measured from the frame's
+   own top edge (the frame is the scroll container), not the viewport,
+   so it is 0 — the site header's height here pushed the row 72px down
+   over the first rows. The rule under the row is drawn with an inset
+   shadow as well as the border, because a collapsed border does not
+   travel with a sticky cell in every engine. */
 #main .coins-table thead th {
   position: sticky;
   top: 0;
   z-index: 2;
   background: var(--sheet);
   border-bottom-color: var(--rule-strong);
+  box-shadow: inset 0 -1px 0 var(--rule-strong);
   color: var(--ink-2);
   font: 400 var(--fs-small) / 1.4 var(--font-serif);
   letter-spacing: 0.02em;
-}
-
-/* The corner cell is both a column header and a row header: it must stay
-   above the sticky row headers and the sticky column headers. */
-#main .coins-table thead th:first-child {
-  z-index: 3;
 }
 
 /* The perk names: a column that stays at the left edge while the prices
@@ -594,6 +595,16 @@ table {
 html:lang(ja) #main .coins-table :is(thead, tbody) th:first-child {
   word-break: auto-phrase;
 }
+
+/* The corner cell is both a column header and a row header: it must stay
+   above the sticky row headers and the sticky column headers. */
+#main .coins-table thead th:first-child {
+  z-index: 3;
+  box-shadow:
+    inset -1px 0 0 var(--rule),
+    inset 0 -1px 0 var(--rule-strong);
+}
+
 
 #main .coins-table tbody tr:last-child :is(th, td) {
   border-bottom: 0;
