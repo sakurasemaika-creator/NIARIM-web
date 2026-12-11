@@ -76,7 +76,7 @@ try {
       .first()
       .locator(".community-counts span")
       .allTextContents(),
-    ["ブックマーク: 100", "リポスト: 5", "期間内ブックマーク: 10"],
+    ["ブックマーク: 100", "おすすめ: 5", "期間内ブックマーク: 10"],
   );
   assert.equal(checks, 0, "A ranking fetch must not trigger a playback check");
   // Cards rendered by a tab switch are shown, not left at the reveal

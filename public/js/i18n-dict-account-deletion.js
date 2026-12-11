@@ -6,7 +6,7 @@
         "削除したアカウントと関連データは復元できません。",
       "accountDeletion.removed": "削除されるデータ",
       "accountDeletion.profile":
-        "プロフィール、作品広場の投稿・フォロー・ブックマーク・リポスト・ブロック・通報",
+        "プロフィール、作品広場の投稿・フォロー・ブックマーク・おすすめ・ブロック・通報",
       "accountDeletion.rewards":
         "オパールの残高・履歴・交換した特典、ミッションや通知の履歴、端末トークン、ログインセッション",
       "accountDeletion.retained":
@@ -38,7 +38,7 @@
         "You can’t recover your account or its associated data after deletion.",
       "accountDeletion.removed": "Data that will be deleted",
       "accountDeletion.profile":
-        "Your profile and your Work Plaza posts, follows, bookmarks, reposts, blocks, and reports",
+        "Your profile and your Work Plaza posts, follows, bookmarks, recommendations, blocks, and reports",
       "accountDeletion.rewards":
         "Your Opal balance and history, redeemed benefits, mission and notification history, device token, and login sessions",
       "accountDeletion.retained":
@@ -69,7 +69,7 @@
       "accountDeletion.title": "删除 NIARIM 账号",
       "accountDeletion.warning": "账号及相关数据删除后无法恢复。",
       "accountDeletion.removed": "将删除的数据",
-      "accountDeletion.profile": "个人资料，以及作品广场的投稿、关注、收藏、转发、屏蔽和举报",
+      "accountDeletion.profile": "个人资料，以及作品广场的投稿、关注、收藏、推荐、屏蔽和举报",
       "accountDeletion.rewards": "欧泊余额及记录、已兑换的权益、任务及通知记录、设备令牌和登录会话",
       "accountDeletion.retained":
         "删除后，我们仅保留以下内容：用于拒绝旧登录的 Google 账号标识符哈希值（2 小时）、用于确认手续完成的非识别性符号（24 小时）、为防止广告奖励重复发放而保留的已去除识别信息的接收记录（保留至其原有期限）、以及为防止已删除作品再次显示而保留的仅含作品 ID 的记录。故障时临时保存的数据将在 7 天内自动删除，服务器日志将在 1 个月内自动删除。",
@@ -93,7 +93,7 @@
       "accountDeletion.title": "刪除 NIARIM 帳號",
       "accountDeletion.warning": "帳號及相關資料刪除後無法復原。",
       "accountDeletion.removed": "將刪除的資料",
-      "accountDeletion.profile": "個人檔案，以及作品廣場的投稿、追蹤、收藏、轉發、封鎖和檢舉",
+      "accountDeletion.profile": "個人檔案，以及作品廣場的投稿、追蹤、收藏、推薦、封鎖和檢舉",
       "accountDeletion.rewards": "歐泊餘額及記錄、已兌換的權益、任務及通知記錄、裝置權杖和登入工作階段",
       "accountDeletion.retained":
         "刪除後，我們僅保留下列內容：用於拒絕舊登入的 Google 帳號識別碼雜湊值（2 小時）、用於確認手續完成的非識別性符號（24 小時）、為防止廣告獎勵重複發放而保留的已去除識別資訊的接收記錄（保留至其原有期限），以及為防止已刪除作品再次顯示而保留的僅含作品 ID 的記錄。故障時暫時儲存的資料將於 7 天內自動刪除，伺服器記錄（日誌）將於 1 個月內自動刪除。",
@@ -119,7 +119,7 @@
       "accountDeletion.warning":
         "삭제한 계정과 관련 데이터는 복구할 수 없습니다.",
       "accountDeletion.removed": "삭제되는 데이터",
-      "accountDeletion.profile": "프로필과 작품 광장의 게시물, 팔로우, 북마크, 리포스트, 차단 및 신고",
+      "accountDeletion.profile": "프로필과 작품 광장의 게시물, 팔로우, 북마크, 추천, 차단 및 신고",
       "accountDeletion.rewards": "오팔 잔액과 내역, 교환한 혜택, 미션 및 알림 기록, 기기 토큰, 로그인 세션",
       "accountDeletion.retained":
         "삭제 후에도 다음 항목만 보관합니다: 오래된 로그인을 받지 않기 위한 Google 계정 식별자의 해시값(2시간), 절차 완료를 확인하기 위한 개인을 식별하지 않는 기호(24시간), 광고 보상 중복 지급을 막기 위한, 개인을 식별하는 정보를 제거한 접수 기록(기존 유효 기간까지), 삭제한 작품이 다시 표시되지 않도록 하기 위한 작품 ID만으로 된 기록. 장애 시 일시적으로 저장한 데이터는 7일 이내에, 서버 기록(로그)은 1개월 이내에 자동으로 삭제됩니다.",
@@ -150,7 +150,7 @@
         "Après la suppression, vous ne pourrez plus récupérer votre compte ni les données associées.",
       "accountDeletion.removed": "Données supprimées",
       "accountDeletion.profile":
-        "Votre profil et vos publications, abonnements, favoris, repartages, blocages et signalements dans la Place des œuvres",
+        "Votre profil et vos publications, abonnements, favoris, recommandations, blocages et signalements dans la Place des œuvres",
       "accountDeletion.rewards":
         "Votre solde d’opales et son historique, les avantages obtenus en échange, l’historique des missions et des notifications, le jeton de l’appareil et les sessions de connexion",
       "accountDeletion.retained":
@@ -183,7 +183,7 @@
         "Una vez eliminada tu cuenta, ni la cuenta ni sus datos asociados podrán recuperarse.",
       "accountDeletion.removed": "Datos que se eliminarán",
       "accountDeletion.profile":
-        "Tu perfil y tus publicaciones, cuentas que sigues, marcadores, republicaciones, bloqueos y denuncias en la Plaza de Obras",
+        "Tu perfil y tus publicaciones, cuentas que sigues, marcadores, recomendaciones, bloqueos y denuncias en la Plaza de Obras",
       "accountDeletion.rewards":
         "Tu saldo de ópalos y su historial, las ventajas canjeadas, el historial de misiones y notificaciones, el token del dispositivo y las sesiones de inicio de sesión",
       "accountDeletion.retained":

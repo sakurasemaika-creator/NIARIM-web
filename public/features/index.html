@@ -217,7 +217,7 @@
             </li>
             <li>
               <a href="#tool-speech" data-i18n="top.unique.speech.title"
-                >読み上げとタイムスタンプ</a
+                >タイムスタンプ</a
               >
             </li>
             <li>
@@ -1893,21 +1893,15 @@
         <div class="tp-filters tp-speech" id="tool-speech">
           <div class="tp-fill-text">
             <h2 data-i18n="top.unique.speech.title">
-              読み上げとタイムスタンプ
+              タイムスタンプ
             </h2>
             <p data-i18n="top.unique.speech.body">
-              タイムラインの「素材を追加」から「読み上げ」を選び、セリフを打ち込んで音声・読み上げ速度・音程を選ぶと、読み上げた音声が読み上げ専用のトラックに波形付きで入ります。タイムスタンプは、フレームにメモを残す機能です。名前かフレームの上の三角をタップするとそのフレームへ移動し、長押しすると編集・削除のメニューが開きます。セリフの波形とタイムスタンプを並べると、口パクの口を開ける・閉じるのが何フレーム目かがひと目で分かります。
-            </p>
-            <p class="tp-note" data-i18n="top.unique.speech.note">
-              音声は、端末に入っている音声エンジン（Androidのオフライン音声）で作ります。商用利用・配信に使うときは、選んだ音声エンジンと音声データの提供元の利用条件を確かめてください。
+              タイムスタンプは、フレームにメモを残す機能です。名前かフレームの上の三角をタップするとそのフレームへ移動し、長押しすると編集・削除のメニューが開きます。音声クリップの波形とタイムスタンプを並べると、口パクの口を開ける・閉じるのが何フレーム目かがひと目で分かります。
             </p>
           </div>
           <!-- The app's timeline screen (PC layout, 1280 px wide, ×2), one per
-               page language with the app set to that language. The speech
-               clip holds a real WAV of that language's line made with an
-               offline speech synthesiser (espeak-ng) on the build machine,
-               because Android voices do not run in tests; its waveform is
-               drawn by the app itself.
+               page language with the app set to that language, cropped to
+               the timestamp and frame rows.
                The smaller copies (1024/1536/2048 px, same quality) are for
                screens that need fewer pixels; sizes is the picture's
                measured width at each page width (vw−38/−34, 598, vw−50,
@@ -1918,7 +1912,7 @@
               class="tp-wide-capture-scroll"
               id="tp-speech-capture"
               role="region"
-              aria-label="読み上げのトラックとタイムスタンプのあるタイムライン"
+              aria-label="タイムスタンプのあるタイムライン"
               data-i18n-attr="aria-label:top.unique.speech.alt"
             >
               <img
@@ -1931,8 +1925,8 @@
                 sizes="(min-width: 1265px) 1214px, (min-width: 741px) calc(100vw - 50px), (min-width: 633px) 598px, (min-width: 561px) calc(100vw - 34px), calc(100vw - 38px)"
                 src="/assets/images/engine/timeline-speech-timestamps-v3-ja.webp"
                 width="2560"
-                height="325"
-                alt="読み上げのトラックとタイムスタンプのあるタイムライン"
+                height="210"
+                alt="タイムスタンプのあるタイムライン"
                 data-i18n-attr="srcset:img.timeline-speech-timestamps.srcset|src:img.timeline-speech-timestamps|alt:top.unique.speech.alt"
                 loading="lazy"
                 decoding="async"
@@ -1950,7 +1944,7 @@
               <span data-i18n="viewer.zoom">原寸表示</span>
             </button>
             <figcaption data-i18n="top.unique.speech.caption">
-              「おはよう。いってきます。」を読み上げのトラックに入れ、3・16フレーム目に「口あけ」、11・28フレーム目に「口とじ」のタイムスタンプを付けた例（12fps）。赤い枠は「口あけ
+              3・16フレーム目に「口あけ」、11・28フレーム目に「口とじ」のタイムスタンプを付けた例（12fps）。赤い枠は「口あけ
               1.25s」をタップして移ったフレームです。
             </figcaption>
           </figure>

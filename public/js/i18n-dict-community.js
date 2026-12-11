@@ -3,7 +3,7 @@
  *
  * NIARIMアプリの作品広場（docs/AI設計書/29_動画投稿・ランキング機能仕様.md
  * と、その実装）に基づく。アプリで提供している機能として紹介する。
- * - ランキング種類: ブックマーク（累計/年間/月間/週間/デイリー）とリポスト（累計）、Top50表示
+ * - ランキング種類: ブックマーク（累計/年間/月間/週間/デイリー）とおすすめ（累計）、Top50表示
  * - 更新頻度: 初期1日2〜4回、基本1日2回(14章)
  * - 閲覧(新着・ランキング・作者別一覧含む)はログイン不要、投稿・通報・
  *   ブロックのみGoogleログイン必須(2章)
@@ -21,7 +21,7 @@
       "communityPage.lead":
         "NIARIMで制作された作品を発見できるコミュニティ機能です。閲覧はログイン不要で、誰でも気軽に楽しめます。",
       "communityPage.tabs.overall": "累計",
-      "communityPage.tabs.reposts": "リポスト",
+      "communityPage.tabs.reposts": "おすすめ",
       "communityPage.tabs.yearly": "年間",
       "communityPage.tabs.monthly": "月間",
       "communityPage.tabs.weekly": "週間",
@@ -51,9 +51,9 @@
       "communityPage.advanced.tags.title": "みんなでそだてるタグ",
       "communityPage.advanced.tags.body":
         "タグは投稿者だけでなく誰でも追加・削除できます。投稿者は大事なタグをロックして、ほかの人が削除できないようにすることも可能です。タグをタップすれば、そのタグを持つ作品だけに絞り込んで探せます。",
-      "communityPage.advanced.follow.title": "フォローとリポスト",
+      "communityPage.advanced.follow.title": "フォローとおすすめ",
       "communityPage.advanced.follow.body":
-        "気に入った作者は「フォロー」できます。「フォロー中」タブに切り替えると、その作者の新着だけをまとめて追いかけられます。他の人の作品は「リポスト」で紹介でき、フォロー中の作者が誰かの作品をリポストすると、その作品も「○○さんがリポスト」と表示されて「フォロー中」タブに並びます。フォロー中のユーザー、フォロワー、ブックマークした作品の一覧は、本人だけが閲覧できます。他のユーザーには、フォロー数とフォロワー数だけを表示します。フォロー、ブックマークまたはリポストを行っても、相手にその操作を知らせる個別通知は送信されません。",
+        "気に入った作者は「フォロー」できます。「フォロー中」タブに切り替えると、その作者の新着だけをまとめて追いかけられます。他の人の作品は「おすすめ」で紹介でき、フォロー中の作者が誰かの作品をおすすめすると、その作品も「○○さんがおすすめしました」と表示されて「フォロー中」タブに並びます。フォロー中のユーザー、フォロワー、ブックマークした作品の一覧は、本人だけが閲覧できます。他のユーザーには、フォロー数とフォロワー数だけを表示します。フォロー、ブックマークまたはおすすめを行っても、相手にその操作を知らせる個別通知は送信されません。",
       "communityPage.advanced.preview.title":
         "フローティングプレビュー・作品詳細",
       "communityPage.advanced.preview.body":
@@ -74,7 +74,7 @@
       "img.plazaRanking": "/assets/images/app-captures/plaza-ranking-ja.webp",
       "img.plazaRankingPc": "/assets/images/app-captures/plaza-ranking-pc-ja.webp",
       "communityPage.screens.following.title": "フォロー中",
-      "communityPage.screens.following.body": "フォローした作者の新着作品や、その作者がリポストした作品をまとめて追いかけられます。",
+      "communityPage.screens.following.body": "フォローした作者の新着作品や、その作者がおすすめした作品をまとめて追いかけられます。",
       "img.plazaFollowing": "/assets/images/app-captures/plaza-following-ja.webp",
       "img.plazaFollowingPc": "/assets/images/app-captures/plaza-following-pc-ja.webp",
       "communityPage.screens.search.title": "検索",
@@ -107,7 +107,7 @@
       "communityPage.lead":
         "A community feature for discovering work made with NIARIM. Browsing requires no login, so anyone can enjoy it casually.",
       "communityPage.tabs.overall": "All-time",
-      "communityPage.tabs.reposts": "Reposts",
+      "communityPage.tabs.reposts": "Recommendations",
       "communityPage.tabs.yearly": "Yearly",
       "communityPage.tabs.monthly": "Monthly",
       "communityPage.tabs.weekly": "Weekly",
@@ -137,9 +137,9 @@
       "communityPage.advanced.tags.title": "Tags anyone can help curate",
       "communityPage.advanced.tags.body":
         "Tags aren’t just for the poster — anyone can add or remove them. Posters can lock important tags so others can’t delete them. Tap a tag to narrow the list down to works that share it.",
-      "communityPage.advanced.follow.title": "Follows and reposts",
+      "communityPage.advanced.follow.title": "Follows and recommendations",
       "communityPage.advanced.follow.body":
-        "You can follow the creators you like. Switch to the \"Following\" tab to catch up on just their new work. You can share other people’s work with \"Repost\", and when someone you follow reposts a work it appears in your Following tab too, labeled \"Reposted by …\". Only you can view the lists of users you follow, your followers, and works you have bookmarked. Other users see only your following and follower counts. Following, bookmarking, or reposting does not send the other user an individual notification about that action.",
+        "You can follow the creators you like. Switch to the \"Following\" tab to catch up on just their new work. You can share other people’s work with \"Recommend\", and when someone you follow recommends a work it appears in your Following tab too, labeled \"Recommended by …\". Only you can view the lists of users you follow, your followers, and works you have bookmarked. Other users see only your following and follower counts. Following, bookmarking, or recommending does not send the other user an individual notification about that action.",
       "communityPage.advanced.preview.title": "Floating preview & work details",
       "communityPage.advanced.preview.body":
         'Tapping a work card doesn’t jump straight to another screen. A small preview window appears in the corner, letting the video keep playing while you browse elsewhere. Drag it around or resize it freely. Tap "Details" to see the full work-detail screen with post date, author, tags, and bookmark count.',
@@ -159,7 +159,7 @@
       "img.plazaRanking": "/assets/images/app-captures/plaza-ranking-en.webp",
       "img.plazaRankingPc": "/assets/images/app-captures/plaza-ranking-pc-en.webp",
       "communityPage.screens.following.title": "Following",
-      "communityPage.screens.following.body": "Catch up on new works by creators you follow, and works they have reposted, all in one place.",
+      "communityPage.screens.following.body": "Catch up on new works by creators you follow, and works they have recommended, all in one place.",
       "img.plazaFollowing": "/assets/images/app-captures/plaza-following-en.webp",
       "img.plazaFollowingPc": "/assets/images/app-captures/plaza-following-pc-en.webp",
       "communityPage.screens.search.title": "Search",
@@ -192,7 +192,7 @@
       "communityPage.lead":
         "可发现使用 NIARIM 制作的作品的社区功能。浏览无需登录，任何人都能轻松享受。",
       "communityPage.tabs.overall": "累计",
-      "communityPage.tabs.reposts": "转发",
+      "communityPage.tabs.reposts": "推荐",
       "communityPage.tabs.yearly": "年度",
       "communityPage.tabs.monthly": "月度",
       "communityPage.tabs.weekly": "周度",
@@ -222,9 +222,9 @@
       "communityPage.advanced.tags.title": "大家一起维护的标签",
       "communityPage.advanced.tags.body":
         "标签不仅限于投稿者，任何人都可以添加或删除。投稿者可以锁定重要标签，防止他人删除。点击标签即可只筛选出带有该标签的作品。",
-      "communityPage.advanced.follow.title": "关注与转发",
+      "communityPage.advanced.follow.title": "关注与推荐",
       "communityPage.advanced.follow.body":
-        "可以关注喜欢的作者。切换到“关注”标签，即可只追看该作者的新作品。他人的作品可通过“转发”介绍出去；关注的作者转发了某个作品时，该作品也会标注“○○转发”并出现在“关注”标签中。仅本人可查看关注的用户列表、粉丝列表和已收藏的作品列表。其他用户只能看到关注数和粉丝数。关注、收藏或转发时，系统不会向对方发送有关该操作的单独通知。",
+        "可以关注喜欢的作者。切换到“关注”标签，即可只追看该作者的新作品。他人的作品可通过“推荐”介绍出去；关注的作者推荐了某个作品时，该作品也会标注“○○推荐”并出现在“关注”标签中。仅本人可查看关注的用户列表、粉丝列表和已收藏的作品列表。其他用户只能看到关注数和粉丝数。关注、收藏或推荐时，系统不会向对方发送有关该操作的单独通知。",
       "communityPage.advanced.preview.title": "悬浮预览与作品详情",
       "communityPage.advanced.preview.body":
         "点击作品卡片不会立即跳转到其他界面。屏幕角落会出现一个小型预览窗口，让视频继续播放的同时可以浏览其他界面。可自由拖动、调整大小。点击“查看详情”即可看到汇总了投稿日期、投稿者、标签、收藏数等信息的作品详情页面。",
@@ -244,7 +244,7 @@
       "img.plazaRanking": "/assets/images/app-captures/plaza-ranking-zh-Hans.webp",
       "img.plazaRankingPc": "/assets/images/app-captures/plaza-ranking-pc-zh-Hans.webp",
       "communityPage.screens.following.title": "关注中",
-      "communityPage.screens.following.body": "可以集中追看关注作者的新作，以及他们转发的作品。",
+      "communityPage.screens.following.body": "可以集中追看关注作者的新作，以及他们推荐的作品。",
       "img.plazaFollowing": "/assets/images/app-captures/plaza-following-zh-Hans.webp",
       "img.plazaFollowingPc": "/assets/images/app-captures/plaza-following-pc-zh-Hans.webp",
       "communityPage.screens.search.title": "搜索",
@@ -277,7 +277,7 @@
       "communityPage.lead":
         "可發現使用 NIARIM 製作的作品的社群功能。瀏覽無需登入，任何人都能輕鬆享受。",
       "communityPage.tabs.overall": "累計",
-      "communityPage.tabs.reposts": "轉發",
+      "communityPage.tabs.reposts": "推薦",
       "communityPage.tabs.yearly": "年度",
       "communityPage.tabs.monthly": "月度",
       "communityPage.tabs.weekly": "每週",
@@ -307,9 +307,9 @@
       "communityPage.advanced.tags.title": "大家一起維護的標籤",
       "communityPage.advanced.tags.body":
         "標籤不僅限於投稿者，任何人都可以新增或刪除。投稿者可以鎖定重要標籤，防止其他人刪除。點擊標籤即可只篩選出帶有該標籤的作品。",
-      "communityPage.advanced.follow.title": "追蹤與轉發",
+      "communityPage.advanced.follow.title": "追蹤與推薦",
       "communityPage.advanced.follow.body":
-        "可以追蹤喜歡的作者。切換到「追蹤中」分頁，即可只追看該作者的新作品。他人的作品可透過「轉發」介紹出去；追蹤的作者轉發了某個作品時，該作品也會標註「○○轉發」並出現在「追蹤中」分頁中。僅本人可查看追蹤的使用者清單、粉絲清單與已收藏的作品清單。其他使用者僅能看到追蹤數與粉絲數。追蹤、收藏或轉發時，系統不會向對方傳送有關該操作的個別通知。",
+        "可以追蹤喜歡的作者。切換到「追蹤中」分頁，即可只追看該作者的新作品。他人的作品可透過「推薦」介紹出去；追蹤的作者推薦了某個作品時，該作品也會標註「○○推薦」並出現在「追蹤中」分頁中。僅本人可查看追蹤的使用者清單、粉絲清單與已收藏的作品清單。其他使用者僅能看到追蹤數與粉絲數。追蹤、收藏或推薦時，系統不會向對方傳送有關該操作的個別通知。",
       "communityPage.advanced.preview.title": "浮動預覽與作品詳情",
       "communityPage.advanced.preview.body":
         "點擊作品卡片不會立即跳轉到其他畫面。螢幕角落會出現一個小型預覽視窗，讓影片繼續播放的同時可以瀏覽其他畫面。可自由拖曳、調整大小。點擊「查看詳情」即可看到彙整了投稿日期、投稿者、標籤、收藏數等資訊的作品詳情畫面。",
@@ -329,7 +329,7 @@
       "img.plazaRanking": "/assets/images/app-captures/plaza-ranking-zh-Hant.webp",
       "img.plazaRankingPc": "/assets/images/app-captures/plaza-ranking-pc-zh-Hant.webp",
       "communityPage.screens.following.title": "追蹤中",
-      "communityPage.screens.following.body": "可以集中追看追蹤作者的新作，以及他們轉發的作品。",
+      "communityPage.screens.following.body": "可以集中追看追蹤作者的新作，以及他們推薦的作品。",
       "img.plazaFollowing": "/assets/images/app-captures/plaza-following-zh-Hant.webp",
       "img.plazaFollowingPc": "/assets/images/app-captures/plaza-following-pc-zh-Hant.webp",
       "communityPage.screens.search.title": "搜尋",
@@ -362,7 +362,7 @@
       "communityPage.lead":
         "NIARIM으로 제작된 작품을 발견할 수 있는 커뮤니티 기능입니다. 열람은 로그인 없이 가능해 누구나 부담 없이 즐길 수 있습니다.",
       "communityPage.tabs.overall": "누적",
-      "communityPage.tabs.reposts": "리포스트",
+      "communityPage.tabs.reposts": "추천",
       "communityPage.tabs.yearly": "연간",
       "communityPage.tabs.monthly": "월간",
       "communityPage.tabs.weekly": "주간",
@@ -392,9 +392,9 @@
       "communityPage.advanced.tags.title": "모두가 함께 가꾸는 태그",
       "communityPage.advanced.tags.body":
         "태그는 게시자뿐만 아니라 누구나 추가·삭제할 수 있습니다. 게시자는 중요한 태그를 잠가 다른 사람이 삭제하지 못하게 할 수도 있습니다. 태그를 탭하면 해당 태그를 가진 작품만 좁혀서 찾을 수 있습니다.",
-      "communityPage.advanced.follow.title": "팔로우와 리포스트",
+      "communityPage.advanced.follow.title": "팔로우와 추천",
       "communityPage.advanced.follow.body":
-        "마음에 드는 작가를 팔로우할 수 있습니다. “팔로잉” 탭으로 전환하면 그 작가의 새 작품만 모아서 볼 수 있습니다. 다른 사람의 작품은 “리포스트”로 소개할 수 있으며, 팔로우 중인 작가가 어떤 작품을 리포스트하면 그 작품도 “○○님이 리포스트”로 표시되어 “팔로잉” 탭에 함께 나타납니다. 팔로잉 목록, 팔로워 목록, 북마크한 작품 목록은 본인만 볼 수 있습니다. 다른 사용자에게는 팔로잉 수와 팔로워 수만 표시합니다. 팔로우, 북마크 또는 리포스트를 해도 상대방에게 해당 작업에 대한 개별 알림이 전송되지 않습니다.",
+        "마음에 드는 작가를 팔로우할 수 있습니다. “팔로잉” 탭으로 전환하면 그 작가의 새 작품만 모아서 볼 수 있습니다. 다른 사람의 작품은 “추천”로 소개할 수 있으며, 팔로우 중인 작가가 어떤 작품을 추천하면 그 작품도 “○○님이 추천”로 표시되어 “팔로잉” 탭에 함께 나타납니다. 팔로잉 목록, 팔로워 목록, 북마크한 작품 목록은 본인만 볼 수 있습니다. 다른 사용자에게는 팔로잉 수와 팔로워 수만 표시합니다. 팔로우, 북마크 또는 추천을 해도 상대방에게 해당 작업에 대한 개별 알림이 전송되지 않습니다.",
       "communityPage.advanced.preview.title": "플로팅 미리보기·작품 상세",
       "communityPage.advanced.preview.body":
         "작품 카드를 탭해도 바로 다른 화면으로 전환되지 않습니다. 화면 구석에 작은 미리보기 창이 표시되어, 영상을 재생한 채로 다른 화면을 둘러볼 수 있습니다. 드래그로 이동하거나 자유롭게 크기를 조절할 수 있습니다. “상세보기”를 탭하면 게시일·작가·태그·북마크 수 등을 정리한 작품 상세 화면을 확인할 수 있습니다.",
@@ -414,7 +414,7 @@
       "img.plazaRanking": "/assets/images/app-captures/plaza-ranking-ko.webp",
       "img.plazaRankingPc": "/assets/images/app-captures/plaza-ranking-pc-ko.webp",
       "communityPage.screens.following.title": "팔로우 중",
-      "communityPage.screens.following.body": "팔로우한 작가의 신작과 그 작가가 리포스트한 작품을 한곳에서 따라갈 수 있습니다.",
+      "communityPage.screens.following.body": "팔로우한 작가의 신작과 그 작가가 추천한 작품을 한곳에서 따라갈 수 있습니다.",
       "img.plazaFollowing": "/assets/images/app-captures/plaza-following-ko.webp",
       "img.plazaFollowingPc": "/assets/images/app-captures/plaza-following-pc-ko.webp",
       "communityPage.screens.search.title": "검색",
@@ -447,7 +447,7 @@
       "communityPage.lead":
         "Une fonctionnalité communautaire pour découvrir les œuvres créées avec NIARIM. La consultation ne nécessite aucune connexion, pour que chacun en profite facilement.",
       "communityPage.tabs.overall": "Total",
-      "communityPage.tabs.reposts": "Repartages",
+      "communityPage.tabs.reposts": "Recommandations",
       "communityPage.tabs.yearly": "Annuel",
       "communityPage.tabs.monthly": "Mensuel",
       "communityPage.tabs.weekly": "Hebdo",
@@ -479,9 +479,9 @@
         "Des tags entretenus par tout le monde",
       "communityPage.advanced.tags.body":
         "Les tags ne sont pas réservés à l’auteur : tout le monde peut en ajouter ou en supprimer. L’auteur peut verrouiller les tags importants pour empêcher les autres de les supprimer. Touchez un tag pour ne voir que les œuvres qui le partagent.",
-      "communityPage.advanced.follow.title": "Abonnements et repartages",
+      "communityPage.advanced.follow.title": "Abonnements et recommandations",
       "communityPage.advanced.follow.body":
-        "Vous pouvez suivre les auteurs qui vous plaisent. L’onglet « Abonnements » ne montre alors que leurs nouveautés. « Repartager » permet de faire découvrir l’œuvre d’un autre : lorsqu’un auteur que vous suivez repartage une œuvre, celle-ci apparaît aussi dans votre onglet Abonnements, avec la mention « Repartagé par … ». Vous seul pouvez consulter les listes des personnes que vous suivez, de vos abonnés et des œuvres que vous avez mises en favori. Les autres utilisateurs ne voient que le nombre d’abonnements et d’abonnés. Suivre une personne, mettre une œuvre en favori ou la repartager ne déclenche aucune notification individuelle à l’autre utilisateur concernant cette action.",
+        "Vous pouvez suivre les auteurs qui vous plaisent. L’onglet « Abonnements » ne montre alors que leurs nouveautés. « Recommander » permet de faire découvrir l’œuvre d’un autre : lorsqu’un auteur que vous suivez recommande une œuvre, celle-ci apparaît aussi dans votre onglet Abonnements, avec la mention « Recommandé par … ». Vous seul pouvez consulter les listes des personnes que vous suivez, de vos abonnés et des œuvres que vous avez mises en favori. Les autres utilisateurs ne voient que le nombre d’abonnements et d’abonnés. Suivre une personne, mettre une œuvre en favori ou la recommander ne déclenche aucune notification individuelle à l’autre utilisateur concernant cette action.",
       "communityPage.advanced.preview.title":
         "Aperçu flottant et détails de l’œuvre",
       "communityPage.advanced.preview.body":
@@ -502,7 +502,7 @@
       "img.plazaRanking": "/assets/images/app-captures/plaza-ranking-fr.webp",
       "img.plazaRankingPc": "/assets/images/app-captures/plaza-ranking-pc-fr.webp",
       "communityPage.screens.following.title": "Abonnements",
-      "communityPage.screens.following.body": "Suivez au même endroit les nouveautés des créateurs que vous suivez et les œuvres qu’ils ont repartagées.",
+      "communityPage.screens.following.body": "Suivez au même endroit les nouveautés des créateurs que vous suivez et les œuvres qu’ils ont recommandées.",
       "img.plazaFollowing": "/assets/images/app-captures/plaza-following-fr.webp",
       "img.plazaFollowingPc": "/assets/images/app-captures/plaza-following-pc-fr.webp",
       "communityPage.screens.search.title": "Recherche",
@@ -535,7 +535,7 @@
       "communityPage.lead":
         "Una función de comunidad para descubrir obras creadas con NIARIM. Consultar no requiere iniciar sesión, así que cualquiera puede disfrutarlo con facilidad.",
       "communityPage.tabs.overall": "Total",
-      "communityPage.tabs.reposts": "Republicaciones",
+      "communityPage.tabs.reposts": "Recomendaciones",
       "communityPage.tabs.yearly": "Anual",
       "communityPage.tabs.monthly": "Mensual",
       "communityPage.tabs.weekly": "Semanal",
@@ -565,9 +565,9 @@
       "communityPage.advanced.tags.title": "Etiquetas que todos pueden cuidar",
       "communityPage.advanced.tags.body":
         "Las etiquetas no son solo cosa del autor: cualquiera puede añadirlas o eliminarlas. El autor puede bloquear las etiquetas importantes para que otros no puedan borrarlas. Toca una etiqueta para filtrar solo las obras que la comparten.",
-      "communityPage.advanced.follow.title": "Seguimientos y republicaciones",
+      "communityPage.advanced.follow.title": "Seguimientos y recomendaciones",
       "communityPage.advanced.follow.body":
-        "Puedes seguir a los autores que te gusten. En la pestaña «Siguiendo» verás solo sus novedades. Con «Republicar» puedes dar a conocer la obra de otra persona: si un autor al que sigues republica una obra, esta también aparece en tu pestaña Siguiendo con la nota «Republicado por…». Solo tú puedes ver las listas de usuarios a los que sigues, de tus seguidores y de obras que has guardado. Los demás usuarios solo ven las cifras de seguidos y seguidores. Seguir, guardar o republicar no envía al otro usuario una notificación individual sobre esa acción.",
+        "Puedes seguir a los autores que te gusten. En la pestaña «Siguiendo» verás solo sus novedades. Con «Recomendar» puedes dar a conocer la obra de otra persona: si un autor al que sigues recomienda una obra, esta también aparece en tu pestaña Siguiendo con la nota «Recomendado por…». Solo tú puedes ver las listas de usuarios a los que sigues, de tus seguidores y de obras que has guardado. Los demás usuarios solo ven las cifras de seguidos y seguidores. Seguir, guardar o recomendar no envía al otro usuario una notificación individual sobre esa acción.",
       "communityPage.advanced.preview.title":
         "Vista previa flotante y detalles de la obra",
       "communityPage.advanced.preview.body":
@@ -588,7 +588,7 @@
       "img.plazaRanking": "/assets/images/app-captures/plaza-ranking-es.webp",
       "img.plazaRankingPc": "/assets/images/app-captures/plaza-ranking-pc-es.webp",
       "communityPage.screens.following.title": "Siguiendo",
-      "communityPage.screens.following.body": "Sigue en un solo lugar las novedades de los creadores que sigues y las obras que han republicado.",
+      "communityPage.screens.following.body": "Sigue en un solo lugar las novedades de los creadores que sigues y las obras que han recomendado.",
       "img.plazaFollowing": "/assets/images/app-captures/plaza-following-es.webp",
       "img.plazaFollowingPc": "/assets/images/app-captures/plaza-following-pc-es.webp",
       "communityPage.screens.search.title": "Buscar",

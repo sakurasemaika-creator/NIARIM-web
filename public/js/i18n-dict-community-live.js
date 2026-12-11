@@ -9,8 +9,8 @@
     "communityLive.side.showLandscape": "横画面の作品を見る",
     "communityLive.side.showPortrait": "縦画面の作品を見る",
     "communityLive.loading": "作品を読み込んでいます。",
-    "communityPage.ranking.note": "NIARIMアプリと同じ公開データを使い、日間・週間・月間・年間・累計のブックマークランキングと、累計リポストランキングを表示します。",
-    "narrative.community.3.body": "ランキングは、その期間に新しく付いたブックマークの数で順位が決まります。デイリーは日本時間の0時から24時、週間は月曜0時から日曜24時、月間は1日0時から月末24時、年間は1月1日0時から12月31日24時までです。期間中はブックマークが付くたびに順位が入れ替わり、期間が終わった時点の順位で確定します。ミッションの判定も、この確定した順位で行います。累計は全期間のブックマーク数の合計で、リポスト数は累計のみです。",
+    "communityPage.ranking.note": "NIARIMアプリと同じ公開データを使い、日間・週間・月間・年間・累計のブックマークランキングと、累計おすすめランキングを表示します。",
+    "narrative.community.3.body": "ランキングは、その期間に新しく付いたブックマークの数で順位が決まります。デイリーは日本時間の0時から24時、週間は月曜0時から日曜24時、月間は1日0時から月末24時、年間は1月1日0時から12月31日24時までです。期間中はブックマークが付くたびに順位が入れ替わり、期間が終わった時点の順位で確定します。ミッションの判定も、この確定した順位で行います。累計は全期間のブックマーク数の合計で、おすすめの数は累計のみです。",
   },
   "en": {
     "communityLive.side.title": "Screen orientation",
@@ -21,8 +21,8 @@
     "communityLive.side.showLandscape": "See landscape works",
     "communityLive.side.showPortrait": "See portrait works",
     "communityLive.loading": "Loading published works...",
-    "communityPage.ranking.note": "Using the same public data as the NIARIM app, this page shows bookmark rankings (daily, weekly, monthly, yearly and all-time) plus an all-time repost ranking.",
-    "narrative.community.3.body": "Rankings are based on the number of new bookmarks added during each period. Daily runs from 00:00 to 24:00 Japan time, weekly from Monday 00:00 to Sunday 24:00, monthly from 00:00 on the 1st to 24:00 on the last day of the month, and yearly from 00:00 on January 1 to 24:00 on December 31. Rankings update in real time as bookmarks are added, and are finalized at the end of each period. Missions are judged using these finalized rankings. All-time is the total number of bookmarks ever received, and reposts are counted all-time only.",
+    "communityPage.ranking.note": "Using the same public data as the NIARIM app, this page shows bookmark rankings (daily, weekly, monthly, yearly and all-time) plus an all-time recommendation ranking.",
+    "narrative.community.3.body": "Rankings are based on the number of new bookmarks added during each period. Daily runs from 00:00 to 24:00 Japan time, weekly from Monday 00:00 to Sunday 24:00, monthly from 00:00 on the 1st to 24:00 on the last day of the month, and yearly from 00:00 on January 1 to 24:00 on December 31. Rankings update in real time as bookmarks are added, and are finalized at the end of each period. Missions are judged using these finalized rankings. All-time is the total number of bookmarks ever received, and recommendations are counted all-time only.",
   },
   "zh-Hans": {
     "communityLive.side.title": "画面方向",
@@ -33,8 +33,8 @@
     "communityLive.side.showLandscape": "查看横屏作品",
     "communityLive.side.showPortrait": "查看竖屏作品",
     "communityLive.loading": "正在读取公开作品……",
-    "communityPage.ranking.note": "使用与 NIARIM 应用相同的公开数据，显示每日、每周、每月、每年及累计收藏排行榜，以及累计转发排行榜。",
-    "narrative.community.3.body": "排行榜按每个期间内新增的收藏数决定名次。每日为日本时间0时至24时，每周为周一0时至周日24时，每月为1日0时至月末24时，每年为1月1日0时至12月31日24时。期间内每新增一个收藏，名次都会实时变化，并在期间结束时确定最终名次。任务判定也以这一最终名次为准。累计为全部期间的收藏总数，转发数只有累计。",
+    "communityPage.ranking.note": "使用与 NIARIM 应用相同的公开数据，显示每日、每周、每月、每年及累计收藏排行榜，以及累计推荐排行榜。",
+    "narrative.community.3.body": "排行榜按每个期间内新增的收藏数决定名次。每日为日本时间0时至24时，每周为周一0时至周日24时，每月为1日0时至月末24时，每年为1月1日0时至12月31日24时。期间内每新增一个收藏，名次都会实时变化，并在期间结束时确定最终名次。任务判定也以这一最终名次为准。累计为全部期间的收藏总数，推荐数只有累计。",
   },
   "zh-Hant": {
     "communityLive.side.title": "畫面方向",
@@ -45,8 +45,8 @@
     "communityLive.side.showLandscape": "查看橫向作品",
     "communityLive.side.showPortrait": "查看直向作品",
     "communityLive.loading": "正在讀取公開作品……",
-    "communityPage.ranking.note": "使用與 NIARIM 應用相同的公開資料，顯示每日、每週、每月、每年及累計收藏排行榜，以及累計轉發排行榜。",
-    "narrative.community.3.body": "排行榜依每個期間內新增的書籤數決定名次。每日為日本時間0時至24時，每週為週一0時至週日24時，每月為1日0時至月末24時，每年為1月1日0時至12月31日24時。期間內每新增一個書籤，名次都會即時變化，並在期間結束時確定最終名次。任務判定也以這一最終名次為準。累計為全部期間的書籤總數，轉發數只有累計。",
+    "communityPage.ranking.note": "使用與 NIARIM 應用相同的公開資料，顯示每日、每週、每月、每年及累計收藏排行榜，以及累計推薦排行榜。",
+    "narrative.community.3.body": "排行榜依每個期間內新增的書籤數決定名次。每日為日本時間0時至24時，每週為週一0時至週日24時，每月為1日0時至月末24時，每年為1月1日0時至12月31日24時。期間內每新增一個書籤，名次都會即時變化，並在期間結束時確定最終名次。任務判定也以這一最終名次為準。累計為全部期間的書籤總數，推薦數只有累計。",
   },
   "ko": {
     "communityLive.side.title": "화면 방향",
@@ -57,8 +57,8 @@
     "communityLive.side.showLandscape": "가로 화면 작품 보기",
     "communityLive.side.showPortrait": "세로 화면 작품 보기",
     "communityLive.loading": "공개 작품을 불러오는 중...",
-    "communityPage.ranking.note": "NIARIM 앱과 동일한 공개 데이터를 사용해 일간·주간·월간·연간·누적 북마크 랭킹과 누적 리포스트 랭킹을 표시합니다.",
-    "narrative.community.3.body": "랭킹은 각 기간에 새로 받은 북마크 수로 순위가 정해집니다. 데일리는 일본 시간 0시부터 24시, 주간은 월요일 0시부터 일요일 24시, 월간은 1일 0시부터 말일 24시, 연간은 1월 1일 0시부터 12월 31일 24시까지입니다. 기간 중에는 북마크가 추가될 때마다 순위가 바뀌고, 기간이 끝나는 시점의 순위로 확정됩니다. 미션 판정도 이 확정된 순위로 합니다. 누적은 전체 기간의 북마크 수 합계이며, 리포스트 수는 누적만 있습니다.",
+    "communityPage.ranking.note": "NIARIM 앱과 동일한 공개 데이터를 사용해 일간·주간·월간·연간·누적 북마크 랭킹과 누적 추천 랭킹을 표시합니다.",
+    "narrative.community.3.body": "랭킹은 각 기간에 새로 받은 북마크 수로 순위가 정해집니다. 데일리는 일본 시간 0시부터 24시, 주간은 월요일 0시부터 일요일 24시, 월간은 1일 0시부터 말일 24시, 연간은 1월 1일 0시부터 12월 31일 24시까지입니다. 기간 중에는 북마크가 추가될 때마다 순위가 바뀌고, 기간이 끝나는 시점의 순위로 확정됩니다. 미션 판정도 이 확정된 순위로 합니다. 누적은 전체 기간의 북마크 수 합계이며, 추천 수는 누적만 있습니다.",
   },
   "fr": {
     "communityLive.side.title": "Orientation de l’écran",
@@ -69,8 +69,8 @@
     "communityLive.side.showLandscape": "Voir les œuvres horizontales",
     "communityLive.side.showPortrait": "Voir les œuvres verticales",
     "communityLive.loading": "Chargement des œuvres publiques…",
-    "communityPage.ranking.note": "Cette page utilise les mêmes données publiques que l’application NIARIM : classements des favoris (quotidien, hebdomadaire, mensuel, annuel et global) et classement global des repartages.",
-    "narrative.community.3.body": "Les classements sont basés sur le nombre de nouveaux favoris ajoutés pendant chaque période. Le classement quotidien va de 00 h 00 à 24 h 00 (heure du Japon), l'hebdomadaire du lundi 00 h 00 au dimanche 24 h 00, le mensuel du 1er à 00 h 00 au dernier jour du mois à 24 h 00, et l'annuel du 1er janvier à 00 h 00 au 31 décembre à 24 h 00. Les classements évoluent en temps réel à chaque nouveau favori et sont figés à la fin de chaque période. Les missions sont jugées sur ces classements finaux. Le total cumule tous les favoris reçus, et les reposts ne sont comptés qu'en total.",
+    "communityPage.ranking.note": "Cette page utilise les mêmes données publiques que l’application NIARIM : classements des favoris (quotidien, hebdomadaire, mensuel, annuel et global) et classement global des recommandations.",
+    "narrative.community.3.body": "Les classements sont basés sur le nombre de nouveaux favoris ajoutés pendant chaque période. Le classement quotidien va de 00 h 00 à 24 h 00 (heure du Japon), l'hebdomadaire du lundi 00 h 00 au dimanche 24 h 00, le mensuel du 1er à 00 h 00 au dernier jour du mois à 24 h 00, et l'annuel du 1er janvier à 00 h 00 au 31 décembre à 24 h 00. Les classements évoluent en temps réel à chaque nouveau favori et sont figés à la fin de chaque période. Les missions sont jugées sur ces classements finaux. Le total cumule tous les favoris reçus, et les recommandations ne sont comptés qu'en total.",
   },
   "es": {
     "communityLive.side.title": "Orientación de la pantalla",
@@ -81,7 +81,7 @@
     "communityLive.side.showLandscape": "Ver obras horizontales",
     "communityLive.side.showPortrait": "Ver obras verticales",
     "communityLive.loading": "Cargando obras públicas…",
-    "communityPage.ranking.note": "Esta página usa los mismos datos públicos que la app de NIARIM: rankings de marcadores (diario, semanal, mensual, anual y total), además de un ranking total de republicaciones.",
-    "narrative.community.3.body": "Las clasificaciones se basan en el número de marcadores nuevos añadidos en cada periodo. La diaria va de 00:00 a 24:00 (hora de Japón), la semanal del lunes 00:00 al domingo 24:00, la mensual del día 1 a las 00:00 al último día del mes a las 24:00, y la anual del 1 de enero a las 00:00 al 31 de diciembre a las 24:00. Las clasificaciones cambian en tiempo real con cada marcador nuevo y se fijan al final de cada periodo. Las misiones se juzgan con estas clasificaciones finales. El total suma todos los marcadores recibidos, y las republicaciones solo se cuentan en el total.",
+    "communityPage.ranking.note": "Esta página usa los mismos datos públicos que la app de NIARIM: rankings de marcadores (diario, semanal, mensual, anual y total), además de un ranking total de recomendaciones.",
+    "narrative.community.3.body": "Las clasificaciones se basan en el número de marcadores nuevos añadidos en cada periodo. La diaria va de 00:00 a 24:00 (hora de Japón), la semanal del lunes 00:00 al domingo 24:00, la mensual del día 1 a las 00:00 al último día del mes a las 24:00, y la anual del 1 de enero a las 00:00 al 31 de diciembre a las 24:00. Las clasificaciones cambian en tiempo real con cada marcador nuevo y se fijan al final de cada periodo. Las misiones se juzgan con estas clasificaciones finales. El total suma todos los marcadores recibidos, y las recomendaciones solo se cuentan en el total.",
   }
 }; var dict=window.NIARIM_I18N_DICT||(window.NIARIM_I18N_DICT={}); Object.keys(translations).forEach(function(locale){dict[locale]=Object.assign(dict[locale]||{},translations[locale]);});})();
