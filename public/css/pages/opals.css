@@ -315,7 +315,11 @@ table {
 }
 
 #main .coins-accordion-content p {
-  max-width: var(--measure-text);
+  /* The accordion sheet spans the full container width and its milestone
+     grid does too, so capping these paragraphs at the body-text measure
+     (about 511px in Japanese) left them wrapping at less than half the
+     sheet width. Let them use the sheet width like the grid below. */
+  max-width: none;
   margin: 0;
   color: var(--ink-2);
   font: 400 var(--fs-body) / 1.85 var(--font-sans);
