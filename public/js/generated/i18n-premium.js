@@ -71,7 +71,7 @@
       "narrative.premium.2.body":
         "NIARIMのエンドマークは、MP4・WebM・AVIの本編末尾に付く5秒のロゴです。エンドマーク特典が有効な間は、作品ごとに表示を切り替えられます。期限後も作品の設定は保存されます。GIFには付きません。",
       "premiumPage.start.step1":
-        "ホーム画面のハンバーガーメニュー（三本線）から「契約状態」を開き、「プレミアム会員について詳しく見る」を選びます。プレミアムの機能を選んだときに表示される「プレミアム会員の詳細を見る」からも開けます。",
+        "ホーム画面の「契約状態」を開き、「プレミアム会員について詳しく見る」を選びます。プレミアムの機能を選んだときに表示される「プレミアム会員の詳細を見る」からも開けます。",
       "premiumPage.start.step2":
         "「月額プラン」か「年額プラン」を選びます。購入には、Googleアカウントでのログインが必要です。",
       "premiumPage.start.step3":
@@ -188,7 +188,7 @@
       "narrative.premium.2.body":
         "The NIARIM end mark is a five-second logo appended to MP4, WebM, and AVI exports. While the benefit is active, you can show or hide it per project. Project preferences are kept after expiry. GIFs do not include it.",
       "premiumPage.start.step1":
-        "In the app, open “Membership status” from the hamburger menu (three lines) on Home and choose “Learn about Premium”. You can also get there from “Learn about Premium membership”, shown when you choose a Premium feature.",
+        "In the app, open “Membership status” on Home and choose “Learn about Premium”. You can also get there from “Learn about Premium membership”, shown when you choose a Premium feature.",
       "premiumPage.start.step2":
         "Choose the “Monthly Plan” or the “Yearly Plan”. Purchasing requires signing in with your Google account.",
       "premiumPage.start.step3":
@@ -303,7 +303,7 @@
       "narrative.premium.2.body":
         "NIARIM 片尾标记是 MP4、WebM 和 AVI 末尾的 5 秒标志。片尾标记权益有效时可按作品切换显示。到期后仍保留设置。GIF 不添加片尾标记。",
       "premiumPage.start.step1":
-        "在应用主页的汉堡菜单（三条横线）中打开“会员状态”，选择“了解 Premium 会员”。选择 Premium 功能时显示的“了解 Premium 会员详情”也可以打开。",
+        "在应用主页打开“会员状态”，选择“了解 Premium 会员”。选择 Premium 功能时显示的“了解 Premium 会员详情”也可以打开。",
       "premiumPage.start.step2":
         "选择“月付套餐”或“年付套餐”。购买需要使用Google账号登录。",
       "premiumPage.start.step3":
@@ -417,7 +417,7 @@
       "narrative.premium.2.body":
         "NIARIM 片尾標記是 MP4、WebM 和 AVI 末尾的 5 秒標誌。片尾標記權益有效時，可依作品切換顯示。到期後仍保留作品的設定。GIF 不會加上片尾標記。",
       "premiumPage.start.step1":
-        "在應用程式首頁的漢堡選單（三條橫線）中開啟「會員狀態」，選擇「了解 Premium 會員」。選擇 Premium 功能時顯示的「了解 Premium 會員詳情」也可以開啟。",
+        "在應用程式首頁開啟「會員狀態」，選擇「了解 Premium 會員」。選擇 Premium 功能時顯示的「了解 Premium 會員詳情」也可以開啟。",
       "premiumPage.start.step2":
         "選擇「月繳方案」或「年繳方案」。購買需要使用Google帳戶登入。",
       "premiumPage.start.step3":
@@ -534,7 +534,7 @@
       "narrative.premium.2.body":
         "NIARIM 엔드마크는 MP4, WebM, AVI 본편 끝에 붙는 5초 로고입니다. 엔드마크 혜택이 유효한 동안에는 작품별로 표시 여부를 바꿀 수 있습니다. 만료 후에도 작품의 설정은 저장되며, GIF에는 붙지 않습니다.",
       "premiumPage.start.step1":
-        "앱 홈 화면의 햄버거 메뉴(줄 세 개)에서 “계약 상태”를 열고 “프리미엄 회원 자세히 보기”를 선택합니다. 프리미엄 기능을 선택했을 때 표시되는 같은 이름의 버튼에서도 열 수 있습니다.",
+        "앱 홈 화면에서 “계약 상태”를 열고 “프리미엄 회원 자세히 보기”를 선택합니다. 프리미엄 기능을 선택했을 때 표시되는 같은 이름의 버튼에서도 열 수 있습니다.",
       "premiumPage.start.step2":
         "“월간 플랜” 또는 “연간 플랜”을 선택합니다. 구매하려면 Google 계정으로 로그인해야 합니다.",
       "premiumPage.start.step3":
@@ -655,7 +655,7 @@
       "narrative.premium.2.body":
         "La marque de fin NIARIM est un logo de cinq secondes ajouté à la fin des exports MP4, WebM et AVI. Tant que l’avantage de la marque de fin est actif, vous pouvez l’afficher ou la masquer pour chaque projet. Le réglage du projet est conservé après expiration. Elle n’est pas ajoutée aux GIF.",
       "premiumPage.start.step1":
-        "Dans l’application, ouvrez « Statut d’adhésion » depuis le menu hamburger (trois traits) de l’accueil, puis choisissez « Découvrir Premium ». Vous pouvez aussi passer par « En savoir plus sur l’abonnement Premium », affiché lorsque vous choisissez une fonctionnalité Premium.",
+        "Dans l’application, ouvrez « Statut d’adhésion » depuis l’accueil, puis choisissez « Découvrir Premium ». Vous pouvez aussi passer par « En savoir plus sur l’abonnement Premium », affiché lorsque vous choisissez une fonctionnalité Premium.",
       "premiumPage.start.step2":
         "Choisissez la « Formule mensuelle » ou la « Formule annuelle ». L’achat nécessite de vous connecter avec votre compte Google.",
       "premiumPage.start.step3":
@@ -779,7 +779,7 @@
       "narrative.premium.2.body":
         "La marca final de NIARIM dura cinco segundos y se añade a MP4, WebM y AVI. Mientras la ventaja de la marca final esté activa, puedes mostrarla u ocultarla por proyecto. El ajuste se conserva al caducar. Los GIF no la incluyen.",
       "premiumPage.start.step1":
-        "En la app, abre «Estado de membresía» desde el menú hamburguesa (tres líneas) de Inicio y elige «Conocer Premium». También puedes llegar desde «Más información sobre la suscripción Premium», que aparece al elegir una función Premium.",
+        "En la app, abre «Estado de membresía» desde Inicio y elige «Conocer Premium». También puedes llegar desde «Más información sobre la suscripción Premium», que aparece al elegir una función Premium.",
       "premiumPage.start.step2":
         "Elige el «Plan mensual» o el «Plan anual». Para comprar, debes iniciar sesión con tu cuenta de Google.",
       "premiumPage.start.step3":

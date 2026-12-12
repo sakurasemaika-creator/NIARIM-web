@@ -4269,3 +4269,14 @@ a {
 :root:is(:lang(zh-Hans), :lang(zh-Hant)) :is(.btn, .main-nav a) {
   word-break: keep-all !important;
 }
+
+/* 2026-12-13 design audit: the giant "404" was brand pink #ff5c7a on
+   white (2.97:1, just under the 3:1 large-text minimum). A deeper shade
+   of the same hue clears it; pink buttons keep the decided colour. */
+.error-page .eyebrow {
+  color: #d93a5f;
+}
+.skip-link:focus-visible {
+  outline: 3px solid #b8264a;
+  outline-offset: 2px;
+}

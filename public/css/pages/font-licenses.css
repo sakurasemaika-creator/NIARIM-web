@@ -3291,3 +3291,15 @@ a {
 :root:is(:lang(zh-Hans), :lang(zh-Hant)) :is(.btn, .main-nav a) {
   word-break: keep-all !important;
 }
+
+/* 2026-12-13 design audit: the licence text is preformatted at ~55
+   characters, so it hugged the left half of its full-width card and left
+   the right half empty. Shrink the card to the text measure, centre it, and set it a
+   step larger for reading. */
+.font-license-document pre {
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+  font-size: 0.9rem;
+  line-height: 1.75;
+}

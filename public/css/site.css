@@ -5566,3 +5566,11 @@ html body .site-footer::before {
 #main .support-next p {
   font-size: var(--fs-body);
 }
+
+/* 2026-12-13 design audit: the skip link's focus outline was the generic
+   28%-alpha pink ring, nearly invisible on the paper background. The
+   first Tab stop gets the same solid pencil ink as the nav links. */
+.skip-link:focus-visible {
+  outline: 3px solid #b8264a;
+  outline-offset: 2px;
+}

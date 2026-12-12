@@ -3653,3 +3653,50 @@ body:has(.capture-viewer[open]) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* ---- 2026-12-13 design audit: app-screen gallery ---- */
+/* The gallery card held the two device labels in the same nowrap flex row
+   as the captures. The labels cannot shrink, so the captures did: at
+   1440px the phone shot rendered 29x52px and the PC shot 70x44px inside
+   a ~380px card, leaving the card mostly empty. A two-column grid puts
+   each label under its own capture, so the captures take the full card
+   width at the intended 26:62 ratio. */
+#main #nr-gallery .nr-gallery-visual .nr-duo {
+  display: grid !important;
+  grid-template-columns: minmax(0, 26fr) minmax(0, 62fr);
+  grid-template-rows: auto auto;
+  column-gap: 14px !important;
+  row-gap: 8px !important;
+  align-items: end !important;
+}
+#main #nr-gallery .nr-gallery-visual .nr-duo > .nr-shot:not(.nr-shot--pc) {
+  grid-column: 1;
+  grid-row: 1;
+  width: 100% !important;
+  max-width: 110px;
+  justify-self: center;
+}
+#main #nr-gallery .nr-gallery-visual .nr-duo > .nr-shot--pc {
+  grid-column: 2;
+  grid-row: 1;
+  width: 100% !important;
+  max-width: 260px;
+  justify-self: center;
+}
+#main #nr-gallery .nr-gallery-visual .nr-duo > .nr-device-label {
+  grid-row: 2;
+  text-align: center;
+  font-size: 0.72rem;
+}
+#main #nr-gallery .nr-gallery-visual .nr-duo > .nr-device-label--sp {
+  grid-column: 1;
+}
+#main #nr-gallery .nr-gallery-visual .nr-duo > .nr-device-label--pc {
+  grid-column: 2;
+}
+
+/* 2026-12-13 design audit: the dot-picture palette hex codes were the
+   smallest text on the site (11.5px). 12.5px keeps them quiet but legible. */
+#main .tp-color-swatches code {
+  font-size: 0.78rem;
+}

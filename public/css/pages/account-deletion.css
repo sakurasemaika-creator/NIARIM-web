@@ -2454,3 +2454,23 @@ html:lang(ja) body :is(.footer-col h2, .section-title, .feature-title) {
 :root:lang(ja) .btn {
   word-break: keep-all;
 }
+
+/* 2026-12-13 design audit: this was the only public page without a skip
+   link. Same pattern as the rest of the site (site.css is not loaded here). */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 200;
+  background: #28242c;
+  color: #fff;
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+}
+.skip-link:focus {
+  top: 16px;
+}
+.skip-link:focus-visible {
+  outline: 3px solid #b8264a;
+  outline-offset: 2px;
+}

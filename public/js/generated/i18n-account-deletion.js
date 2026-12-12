@@ -5,6 +5,7 @@
   var B = {
     ja: {
       "accountDeletion.title": "NIARIMアカウントを削除",
+      "a11y.skipToMain": "本文へスキップ",
       "accountDeletion.warning":
         "削除したアカウントと関連データは復元できません。",
       "accountDeletion.removed": "削除されるデータ",
@@ -41,6 +42,7 @@
     },
     en: {
       "accountDeletion.title": "Delete your NIARIM account",
+      "a11y.skipToMain": "Skip to main content",
       "accountDeletion.warning":
         "You can’t recover your account or its associated data after deletion.",
       "accountDeletion.removed": "Data that will be deleted",
@@ -78,6 +80,7 @@
     },
     "zh-Hans": {
       "accountDeletion.title": "删除 NIARIM 账号",
+      "a11y.skipToMain": "跳至主要内容",
       "accountDeletion.warning": "账号及相关数据删除后无法恢复。",
       "accountDeletion.removed": "将删除的数据",
       "accountDeletion.profile":
@@ -108,6 +111,7 @@
     },
     "zh-Hant": {
       "accountDeletion.title": "刪除 NIARIM 帳號",
+      "a11y.skipToMain": "跳至主要內容",
       "accountDeletion.warning": "帳號及相關資料刪除後無法復原。",
       "accountDeletion.removed": "將刪除的資料",
       "accountDeletion.profile":
@@ -139,6 +143,7 @@
     },
     ko: {
       "accountDeletion.title": "NIARIM 계정 삭제",
+      "a11y.skipToMain": "본문으로 건너뛰기",
       "accountDeletion.warning":
         "삭제한 계정과 관련 데이터는 복구할 수 없습니다.",
       "accountDeletion.removed": "삭제되는 데이터",
@@ -175,6 +180,7 @@
     },
     fr: {
       "accountDeletion.title": "Supprimer votre compte NIARIM",
+      "a11y.skipToMain": "Passer au contenu principal",
       "accountDeletion.warning":
         "Après la suppression, vous ne pourrez plus récupérer votre compte ni les données associées.",
       "accountDeletion.removed": "Données supprimées",
@@ -212,6 +218,7 @@
     },
     es: {
       "accountDeletion.title": "Eliminar tu cuenta de NIARIM",
+      "a11y.skipToMain": "Saltar al contenido principal",
       "accountDeletion.warning":
         "Una vez eliminada tu cuenta, ni la cuenta ni sus datos asociados podrán recuperarse.",
       "accountDeletion.removed": "Datos que se eliminarán",

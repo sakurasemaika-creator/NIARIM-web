@@ -493,7 +493,8 @@
         "Des efforts pour garder l’application légère",
       "about.philosophy.item2.body":
         "La création d’animation a tendance à alourdir les données à mesure que le nombre d’images et de calques augmente. En plus des calques communs, de la gestion du cache et des outils de libération d’espace, nous avons aussi ajouté des réglages de performance qui permettent de choisir un préréglage de qualité — ou d’ajuster chaque paramètre individuellement — selon votre appareil, pour alléger la charge qu’il supporte. Pas besoin d’équipement particulier pour vous lancer sérieusement.",
-      "about.philosophy.item3.title": "Les outils d’édition nécessaires pour créer",
+      "about.philosophy.item3.title":
+        "Les outils d’édition nécessaires pour créer",
       "about.philosophy.item3.body":
         "Tout en restant accessible, NIARIM offre aussi la profondeur — calques, pinceaux, filtres de finition — pour celles et ceux qui veulent peaufiner leur œuvre dans le détail.",
       "about.device.title": "Environnements pris en charge",
@@ -587,7 +588,8 @@
       "about.philosophy.item2.title": "Trabajando para mantener la app ligera",
       "about.philosophy.item2.body":
         "Crear animación tiende a generar más datos a medida que aumentan los fotogramas y las capas. Además de las capas comunes, la gestión de caché y las herramientas para liberar espacio, también hemos añadido ajustes de rendimiento que te permiten elegir un preajuste de calidad, o ajustar cada opción individualmente, según tu dispositivo, para aliviar la carga que soporta. No necesitas equipo especial para empezar a crear en serio.",
-      "about.philosophy.item3.title": "Las herramientas de edición que tu obra necesita",
+      "about.philosophy.item3.title":
+        "Las herramientas de edición que tu obra necesita",
       "about.philosophy.item3.body":
         "Sin dejar de ser accesible, NIARIM también ofrece profundidad —capas, pinceles, filtros de acabado— para quienes quieran perfeccionar su obra al detalle.",
       "about.device.title": "Entornos compatibles",

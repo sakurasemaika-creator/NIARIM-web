@@ -956,3 +956,20 @@ html
 .is-fit-scaled {
   transition: none !important;
 }
+
+/* ---- 2026-12-13 design audit: price table frame ---- */
+/* The frame capped its height at 72dvh at every width, so on desktop the
+   last rows (single-item total, complete pack, saving) sat below an
+   inner scroll fold with no visible scrollbar: the table looked cut off
+   mid-row. From 900px up (where the six columns fit) the whole table now shows and the page
+   scrolls; the period row sticks under the site header instead of the
+   frame edge. Phones keep the capped frame with its frozen panes. */
+@media (min-width: 900px) {
+  #main .coins-scroll {
+    max-height: none;
+    overflow: visible;
+  }
+  #main .coins-table thead th {
+    top: var(--header-height, 72px);
+  }
+}
