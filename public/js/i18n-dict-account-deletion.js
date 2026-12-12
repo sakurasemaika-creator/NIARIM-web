@@ -31,6 +31,7 @@
         "このGoogleアカウントに紐づくNIARIMアカウントは見つかりませんでした。",
       "accountDeletion.error":
         "手続きを続けられませんでした。時間をおいてやり直してください。",
+      "accountDeletion.help.html": "アプリの設定からもアカウントを削除できます。本人確認ができない場合や手続きでお困りの場合は、<a href=\"/contact/\">お問い合わせフォーム</a>または <a href=\"mailto:support@miranima-studio.com\">support@miranima-studio.com</a> へご連絡ください。",
     },
     en: {
       "accountDeletion.title": "Delete your NIARIM account",
@@ -64,6 +65,7 @@
         "We couldn’t find a NIARIM account linked to this Google account.",
       "accountDeletion.error":
         "We couldn’t continue. Wait a moment and try again.",
+      "accountDeletion.help.html": "You can also delete your account from the app settings. If you cannot verify your identity or have trouble with the procedure, contact us via the <a href=\"/contact/\">contact form</a> or at <a href=\"mailto:support@miranima-studio.com\">support@miranima-studio.com</a>.",
     },
     "zh-Hans": {
       "accountDeletion.title": "删除 NIARIM 账号",
@@ -88,6 +90,7 @@
       "accountDeletion.complete": "你的 NIARIM 账号已删除。",
       "accountDeletion.noAccount": "未找到与此 Google 账号关联的 NIARIM 账号。",
       "accountDeletion.error": "无法继续操作。请稍后重试。",
+      "accountDeletion.help.html": "也可以从应用的设置中删除账号。如果无法验证身份或手续遇到困难，请通过<a href=\"/contact/\">联系表单</a>或 <a href=\"mailto:support@miranima-studio.com\">support@miranima-studio.com</a> 与我们联系。",
     },
     "zh-Hant": {
       "accountDeletion.title": "刪除 NIARIM 帳號",
@@ -113,6 +116,7 @@
       "accountDeletion.noAccount":
         "找不到與這個 Google 帳號連結的 NIARIM 帳號。",
       "accountDeletion.error": "無法繼續操作。請稍後再試。",
+      "accountDeletion.help.html": "也可以從應用程式的設定中刪除帳號。如果無法驗證身分或手續遇到困難，請透過<a href=\"/contact/\">聯絡表單</a>或 <a href=\"mailto:support@miranima-studio.com\">support@miranima-studio.com</a> 與我們聯絡。",
     },
     ko: {
       "accountDeletion.title": "NIARIM 계정 삭제",
@@ -143,6 +147,7 @@
         "이 Google 계정에 연결된 NIARIM 계정을 찾을 수 없습니다.",
       "accountDeletion.error":
         "진행할 수 없습니다. 잠시 후 다시 시도해 주세요.",
+      "accountDeletion.help.html": "앱 설정에서도 계정을 삭제할 수 있습니다. 본인 확인이 되지 않거나 절차에 어려움이 있으면 <a href=\"/contact/\">문의 양식</a> 또는 <a href=\"mailto:support@miranima-studio.com\">support@miranima-studio.com</a>으로 연락해 주세요.",
     },
     fr: {
       "accountDeletion.title": "Supprimer votre compte NIARIM",
@@ -176,6 +181,7 @@
         "Aucun compte NIARIM associé à ce compte Google n’a été trouvé.",
       "accountDeletion.error":
         "Impossible de continuer. Réessayez dans un instant.",
+      "accountDeletion.help.html": "Vous pouvez aussi supprimer votre compte depuis les réglages de l’application. Si vous ne pouvez pas vérifier votre identité ou si la procédure vous pose problème, contactez-nous via le <a href=\"/contact/\">formulaire de contact</a> ou à <a href=\"mailto:support@miranima-studio.com\">support@miranima-studio.com</a>.",
     },
     es: {
       "accountDeletion.title": "Eliminar tu cuenta de NIARIM",
@@ -209,6 +215,7 @@
         "No encontramos ninguna cuenta de NIARIM vinculada a esta cuenta de Google.",
       "accountDeletion.error":
         "No se pudo continuar. Espera un momento e inténtalo de nuevo.",
+      "accountDeletion.help.html": "También puedes eliminar tu cuenta desde los ajustes de la app. Si no puedes verificar tu identidad o tienes problemas con el procedimiento, contáctanos mediante el <a href=\"/contact/\">formulario de contacto</a> o en <a href=\"mailto:support@miranima-studio.com\">support@miranima-studio.com</a>.",
     },
   };
   const dict = window.NIARIM_I18N_DICT;

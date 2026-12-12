@@ -603,7 +603,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.hero.strap":
         "スマホで手描きアニメを作り、<br>動画として書き出せるアプリです。",
       "refresh.hero.lead":
-        "描画、フレーム編集、音声編集、動画の書き出しは無料で使えます。画面の広い端末では、パネルを並べて使えるPCモードに自動で切り替わります。",
+        "描画、フレーム編集、音声編集、動画の書き出しは無料で使えます。画面の広い端末では、左側のドックにツールをまとめたPCモードに自動で切り替わります。",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
       "refresh.action.explore": "機能を見る",
       "refresh.hero.viewScreens": "アプリ画面を見る",
@@ -641,7 +641,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.tone.title": "トーン",
       "refresh.workspace.title": "1つのアプリをスマホとPCモードで使えます",
       "refresh.workspace.body":
-        "スマホでは画面下のツールバーで操作します。画面の広い端末ではPCモードになり、複数のパネルを同時に表示できます。左利きモードと外観テーマも設定できます。",
+        "スマホでは画面下のツールバーで操作します。画面の広い端末ではPCモードになり、ツールは左側のドックにまとまり、カラーピッカーや太さ・不透明度などはコンパクトなウィンドウで開きます。左利きモードと外観テーマも設定できます。",
       "refresh.workspace.link": "制作環境を詳しく見る",
       "refresh.plaza.title": "作品広場（コミュニティ）",
       "refresh.plaza.body":
@@ -731,7 +731,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.hero.strap":
         "Make hand-drawn animation on your phone<br>and export it as a video.",
       "refresh.hero.lead":
-        "Drawing, frame editing, audio editing and video export are free. On wide screens, NIARIM switches to PC mode, where panels sit side by side.",
+        "Drawing, frame editing, audio editing and video export are free. On wide screens, NIARIM switches to PC mode, with tools gathered in the dock on the left.",
       "refresh.playBadge.alt": "Get it on Google Play",
       "refresh.action.explore": "See the features",
       "refresh.hero.viewScreens": "See the app screens",
@@ -769,7 +769,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.tone.title": "Screentones",
       "refresh.workspace.title": "One app on your phone and in PC mode",
       "refresh.workspace.body":
-        "On phones you work from the toolbar at the bottom of the screen. On wide screens NIARIM switches to PC mode, where several panels can be docked at once. Left-handed mode and appearance themes are also available.",
+        "On phones you work from the toolbar at the bottom of the screen. On wide screens NIARIM switches to PC mode: tools are gathered in the dock on the left, and the color picker, thickness/opacity controls and similar tools open in compact windows. Left-handed mode and appearance themes are also available.",
       "refresh.workspace.link": "Explore workspace options",
       "refresh.plaza.title": "Work Plaza (Community)",
       "refresh.plaza.body":
@@ -859,7 +859,7 @@ export const PAGE_TRANSLATIONS = {
       "hero.subtitle": "让创作者与观众之间的界限变得模糊。",
       "refresh.hero.strap": "在手机上制作手绘动画，<br>并导出为视频。",
       "refresh.hero.lead":
-        "绘画、帧编辑、音频编辑和视频导出均可免费使用。在宽屏设备上会自动切换为面板并排显示的 PC 模式。",
+        "绘画、帧编辑、音频编辑和视频导出均可免费使用。在宽屏设备上会自动切换为工具集中在左侧停靠栏的 PC 模式。",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
       "refresh.action.explore": "查看功能",
       "refresh.hero.viewScreens": "查看界面",
@@ -896,7 +896,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.tone.title": "网点",
       "refresh.workspace.title": "同一个应用可在手机和 PC 模式下使用",
       "refresh.workspace.body":
-        "在手机上通过屏幕下方的工具栏操作。在宽屏设备上会切换为 PC 模式，可同时显示多个面板。还可以设置左手模式和外观主题。",
+        "在手机上通过屏幕下方的工具栏操作。在宽屏设备上会切换为 PC 模式：工具集中在左侧停靠栏中，取色器、粗细/不透明度等会以紧凑窗口打开。还可以设置左手模式和外观主题。",
       "refresh.workspace.link": "工作区详情",
       "refresh.plaza.title": "作品广场（社区）",
       "refresh.plaza.body":
@@ -983,7 +983,7 @@ export const PAGE_TRANSLATIONS = {
       "hero.subtitle": "讓創作者與觀眾之間的界線變得模糊。",
       "refresh.hero.strap": "在手機上製作手繪動畫，<br>並匯出為影片。",
       "refresh.hero.lead":
-        "繪圖、影格編輯、音訊編輯與影片匯出皆可免費使用。在寬螢幕裝置上會自動切換為面板並排顯示的 PC 模式。",
+        "繪圖、影格編輯、音訊編輯與影片匯出皆可免費使用。在寬螢幕裝置上會自動切換為工具集中在左側停靠列的 PC 模式。",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
       "refresh.action.explore": "查看功能",
       "refresh.hero.viewScreens": "查看畫面",
@@ -1020,7 +1020,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.tone.title": "網點",
       "refresh.workspace.title": "同一個應用程式可在手機與 PC 模式下使用",
       "refresh.workspace.body":
-        "在手機上透過畫面下方的工具列操作。在寬螢幕裝置上會切換為 PC 模式，可同時顯示多個面板。也可以設定左手模式與外觀主題。",
+        "在手機上透過畫面下方的工具列操作。在寬螢幕裝置上會切換為 PC 模式：工具集中在左側停靠列中，取色盤、粗細/不透明度等會以緊湊視窗開啟。也可以設定左手模式與外觀主題。",
       "refresh.workspace.link": "查看工作環境詳情",
       "refresh.plaza.title": "作品廣場（社群）",
       "refresh.plaza.body":
@@ -1108,7 +1108,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.hero.strap":
         "스마트폰으로 손그림 애니메이션을 만들고<br>동영상으로 내보낼 수 있는 앱입니다.",
       "refresh.hero.lead":
-        "그리기, 프레임 편집, 오디오 편집, 동영상 내보내기는 무료입니다. 넓은 화면에서는 패널을 나란히 놓고 쓰는 PC 모드로 자동 전환됩니다.",
+        "그리기, 프레임 편집, 오디오 편집, 동영상 내보내기는 무료입니다. 넓은 화면에서는 도구가 왼쪽 도크에 모이는 PC 모드로 자동 전환됩니다.",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
       "refresh.action.explore": "기능 보기",
       "refresh.hero.viewScreens": "화면 보기",
@@ -1146,7 +1146,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.tone.title": "스크린톤",
       "refresh.workspace.title": "하나의 앱을 스마트폰과 PC 모드에서 사용",
       "refresh.workspace.body":
-        "스마트폰에서는 화면 아래 도구 모음으로 조작합니다. 넓은 화면에서는 PC 모드로 바뀌어 여러 패널을 동시에 표시할 수 있습니다. 왼손잡이 모드와 외관 테마도 설정할 수 있습니다.",
+        "스마트폰에서는 화면 아래 도구 모음으로 조작합니다. 넓은 화면에서는 PC 모드로 바뀌어 도구가 왼쪽 도크에 모이고, 컬러 피커와 두께·불투명도 등은 컴팩트한 창으로 열립니다. 왼손잡이 모드와 외관 테마도 설정할 수 있습니다.",
       "refresh.workspace.link": "작업 공간 자세히",
       "refresh.plaza.title": "작품 광장 (커뮤니티)",
       "refresh.plaza.body":
@@ -1236,7 +1236,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.hero.strap":
         "Créez des animations dessinées à la main sur téléphone<br>et exportez-les en vidéo.",
       "refresh.hero.lead":
-        "Le dessin, le montage des images et du son et l’export vidéo sont gratuits. Sur grand écran, NIARIM passe en mode PC, avec les panneaux côte à côte.",
+        "Le dessin, le montage des images et du son et l’export vidéo sont gratuits. Sur grand écran, NIARIM passe en mode PC, avec les outils regroupés dans le panneau ancré à gauche.",
       "refresh.playBadge.alt": "Disponible sur Google Play",
       "refresh.action.explore": "Voir les fonctions",
       "refresh.hero.viewScreens": "Voir les écrans",
@@ -1275,7 +1275,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.workspace.title":
         "La même application sur téléphone et en mode PC",
       "refresh.workspace.body":
-        "Sur téléphone, vous travaillez avec la barre d’outils en bas de l’écran. Sur grand écran, NIARIM passe en mode PC et peut ancrer plusieurs panneaux à la fois. Le mode gaucher et les thèmes d’apparence sont aussi disponibles.",
+        "Sur téléphone, vous travaillez avec la barre d’outils en bas de l’écran. Sur grand écran, NIARIM passe en mode PC : les outils sont regroupés dans le panneau ancré à gauche, et le sélecteur de couleur, l’épaisseur/l’opacité et les outils similaires s’ouvrent dans des fenêtres compactes. Le mode gaucher et les thèmes d’apparence sont aussi disponibles.",
       "refresh.workspace.link": "Voir l’espace de travail",
       "refresh.plaza.title": "Place des œuvres (communauté)",
       "refresh.plaza.body":
@@ -1370,7 +1370,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.hero.strap":
         "Crea animaciones dibujadas a mano en el teléfono<br>y expórtalas como vídeo.",
       "refresh.hero.lead":
-        "Dibujar, editar fotogramas y audio y exportar vídeo es gratis. En pantallas anchas, NIARIM cambia al modo PC, con los paneles uno junto a otro.",
+        "Dibujar, editar fotogramas y audio y exportar vídeo es gratis. En pantallas anchas, NIARIM cambia al modo PC, con las herramientas reunidas en el panel acoplado de la izquierda.",
       "refresh.playBadge.alt": "Disponible en Google Play",
       "refresh.action.explore": "Ver las funciones",
       "refresh.hero.viewScreens": "Ver las pantallas",
@@ -1408,7 +1408,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.tone.title": "Tramas",
       "refresh.workspace.title": "Una sola app en el teléfono y en modo PC",
       "refresh.workspace.body":
-        "En el teléfono trabajas con la barra de herramientas de la parte inferior. En pantallas anchas NIARIM cambia al modo PC, donde puedes acoplar varios paneles a la vez. También hay modo zurdo y temas de apariencia.",
+        "En el teléfono trabajas con la barra de herramientas de la parte inferior. En pantallas anchas NIARIM cambia al modo PC: las herramientas se reúnen en el panel acoplado de la izquierda, y el selector de color, el grosor/la opacidad y herramientas similares se abren en ventanas compactas. También hay modo zurdo y temas de apariencia.",
       "refresh.workspace.link": "Ver espacio de trabajo",
       "refresh.plaza.title": "Plaza de Obras (comunidad)",
       "refresh.plaza.body":
@@ -2069,7 +2069,7 @@ export const PAGE_TRANSLATIONS = {
         "投稿されたばかりの作品を新着順でチェック。まだ知られていない作品の中から、あなた好みの作品が見つかるかもしれません。",
       "narrative.community.3.heading": "NIARIMのブックマークランキング",
       "narrative.community.3.body":
-        "ランキングは、その期間に新しく付いたブックマークの数で順位が決まります。デイリーは日本時間の0時から24時、週間は月曜0時から日曜24時、月間は1日0時から月末24時、年間は1月1日0時から12月31日24時までです。期間中はブックマークが付くたびに順位が入れ替わり、期間が終わった時点の順位で確定します。ミッションの判定も、この確定した順位で行います。累計は全期間のブックマーク数の合計で、おすすめの数は累計のみです。",
+        "ランキングは、その期間に新しく付いたブックマークの数で順位が決まります。デイリーは日本時間の0時から24時、週間は月曜0時から日曜24時、月間は1日0時から月末24時、年間は1月1日0時から12月31日24時までです。期間中はブックマークが付くたびに順位が入れ替わり、期間が終わった時点の順位で確定します。ミッションの判定も、この確定した順位で行います。累計は全期間のブックマーク数の合計で、おすすめの数は累計のみです。YouTubeで限定公開の作品もランキングの対象です。",
       "communityPage.tabs.latest": "新着",
       "communityPage.tabs.daily": "デイリー",
       "communityPage.tabs.weekly": "週間",
@@ -2080,7 +2080,7 @@ export const PAGE_TRANSLATIONS = {
       "communityLive.side.landscape": "横画面",
       "communityLive.side.portrait": "縦画面",
       "communityPage.ranking.note":
-        "NIARIMアプリと同じ公開データを使い、日間・週間・月間・年間・累計のブックマークランキングと、累計おすすめランキングを表示します。",
+        "NIARIMアプリと同じデータを使い、日間・週間・月間・年間・累計のブックマークランキングと、累計おすすめランキングを表示します。YouTubeで限定公開の作品もランキングの対象です。",
       "communityLive.loading": "作品を読み込んでいます。",
       "communityPage.search.title": "探し方はいろいろ",
       "communityPage.search.lead":
@@ -2107,7 +2107,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.advanced.preview.title":
         "フローティングプレビュー・作品詳細",
       "communityPage.advanced.preview.body":
-        "作品カードをタップしても、いきなり別の画面に切り替わりません。画面の隅に小さなプレビューウィンドウが表示され、動画を再生したままほかの画面を見て回れます。ドラッグで移動、リサイズも自由。「詳細へ」をタップすると、投稿日・投稿者・タグ・ブックマーク数などをまとめた作品詳細画面を確認できます。",
+        "作品カードをタップしても、いきなり別の画面に切り替わりません。画面の隅に小さなプレビューウィンドウが表示され、動画を再生したままほかの画面を見て回れます。ドラッグで移動、リサイズも自由。「詳細へ」をタップすると、投稿日・投稿者・タグ・ブックマーク数などをまとめた作品詳細画面を確認できます。一覧の作品カードには投稿日時が表示されます。スマートフォンの縦画面の詳細では、作者・作品情報とタグ、説明文、ブックマーク・おすすめ・「YouTubeでみる」の3つのボタン、コメントの順に並び、通報などのフラグ項目はコメントの下、最下部にあります。",
       "communityPage.advanced.shorts.title": "横画面と縦画面",
       "communityPage.advanced.shorts.body":
         "作品広場は横画面と縦画面の作品に分かれていて、タブの下の切り替えで表示する側を選べます。ランキングでは横画面と縦画面の作品を別々に数え、ブックマークの数が同じ作品は同じ順位になります。アプリで「縦画面」を選んで作品をタップすると、その作品から「縦画面モード」で再生し、上へスクロールすると前の作品、下へスクロールすると次の作品に移ります。",
@@ -2116,7 +2116,7 @@ export const PAGE_TRANSLATIONS = {
         "新着やランキング、フォロー中の作者の作品まで、作品広場の画面をスマートフォンとPCの両方でご紹介します。",
       "communityPage.screens.new.title": "新着",
       "communityPage.screens.new.body":
-        "投稿されたばかりの作品を新着順にチェックできます。横画面と縦画面を切り替えて、まだ知られていない作品と出会えます。",
+        "投稿されたばかりの作品を新着順にチェックできます。横画面と縦画面を切り替えて、まだ知られていない作品と出会えます。作品カードには投稿日時が表示されます。",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.spCaption": "スマートフォン",
       "communityPage.screens.ranking.title": "ランキング",
@@ -2143,7 +2143,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.cta.link": "アプリをダウンロード",
       "narrative.community.7.heading": "作品投稿の方法",
       "narrative.community.7.body":
-        "完成した作品は、「作品広場」に投稿できます。自分の作品を誰かにみてもらう。誰かが気に入ってブックマークしてくれるかもしれませんし、ランキングに入るかもしれません。無料会員は1日1作品まで。プレミアムなら1日3作品まで投稿できます。作品をつくったら、次は誰かに届けてみましょう。",
+        "NIARIMで書き出した動画だけを「作品広場」に投稿できます。ホームの「作品一覧」（書き出し済み作品）から選んで投稿します。自分の作品を誰かにみてもらう。誰かが気に入ってブックマークしてくれるかもしれませんし、ランキングに入るかもしれません。無料会員は1日1作品まで。プレミアムなら1日3作品まで投稿できます。作品をつくったら、次は誰かに届けてみましょう。",
       "narrative.community.8.heading": "Googleアカウントでログイン",
       "narrative.community.8.body":
         "NIARIM独自の会員登録は必要ありません。作品の投稿とブックマークは、Googleアカウントでログインすると利用できます。作品をみるだけならログイン不要です。",
@@ -2222,7 +2222,7 @@ export const PAGE_TRANSLATIONS = {
         "Check freshly posted work in order of newest first. You might find something you love among pieces nobody’s discovered yet.",
       "narrative.community.3.heading": "Check what’s trending on the rankings",
       "narrative.community.3.body":
-        "Rankings are based on the number of new bookmarks added during each period. Daily runs from 00:00 to 24:00 Japan time, weekly from Monday 00:00 to Sunday 24:00, monthly from 00:00 on the 1st to 24:00 on the last day of the month, and yearly from 00:00 on January 1 to 24:00 on December 31. Rankings update in real time as bookmarks are added, and are finalized at the end of each period. Missions are judged using these finalized rankings. All-time is the total number of bookmarks ever received, and recommendations are counted all-time only.",
+        "Rankings are based on the number of new bookmarks added during each period. Daily runs from 00:00 to 24:00 Japan time, weekly from Monday 00:00 to Sunday 24:00, monthly from 00:00 on the 1st to 24:00 on the last day of the month, and yearly from 00:00 on January 1 to 24:00 on December 31. Rankings update in real time as bookmarks are added, and are finalized at the end of each period. Missions are judged using these finalized rankings. All-time is the total number of bookmarks ever received, and recommendations are counted all-time only. Works that are unlisted on YouTube are also included in the rankings.",
       "communityPage.tabs.latest": "New",
       "communityPage.tabs.daily": "Daily",
       "communityPage.tabs.weekly": "Weekly",
@@ -2233,7 +2233,7 @@ export const PAGE_TRANSLATIONS = {
       "communityLive.side.landscape": "Landscape",
       "communityLive.side.portrait": "Portrait",
       "communityPage.ranking.note":
-        "Using the same public data as the NIARIM app, this page shows bookmark rankings (daily, weekly, monthly, yearly and all-time) plus an all-time recommendation ranking.",
+        "Using the same data as the NIARIM app, this page shows bookmark rankings (daily, weekly, monthly, yearly and all-time) plus an all-time recommendation ranking. Works that are unlisted on YouTube are also included in the rankings.",
       "communityLive.loading": "Loading published works...",
       "communityPage.search.title": "More ways to discover",
       "communityPage.search.lead":
@@ -2259,7 +2259,7 @@ export const PAGE_TRANSLATIONS = {
         'You can follow the creators you like. Switch to the "Following" tab to catch up on just their new work. You can share other people’s work with "Recommend", and when someone you follow recommends a work it appears in your Following tab too, labeled "Recommended by …". Only you can view the lists of users you follow, your followers, and works you have bookmarked. Other users see only your following and follower counts. Following, bookmarking, or recommending does not send the other user an individual notification about that action.',
       "communityPage.advanced.preview.title": "Floating preview & work details",
       "communityPage.advanced.preview.body":
-        'Tapping a work card doesn’t jump straight to another screen. A small preview window appears in the corner, letting the video keep playing while you browse elsewhere. Drag it around or resize it freely. Tap "Details" to see the full work-detail screen with post date, author, tags, and bookmark count.',
+        'Tapping a work card doesn’t jump straight to another screen. A small preview window appears in the corner, letting the video keep playing while you browse elsewhere. Drag it around or resize it freely. Tap "Details" to see the full work-detail screen with post date, author, tags, and bookmark count. Work cards in the list show the posting date and time. On a phone in portrait, the detail order is: creator and work information with tags, the description, the three buttons (Bookmark, Recommend, and “Watch on YouTube”), then comments, with the flag items such as reporting below the comments, at the very bottom.',
       "communityPage.advanced.shorts.title": "Landscape and portrait",
       "communityPage.advanced.shorts.body":
         "The Work Plaza is split into landscape and portrait works: choose which side to show with the switch under the tabs. Rankings count landscape and portrait works separately, and works with the same number of bookmarks share a place. In the app, choose “Portrait” and tap a work to watch it in “Portrait mode”: scroll up for the previous work and down for the next.",
@@ -2268,7 +2268,7 @@ export const PAGE_TRANSLATIONS = {
         "From new arrivals and rankings to work by creators you follow — here are the Work Plaza screens on both smartphone and PC.",
       "communityPage.screens.new.title": "New arrivals",
       "communityPage.screens.new.body":
-        "Check the latest posted works in order. Switch between landscape and portrait to discover works nobody knows yet.",
+        "Check the latest posted works in order. Switch between landscape and portrait to discover works nobody knows yet. Work cards show the posting date and time.",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.spCaption": "Smartphone",
       "communityPage.screens.ranking.title": "Rankings",
@@ -2295,7 +2295,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.cta.link": "Download the App",
       "narrative.community.7.heading": "Post your own work.",
       "narrative.community.7.body":
-        "Finished work can be posted to the Work Plaza. Let someone else see what you made. Someone might love it enough to bookmark it, and it might even land in the rankings. Free members can post up to 1 piece a day; Premium members up to 3. Once you’ve made something, it’s time to share it with someone.",
+        "Only videos exported from NIARIM can be posted to the Work Plaza: choose one from “Works” on Home (your exported works). Let someone else see what you made. Someone might love it enough to bookmark it, and it might even land in the rankings. Free members can post up to 1 piece a day; Premium members up to 3. Once you’ve made something, it’s time to share it with someone.",
       "narrative.community.8.heading": "Logging in stays simple, too.",
       "narrative.community.8.body":
         "There’s no separate NIARIM account to register for. Sign in with a Google account to post and bookmark works. You don’t need to log in at all just to browse.",
@@ -2376,7 +2376,7 @@ export const PAGE_TRANSLATIONS = {
         "按最新发布顺序查看刚刚上传的作品。也许能在还未被大众发现的作品中，找到你喜欢的那一部。",
       "narrative.community.3.heading": "从排行榜，看看现在的热门作品",
       "narrative.community.3.body":
-        "排行榜按每个期间内新增的收藏数决定名次。每日为日本时间0时至24时，每周为周一0时至周日24时，每月为1日0时至月末24时，每年为1月1日0时至12月31日24时。期间内每新增一个收藏，名次都会实时变化，并在期间结束时确定最终名次。任务判定也以这一最终名次为准。累计为全部期间的收藏总数，推荐数只有累计。",
+        "排行榜按每个期间内新增的收藏数决定名次。每日为日本时间0时至24时，每周为周一0时至周日24时，每月为1日0时至月末24时，每年为1月1日0时至12月31日24时。期间内每新增一个收藏，名次都会实时变化，并在期间结束时确定最终名次。任务判定也以这一最终名次为准。累计为全部期间的收藏总数，推荐数只有累计。在 YouTube 上设为不公开列出的作品也属于排行榜的对象。",
       "communityPage.tabs.latest": "新作",
       "communityPage.tabs.daily": "每日",
       "communityPage.tabs.weekly": "周度",
@@ -2387,7 +2387,7 @@ export const PAGE_TRANSLATIONS = {
       "communityLive.side.landscape": "横屏",
       "communityLive.side.portrait": "竖屏",
       "communityPage.ranking.note":
-        "使用与 NIARIM 应用相同的公开数据，显示每日、每周、每月、每年及累计收藏排行榜，以及累计推荐排行榜。",
+        "使用与 NIARIM 应用相同的数据，显示每日、每周、每月、每年及累计收藏排行榜，以及累计推荐排行榜。在 YouTube 上设为不公开列出的作品也属于排行榜的对象。",
       "communityLive.loading": "正在读取公开作品……",
       "communityPage.search.title": "多种发现方式",
       "communityPage.search.lead":
@@ -2413,7 +2413,7 @@ export const PAGE_TRANSLATIONS = {
         "可以关注喜欢的作者。切换到“关注”标签，即可只追看该作者的新作品。他人的作品可通过“推荐”介绍出去；关注的作者推荐了某个作品时，该作品也会标注“○○推荐”并出现在“关注”标签中。仅本人可查看关注的用户列表、粉丝列表和已收藏的作品列表。其他用户只能看到关注数和粉丝数。关注、收藏或推荐时，系统不会向对方发送有关该操作的单独通知。",
       "communityPage.advanced.preview.title": "悬浮预览与作品详情",
       "communityPage.advanced.preview.body":
-        "点击作品卡片不会立即跳转到其他界面。屏幕角落会出现一个小型预览窗口，让视频继续播放的同时可以浏览其他界面。可自由拖动、调整大小。点击“查看详情”即可看到汇总了投稿日期、投稿者、标签、收藏数等信息的作品详情页面。",
+        "点击作品卡片不会立即跳转到其他界面。屏幕角落会出现一个小型预览窗口，让视频继续播放的同时可以浏览其他界面。可自由拖动、调整大小。点击“查看详情”即可看到汇总了投稿日期、投稿者、标签、收藏数等信息的作品详情页面。列表中的作品卡片会显示发布日期和时间。在手机竖屏的详情中，顺序为：作者与作品信息及标签、说明文、收藏·推荐·“在 YouTube 观看”三个按钮、评论，举报等标记项目位于评论下方、页面最底部。",
       "communityPage.advanced.shorts.title": "横屏和竖屏",
       "communityPage.advanced.shorts.body":
         "作品广场分为横屏作品和竖屏作品，可以在标签页下方的切换中选择要显示的一侧。排行榜中横屏作品和竖屏作品分别计算，收藏数相同的作品名次相同。在应用中选择“竖屏”后点按作品，即可从该作品开始以“竖屏模式”播放，向上滚动切换到上一个作品，向下滚动切换到下一个作品。",
@@ -2422,7 +2422,7 @@ export const PAGE_TRANSLATIONS = {
         "从最新作品、排行榜到关注作者的作品，这里同时介绍智能手机和 PC 上的作品广场界面。",
       "communityPage.screens.new.title": "最新",
       "communityPage.screens.new.body":
-        "按发布时间查看刚投稿的作品。可以在横屏和竖屏之间切换，遇见尚未被发现的作品。",
+        "按发布时间查看刚投稿的作品。可以在横屏和竖屏之间切换，遇见尚未被发现的作品。作品卡片会显示发布日期和时间。",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.spCaption": "智能手机",
       "communityPage.screens.ranking.title": "排行榜",
@@ -2449,7 +2449,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.cta.link": "下载应用",
       "narrative.community.7.heading": "发布你自己的作品吧。",
       "narrative.community.7.body":
-        "完成的作品可以发布到“作品广场”。让别人看到你创作的作品。也许会有人喜欢并收藏它，甚至进入排行榜。免费会员每天最多可发布1部作品，Premium 会员每天最多可发布3部。创作完成后，不妨把它分享给某个人。",
+        "只有从 NIARIM 导出的视频才能发布到“作品广场”：请从主页的“作品一览”（已导出的作品）中选择。让别人看到你创作的作品。也许会有人喜欢并收藏它，甚至进入排行榜。免费会员每天最多可发布1部作品，Premium 会员每天最多可发布3部。创作完成后，不妨把它分享给某个人。",
       "narrative.community.8.heading": "登录也很简单。",
       "narrative.community.8.body":
         "无需注册NIARIM专属账号。使用 Google 账号登录后，即可发布和收藏作品。仅浏览作品则无需登录。",
@@ -2532,7 +2532,7 @@ export const PAGE_TRANSLATIONS = {
         "依最新發布順序查看剛剛上傳的作品。也許能在還未被大眾發現的作品中，找到你喜歡的那一部。",
       "narrative.community.3.heading": "從排行榜，看看現在的熱門作品",
       "narrative.community.3.body":
-        "排行榜依每個期間內新增的書籤數決定名次。每日為日本時間0時至24時，每週為週一0時至週日24時，每月為1日0時至月末24時，每年為1月1日0時至12月31日24時。期間內每新增一個書籤，名次都會即時變化，並在期間結束時確定最終名次。任務判定也以這一最終名次為準。累計為全部期間的書籤總數，推薦數只有累計。",
+        "排行榜依每個期間內新增的書籤數決定名次。每日為日本時間0時至24時，每週為週一0時至週日24時，每月為1日0時至月末24時，每年為1月1日0時至12月31日24時。期間內每新增一個書籤，名次都會即時變化，並在期間結束時確定最終名次。任務判定也以這一最終名次為準。累計為全部期間的書籤總數，推薦數只有累計。在 YouTube 上設為不公開列出的作品也屬於排行榜的對象。",
       "communityPage.tabs.latest": "新作",
       "communityPage.tabs.daily": "每日",
       "communityPage.tabs.weekly": "每週",
@@ -2543,7 +2543,7 @@ export const PAGE_TRANSLATIONS = {
       "communityLive.side.landscape": "橫向",
       "communityLive.side.portrait": "直向",
       "communityPage.ranking.note":
-        "使用與 NIARIM 應用相同的公開資料，顯示每日、每週、每月、每年及累計收藏排行榜，以及累計推薦排行榜。",
+        "使用與 NIARIM 應用相同的資料，顯示每日、每週、每月、每年及累計收藏排行榜，以及累計推薦排行榜。在 YouTube 上設為不公開列出的作品也屬於排行榜的對象。",
       "communityLive.loading": "正在讀取公開作品……",
       "communityPage.search.title": "多種發現方式",
       "communityPage.search.lead":
@@ -2569,7 +2569,7 @@ export const PAGE_TRANSLATIONS = {
         "可以追蹤喜歡的作者。切換到「追蹤中」分頁，即可只追看該作者的新作品。他人的作品可透過「推薦」介紹出去；追蹤的作者推薦了某個作品時，該作品也會標註「○○推薦」並出現在「追蹤中」分頁中。僅本人可查看追蹤的使用者清單、粉絲清單與已收藏的作品清單。其他使用者僅能看到追蹤數與粉絲數。追蹤、收藏或推薦時，系統不會向對方傳送有關該操作的個別通知。",
       "communityPage.advanced.preview.title": "浮動預覽與作品詳情",
       "communityPage.advanced.preview.body":
-        "點擊作品卡片不會立即跳轉到其他畫面。螢幕角落會出現一個小型預覽視窗，讓影片繼續播放的同時可以瀏覽其他畫面。可自由拖曳、調整大小。點擊「查看詳情」即可看到彙整了投稿日期、投稿者、標籤、收藏數等資訊的作品詳情畫面。",
+        "點擊作品卡片不會立即跳轉到其他畫面。螢幕角落會出現一個小型預覽視窗，讓影片繼續播放的同時可以瀏覽其他畫面。可自由拖曳、調整大小。點擊「查看詳情」即可看到彙整了投稿日期、投稿者、標籤、收藏數等資訊的作品詳情畫面。清單中的作品卡片會顯示發佈日期與時間。在手機直向畫面的詳情中，順序為：作者與作品資訊及標籤、說明文、收藏·推薦·「在 YouTube 觀看」三個按鈕、留言，檢舉等標記項目位於留言下方、頁面最底部。",
       "communityPage.advanced.shorts.title": "橫向和直向",
       "communityPage.advanced.shorts.body":
         "作品廣場分為橫向作品和直向作品，可以在分頁下方的切換中選擇要顯示的一側。排行榜中橫向作品和直向作品分別計算，收藏數相同的作品名次相同。在應用程式中選擇「直向」後點按作品，即可從該作品開始以「直向模式」播放，向上捲動切換到上一個作品，向下捲動切換到下一個作品。",
@@ -2578,7 +2578,7 @@ export const PAGE_TRANSLATIONS = {
         "從最新作品、排行榜到追蹤作者的作品，這裡同時介紹智慧型手機和 PC 上的作品廣場畫面。",
       "communityPage.screens.new.title": "最新",
       "communityPage.screens.new.body":
-        "依發布時間查看剛投稿的作品。可以在橫向和直向之間切換，遇見尚未被發現的作品。",
+        "依發布時間查看剛投稿的作品。可以在橫向和直向之間切換，遇見尚未被發現的作品。作品卡片會顯示發佈日期與時間。",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.spCaption": "智慧型手機",
       "communityPage.screens.ranking.title": "排行榜",
@@ -2605,7 +2605,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.cta.link": "下載應用程式",
       "narrative.community.7.heading": "發布你自己的作品吧。",
       "narrative.community.7.body":
-        "完成的作品可以發布到「作品廣場」。讓別人看到你創作的作品。也許會有人喜歡並收藏它，甚至進入排行榜。免費會員每天最多可發布1部作品，Premium 會員每天最多可發布3部。創作完成後，不妨把它分享給某個人。",
+        "只有從 NIARIM 匯出的影片才能發布到「作品廣場」：請從首頁的「作品一覽」（已匯出的作品）中選擇。讓別人看到你創作的作品。也許會有人喜歡並收藏它，甚至進入排行榜。免費會員每天最多可發布1部作品，Premium 會員每天最多可發布3部。創作完成後，不妨把它分享給某個人。",
       "narrative.community.8.heading": "登入也很簡單。",
       "narrative.community.8.body":
         "不需要註冊NIARIM專屬帳號。使用 Google 帳號登入後，即可發布及收藏作品。僅瀏覽作品則不需要登入。",
@@ -2688,7 +2688,7 @@ export const PAGE_TRANSLATIONS = {
         "막 게시된 작품을 최신순으로 확인. 아직 알려지지 않은 작품 중에서 당신 취향의 작품을 발견할 수 있을지도 모릅니다.",
       "narrative.community.3.heading": "랭킹으로, 지금 화제인 작품을 확인",
       "narrative.community.3.body":
-        "랭킹은 각 기간에 새로 받은 북마크 수로 순위가 정해집니다. 데일리는 일본 시간 0시부터 24시, 주간은 월요일 0시부터 일요일 24시, 월간은 1일 0시부터 말일 24시, 연간은 1월 1일 0시부터 12월 31일 24시까지입니다. 기간 중에는 북마크가 추가될 때마다 순위가 바뀌고, 기간이 끝나는 시점의 순위로 확정됩니다. 미션 판정도 이 확정된 순위로 합니다. 누적은 전체 기간의 북마크 수 합계이며, 추천 수는 누적만 있습니다.",
+        "랭킹은 각 기간에 새로 받은 북마크 수로 순위가 정해집니다. 데일리는 일본 시간 0시부터 24시, 주간은 월요일 0시부터 일요일 24시, 월간은 1일 0시부터 말일 24시, 연간은 1월 1일 0시부터 12월 31일 24시까지입니다. 기간 중에는 북마크가 추가될 때마다 순위가 바뀌고, 기간이 끝나는 시점의 순위로 확정됩니다. 미션 판정도 이 확정된 순위로 합니다. 누적은 전체 기간의 북마크 수 합계이며, 추천 수는 누적만 있습니다. YouTube에서 일부 공개인 작품도 랭킹 대상입니다.",
       "communityPage.tabs.latest": "신작",
       "communityPage.tabs.daily": "일간",
       "communityPage.tabs.weekly": "주간",
@@ -2699,7 +2699,7 @@ export const PAGE_TRANSLATIONS = {
       "communityLive.side.landscape": "가로 화면",
       "communityLive.side.portrait": "세로 화면",
       "communityPage.ranking.note":
-        "NIARIM 앱과 동일한 공개 데이터를 사용해 일간·주간·월간·연간·누적 북마크 랭킹과 누적 추천 랭킹을 표시합니다.",
+        "NIARIM 앱과 동일한 데이터를 사용해 일간·주간·월간·연간·누적 북마크 랭킹과 누적 추천 랭킹을 표시합니다. YouTube에서 일부 공개인 작품도 랭킹 대상입니다.",
       "communityLive.loading": "공개 작품을 불러오는 중...",
       "communityPage.search.title": "다양한 탐색 방법",
       "communityPage.search.lead":
@@ -2725,7 +2725,7 @@ export const PAGE_TRANSLATIONS = {
         "마음에 드는 작가를 팔로우할 수 있습니다. “팔로잉” 탭으로 전환하면 그 작가의 새 작품만 모아서 볼 수 있습니다. 다른 사람의 작품은 “추천”로 소개할 수 있으며, 팔로우 중인 작가가 어떤 작품을 추천하면 그 작품도 “○○님이 추천”로 표시되어 “팔로잉” 탭에 함께 나타납니다. 팔로잉 목록, 팔로워 목록, 북마크한 작품 목록은 본인만 볼 수 있습니다. 다른 사용자에게는 팔로잉 수와 팔로워 수만 표시합니다. 팔로우, 북마크 또는 추천을 해도 상대방에게 해당 작업에 대한 개별 알림이 전송되지 않습니다.",
       "communityPage.advanced.preview.title": "플로팅 미리보기·작품 상세",
       "communityPage.advanced.preview.body":
-        "작품 카드를 탭해도 바로 다른 화면으로 전환되지 않습니다. 화면 구석에 작은 미리보기 창이 표시되어, 영상을 재생한 채로 다른 화면을 둘러볼 수 있습니다. 드래그로 이동하거나 자유롭게 크기를 조절할 수 있습니다. “상세보기”를 탭하면 게시일·작가·태그·북마크 수 등을 정리한 작품 상세 화면을 확인할 수 있습니다.",
+        "작품 카드를 탭해도 바로 다른 화면으로 전환되지 않습니다. 화면 구석에 작은 미리보기 창이 표시되어, 영상을 재생한 채로 다른 화면을 둘러볼 수 있습니다. 드래그로 이동하거나 자유롭게 크기를 조절할 수 있습니다. “상세보기”를 탭하면 게시일·작가·태그·북마크 수 등을 정리한 작품 상세 화면을 확인할 수 있습니다. 목록의 작품 카드에는 게시 일시가 표시됩니다. 스마트폰 세로 화면의 상세에서는 작가·작품 정보와 태그, 설명문, 북마크·추천·“YouTube에서 보기”의 세 버튼, 댓글 순으로 나열되며, 신고 등의 플래그 항목은 댓글 아래 맨 아래에 있습니다.",
       "communityPage.advanced.shorts.title": "가로 화면과 세로 화면",
       "communityPage.advanced.shorts.body":
         "작품 광장은 가로 화면 작품과 세로 화면 작품으로 나뉘며, 탭 아래의 전환에서 표시할 쪽을 고를 수 있습니다. 랭킹에서는 가로 화면과 세로 화면 작품을 따로 집계하며, 북마크 수가 같은 작품은 같은 순위가 됩니다. 앱에서 “세로 화면”을 고른 뒤 작품을 탭하면 그 작품부터 “세로 화면 모드”로 재생하며, 위로 스크롤하면 이전 작품, 아래로 스크롤하면 다음 작품으로 넘어갑니다.",
@@ -2734,7 +2734,7 @@ export const PAGE_TRANSLATIONS = {
         "신작과 랭킹, 팔로우한 작가의 작품까지, 작품 광장의 화면을 스마트폰과 PC 양쪽으로 소개합니다.",
       "communityPage.screens.new.title": "신작",
       "communityPage.screens.new.body":
-        "막 게시된 작품을 최신순으로 확인할 수 있습니다. 가로 화면과 세로 화면을 전환하며 아직 알려지지 않은 작품을 만날 수 있습니다.",
+        "막 게시된 작품을 최신순으로 확인할 수 있습니다. 가로 화면과 세로 화면을 전환하며 아직 알려지지 않은 작품을 만날 수 있습니다. 작품 카드에는 게시 일시가 표시됩니다.",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.spCaption": "스마트폰",
       "communityPage.screens.ranking.title": "랭킹",
@@ -2761,7 +2761,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.cta.link": "앱 다운로드",
       "narrative.community.7.heading": "당신의 작품을 게시해 보자.",
       "narrative.community.7.body":
-        "완성된 작품은 “NIARIM 작품 광장”에 게시할 수 있습니다. 자신의 작품을 누군가에게 보여준다. 누군가가 마음에 들어 북마크해 줄지도 모르고, 랭킹에 들어갈지도 모릅니다. 무료 회원은 하루 1작품까지. 프리미엄이라면 하루 3작품까지 게시할 수 있습니다. 작품을 만들었다면, 다음은 누군가에게 전해 보세요.",
+        "NIARIM에서 내보낸 동영상만 “NIARIM 작품 광장”에 게시할 수 있습니다. 홈의 “작품 목록”(내보낸 작품)에서 골라 게시합니다. 자신의 작품을 누군가에게 보여준다. 누군가가 마음에 들어 북마크해 줄지도 모르고, 랭킹에 들어갈지도 모릅니다. 무료 회원은 하루 1작품까지. 프리미엄이라면 하루 3작품까지 게시할 수 있습니다. 작품을 만들었다면, 다음은 누군가에게 전해 보세요.",
       "narrative.community.8.heading": "로그인도 간단하게.",
       "narrative.community.8.body":
         "NIARIM 자체 회원 가입은 필요하지 않습니다. Google 계정으로 로그인하면 작품을 게시하고 북마크할 수 있습니다. 작품을 보기만 한다면 로그인이 필요 없습니다.",
@@ -2841,7 +2841,7 @@ export const PAGE_TRANSLATIONS = {
       "narrative.community.3.heading":
         "Découvrez ce qui fait tendance dans les classements",
       "narrative.community.3.body":
-        "Les classements sont basés sur le nombre de nouveaux favoris ajoutés pendant chaque période. Le classement quotidien va de 00 h 00 à 24 h 00 (heure du Japon), l'hebdomadaire du lundi 00 h 00 au dimanche 24 h 00, le mensuel du 1er à 00 h 00 au dernier jour du mois à 24 h 00, et l'annuel du 1er janvier à 00 h 00 au 31 décembre à 24 h 00. Les classements évoluent en temps réel à chaque nouveau favori et sont figés à la fin de chaque période. Les missions sont jugées sur ces classements finaux. Le total cumule tous les favoris reçus, et les recommandations ne sont comptés qu'en total.",
+        "Les classements sont basés sur le nombre de nouveaux favoris ajoutés pendant chaque période. Le classement quotidien va de 00 h 00 à 24 h 00 (heure du Japon), l'hebdomadaire du lundi 00 h 00 au dimanche 24 h 00, le mensuel du 1er à 00 h 00 au dernier jour du mois à 24 h 00, et l'annuel du 1er janvier à 00 h 00 au 31 décembre à 24 h 00. Les classements évoluent en temps réel à chaque nouveau favori et sont figés à la fin de chaque période. Les missions sont jugées sur ces classements finaux. Le total cumule tous les favoris reçus, et les recommandations ne sont comptés qu'en total. Les œuvres non répertoriées sur YouTube sont aussi incluses dans les classements.",
       "communityPage.tabs.latest": "Nouveautés",
       "communityPage.tabs.daily": "Quotidien",
       "communityPage.tabs.weekly": "Hebdo",
@@ -2852,7 +2852,7 @@ export const PAGE_TRANSLATIONS = {
       "communityLive.side.landscape": "Horizontal",
       "communityLive.side.portrait": "Vertical",
       "communityPage.ranking.note":
-        "Cette page utilise les mêmes données publiques que l’application NIARIM : classements des favoris (quotidien, hebdomadaire, mensuel, annuel et global) et classement global des recommandations.",
+        "Cette page utilise les mêmes données que l’application NIARIM : classements des favoris (quotidien, hebdomadaire, mensuel, annuel et global) et classement global des recommandations. Les œuvres non répertoriées sur YouTube sont aussi incluses dans les classements.",
       "communityLive.loading": "Chargement des œuvres publiques…",
       "communityPage.search.title": "Plusieurs façons de découvrir",
       "communityPage.search.lead":
@@ -2881,7 +2881,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.advanced.preview.title":
         "Aperçu flottant et détails de l’œuvre",
       "communityPage.advanced.preview.body":
-        "Toucher une carte d’œuvre ne bascule pas immédiatement vers un autre écran. Une petite fenêtre d’aperçu apparaît dans un coin, laissant la vidéo continuer à jouer pendant que vous parcourez d’autres écrans. Déplacez-la ou redimensionnez-la librement. Touchez « Détails » pour voir l’écran complet avec la date de publication, l’auteur, les tags et le nombre de favoris.",
+        "Toucher une carte d’œuvre ne bascule pas immédiatement vers un autre écran. Une petite fenêtre d’aperçu apparaît dans un coin, laissant la vidéo continuer à jouer pendant que vous parcourez d’autres écrans. Déplacez-la ou redimensionnez-la librement. Touchez « Détails » pour voir l’écran complet avec la date de publication, l’auteur, les tags et le nombre de favoris. Les cartes de la liste affichent la date et l’heure de publication. Sur un téléphone en portrait, l’ordre des détails est : les informations sur le créateur et l’œuvre avec les tags, la description, les trois boutons (Favori, Recommander et « Regarder sur YouTube »), puis les commentaires, et les éléments de signalement sous les commentaires, tout en bas.",
       "communityPage.advanced.shorts.title": "Horizontal et vertical",
       "communityPage.advanced.shorts.body":
         "La Place des œuvres est divisée entre œuvres horizontales et verticales : choisissez le côté à afficher avec le sélecteur sous les onglets. Les classements comptent séparément les œuvres horizontales et verticales, et les œuvres ayant le même nombre de favoris partagent la même place. Dans l’application, choisissez « Vertical », puis touchez une œuvre pour la regarder en « mode vertical » : faites défiler vers le haut pour l’œuvre précédente et vers le bas pour la suivante.",
@@ -2890,7 +2890,7 @@ export const PAGE_TRANSLATIONS = {
         "Des nouveautés et classements aux œuvres des créateurs que vous suivez, voici les écrans de la Place des œuvres sur smartphone et sur PC.",
       "communityPage.screens.new.title": "Nouveautés",
       "communityPage.screens.new.body":
-        "Découvrez les œuvres fraîchement publiées, dans l’ordre. Basculez entre horizontal et vertical pour rencontrer des œuvres encore inconnues.",
+        "Découvrez les œuvres fraîchement publiées, dans l’ordre. Basculez entre horizontal et vertical pour rencontrer des œuvres encore inconnues. Les cartes affichent la date et l’heure de publication.",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.spCaption": "Smartphone",
       "communityPage.screens.ranking.title": "Classements",
@@ -2917,7 +2917,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.cta.link": "Télécharger l’application",
       "narrative.community.7.heading": "Publiez votre propre œuvre.",
       "narrative.community.7.body":
-        "Une œuvre terminée peut être publiée dans la Place des œuvres. Laissez quelqu’un d’autre voir ce que vous avez créé. Quelqu’un pourrait l’adorer au point de la mettre en favori, et elle pourrait même se retrouver dans les classements. Les membres gratuits peuvent publier jusqu’à 1 œuvre par jour ; les membres Premium jusqu’à 3. Une fois que vous avez créé quelque chose, il est temps de le partager avec quelqu’un.",
+        "Seules les vidéos exportées depuis NIARIM peuvent être publiées dans la Place des œuvres : choisissez-en une dans « Œuvres » sur l’accueil (vos œuvres exportées). Laissez quelqu’un d’autre voir ce que vous avez créé. Quelqu’un pourrait l’adorer au point de la mettre en favori, et elle pourrait même se retrouver dans les classements. Les membres gratuits peuvent publier jusqu’à 1 œuvre par jour ; les membres Premium jusqu’à 3. Une fois que vous avez créé quelque chose, il est temps de le partager avec quelqu’un.",
       "narrative.community.8.heading": "La connexion reste simple, elle aussi.",
       "narrative.community.8.body":
         "Il n’y a pas de compte NIARIM séparé à créer. Connectez-vous avec un compte Google pour publier des œuvres et les ajouter à vos favoris. Vous n’avez pas besoin de vous connecter du tout pour simplement parcourir.",
@@ -3000,7 +3000,7 @@ export const PAGE_TRANSLATIONS = {
       "narrative.community.3.heading":
         "Descubre lo que es tendencia en las clasificaciones",
       "narrative.community.3.body":
-        "Las clasificaciones se basan en el número de marcadores nuevos añadidos en cada periodo. La diaria va de 00:00 a 24:00 (hora de Japón), la semanal del lunes 00:00 al domingo 24:00, la mensual del día 1 a las 00:00 al último día del mes a las 24:00, y la anual del 1 de enero a las 00:00 al 31 de diciembre a las 24:00. Las clasificaciones cambian en tiempo real con cada marcador nuevo y se fijan al final de cada periodo. Las misiones se juzgan con estas clasificaciones finales. El total suma todos los marcadores recibidos, y las recomendaciones solo se cuentan en el total.",
+        "Las clasificaciones se basan en el número de marcadores nuevos añadidos en cada periodo. La diaria va de 00:00 a 24:00 (hora de Japón), la semanal del lunes 00:00 al domingo 24:00, la mensual del día 1 a las 00:00 al último día del mes a las 24:00, y la anual del 1 de enero a las 00:00 al 31 de diciembre a las 24:00. Las clasificaciones cambian en tiempo real con cada marcador nuevo y se fijan al final de cada periodo. Las misiones se juzgan con estas clasificaciones finales. El total suma todos los marcadores recibidos, y las recomendaciones solo se cuentan en el total. Las obras no listadas en YouTube también entran en las clasificaciones.",
       "communityPage.tabs.latest": "Novedades",
       "communityPage.tabs.daily": "Diaria",
       "communityPage.tabs.weekly": "Semanal",
@@ -3011,7 +3011,7 @@ export const PAGE_TRANSLATIONS = {
       "communityLive.side.landscape": "Horizontal",
       "communityLive.side.portrait": "Vertical",
       "communityPage.ranking.note":
-        "Esta página usa los mismos datos públicos que la app de NIARIM: rankings de marcadores (diario, semanal, mensual, anual y total), además de un ranking total de recomendaciones.",
+        "Esta página usa los mismos datos que la app de NIARIM: rankings de marcadores (diario, semanal, mensual, anual y total), además de un ranking total de recomendaciones. Las obras no listadas en YouTube también entran en las clasificaciones.",
       "communityLive.loading": "Cargando obras públicas…",
       "communityPage.search.title": "Muchas formas de descubrir",
       "communityPage.search.lead":
@@ -3038,7 +3038,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.advanced.preview.title":
         "Vista previa flotante y detalles de la obra",
       "communityPage.advanced.preview.body":
-        "Tocar la tarjeta de una obra no te lleva de inmediato a otra pantalla. Aparece una pequeña ventana de vista previa en una esquina, dejando que el vídeo siga reproduciéndose mientras navegas por otras pantallas. Puedes arrastrarla o cambiar su tamaño libremente. Toca «Detalles» para ver la pantalla de detalles de la obra, con la fecha de publicación, el autor, las etiquetas y el número de marcadores.",
+        "Tocar la tarjeta de una obra no te lleva de inmediato a otra pantalla. Aparece una pequeña ventana de vista previa en una esquina, dejando que el vídeo siga reproduciéndose mientras navegas por otras pantallas. Puedes arrastrarla o cambiar su tamaño libremente. Toca «Detalles» para ver la pantalla de detalles de la obra, con la fecha de publicación, el autor, las etiquetas y el número de marcadores. Las tarjetas de la lista muestran la fecha y hora de publicación. En un teléfono en vertical, el orden de los detalles es: información del creador y de la obra con las etiquetas, la descripción, los tres botones (Marcador, Recomendar y «Ver en YouTube»), luego los comentarios, y los elementos de aviso, como denunciar, debajo de los comentarios, al final del todo.",
       "communityPage.advanced.shorts.title": "Horizontal y vertical",
       "communityPage.advanced.shorts.body":
         "La Plaza de Obras se divide en obras horizontales y verticales: elige qué lado mostrar con el selector bajo las pestañas. Las clasificaciones cuentan por separado las obras horizontales y verticales, y las obras con el mismo número de marcadores comparten puesto. En la app, elige «Vertical» y toca una obra para verla en «modo vertical»: desliza hacia arriba para ver la obra anterior y hacia abajo para ver la siguiente.",
@@ -3047,7 +3047,7 @@ export const PAGE_TRANSLATIONS = {
         "Desde novedades y clasificaciones hasta las obras de los creadores que sigues: estas son las pantallas de la Plaza de Obras en smartphone y en PC.",
       "communityPage.screens.new.title": "Novedades",
       "communityPage.screens.new.body":
-        "Consulta las obras recién publicadas en orden. Cambia entre horizontal y vertical para descubrir obras aún desconocidas.",
+        "Consulta las obras recién publicadas en orden. Cambia entre horizontal y vertical para descubrir obras aún desconocidas. Las tarjetas muestran la fecha y hora de publicación.",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.spCaption": "Smartphone",
       "communityPage.screens.ranking.title": "Clasificaciones",
@@ -3074,7 +3074,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.cta.link": "Descargar la app",
       "narrative.community.7.heading": "Publica tu propia obra.",
       "narrative.community.7.body":
-        "Una obra terminada se puede publicar en la Plaza de Obras. Deja que alguien más vea lo que creaste. Alguien podría amarla tanto que la guarde en sus marcadores, e incluso podría llegar a las clasificaciones. Los miembros gratuitos pueden publicar hasta 1 obra al día; los miembros Premium hasta 3. Una vez que has creado algo, es hora de compartirlo con alguien.",
+        "Solo los vídeos exportados desde NIARIM se pueden publicar en la Plaza de Obras: elige uno en «Obras» de Inicio (tus obras exportadas). Deja que alguien más vea lo que creaste. Alguien podría amarla tanto que la guarde en sus marcadores, e incluso podría llegar a las clasificaciones. Los miembros gratuitos pueden publicar hasta 1 obra al día; los miembros Premium hasta 3. Una vez que has creado algo, es hora de compartirlo con alguien.",
       "narrative.community.8.heading": "Iniciar sesión también es simple.",
       "narrative.community.8.body":
         "No hay una cuenta NIARIM separada que crear. Inicia sesión con una cuenta de Google para publicar obras y usar los marcadores. No necesitas iniciar sesión en absoluto solo para explorar.",
@@ -3271,7 +3271,7 @@ export const PAGE_TRANSLATIONS = {
         "对提出儿童安全问题的举报者进行报复、威胁或骚扰，或故意虚假举报、滥用举报功能。",
       "childSafety.reporting.title": "通过应用内功能举报或反馈",
       "childSafety.reporting.body":
-        "可在作品详情页点击“举报”举报作品，也可在创作者页面菜单中选择“举报用户”举报账号。涉及儿童安全的问题，请在举报理由开头注明`[CSAE]`。请勿通过邮件附上疑似违法的图片或视频，也不要下载或推荐这些文件。如无法在应用内举报，请使用下方联系方式。如儿童正面临紧迫危险，也请直接联系当地警方或儿童保护机构。",
+        "可在作品详情页点击“举报”举报作品，也可在创作者页面菜单中选择“举报用户”举报账号。涉及儿童安全的问题，请在举报理由开头注明`[CSAE]`。请勿通过邮件附上疑似违法的图片或视频，也不要下载或转发这些文件。如无法在应用内举报，请使用下方联系方式。如儿童正面临紧迫危险，也请直接联系当地警方或儿童保护机构。",
       "childSafety.response.title": "举报处理方式",
       "childSafety.response.body":
         "儿童安全相关举报将优先交由人工审核。如怀疑涉及CSAM或儿童面临紧迫风险，运营人员可不等待通常的多人举报自动隐藏门槛，先暂时隐藏作品广场中的作品，并采取账号层面的措施。确认违规后，可能采取在作品广场下架、暂停发布、账号处理或其他适当措施。AI可辅助初步筛查，但不会仅凭AI结果作出最终决定。NIARIM不会下载、复制、保存、分享或重新传播疑似CSAM。对于确认的CSAM或其他依法应报告的行为，NIARIM将依适用法律采取措施，包括在法律要求时向NCMEC或相关地区主管机构报告，并在适当情况下配合主管机关调查。",
@@ -3549,7 +3549,7 @@ export const PAGE_TRANSLATIONS = {
       "contact.email.support": "NIARIMのサポート",
       "contact.email.studio": "MIRANIMA Studioの総合窓口",
       "contact.email.storageNote.html":
-        'これらのアドレスに届いたメールは、対応のためMIRANIMAのサーバーにも保存します（添付ファイルそのものは保存しません）。サーバーに保存した内容は受け付けてから1年が過ぎると自動で削除し、メールはMIRANIMAのメールボックスに残ります。NIARIMのサポートへのメールの扱いは<a href="/privacy/#art9">プライバシーポリシー第9条第4項</a>にも定めています。',
+        'NIARIMのサポート宛て（support@miranima-studio.com）に届いたメールは、対応のためMIRANIMAのサーバーにも保存します（添付ファイルそのものは保存しません）。MIRANIMA Studioの総合窓口宛て（contact@miranima-studio.com）のメールは、メールボックスで対応します。サーバーに保存した内容は受け付けてから1年が過ぎると自動で削除し、メールはMIRANIMAのメールボックスに残ります。NIARIMのサポートへのメールの扱いは<a href="/privacy/#art9">プライバシーポリシー第9条第4項</a>にも定めています。',
       "contact.channel.title": "まずは公式Xへ",
       "contact.channel.body":
         "不具合報告・機能要望・使い方のご質問は、公式Xへのリプライやダイレクトメッセージでお気軽にどうぞ。",
@@ -3623,7 +3623,7 @@ export const PAGE_TRANSLATIONS = {
       "contact.email.support": "NIARIM support",
       "contact.email.studio": "MIRANIMA Studio general inquiries",
       "contact.email.storageNote.html":
-        'Emails sent to these addresses are also stored on MIRANIMA’s servers so we can handle them (attachments themselves are not stored). The information stored on the servers is deleted automatically once a year has passed since receipt; the emails themselves stay in MIRANIMA’s mailbox. How emails to NIARIM support are handled is also set out in <a href="/privacy/#art9">Article 9, paragraph 4 of the Privacy Policy</a>.',
+        'Emails sent to NIARIM support (support@miranima-studio.com) are also stored on MIRANIMA’s servers so we can handle them (attachments themselves are not stored). Emails to MIRANIMA Studio general inquiries (contact@miranima-studio.com) are handled in the mailbox. The information stored on the servers is deleted automatically once a year has passed since receipt; the emails themselves stay in MIRANIMA’s mailbox. How emails to NIARIM support are handled is also set out in <a href="/privacy/#art9">Article 9, paragraph 4 of the Privacy Policy</a>.',
       "contact.channel.title": "Start with our official X account",
       "contact.channel.body":
         "For bug reports, feature requests, or questions about how to use the app, feel free to reply or send a direct message to our official X account.",
@@ -3698,7 +3698,7 @@ export const PAGE_TRANSLATIONS = {
       "contact.email.support": "NIARIM 支持",
       "contact.email.studio": "MIRANIMA Studio 综合咨询",
       "contact.email.storageNote.html":
-        '发送到这些地址的邮件，为便于处理，也会保存在 MIRANIMA 的服务器上（不保存附件本身）。保存在服务器上的内容自受理起满1年后自动删除，邮件本身仍保留在 MIRANIMA 的邮箱中。发送给 NIARIM 支持的邮件如何处理，另见<a href="/privacy/#art9">隐私政策第9条第4款</a>。',
+        '发送到 NIARIM 支持（support@miranima-studio.com）的邮件，为便于处理，也会保存在 MIRANIMA 的服务器上（不保存附件本身）。发送到 MIRANIMA Studio 综合咨询（contact@miranima-studio.com）的邮件将在邮箱中处理。保存在服务器上的内容自受理起满1年后自动删除，邮件本身仍保留在 MIRANIMA 的邮箱中。发送给 NIARIM 支持的邮件如何处理，另见<a href="/privacy/#art9">隐私政策第9条第4款</a>。',
       "contact.channel.title": "请先通过官方 X 联系我们",
       "contact.channel.body":
         "关于故障报告、功能需求或使用方法等问题，欢迎随时回复或私信官方 X 账号。",
@@ -3771,7 +3771,7 @@ export const PAGE_TRANSLATIONS = {
       "contact.email.support": "NIARIM 支援",
       "contact.email.studio": "MIRANIMA Studio 一般聯絡",
       "contact.email.storageNote.html":
-        '寄至這些地址的電子郵件，為便於處理，也會儲存在 MIRANIMA 的伺服器上（不儲存附件本身）。儲存在伺服器上的內容自受理起滿1年後自動刪除，郵件本身仍保留在 MIRANIMA 的信箱中。寄給 NIARIM 支援的郵件如何處理，另見<a href="/privacy/#art9">隱私權政策第9條第4項</a>。',
+        '寄至 NIARIM 支援（support@miranima-studio.com）的電子郵件，為便於處理，也會儲存在 MIRANIMA 的伺服器上（不儲存附件本身）。寄至 MIRANIMA Studio 一般聯絡（contact@miranima-studio.com）的郵件將在信箱中處理。儲存在伺服器上的內容自受理起滿1年後自動刪除，郵件本身仍保留在 MIRANIMA 的信箱中。寄給 NIARIM 支援的郵件如何處理，另見<a href="/privacy/#art9">隱私權政策第9條第4項</a>。',
       "contact.channel.title": "請先透過官方 X 聯絡我們",
       "contact.channel.body":
         "關於問題回報、功能需求或使用方法等，歡迎隨時回覆或私訊官方 X 帳號。",
@@ -3844,7 +3844,7 @@ export const PAGE_TRANSLATIONS = {
       "contact.email.support": "NIARIM 지원",
       "contact.email.studio": "MIRANIMA Studio 일반 문의",
       "contact.email.storageNote.html":
-        '위 주소로 보낸 이메일은 문의에 대응하기 위해 MIRANIMA의 서버에도 저장됩니다(첨부 파일 자체는 저장되지 않습니다). 서버에 저장된 내용은 접수 후 1년이 지나면 자동으로 삭제되며, 이메일 자체는 MIRANIMA의 메일함에 남습니다. NIARIM 지원으로 보낸 이메일의 처리는 <a href="/privacy/#art9">개인정보처리방침 제9조 제4항</a>에서도 정하고 있습니다.',
+        'NIARIM 지원(support@miranima-studio.com)으로 보낸 이메일은 문의에 대응하기 위해 MIRANIMA의 서버에도 저장됩니다(첨부 파일 자체는 저장되지 않습니다). MIRANIMA Studio 일반 문의(contact@miranima-studio.com)로 보낸 이메일은 메일함에서 대응합니다. 서버에 저장된 내용은 접수 후 1년이 지나면 자동으로 삭제되며, 이메일 자체는 MIRANIMA의 메일함에 남습니다. NIARIM 지원으로 보낸 이메일의 처리는 <a href="/privacy/#art9">개인정보처리방침 제9조 제4항</a>에서도 정하고 있습니다.',
       "contact.channel.title": "먼저 공식 X로 문의해 주세요",
       "contact.channel.body":
         "오류 신고, 기능 요청, 사용법에 관한 질문은 공식 X 계정으로 답글이나 다이렉트 메시지를 보내주세요.",
@@ -3918,7 +3918,7 @@ export const PAGE_TRANSLATIONS = {
       "contact.email.support": "Assistance NIARIM",
       "contact.email.studio": "Demandes générales à MIRANIMA Studio",
       "contact.email.storageNote.html":
-        'Les e-mails envoyés à ces adresses sont aussi enregistrés sur les serveurs de MIRANIMA afin que nous puissions les traiter (les pièces jointes elles-mêmes ne sont pas enregistrées). Les informations enregistrées sur les serveurs sont supprimées automatiquement lorsqu’un an s’est écoulé depuis la réception ; les e-mails eux-mêmes restent dans la boîte de réception de MIRANIMA. Le traitement des e-mails adressés à l’assistance NIARIM est également prévu à l’<a href="/privacy/#art9">article 9, paragraphe 4, de la Politique de confidentialité</a>.',
+        'Les e-mails envoyés à l’assistance NIARIM (support@miranima-studio.com) sont aussi enregistrés sur les serveurs de MIRANIMA afin que nous puissions les traiter (les pièces jointes elles-mêmes ne sont pas enregistrées). Les e-mails adressés aux demandes générales de MIRANIMA Studio (contact@miranima-studio.com) sont traités dans la boîte de réception. Les informations enregistrées sur les serveurs sont supprimées automatiquement lorsqu’un an s’est écoulé depuis la réception ; les e-mails eux-mêmes restent dans la boîte de réception de MIRANIMA. Le traitement des e-mails adressés à l’assistance NIARIM est également prévu à l’<a href="/privacy/#art9">article 9, paragraphe 4, de la Politique de confidentialité</a>.',
       "contact.channel.title": "Contactez-nous d’abord sur X",
       "contact.channel.body":
         "Pour un bug, une demande de fonctionnalité ou une question sur l’utilisation, répondez ou envoyez-nous un message direct sur notre compte X officiel.",
@@ -3997,7 +3997,7 @@ export const PAGE_TRANSLATIONS = {
       "contact.email.support": "Soporte de NIARIM",
       "contact.email.studio": "Consultas generales a MIRANIMA Studio",
       "contact.email.storageNote.html":
-        'Los correos enviados a estas direcciones también se guardan en los servidores de MIRANIMA para poder atenderlos (los archivos adjuntos en sí no se guardan). La información guardada en los servidores se elimina automáticamente una vez transcurrido un año desde su recepción, y los correos en sí permanecen en el buzón de MIRANIMA. El tratamiento de los correos dirigidos al soporte de NIARIM también se recoge en el <a href="/privacy/#art9">artículo 9, apartado 4, de la Política de privacidad</a>.',
+        'Los correos enviados al soporte de NIARIM (support@miranima-studio.com) también se guardan en los servidores de MIRANIMA para poder atenderlos (los archivos adjuntos en sí no se guardan). Los correos dirigidos a las consultas generales de MIRANIMA Studio (contact@miranima-studio.com) se atienden en el buzón. La información guardada en los servidores se elimina automáticamente una vez transcurrido un año desde su recepción, y los correos en sí permanecen en el buzón de MIRANIMA. El tratamiento de los correos dirigidos al soporte de NIARIM también se recoge en el <a href="/privacy/#art9">artículo 9, apartado 4, de la Política de privacidad</a>.',
       "contact.channel.title": "Contáctanos primero por X",
       "contact.channel.body":
         "Para errores, solicitudes de funciones o preguntas sobre el uso, responde o envíanos un mensaje directo a nuestra cuenta oficial de X.",
@@ -4079,7 +4079,7 @@ export const PAGE_TRANSLATIONS = {
         "はい。最大1920×1920までの解像度、自由な縦横比で動画として書き出せます。",
       "faq.q5": "作った作品を共有できますか？",
       "faq.a5.html":
-        '書き出した動画ファイルは、お使いの端末やSNSアプリを通じて自由に共有いただけます。また、NIARIMアプリ内から直接YouTubeへ投稿することで、<a href="/community/">「作品広場」</a>に作品を公開することもできます。',
+        '書き出した動画ファイルは、お使いの端末やSNSアプリを通じて自由に共有いただけます。また、投稿できるのはNIARIMで書き出した動画だけです。ホームの「作品一覧」（書き出し済み作品）から選んでNIARIMアプリ内からYouTubeへ投稿することで、<a href="/community/">「作品広場」</a>に作品を公開することもできます。',
       "faq.q6": "アカウント登録は必要ですか？",
       "faq.a6":
         "作品を描くだけならアカウント登録は不要です。作品やプロジェクトは端末内に保存されます。作品広場に投稿するときはGoogleアカウントでのログインが必要です。",
@@ -4089,7 +4089,7 @@ export const PAGE_TRANSLATIONS = {
       "faq.q9":
         "作品を「作品広場」に公開すると、YouTubeでも誰でも見られてしまいますか？",
       "faq.a9":
-        "「作品広場」への公開は、NIARIMアプリ内からYouTubeへ動画を投稿することで行われますが、作品広場での公開・非公開はYouTube側の公開範囲とは独立した設定です。YouTube側を「限定公開」にしていても、NIARIMアプリ内の作品広場では通常どおり公開・再生でき、YouTube側の検索やおすすめには表示されにくくなります。（URLを知っている人だけが直接YouTube上でも視聴できる状態です。）逆に、YouTube側を「非公開」にしたり動画を削除したりすると、再生用URLが機能しなくなるため、NIARIM側の公開設定に関わらず作品広場での表示は自動的に停止します。（NIARIM側の公開設定自体は保持されるため、YouTube側の状態を戻せば表示も自動的に復帰します。）URLを知っている人にコメントされたくない場合は、YouTube側でコメントを無効にしておくと安心です。",
+        "「作品広場」への公開は、NIARIMで書き出した動画をNIARIMアプリ内からYouTubeへ投稿することで行われますが、作品広場での公開・非公開はYouTube側の公開範囲とは独立した設定です。YouTube側を「限定公開」にしていても、NIARIMアプリ内の作品広場では通常どおり公開・再生でき、YouTube側の検索やおすすめには表示されにくくなります。限定公開の作品もランキングの対象です。（URLを知っている人だけが直接YouTube上でも視聴できる状態です。）逆に、YouTube側を「非公開」にしたり動画を削除したりすると、再生用URLが機能しなくなるため、NIARIM側の公開設定に関わらず作品広場での表示は自動的に停止します。（NIARIM側の公開設定自体は保持されるため、YouTube側の状態を戻せば表示も自動的に復帰します。）URLを知っている人にコメントされたくない場合は、YouTube側でコメントを無効にしておくと安心です。",
       "faq.q7": "不具合や要望はどこに連絡すればいいですか？",
       "faq.a7.html":
         '不具合の報告、機能のご要望、使い方についてのご質問は、<a href="/contact/">お問い合わせフォーム</a>からお送りください。',
@@ -4144,7 +4144,7 @@ export const PAGE_TRANSLATIONS = {
         "Yes. You can export your work as video, at resolutions up to 1920×1920, with a freely configurable aspect ratio.",
       "faq.q5": "Can I share what I’ve made?",
       "faq.a5.html":
-        'You can freely share your exported video files through your device or other apps. You can also publish your work to the <a href="/community/">Work Plaza</a> by posting it to YouTube directly from within the NIARIM app.',
+        'You can freely share your exported video files through your device or other apps. Only videos exported from NIARIM can be posted. Choose one from “Works” on Home (your exported works) and post it to YouTube from within the NIARIM app to publish your work to the <a href="/community/">Work Plaza</a> by posting it to YouTube directly from within the NIARIM app.',
       "faq.q6": "Do I need to create an account?",
       "faq.a6":
         "You can draw and create without an account. Your works and projects are saved on your device. A Google account sign-in is required to post to the Work Plaza.",
@@ -4154,7 +4154,7 @@ export const PAGE_TRANSLATIONS = {
       "faq.q9":
         "If I publish my work to the Work Plaza, can anyone see it on YouTube too?",
       "faq.a9":
-        'Publishing to the Work Plaza happens by uploading a video to YouTube from within the NIARIM app, but the Work Plaza’s own public/private setting is independent of YouTube’s visibility setting. Even if the YouTube video is set to "Unlisted," it still displays and plays normally in the Work Plaza, while staying largely hidden from YouTube’s own search and recommendations (only people with the direct link can view it there). Conversely, if the YouTube video is set to "Private" or deleted, its playback URL stops working, so display in the Work Plaza is automatically suspended regardless of your NIARIM-side setting (your NIARIM setting itself is preserved, so display resumes automatically if the YouTube status is restored). If you don’t want comments from people who have the link, you can disable comments on the YouTube side for peace of mind.',
+        'Publishing to the Work Plaza happens by uploading a video exported from NIARIM to YouTube from within the NIARIM app, but the Work Plaza’s own public/private setting is independent of YouTube’s visibility setting. Even if the YouTube video is set to "Unlisted," it still displays and plays normally in the Work Plaza, while staying largely hidden from YouTube’s own search and recommendations (only people with the direct link can view it there). Unlisted works are also included in the rankings. Conversely, if the YouTube video is set to "Private" or deleted, its playback URL stops working, so display in the Work Plaza is automatically suspended regardless of your NIARIM-side setting (your NIARIM setting itself is preserved, so display resumes automatically if the YouTube status is restored). If you don’t want comments from people who have the link, you can disable comments on the YouTube side for peace of mind.',
       "faq.q7": "Where can I report a bug or request a feature?",
       "faq.a7.html":
         'To report a bug, request a feature, or ask how to use the app, please use the <a href="/contact/">contact form</a>.',
@@ -4208,7 +4208,7 @@ export const PAGE_TRANSLATIONS = {
       "faq.a4": "可以。支持最高1920×1920分辨率，并可自由设置画面比例导出视频。",
       "faq.q5": "可以分享制作好的作品吗？",
       "faq.a5.html":
-        '导出的视频文件可以自由地通过设备或其他应用进行分享。您还可以在 NIARIM 应用内直接将作品投稿至 YouTube，从而发布到 <a href="/community/">“作品广场”</a>。',
+        '导出的视频文件可以自由地通过设备或其他应用进行分享。可以发布的只有从 NIARIM 导出的视频。请从主页的“作品一览”（已导出的作品）中选择，在 NIARIM 应用内投稿至 YouTube，从而发布到 <a href="/community/">“作品广场”</a>。',
       "faq.q6": "需要注册账号吗？",
       "faq.a6":
         "无需注册账号也能进行创作。作品和项目保存在设备内。向作品广场投稿时需要登录 Google 账号。",
@@ -4217,7 +4217,7 @@ export const PAGE_TRANSLATIONS = {
         '可移除广告、隐藏官方片尾标记、使用自定义水印、色调曲线、色阶调整等。详情请参阅<a href="/premium/">Premium 方案页面</a>。',
       "faq.q9": "把作品发布到“作品广场”后，在 YouTube 上是不是谁都能看到？",
       "faq.a9":
-        "发布到“作品广场”是通过在 NIARIM 应用内将视频上传到 YouTube 来实现的，但作品广场自身的公开/非公开设置与 YouTube 的公开范围是相互独立的。即使将 YouTube 视频设为“不公开列出”，它仍会在 NIARIM 作品广场中正常显示和播放，同时在 YouTube 自身的搜索和推荐中基本不会出现（只有知道链接的人才能在 YouTube 上直接观看）。相反，如果将 YouTube 视频设为“私享”或将其删除，播放链接将失效，因此无论 NIARIM 侧的设置如何，作品广场中的显示都会自动停止（NIARIM 侧的设置本身会被保留，一旦 YouTube 状态恢复，显示也会自动恢复）。如果不希望被知道链接的人评论，建议在 YouTube 侧关闭评论功能。",
+        "发布到“作品广场”是通过在 NIARIM 应用内将从 NIARIM 导出的视频上传到 YouTube 来实现的，但作品广场自身的公开/非公开设置与 YouTube 的公开范围是相互独立的。即使将 YouTube 视频设为“不公开列出”，它仍会在 NIARIM 作品广场中正常显示和播放，同时在 YouTube 自身的搜索和推荐中基本不会出现（只有知道链接的人才能在 YouTube 上直接观看）。不公开列出的作品也属于排行榜的对象。相反，如果将 YouTube 视频设为“私享”或将其删除，播放链接将失效，因此无论 NIARIM 侧的设置如何，作品广场中的显示都会自动停止（NIARIM 侧的设置本身会被保留，一旦 YouTube 状态恢复，显示也会自动恢复）。如果不希望被知道链接的人评论，建议在 YouTube 侧关闭评论功能。",
       "faq.q7": "在哪里可以反馈问题或提出需求？",
       "faq.a7.html":
         '如需报告问题、提出功能建议或咨询使用方法，请填写<a href="/contact/">联系表单</a>。',
@@ -4269,7 +4269,7 @@ export const PAGE_TRANSLATIONS = {
       "faq.a4": "可以。支援最高1920×1920解析度，並可自由設定畫面比例匯出影片。",
       "faq.q5": "可以分享製作好的作品嗎？",
       "faq.a5.html":
-        '匯出的影片檔案可自由地透過裝置或其他應用程式進行分享。你也可以在 NIARIM 應用程式內直接將作品投稿至 YouTube，藉此發布到 <a href="/community/">「作品廣場」</a>。',
+        '匯出的影片檔案可自由地透過裝置或其他應用程式進行分享。可以發佈的只有從 NIARIM 匯出的影片。請從首頁的「作品一覽」（已匯出的作品）中選擇，在 NIARIM 應用程式內投稿至 YouTube，藉此發布到 <a href="/community/">「作品廣場」</a>。',
       "faq.q6": "需要註冊帳號嗎？",
       "faq.a6":
         "無需註冊帳號也能進行創作。作品和專案會儲存在裝置內。投稿至作品廣場時需要登入 Google 帳號。",
@@ -4279,7 +4279,7 @@ export const PAGE_TRANSLATIONS = {
       "faq.q9":
         "把作品發布到「作品廣場」後，在 YouTube 上是不是任何人都能看到？",
       "faq.a9":
-        "發布到「作品廣場」是透過在 NIARIM App 內將影片上傳到 YouTube 來實現的，但作品廣場本身的公開/非公開設定與 YouTube 的公開範圍是彼此獨立的。即使將 YouTube 影片設為「不公開」，它仍會在 NIARIM 作品廣場中正常顯示與播放，同時在 YouTube 自身的搜尋與推薦中基本不會出現（只有知道連結的人才能在 YouTube 上直接觀看）。相反地，如果將 YouTube 影片設為「私人」或將其刪除，播放連結將失效，因此無論 NIARIM 端的設定為何，作品廣場中的顯示都會自動停止（NIARIM 端的設定本身會被保留，一旦 YouTube 狀態恢復，顯示也會自動恢復）。如果不希望被知道連結的人留言，建議在 YouTube 端關閉留言功能。",
+        "發布到「作品廣場」是透過在 NIARIM App 內將從 NIARIM 匯出的影片上傳到 YouTube 來實現的，但作品廣場本身的公開/非公開設定與 YouTube 的公開範圍是彼此獨立的。即使將 YouTube 影片設為「不公開」，它仍會在 NIARIM 作品廣場中正常顯示與播放，同時在 YouTube 自身的搜尋與推薦中基本不會出現（只有知道連結的人才能在 YouTube 上直接觀看）。設為「不公開」的作品也屬於排行榜的對象。相反地，如果將 YouTube 影片設為「私人」或將其刪除，播放連結將失效，因此無論 NIARIM 端的設定為何，作品廣場中的顯示都會自動停止（NIARIM 端的設定本身會被保留，一旦 YouTube 狀態恢復，顯示也會自動恢復）。如果不希望被知道連結的人留言，建議在 YouTube 端關閉留言功能。",
       "faq.q7": "哪裡可以回報問題或提出需求？",
       "faq.a7.html":
         '如需回報問題、提出功能建議或詢問使用方法，請填寫<a href="/contact/">聯絡表單</a>。',
@@ -4333,7 +4333,7 @@ export const PAGE_TRANSLATIONS = {
         "네. 최대 1920×1920까지의 해상도, 자유로운 화면 비율로 영상으로 내보낼 수 있습니다.",
       "faq.q5": "제작한 작품을 공유할 수 있나요?",
       "faq.a5.html":
-        '내보낸 영상 파일은 사용 중인 기기나 다른 앱을 통해 자유롭게 공유하실 수 있습니다. 또한 NIARIM 앱 안에서 바로 YouTube에 작품을 업로드하여 <a href="/community/">“NIARIM 작품 광장”</a>에 공개할 수도 있습니다.',
+        '내보낸 영상 파일은 사용 중인 기기나 다른 앱을 통해 자유롭게 공유하실 수 있습니다. 게시할 수 있는 것은 NIARIM에서 내보낸 동영상뿐입니다. 홈의 “작품 목록”(내보낸 작품)에서 골라 NIARIM 앱 안에서 YouTube에 업로드하여 <a href="/community/">“NIARIM 작품 광장”</a>에 공개할 수도 있습니다.',
       "faq.q6": "계정 등록이 필요한가요?",
       "faq.a6":
         "계정 등록 없이도 작품을 만들 수 있습니다. 작품과 프로젝트는 기기에 저장됩니다. 작품 광장에 게시하려면 Google 계정 로그인이 필요합니다.",
@@ -4343,7 +4343,7 @@ export const PAGE_TRANSLATIONS = {
       "faq.q9":
         "작품을 “NIARIM 작품 광장”에 공개하면 YouTube에서도 누구나 볼 수 있게 되나요?",
       "faq.a9":
-        "“NIARIM 작품 광장” 공개는 NIARIM 앱 안에서 YouTube로 동영상을 업로드함으로써 이루어지지만, 작품 광장 자체의 공개/비공개 설정은 YouTube의 공개 범위와는 독립된 설정입니다. YouTube 동영상을 “일부 공개(URL 공개)”로 설정해도 NIARIM 작품 광장에서는 평소대로 공개·재생되며, YouTube 자체의 검색이나 추천에는 거의 노출되지 않습니다(링크를 아는 사람만 YouTube에서 직접 시청할 수 있는 상태입니다). 반대로 YouTube 동영상을 “비공개”로 설정하거나 삭제하면 재생용 URL이 작동하지 않게 되므로, NIARIM 측 공개 설정과 관계없이 작품 광장에서의 표시가 자동으로 중단됩니다(NIARIM 측 공개 설정 자체는 유지되므로, YouTube 상태가 복구되면 표시도 자동으로 복구됩니다). 링크를 아는 사람에게 댓글을 받고 싶지 않다면 YouTube 쪽에서 댓글을 비활성화해 두면 안심할 수 있습니다.",
+        "“NIARIM 작품 광장” 공개는 NIARIM에서 내보낸 동영상을 NIARIM 앱 안에서 YouTube로 업로드함으로써 이루어지지만, 작품 광장 자체의 공개/비공개 설정은 YouTube의 공개 범위와는 독립된 설정입니다. YouTube 동영상을 “일부 공개(URL 공개)”로 설정해도 NIARIM 작품 광장에서는 평소대로 공개·재생되며, YouTube 자체의 검색이나 추천에는 거의 노출되지 않습니다(링크를 아는 사람만 YouTube에서 직접 시청할 수 있는 상태입니다). 일부 공개 작품도 랭킹 대상입니다. 반대로 YouTube 동영상을 “비공개”로 설정하거나 삭제하면 재생용 URL이 작동하지 않게 되므로, NIARIM 측 공개 설정과 관계없이 작품 광장에서의 표시가 자동으로 중단됩니다(NIARIM 측 공개 설정 자체는 유지되므로, YouTube 상태가 복구되면 표시도 자동으로 복구됩니다). 링크를 아는 사람에게 댓글을 받고 싶지 않다면 YouTube 쪽에서 댓글을 비활성화해 두면 안심할 수 있습니다.",
       "faq.q7": "오류나 요청 사항은 어디로 연락하면 되나요?",
       "faq.a7.html":
         '오류 신고, 기능 요청, 사용법 관련 문의는 <a href="/contact/">문의 양식</a>을 이용해 주세요.',
@@ -4397,7 +4397,7 @@ export const PAGE_TRANSLATIONS = {
         "Oui. Vous pouvez exporter votre travail en vidéo, jusqu’à une résolution de 1920×1920, avec un rapport d’aspect librement configurable.",
       "faq.q5": "Puis-je partager ce que j’ai créé ?",
       "faq.a5.html":
-        'Vous pouvez partager librement vos fichiers vidéo exportés via votre appareil ou d’autres applications. Vous pouvez aussi publier votre œuvre dans la <a href="/community/">« Place des œuvres »</a> en la postant directement sur YouTube depuis l’application NIARIM.',
+        'Vous pouvez partager librement vos fichiers vidéo exportés via votre appareil ou d’autres applications. Seules les vidéos exportées depuis NIARIM peuvent être publiées. Choisissez-en une dans « Œuvres » sur l’accueil (vos œuvres exportées) et postez-la sur YouTube depuis l’application NIARIM pour publier votre œuvre dans la <a href="/community/">« Place des œuvres »</a> en la postant directement sur YouTube depuis l’application NIARIM.',
       "faq.q6": "Dois-je créer un compte ?",
       "faq.a6":
         "Aucun compte n’est nécessaire pour créer. Vos œuvres et projets sont enregistrés sur votre appareil. Une connexion avec un compte Google est requise pour publier dans la Place des œuvres.",
@@ -4407,7 +4407,7 @@ export const PAGE_TRANSLATIONS = {
       "faq.q9":
         "Si je publie mon œuvre dans la Place des œuvres, tout le monde peut-il la voir aussi sur YouTube ?",
       "faq.a9":
-        "La publication dans la Place des œuvres se fait en mettant en ligne une vidéo sur YouTube depuis l’application NIARIM, mais le réglage public/privé de la Place des œuvres elle-même est indépendant du réglage de visibilité de YouTube. Même si la vidéo YouTube est définie sur « Non répertoriée », elle continue de s’afficher et de se lire normalement dans la Place des œuvres, tout en restant largement invisible dans la recherche et les recommandations de YouTube (seules les personnes disposant du lien direct peuvent la visionner là-bas). À l’inverse, si la vidéo YouTube est définie sur « Privée » ou supprimée, son URL de lecture cesse de fonctionner, donc l’affichage dans la Place des œuvres est automatiquement suspendu quel que soit votre réglage côté NIARIM (votre réglage NIARIM lui-même est conservé, donc l’affichage reprend automatiquement si le statut YouTube est rétabli). Si vous ne voulez pas de commentaires de la part des personnes ayant le lien, vous pouvez désactiver les commentaires côté YouTube par précaution.",
+        "La publication dans la Place des œuvres se fait en mettant en ligne sur YouTube, depuis l’application NIARIM, une vidéo exportée depuis NIARIM, mais le réglage public/privé de la Place des œuvres elle-même est indépendant du réglage de visibilité de YouTube. Même si la vidéo YouTube est définie sur « Non répertoriée », elle continue de s’afficher et de se lire normalement dans la Place des œuvres, tout en restant largement invisible dans la recherche et les recommandations de YouTube (seules les personnes disposant du lien direct peuvent la visionner là-bas). Les œuvres non répertoriées sont aussi incluses dans les classements. À l’inverse, si la vidéo YouTube est définie sur « Privée » ou supprimée, son URL de lecture cesse de fonctionner, donc l’affichage dans la Place des œuvres est automatiquement suspendu quel que soit votre réglage côté NIARIM (votre réglage NIARIM lui-même est conservé, donc l’affichage reprend automatiquement si le statut YouTube est rétabli). Si vous ne voulez pas de commentaires de la part des personnes ayant le lien, vous pouvez désactiver les commentaires côté YouTube par précaution.",
       "faq.q7": "Où puis-je signaler un bug ou demander une fonctionnalité ?",
       "faq.a7.html":
         'Pour signaler un problème, demander une fonctionnalité ou poser une question sur l’utilisation de l’application, utilisez le <a href="/contact/">formulaire de contact</a>.',
@@ -4463,7 +4463,7 @@ export const PAGE_TRANSLATIONS = {
         "Sí. Puedes exportar tu trabajo como vídeo, hasta una resolución de 1920×1920, con una relación de aspecto configurable libremente.",
       "faq.q5": "¿Puedo compartir lo que he creado?",
       "faq.a5.html":
-        'Puedes compartir libremente tus archivos de vídeo exportados a través de tu dispositivo u otras apps. También puedes publicar tu obra en la <a href="/community/">«Plaza de Obras»</a> subiéndola directamente a YouTube desde la app NIARIM.',
+        'Puedes compartir libremente tus archivos de vídeo exportados a través de tu dispositivo u otras apps. Solo se pueden publicar vídeos exportados desde NIARIM. Elige uno en «Obras» de Inicio (tus obras exportadas) y súbelo a YouTube desde la app NIARIM para publicar tu obra en la <a href="/community/">«Plaza de Obras»</a> subiéndola directamente a YouTube desde la app NIARIM.',
       "faq.q6": "¿Necesito crear una cuenta?",
       "faq.a6":
         "Puedes crear sin registrarte. Tus obras y proyectos se guardan en el dispositivo. Para publicar en la Plaza de Obras, debes iniciar sesión con una cuenta de Google.",
@@ -4473,7 +4473,7 @@ export const PAGE_TRANSLATIONS = {
       "faq.q9":
         "Si publico mi obra en la Plaza de Obras, ¿podrá verla cualquiera también en YouTube?",
       "faq.a9":
-        "Publicar en la Plaza de Obras se hace subiendo un vídeo a YouTube desde dentro de la app NIARIM, pero el ajuste de público/privado de la propia Plaza de Obras es independiente de la configuración de visibilidad de YouTube. Aunque el vídeo de YouTube esté configurado como «No listado», seguirá mostrándose y reproduciéndose con normalidad en la Plaza de Obras, mientras permanece prácticamente invisible en la búsqueda y las recomendaciones de YouTube (solo quienes tengan el enlace directo podrán verlo allí). Por el contrario, si el vídeo de YouTube se configura como «Privado» o se elimina, su URL de reproducción deja de funcionar, por lo que la visualización en la Plaza de Obras se suspende automáticamente sin importar tu configuración en NIARIM (tu configuración de NIARIM se conserva, así que la visualización se reanuda automáticamente si se restablece el estado en YouTube). Si no quieres recibir comentarios de quienes tengan el enlace, puedes desactivar los comentarios en YouTube para mayor tranquilidad.",
+        "Publicar en la Plaza de Obras se hace subiendo a YouTube, desde dentro de la app NIARIM, un vídeo exportado desde NIARIM, pero el ajuste de público/privado de la propia Plaza de Obras es independiente de la configuración de visibilidad de YouTube. Aunque el vídeo de YouTube esté configurado como «No listado», seguirá mostrándose y reproduciéndose con normalidad en la Plaza de Obras, mientras permanece prácticamente invisible en la búsqueda y las recomendaciones de YouTube (solo quienes tengan el enlace directo podrán verlo allí). Las obras no listadas también entran en las clasificaciones. Por el contrario, si el vídeo de YouTube se configura como «Privado» o se elimina, su URL de reproducción deja de funcionar, por lo que la visualización en la Plaza de Obras se suspende automáticamente sin importar tu configuración en NIARIM (tu configuración de NIARIM se conserva, así que la visualización se reanuda automáticamente si se restablece el estado en YouTube). Si no quieres recibir comentarios de quienes tengan el enlace, puedes desactivar los comentarios en YouTube para mayor tranquilidad.",
       "faq.q7": "¿Dónde puedo reportar un error o solicitar una función?",
       "faq.a7.html":
         'Para informar de un error, solicitar una función o preguntar cómo usar la aplicación, utiliza el <a href="/contact/">formulario de contacto</a>.',
@@ -4750,7 +4750,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.pixelOnAlt":
         "ドット絵モード：オンで描いたハート（32ピクセル四方を拡大）",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v2-ja.webp",
+        "/assets/images/engine/autofill-settings-parts-v3-ja.webp",
       "top.unique.fill.s1.alt": "パーツごとに色を決めた自動塗り設定の画面",
       "top.unique.fill.s2.alt":
         "肌・髪・服と、その影やハイライトの範囲を、パーツごとの専用レイヤーに線だけで囲んだ絵",
@@ -4759,56 +4759,55 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.fill.s4.alt":
         "同じ絵を、パーツの色を1の設定の色に変えて、アプリが自動塗りし直した絵",
       "img.share-project-detail":
-        "/assets/images/engine/share-project-detail-v2-ja.webp",
-      "img.share-project-detail.h": "893",
+        "/assets/images/engine/share-project-detail-v3-ja.webp",
+      "img.share-project-detail.h": "1109",
       "top.unique.share.alt":
         "プロジェクトの画面。線画のプレビューの下に「共有」のボタンがある",
-      "top.unique.speech.alt":
-        "タイムスタンプのあるタイムライン",
+      "top.unique.speech.alt": "タイムスタンプのあるタイムライン",
       "img.timeline-speech-timestamps.srcset":
         "/assets/images/engine/timeline-speech-timestamps-v3-ja-1024w.webp 1024w, /assets/images/engine/timeline-speech-timestamps-v3-ja-1536w.webp 1536w, /assets/images/engine/timeline-speech-timestamps-v3-ja-2048w.webp 2048w, /assets/images/engine/timeline-speech-timestamps-v3-ja.webp 2560w",
       "img.timeline-speech-timestamps":
         "/assets/images/engine/timeline-speech-timestamps-v3-ja.webp",
       "img.save-tree-branches.srcset":
-        "/assets/images/engine/save-tree-branches-v2-ja-360w.webp 360w, /assets/images/engine/save-tree-branches-v2-ja-720w.webp 720w, /assets/images/engine/save-tree-branches-v2-ja.webp 1080w",
+        "/assets/images/engine/save-tree-branches-v3-ja-360w.webp 360w, /assets/images/engine/save-tree-branches-v3-ja-720w.webp 720w, /assets/images/engine/save-tree-branches-v3-ja.webp 1080w",
       "img.save-tree-branches":
-        "/assets/images/engine/save-tree-branches-v2-ja.webp",
+        "/assets/images/engine/save-tree-branches-v3-ja.webp",
       "top.unique.save.treeAlt":
         "ラフから線画、色の案へ枝分かれして保存したセーブツリー",
       "img.save-slots.srcset":
-        "/assets/images/engine/save-slots-v2-ja-360w.webp 360w, /assets/images/engine/save-slots-v2-ja-720w.webp 720w, /assets/images/engine/save-slots-v2-ja.webp 1080w",
-      "img.save-slots": "/assets/images/engine/save-slots-v2-ja.webp",
+        "/assets/images/engine/save-slots-v3-ja-360w.webp 360w, /assets/images/engine/save-slots-v3-ja-720w.webp 720w, /assets/images/engine/save-slots-v3-ja.webp 1080w",
+      "img.save-slots": "/assets/images/engine/save-slots-v3-ja.webp",
       "top.unique.save.slotAlt":
         "スロット1〜3にラフ・線画・色を保存したセーブスロット",
-      "img.theme-red-light": "/assets/images/engine/theme-red-light-v2-ja.webp",
+      "img.theme-red-light": "/assets/images/engine/theme-red-light-v3-ja.webp",
       "top.unique.theme.redLightAlt":
         "同じプロジェクトの画面をテーマ「レッド（ライト）」で表示したところ",
-      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v2-ja.webp",
+      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v3-ja.webp",
       "top.unique.theme.blueDarkAlt":
         "同じプロジェクトの画面をテーマ「ブルー（ダーク）」で表示したところ",
       "img.theme-dusty-green-light":
-        "/assets/images/engine/theme-dusty-green-light-v2-ja.webp",
+        "/assets/images/engine/theme-dusty-green-light-v3-ja.webp",
       "top.unique.theme.dustyGreenLightAlt":
         "同じプロジェクトの画面をテーマ「くすみグリーン（ライト）」で表示したところ",
       "img.theme-purple-dark":
-        "/assets/images/engine/theme-purple-dark-v2-ja.webp",
+        "/assets/images/engine/theme-purple-dark-v3-ja.webp",
       "top.unique.theme.purpleDarkAlt":
         "同じプロジェクトの画面をテーマ「パープル（ダーク）」で表示したところ",
       "img.theme-settings-colors":
-        "/assets/images/engine/theme-settings-colors-v2-ja.webp",
+        "/assets/images/engine/theme-settings-colors-v3-ja.webp",
       "top.unique.theme.customAlt": "テーマ・外観の設定のカラーカスタマイズ",
       "img.widget-create-theme":
-        "/assets/images/engine/widget-create-theme-v3-ja.webp",
+        "/assets/images/engine/widget-create-theme-v4-ja.webp",
       "top.unique.widget.createAlt": "「作品をつくる」ウィジェット",
       "img.widget-plaza-theme":
-        "/assets/images/engine/widget-plaza-theme-v3-ja.webp",
+        "/assets/images/engine/widget-plaza-theme-v4-ja.webp",
       "top.unique.widget.plazaAlt": "「作品広場」ウィジェット",
       "img.widget-create-blue":
-        "/assets/images/engine/widget-create-blue-v3-ja.webp",
+        "/assets/images/engine/widget-create-blue-v4-ja.webp",
       "img.widget-plaza-green":
-        "/assets/images/engine/widget-plaza-green-v3-ja.webp",
+        "/assets/images/engine/widget-plaza-green-v4-ja.webp",
       "img.widget-plaza-wide-navy":
-        "/assets/images/engine/widget-plaza-wide-navy-v3-ja.webp",
+        "/assets/images/engine/widget-plaza-wide-navy-v4-ja.webp",
       "top.unique.widget.wideAlt": "横長に置いた「作品広場」ウィジェット",
     },
     en: {
@@ -5060,7 +5059,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.pixelOnAlt":
         "A heart drawn with pixel mode on (a 32-pixel square canvas, enlarged)",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v2-en.webp",
+        "/assets/images/engine/autofill-settings-parts-v3-en.webp",
       "top.unique.fill.s1.alt":
         "The Autofill Settings screen, with a color set for each part",
       "top.unique.fill.s2.alt":
@@ -5070,57 +5069,56 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.fill.s4.alt":
         "The same drawing autofilled again by the app after changing the parts’ colors to those set in step 1",
       "img.share-project-detail":
-        "/assets/images/engine/share-project-detail-v2-en.webp",
-      "img.share-project-detail.h": "893",
+        "/assets/images/engine/share-project-detail-v3-en.webp",
+      "img.share-project-detail.h": "1109",
       "top.unique.share.alt":
         "The project screen, with the Share button under the line art preview",
-      "top.unique.speech.alt":
-        "A timeline with timestamps",
+      "top.unique.speech.alt": "A timeline with timestamps",
       "img.timeline-speech-timestamps.srcset":
         "/assets/images/engine/timeline-speech-timestamps-v3-en-1024w.webp 1024w, /assets/images/engine/timeline-speech-timestamps-v3-en-1536w.webp 1536w, /assets/images/engine/timeline-speech-timestamps-v3-en-2048w.webp 2048w, /assets/images/engine/timeline-speech-timestamps-v3-en.webp 2560w",
       "img.timeline-speech-timestamps":
         "/assets/images/engine/timeline-speech-timestamps-v3-en.webp",
       "img.save-tree-branches.srcset":
-        "/assets/images/engine/save-tree-branches-v2-en-360w.webp 360w, /assets/images/engine/save-tree-branches-v2-en-720w.webp 720w, /assets/images/engine/save-tree-branches-v2-en.webp 1080w",
+        "/assets/images/engine/save-tree-branches-v3-en-360w.webp 360w, /assets/images/engine/save-tree-branches-v3-en-720w.webp 720w, /assets/images/engine/save-tree-branches-v3-en.webp 1080w",
       "img.save-tree-branches":
-        "/assets/images/engine/save-tree-branches-v2-en.webp",
+        "/assets/images/engine/save-tree-branches-v3-en.webp",
       "top.unique.save.treeAlt":
         "A save tree branching from a rough sketch to line art and two color versions",
       "img.save-slots.srcset":
-        "/assets/images/engine/save-slots-v2-en-360w.webp 360w, /assets/images/engine/save-slots-v2-en-720w.webp 720w, /assets/images/engine/save-slots-v2-en.webp 1080w",
-      "img.save-slots": "/assets/images/engine/save-slots-v2-en.webp",
+        "/assets/images/engine/save-slots-v3-en-360w.webp 360w, /assets/images/engine/save-slots-v3-en-720w.webp 720w, /assets/images/engine/save-slots-v3-en.webp 1080w",
+      "img.save-slots": "/assets/images/engine/save-slots-v3-en.webp",
       "top.unique.save.slotAlt":
         "Save slots 1 to 3 holding the rough sketch, the line art and the colored version",
-      "img.theme-red-light": "/assets/images/engine/theme-red-light-v2-en.webp",
+      "img.theme-red-light": "/assets/images/engine/theme-red-light-v3-en.webp",
       "top.unique.theme.redLightAlt":
         "The same project screen with the theme “Red (Light)”",
-      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v2-en.webp",
+      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v3-en.webp",
       "top.unique.theme.blueDarkAlt":
         "The same project screen with the theme “Blue (Dark)”",
       "img.theme-dusty-green-light":
-        "/assets/images/engine/theme-dusty-green-light-v2-en.webp",
+        "/assets/images/engine/theme-dusty-green-light-v3-en.webp",
       "top.unique.theme.dustyGreenLightAlt":
         "The same project screen with the theme “Dusty Green (Light)”",
       "img.theme-purple-dark":
-        "/assets/images/engine/theme-purple-dark-v2-en.webp",
+        "/assets/images/engine/theme-purple-dark-v3-en.webp",
       "top.unique.theme.purpleDarkAlt":
         "The same project screen with the theme “Purple (Dark)”",
       "img.theme-settings-colors":
-        "/assets/images/engine/theme-settings-colors-v2-en.webp",
+        "/assets/images/engine/theme-settings-colors-v3-en.webp",
       "top.unique.theme.customAlt":
         "Color Customization in the Theme & Appearance settings",
       "img.widget-create-theme":
-        "/assets/images/engine/widget-create-theme-v3-en.webp",
+        "/assets/images/engine/widget-create-theme-v4-en.webp",
       "top.unique.widget.createAlt": "The Create an Animation widget",
       "img.widget-plaza-theme":
-        "/assets/images/engine/widget-plaza-theme-v3-en.webp",
+        "/assets/images/engine/widget-plaza-theme-v4-en.webp",
       "top.unique.widget.plazaAlt": "The Work Plaza widget",
       "img.widget-create-blue":
-        "/assets/images/engine/widget-create-blue-v3-en.webp",
+        "/assets/images/engine/widget-create-blue-v4-en.webp",
       "img.widget-plaza-green":
-        "/assets/images/engine/widget-plaza-green-v3-en.webp",
+        "/assets/images/engine/widget-plaza-green-v4-en.webp",
       "img.widget-plaza-wide-navy":
-        "/assets/images/engine/widget-plaza-wide-navy-v3-en.webp",
+        "/assets/images/engine/widget-plaza-wide-navy-v4-en.webp",
       "top.unique.widget.wideAlt": "The Work Plaza widget placed wide",
     },
     "zh-Hans": {
@@ -5360,7 +5358,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.pixelOnAlt":
         "打开像素模式画的爱心（32像素见方的画布，已放大）",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v2-zh-Hans.webp",
+        "/assets/images/engine/autofill-settings-parts-v3-zh-Hans.webp",
       "top.unique.fill.s1.alt": "为各部分设定颜色的自动上色设置界面",
       "top.unique.fill.s2.alt":
         "皮肤、头发、衣服及其阴影和高光的范围，只用线分别圈在各自专用图层上的画",
@@ -5369,8 +5367,8 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.fill.s4.alt":
         "把各部分的颜色改成第 1 步设定的颜色后，应用重新自动上色的同一幅画",
       "img.share-project-detail":
-        "/assets/images/engine/share-project-detail-v2-zh-Hans.webp",
-      "img.share-project-detail.h": "861",
+        "/assets/images/engine/share-project-detail-v3-zh-Hans.webp",
+      "img.share-project-detail.h": "1077",
       "top.unique.share.alt": "项目界面，线稿预览下方有“分享”按钮",
       "top.unique.speech.alt": "带有时间戳的时间轴",
       "img.timeline-speech-timestamps.srcset":
@@ -5378,45 +5376,45 @@ export const PAGE_TRANSLATIONS = {
       "img.timeline-speech-timestamps":
         "/assets/images/engine/timeline-speech-timestamps-v3-zh-Hans.webp",
       "img.save-tree-branches.srcset":
-        "/assets/images/engine/save-tree-branches-v2-zh-Hans-360w.webp 360w, /assets/images/engine/save-tree-branches-v2-zh-Hans-720w.webp 720w, /assets/images/engine/save-tree-branches-v2-zh-Hans.webp 1080w",
+        "/assets/images/engine/save-tree-branches-v3-zh-Hans-360w.webp 360w, /assets/images/engine/save-tree-branches-v3-zh-Hans-720w.webp 720w, /assets/images/engine/save-tree-branches-v3-zh-Hans.webp 1080w",
       "img.save-tree-branches":
-        "/assets/images/engine/save-tree-branches-v2-zh-Hans.webp",
+        "/assets/images/engine/save-tree-branches-v3-zh-Hans.webp",
       "top.unique.save.treeAlt": "从草稿到线稿、再分支出两种配色保存的存档树",
       "img.save-slots.srcset":
-        "/assets/images/engine/save-slots-v2-zh-Hans-360w.webp 360w, /assets/images/engine/save-slots-v2-zh-Hans-720w.webp 720w, /assets/images/engine/save-slots-v2-zh-Hans.webp 1080w",
-      "img.save-slots": "/assets/images/engine/save-slots-v2-zh-Hans.webp",
+        "/assets/images/engine/save-slots-v3-zh-Hans-360w.webp 360w, /assets/images/engine/save-slots-v3-zh-Hans-720w.webp 720w, /assets/images/engine/save-slots-v3-zh-Hans.webp 1080w",
+      "img.save-slots": "/assets/images/engine/save-slots-v3-zh-Hans.webp",
       "top.unique.save.slotAlt": "在存档槽1到3中保存了草稿、线稿和上色版本",
       "img.theme-red-light":
-        "/assets/images/engine/theme-red-light-v2-zh-Hans.webp",
+        "/assets/images/engine/theme-red-light-v3-zh-Hans.webp",
       "top.unique.theme.redLightAlt":
         "同一个项目界面使用“红色（浅色）”主题的样子",
       "img.theme-blue-dark":
-        "/assets/images/engine/theme-blue-dark-v2-zh-Hans.webp",
+        "/assets/images/engine/theme-blue-dark-v3-zh-Hans.webp",
       "top.unique.theme.blueDarkAlt":
         "同一个项目界面使用“蓝色（深色）”主题的样子",
       "img.theme-dusty-green-light":
-        "/assets/images/engine/theme-dusty-green-light-v2-zh-Hans.webp",
+        "/assets/images/engine/theme-dusty-green-light-v3-zh-Hans.webp",
       "top.unique.theme.dustyGreenLightAlt":
         "同一个项目界面使用“灰绿色（浅色）”主题的样子",
       "img.theme-purple-dark":
-        "/assets/images/engine/theme-purple-dark-v2-zh-Hans.webp",
+        "/assets/images/engine/theme-purple-dark-v3-zh-Hans.webp",
       "top.unique.theme.purpleDarkAlt":
         "同一个项目界面使用“紫色（深色）”主题的样子",
       "img.theme-settings-colors":
-        "/assets/images/engine/theme-settings-colors-v2-zh-Hans.webp",
+        "/assets/images/engine/theme-settings-colors-v3-zh-Hans.webp",
       "top.unique.theme.customAlt": "主题、外观设置中的颜色自定义",
       "img.widget-create-theme":
-        "/assets/images/engine/widget-create-theme-v3-zh-Hans.webp",
+        "/assets/images/engine/widget-create-theme-v4-zh-Hans.webp",
       "top.unique.widget.createAlt": "“制作动画”小组件",
       "img.widget-plaza-theme":
-        "/assets/images/engine/widget-plaza-theme-v3-zh-Hans.webp",
+        "/assets/images/engine/widget-plaza-theme-v4-zh-Hans.webp",
       "top.unique.widget.plazaAlt": "“作品广场”小组件",
       "img.widget-create-blue":
-        "/assets/images/engine/widget-create-blue-v3-zh-Hans.webp",
+        "/assets/images/engine/widget-create-blue-v4-zh-Hans.webp",
       "img.widget-plaza-green":
-        "/assets/images/engine/widget-plaza-green-v3-zh-Hans.webp",
+        "/assets/images/engine/widget-plaza-green-v4-zh-Hans.webp",
       "img.widget-plaza-wide-navy":
-        "/assets/images/engine/widget-plaza-wide-navy-v3-zh-Hans.webp",
+        "/assets/images/engine/widget-plaza-wide-navy-v4-zh-Hans.webp",
       "top.unique.widget.wideAlt": "横长放置的“作品广场”小组件",
     },
     "zh-Hant": {
@@ -5656,7 +5654,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.pixelOnAlt":
         "開啟像素模式畫的愛心（32像素見方的畫布，已放大）",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v2-zh-Hant.webp",
+        "/assets/images/engine/autofill-settings-parts-v3-zh-Hant.webp",
       "top.unique.fill.s1.alt": "為各部分設定顏色的自動上色設定畫面",
       "top.unique.fill.s2.alt":
         "皮膚、頭髮、衣服及其陰影與高光的範圍，只用線分別圈在各自專用圖層上的畫",
@@ -5665,8 +5663,8 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.fill.s4.alt":
         "把各部分的顏色改成第 1 步設定的顏色後，應用程式重新自動上色的同一幅畫",
       "img.share-project-detail":
-        "/assets/images/engine/share-project-detail-v2-zh-Hant.webp",
-      "img.share-project-detail.h": "989",
+        "/assets/images/engine/share-project-detail-v3-zh-Hant.webp",
+      "img.share-project-detail.h": "1205",
       "top.unique.share.alt": "專案畫面，線稿預覽下方有「分享」按鈕",
       "top.unique.speech.alt": "帶有時間戳記的時間軸",
       "img.timeline-speech-timestamps.srcset":
@@ -5674,45 +5672,45 @@ export const PAGE_TRANSLATIONS = {
       "img.timeline-speech-timestamps":
         "/assets/images/engine/timeline-speech-timestamps-v3-zh-Hant.webp",
       "img.save-tree-branches.srcset":
-        "/assets/images/engine/save-tree-branches-v2-zh-Hant-360w.webp 360w, /assets/images/engine/save-tree-branches-v2-zh-Hant-720w.webp 720w, /assets/images/engine/save-tree-branches-v2-zh-Hant.webp 1080w",
+        "/assets/images/engine/save-tree-branches-v3-zh-Hant-360w.webp 360w, /assets/images/engine/save-tree-branches-v3-zh-Hant-720w.webp 720w, /assets/images/engine/save-tree-branches-v3-zh-Hant.webp 1080w",
       "img.save-tree-branches":
-        "/assets/images/engine/save-tree-branches-v2-zh-Hant.webp",
+        "/assets/images/engine/save-tree-branches-v3-zh-Hant.webp",
       "top.unique.save.treeAlt": "從草稿到線稿、再分支出兩種配色儲存的存檔樹",
       "img.save-slots.srcset":
-        "/assets/images/engine/save-slots-v2-zh-Hant-360w.webp 360w, /assets/images/engine/save-slots-v2-zh-Hant-720w.webp 720w, /assets/images/engine/save-slots-v2-zh-Hant.webp 1080w",
-      "img.save-slots": "/assets/images/engine/save-slots-v2-zh-Hant.webp",
+        "/assets/images/engine/save-slots-v3-zh-Hant-360w.webp 360w, /assets/images/engine/save-slots-v3-zh-Hant-720w.webp 720w, /assets/images/engine/save-slots-v3-zh-Hant.webp 1080w",
+      "img.save-slots": "/assets/images/engine/save-slots-v3-zh-Hant.webp",
       "top.unique.save.slotAlt": "在存檔槽1到3中儲存了草稿、線稿和上色版本",
       "img.theme-red-light":
-        "/assets/images/engine/theme-red-light-v2-zh-Hant.webp",
+        "/assets/images/engine/theme-red-light-v3-zh-Hant.webp",
       "top.unique.theme.redLightAlt":
         "同一個專案畫面使用「紅色（淺色）」主題的樣子",
       "img.theme-blue-dark":
-        "/assets/images/engine/theme-blue-dark-v2-zh-Hant.webp",
+        "/assets/images/engine/theme-blue-dark-v3-zh-Hant.webp",
       "top.unique.theme.blueDarkAlt":
         "同一個專案畫面使用「藍色（深色）」主題的樣子",
       "img.theme-dusty-green-light":
-        "/assets/images/engine/theme-dusty-green-light-v2-zh-Hant.webp",
+        "/assets/images/engine/theme-dusty-green-light-v3-zh-Hant.webp",
       "top.unique.theme.dustyGreenLightAlt":
         "同一個專案畫面使用「灰綠色（淺色）」主題的樣子",
       "img.theme-purple-dark":
-        "/assets/images/engine/theme-purple-dark-v2-zh-Hant.webp",
+        "/assets/images/engine/theme-purple-dark-v3-zh-Hant.webp",
       "top.unique.theme.purpleDarkAlt":
         "同一個專案畫面使用「紫色（深色）」主題的樣子",
       "img.theme-settings-colors":
-        "/assets/images/engine/theme-settings-colors-v2-zh-Hant.webp",
+        "/assets/images/engine/theme-settings-colors-v3-zh-Hant.webp",
       "top.unique.theme.customAlt": "主題、外觀設定中的顏色自訂",
       "img.widget-create-theme":
-        "/assets/images/engine/widget-create-theme-v3-zh-Hant.webp",
+        "/assets/images/engine/widget-create-theme-v4-zh-Hant.webp",
       "top.unique.widget.createAlt": "「製作動畫」小工具",
       "img.widget-plaza-theme":
-        "/assets/images/engine/widget-plaza-theme-v3-zh-Hant.webp",
+        "/assets/images/engine/widget-plaza-theme-v4-zh-Hant.webp",
       "top.unique.widget.plazaAlt": "「作品廣場」小工具",
       "img.widget-create-blue":
-        "/assets/images/engine/widget-create-blue-v3-zh-Hant.webp",
+        "/assets/images/engine/widget-create-blue-v4-zh-Hant.webp",
       "img.widget-plaza-green":
-        "/assets/images/engine/widget-plaza-green-v3-zh-Hant.webp",
+        "/assets/images/engine/widget-plaza-green-v4-zh-Hant.webp",
       "img.widget-plaza-wide-navy":
-        "/assets/images/engine/widget-plaza-wide-navy-v3-zh-Hant.webp",
+        "/assets/images/engine/widget-plaza-wide-navy-v4-zh-Hant.webp",
       "top.unique.widget.wideAlt": "橫向放置的「作品廣場」小工具",
     },
     ko: {
@@ -5958,7 +5956,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.pixelOnAlt":
         "픽셀 모드를 켜고 그린 하트 (32픽셀 정사각형 캔버스, 확대)",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v2-ko.webp",
+        "/assets/images/engine/autofill-settings-parts-v3-ko.webp",
       "top.unique.fill.s1.alt": "파츠별로 색을 정한 자동 채색 설정 화면",
       "top.unique.fill.s2.alt":
         "피부·머리카락·옷과 그 그림자, 하이라이트의 범위를 파츠별 전용 레이어에 선으로만 둘러 그린 그림",
@@ -5967,8 +5965,8 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.fill.s4.alt":
         "파츠의 색을 1에서 정한 색으로 바꿔 앱이 다시 자동 채색한 같은 그림",
       "img.share-project-detail":
-        "/assets/images/engine/share-project-detail-v2-ko.webp",
-      "img.share-project-detail.h": "895",
+        "/assets/images/engine/share-project-detail-v3-ko.webp",
+      "img.share-project-detail.h": "1111",
       "top.unique.share.alt":
         "프로젝트 화면. 선화 미리보기 아래에 공유 버튼이 있다",
       "top.unique.speech.alt": "타임스탬프가 있는 타임라인",
@@ -5977,45 +5975,45 @@ export const PAGE_TRANSLATIONS = {
       "img.timeline-speech-timestamps":
         "/assets/images/engine/timeline-speech-timestamps-v3-ko.webp",
       "img.save-tree-branches.srcset":
-        "/assets/images/engine/save-tree-branches-v2-ko-360w.webp 360w, /assets/images/engine/save-tree-branches-v2-ko-720w.webp 720w, /assets/images/engine/save-tree-branches-v2-ko.webp 1080w",
+        "/assets/images/engine/save-tree-branches-v3-ko-360w.webp 360w, /assets/images/engine/save-tree-branches-v3-ko-720w.webp 720w, /assets/images/engine/save-tree-branches-v3-ko.webp 1080w",
       "img.save-tree-branches":
-        "/assets/images/engine/save-tree-branches-v2-ko.webp",
+        "/assets/images/engine/save-tree-branches-v3-ko.webp",
       "top.unique.save.treeAlt":
         "러프에서 선화, 색 버전으로 가지를 나눠 저장한 세이브 트리",
       "img.save-slots.srcset":
-        "/assets/images/engine/save-slots-v2-ko-360w.webp 360w, /assets/images/engine/save-slots-v2-ko-720w.webp 720w, /assets/images/engine/save-slots-v2-ko.webp 1080w",
-      "img.save-slots": "/assets/images/engine/save-slots-v2-ko.webp",
+        "/assets/images/engine/save-slots-v3-ko-360w.webp 360w, /assets/images/engine/save-slots-v3-ko-720w.webp 720w, /assets/images/engine/save-slots-v3-ko.webp 1080w",
+      "img.save-slots": "/assets/images/engine/save-slots-v3-ko.webp",
       "top.unique.save.slotAlt":
         "슬롯 1~3에 러프, 선화, 색을 저장한 세이브 슬롯",
-      "img.theme-red-light": "/assets/images/engine/theme-red-light-v2-ko.webp",
+      "img.theme-red-light": "/assets/images/engine/theme-red-light-v3-ko.webp",
       "top.unique.theme.redLightAlt":
         "같은 프로젝트 화면을 ‘레드 (라이트)’ 테마로 표시한 모습",
-      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v2-ko.webp",
+      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v3-ko.webp",
       "top.unique.theme.blueDarkAlt":
         "같은 프로젝트 화면을 ‘블루 (다크)’ 테마로 표시한 모습",
       "img.theme-dusty-green-light":
-        "/assets/images/engine/theme-dusty-green-light-v2-ko.webp",
+        "/assets/images/engine/theme-dusty-green-light-v3-ko.webp",
       "top.unique.theme.dustyGreenLightAlt":
         "같은 프로젝트 화면을 ‘더스티 그린 (라이트)’ 테마로 표시한 모습",
       "img.theme-purple-dark":
-        "/assets/images/engine/theme-purple-dark-v2-ko.webp",
+        "/assets/images/engine/theme-purple-dark-v3-ko.webp",
       "top.unique.theme.purpleDarkAlt":
         "같은 프로젝트 화면을 ‘퍼플 (다크)’ 테마로 표시한 모습",
       "img.theme-settings-colors":
-        "/assets/images/engine/theme-settings-colors-v2-ko.webp",
+        "/assets/images/engine/theme-settings-colors-v3-ko.webp",
       "top.unique.theme.customAlt": "테마·외관 설정의 색상 커스터마이즈",
       "img.widget-create-theme":
-        "/assets/images/engine/widget-create-theme-v3-ko.webp",
+        "/assets/images/engine/widget-create-theme-v4-ko.webp",
       "top.unique.widget.createAlt": "‘애니메이션 만들기’ 위젯",
       "img.widget-plaza-theme":
-        "/assets/images/engine/widget-plaza-theme-v3-ko.webp",
+        "/assets/images/engine/widget-plaza-theme-v4-ko.webp",
       "top.unique.widget.plazaAlt": "‘작품 광장’ 위젯",
       "img.widget-create-blue":
-        "/assets/images/engine/widget-create-blue-v3-ko.webp",
+        "/assets/images/engine/widget-create-blue-v4-ko.webp",
       "img.widget-plaza-green":
-        "/assets/images/engine/widget-plaza-green-v3-ko.webp",
+        "/assets/images/engine/widget-plaza-green-v4-ko.webp",
       "img.widget-plaza-wide-navy":
-        "/assets/images/engine/widget-plaza-wide-navy-v3-ko.webp",
+        "/assets/images/engine/widget-plaza-wide-navy-v4-ko.webp",
       "top.unique.widget.wideAlt": "가로로 길게 놓은 ‘작품 광장’ 위젯",
     },
     fr: {
@@ -6271,7 +6269,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.pixelOnAlt":
         "Cœur dessiné avec le mode pixel activé (canevas de 32 pixels de côté, agrandi)",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v2-fr.webp",
+        "/assets/images/engine/autofill-settings-parts-v3-fr.webp",
       "top.unique.fill.s1.alt":
         "L’écran des réglages de remplissage auto, avec une couleur par partie",
       "top.unique.fill.s2.alt":
@@ -6281,57 +6279,56 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.fill.s4.alt":
         "Le même dessin rempli à nouveau par l’application après avoir donné aux parties les couleurs de l’étape 1",
       "img.share-project-detail":
-        "/assets/images/engine/share-project-detail-v2-fr.webp",
-      "img.share-project-detail.h": "893",
+        "/assets/images/engine/share-project-detail-v3-fr.webp",
+      "img.share-project-detail.h": "1109",
       "top.unique.share.alt":
         "L’écran du projet, avec le bouton Partager sous l’aperçu du trait",
-      "top.unique.speech.alt":
-        "Timeline avec des horodatages",
+      "top.unique.speech.alt": "Timeline avec des horodatages",
       "img.timeline-speech-timestamps.srcset":
         "/assets/images/engine/timeline-speech-timestamps-v3-fr-1024w.webp 1024w, /assets/images/engine/timeline-speech-timestamps-v3-fr-1536w.webp 1536w, /assets/images/engine/timeline-speech-timestamps-v3-fr-2048w.webp 2048w, /assets/images/engine/timeline-speech-timestamps-v3-fr.webp 2560w",
       "img.timeline-speech-timestamps":
         "/assets/images/engine/timeline-speech-timestamps-v3-fr.webp",
       "img.save-tree-branches.srcset":
-        "/assets/images/engine/save-tree-branches-v2-fr-360w.webp 360w, /assets/images/engine/save-tree-branches-v2-fr-720w.webp 720w, /assets/images/engine/save-tree-branches-v2-fr.webp 1080w",
+        "/assets/images/engine/save-tree-branches-v3-fr-360w.webp 360w, /assets/images/engine/save-tree-branches-v3-fr-720w.webp 720w, /assets/images/engine/save-tree-branches-v3-fr.webp 1080w",
       "img.save-tree-branches":
-        "/assets/images/engine/save-tree-branches-v2-fr.webp",
+        "/assets/images/engine/save-tree-branches-v3-fr.webp",
       "top.unique.save.treeAlt":
         "Arbre de sauvegarde qui part d’un croquis vers le trait puis deux versions en couleur",
       "img.save-slots.srcset":
-        "/assets/images/engine/save-slots-v2-fr-360w.webp 360w, /assets/images/engine/save-slots-v2-fr-720w.webp 720w, /assets/images/engine/save-slots-v2-fr.webp 1080w",
-      "img.save-slots": "/assets/images/engine/save-slots-v2-fr.webp",
+        "/assets/images/engine/save-slots-v3-fr-360w.webp 360w, /assets/images/engine/save-slots-v3-fr-720w.webp 720w, /assets/images/engine/save-slots-v3-fr.webp 1080w",
+      "img.save-slots": "/assets/images/engine/save-slots-v3-fr.webp",
       "top.unique.save.slotAlt":
         "Emplacements 1 à 3 avec le croquis, le trait et la version en couleur",
-      "img.theme-red-light": "/assets/images/engine/theme-red-light-v2-fr.webp",
+      "img.theme-red-light": "/assets/images/engine/theme-red-light-v3-fr.webp",
       "top.unique.theme.redLightAlt":
         "Le même écran de projet avec le thème « Rouge (mode clair) »",
-      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v2-fr.webp",
+      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v3-fr.webp",
       "top.unique.theme.blueDarkAlt":
         "Le même écran de projet avec le thème « Bleu (mode sombre) »",
       "img.theme-dusty-green-light":
-        "/assets/images/engine/theme-dusty-green-light-v2-fr.webp",
+        "/assets/images/engine/theme-dusty-green-light-v3-fr.webp",
       "top.unique.theme.dustyGreenLightAlt":
         "Le même écran de projet avec le thème « Vert grisé (mode clair) »",
       "img.theme-purple-dark":
-        "/assets/images/engine/theme-purple-dark-v2-fr.webp",
+        "/assets/images/engine/theme-purple-dark-v3-fr.webp",
       "top.unique.theme.purpleDarkAlt":
         "Le même écran de projet avec le thème « Violet (mode sombre) »",
       "img.theme-settings-colors":
-        "/assets/images/engine/theme-settings-colors-v2-fr.webp",
+        "/assets/images/engine/theme-settings-colors-v3-fr.webp",
       "top.unique.theme.customAlt":
         "Personnalisation des couleurs dans les réglages Thème et apparence",
       "img.widget-create-theme":
-        "/assets/images/engine/widget-create-theme-v3-fr.webp",
+        "/assets/images/engine/widget-create-theme-v4-fr.webp",
       "top.unique.widget.createAlt": "Le widget Créer une animation",
       "img.widget-plaza-theme":
-        "/assets/images/engine/widget-plaza-theme-v3-fr.webp",
+        "/assets/images/engine/widget-plaza-theme-v4-fr.webp",
       "top.unique.widget.plazaAlt": "Le widget Place des œuvres",
       "img.widget-create-blue":
-        "/assets/images/engine/widget-create-blue-v3-fr.webp",
+        "/assets/images/engine/widget-create-blue-v4-fr.webp",
       "img.widget-plaza-green":
-        "/assets/images/engine/widget-plaza-green-v3-fr.webp",
+        "/assets/images/engine/widget-plaza-green-v4-fr.webp",
       "img.widget-plaza-wide-navy":
-        "/assets/images/engine/widget-plaza-wide-navy-v3-fr.webp",
+        "/assets/images/engine/widget-plaza-wide-navy-v4-fr.webp",
       "top.unique.widget.wideAlt":
         "Le widget Place des œuvres placé en largeur",
     },
@@ -6588,7 +6585,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.pixelOnAlt":
         "Corazón dibujado con el modo píxel activado (lienzo de 32 píxeles de lado, ampliado)",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v2-es.webp",
+        "/assets/images/engine/autofill-settings-parts-v3-es.webp",
       "top.unique.fill.s1.alt":
         "La pantalla de ajustes de relleno automático, con un color para cada parte",
       "top.unique.fill.s2.alt":
@@ -6598,57 +6595,56 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.fill.s4.alt":
         "El mismo dibujo rellenado de nuevo por la aplicación tras cambiar los colores de las partes por los del paso 1",
       "img.share-project-detail":
-        "/assets/images/engine/share-project-detail-v2-es.webp",
-      "img.share-project-detail.h": "1021",
+        "/assets/images/engine/share-project-detail-v3-es.webp",
+      "img.share-project-detail.h": "1237",
       "top.unique.share.alt":
         "La pantalla del proyecto, con el botón Compartir bajo la vista previa del dibujo",
-      "top.unique.speech.alt":
-        "Línea de tiempo con marcas de tiempo",
+      "top.unique.speech.alt": "Línea de tiempo con marcas de tiempo",
       "img.timeline-speech-timestamps.srcset":
         "/assets/images/engine/timeline-speech-timestamps-v3-es-1024w.webp 1024w, /assets/images/engine/timeline-speech-timestamps-v3-es-1536w.webp 1536w, /assets/images/engine/timeline-speech-timestamps-v3-es-2048w.webp 2048w, /assets/images/engine/timeline-speech-timestamps-v3-es.webp 2560w",
       "img.timeline-speech-timestamps":
         "/assets/images/engine/timeline-speech-timestamps-v3-es.webp",
       "img.save-tree-branches.srcset":
-        "/assets/images/engine/save-tree-branches-v2-es-360w.webp 360w, /assets/images/engine/save-tree-branches-v2-es-720w.webp 720w, /assets/images/engine/save-tree-branches-v2-es.webp 1080w",
+        "/assets/images/engine/save-tree-branches-v3-es-360w.webp 360w, /assets/images/engine/save-tree-branches-v3-es-720w.webp 720w, /assets/images/engine/save-tree-branches-v3-es.webp 1080w",
       "img.save-tree-branches":
-        "/assets/images/engine/save-tree-branches-v2-es.webp",
+        "/assets/images/engine/save-tree-branches-v3-es.webp",
       "top.unique.save.treeAlt":
         "Árbol de guardado que se ramifica de un boceto al dibujo lineal y a dos versiones de color",
       "img.save-slots.srcset":
-        "/assets/images/engine/save-slots-v2-es-360w.webp 360w, /assets/images/engine/save-slots-v2-es-720w.webp 720w, /assets/images/engine/save-slots-v2-es.webp 1080w",
-      "img.save-slots": "/assets/images/engine/save-slots-v2-es.webp",
+        "/assets/images/engine/save-slots-v3-es-360w.webp 360w, /assets/images/engine/save-slots-v3-es-720w.webp 720w, /assets/images/engine/save-slots-v3-es.webp 1080w",
+      "img.save-slots": "/assets/images/engine/save-slots-v3-es.webp",
       "top.unique.save.slotAlt":
         "Ranuras 1 a 3 con el boceto, el dibujo lineal y la versión en color",
-      "img.theme-red-light": "/assets/images/engine/theme-red-light-v2-es.webp",
+      "img.theme-red-light": "/assets/images/engine/theme-red-light-v3-es.webp",
       "top.unique.theme.redLightAlt":
         "La misma pantalla de proyecto con el tema «Rojo (modo claro)»",
-      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v2-es.webp",
+      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v3-es.webp",
       "top.unique.theme.blueDarkAlt":
         "La misma pantalla de proyecto con el tema «Azul (modo oscuro)»",
       "img.theme-dusty-green-light":
-        "/assets/images/engine/theme-dusty-green-light-v2-es.webp",
+        "/assets/images/engine/theme-dusty-green-light-v3-es.webp",
       "top.unique.theme.dustyGreenLightAlt":
         "La misma pantalla de proyecto con el tema «Verde apagado (modo claro)»",
       "img.theme-purple-dark":
-        "/assets/images/engine/theme-purple-dark-v2-es.webp",
+        "/assets/images/engine/theme-purple-dark-v3-es.webp",
       "top.unique.theme.purpleDarkAlt":
         "La misma pantalla de proyecto con el tema «Púrpura (modo oscuro)»",
       "img.theme-settings-colors":
-        "/assets/images/engine/theme-settings-colors-v2-es.webp",
+        "/assets/images/engine/theme-settings-colors-v3-es.webp",
       "top.unique.theme.customAlt":
         "Personalización de colores en los ajustes de Tema y apariencia",
       "img.widget-create-theme":
-        "/assets/images/engine/widget-create-theme-v3-es.webp",
+        "/assets/images/engine/widget-create-theme-v4-es.webp",
       "top.unique.widget.createAlt": "El widget Crear una animación",
       "img.widget-plaza-theme":
-        "/assets/images/engine/widget-plaza-theme-v3-es.webp",
+        "/assets/images/engine/widget-plaza-theme-v4-es.webp",
       "top.unique.widget.plazaAlt": "El widget Plaza de Obras",
       "img.widget-create-blue":
-        "/assets/images/engine/widget-create-blue-v3-es.webp",
+        "/assets/images/engine/widget-create-blue-v4-es.webp",
       "img.widget-plaza-green":
-        "/assets/images/engine/widget-plaza-green-v3-es.webp",
+        "/assets/images/engine/widget-plaza-green-v4-es.webp",
       "img.widget-plaza-wide-navy":
-        "/assets/images/engine/widget-plaza-wide-navy-v3-es.webp",
+        "/assets/images/engine/widget-plaza-wide-navy-v4-es.webp",
       "top.unique.widget.wideAlt": "El widget Plaza de Obras colocado en ancho",
     },
   },
@@ -6676,7 +6672,7 @@ export const PAGE_TRANSLATIONS = {
       "fontLicenses.derived":
         "Source Han Serif／Noto Serif JPから派生しています。",
       "fontLicenses.fallback":
-        "韓国語・中国語の補完表示にはNoto Serif KR／SCおよびNoto Sans KR／SCのサブセットを使用しています。派生フォントを含め、ライセンスを同梱しています。",
+        "韓国語・中国語の補完表示にはNoto Serif KR／SC／TCおよびNoto Sans KR／SCのサブセットを使用しています。派生フォントを含め、ライセンスを同梱しています。",
       "fontLicenses.fullText": "SIL Open Font License 1.1（全文）",
       "fontLicenses.homeLink": "NIARIM トップページに戻る",
       "a11y.globalNav": "グローバルナビゲーション",
@@ -6705,7 +6701,7 @@ export const PAGE_TRANSLATIONS = {
       "fontLicenses.sourceCopyright": "Copyright notice for the source font",
       "fontLicenses.derived": "Derived from Source Han Serif / Noto Serif JP.",
       "fontLicenses.fallback":
-        "Subsets of Noto Serif KR / SC and Noto Sans KR / SC provide Korean and Chinese fallback. The licenses are included with these fonts and their derivatives.",
+        "Subsets of Noto Serif KR / SC / TC and Noto Sans KR / SC provide Korean and Chinese fallback. The licenses are included with these fonts and their derivatives.",
       "fontLicenses.fullText": "SIL Open Font License 1.1 (full text)",
       "fontLicenses.homeLink": "Return to the NIARIM home page",
       "a11y.globalNav": "Global navigation",
@@ -6734,7 +6730,7 @@ export const PAGE_TRANSLATIONS = {
       "fontLicenses.sourceCopyright": "原始字体的版权声明",
       "fontLicenses.derived": "派生自 Source Han Serif / Noto Serif JP。",
       "fontLicenses.fallback":
-        "韩语和中文的补充显示使用 Noto Serif KR / SC 和 Noto Sans KR / SC 的子集。这些字体及其衍生字体均附带许可证。",
+        "韩语和中文的补充显示使用 Noto Serif KR / SC / TC 和 Noto Sans KR / SC 的子集。这些字体及其衍生字体均附带许可证。",
       "fontLicenses.fullText": "SIL Open Font License 1.1（全文）",
       "fontLicenses.homeLink": "返回 NIARIM 首页",
       "a11y.globalNav": "全局导航",
@@ -6763,7 +6759,7 @@ export const PAGE_TRANSLATIONS = {
       "fontLicenses.sourceCopyright": "原始字型的著作權聲明",
       "fontLicenses.derived": "衍生自 Source Han Serif / Noto Serif JP。",
       "fontLicenses.fallback":
-        "韓文與中文的補充顯示採用 Noto Serif KR / SC 與 Noto Sans KR / SC 的子集。這些字型及其衍生字型皆附有授權條款。",
+        "韓文與中文的補充顯示採用 Noto Serif KR / SC / TC 與 Noto Sans KR / SC 的子集。這些字型及其衍生字型皆附有授權條款。",
       "fontLicenses.fullText": "SIL Open Font License 1.1（全文）",
       "fontLicenses.homeLink": "返回 NIARIM 首頁",
       "a11y.globalNav": "全域導覽",
@@ -6793,7 +6789,7 @@ export const PAGE_TRANSLATIONS = {
       "fontLicenses.derived":
         "Source Han Serif / Noto Serif JP에서 파생되었습니다.",
       "fontLicenses.fallback":
-        "한국어와 중국어 표기를 보완하기 위해 Noto Serif KR / SC와 Noto Sans KR / SC의 서브셋을 사용합니다. 이 글꼴과 파생 글꼴에 라이선스가 포함되어 있습니다.",
+        "한국어와 중국어 표기를 보완하기 위해 Noto Serif KR / SC / TC와 Noto Sans KR / SC의 서브셋을 사용합니다. 이 글꼴과 파생 글꼴에 라이선스가 포함되어 있습니다.",
       "fontLicenses.fullText": "SIL Open Font License 1.1 전문",
       "fontLicenses.homeLink": "NIARIM 홈페이지로 돌아가기",
       "a11y.globalNav": "전체 내비게이션",
@@ -6823,7 +6819,7 @@ export const PAGE_TRANSLATIONS = {
         "Mention de droits d’auteur de la police d’origine",
       "fontLicenses.derived": "Dérivée de Source Han Serif / Noto Serif JP.",
       "fontLicenses.fallback":
-        "Des sous-ensembles de Noto Serif KR / SC et de Noto Sans KR / SC complètent l’affichage du coréen et du chinois. Les licences sont fournies avec ces polices et leurs dérivées.",
+        "Des sous-ensembles de Noto Serif KR / SC / TC et de Noto Sans KR / SC complètent l’affichage du coréen et du chinois. Les licences sont fournies avec ces polices et leurs dérivées.",
       "fontLicenses.fullText": "SIL Open Font License 1.1 (texte intégral)",
       "fontLicenses.homeLink": "Retour à l’accueil de NIARIM",
       "a11y.globalNav": "Navigation principale",
@@ -6853,7 +6849,7 @@ export const PAGE_TRANSLATIONS = {
         "Aviso de derechos de autor de la fuente original",
       "fontLicenses.derived": "Derivada de Source Han Serif / Noto Serif JP.",
       "fontLicenses.fallback":
-        "Para complementar la visualización del coreano y el chino se usan subconjuntos de Noto Serif KR / SC y Noto Sans KR / SC. Las licencias se incluyen con estas fuentes y sus derivados.",
+        "Para complementar la visualización del coreano y el chino se usan subconjuntos de Noto Serif KR / SC / TC y Noto Sans KR / SC. Las licencias se incluyen con estas fuentes y sus derivados.",
       "fontLicenses.fullText": "SIL Open Font License 1.1 (texto íntegro)",
       "fontLicenses.homeLink": "Volver al inicio de NIARIM",
       "a11y.globalNav": "Navegación principal",
@@ -6975,7 +6971,7 @@ export const PAGE_TRANSLATIONS = {
         "キャンバス右上の設定/編集メニューから開ける、レイヤー全体を対象にした変形ツールです。範囲選択の変形と異なり選択範囲は不要で、角や格子点を指で個別にドラッグして自由な形に変形できます。コントロールパネルの分割数スライダーでメッシュを最大10×10まで細かくでき、2本の指で別々の点を同時につまめば回転・拡大縮小のような操作も直感的に行えます。",
       "help.entry16.title": "カラーピッカー",
       "help.entry16.desc":
-        "HSVとRGBを1つの画面で切り替えながら色を選べるカラーピッカーです。パレット機能で使用中のカラーセットを保存・呼び出しできます。パレットはファイル書き出しやQRコードで他の端末と共有することもできます。",
+        "HSVとRGBを1つの画面で切り替えながら色を選べるカラーピッカーです。パレット機能で使用中のカラーセットを保存・呼び出しできます。パレットはファイル書き出しやQRコードで他の端末と共有することもできます。PCモードではコンパクトなウィンドウで開き、キャンバスを広く保ったまま色を選べます。",
       "help.entry48.title": "自動操作（操作記録）",
       "help.entry48.desc":
         "キャンバスまたはタイムラインで行った対応操作を手順として記録し、名前を付けて繰り返し実行できる機能です。「自動操作」から新規追加して記録を開始し、停止後の確認画面で手順の並べ替え・削除をして保存します。保存した操作は名前変更・再記録・削除ができ、お気に入りだけに絞り込めます。JSONファイルとして書き出し・読み込みもできます。キャンバスだけで、かつ同じ1フレーム内に記録した操作では、実行時に現在のフレーム・指定したフレーム範囲・全フレームを選べます。タイムライン操作や複数フレームにまたがる記録では、このフレーム範囲選択は表示されません。",
@@ -7213,10 +7209,10 @@ export const PAGE_TRANSLATIONS = {
         "「プリセット」で「標準」「高画質」「カスタム」を選べます。「カスタム」ではFPSを調整できます。動画・画像の書き出し中は進捗状況が表示され、途中でキャンセルすることもできます。書き出しにかかる時間は端末の性能によって変わります。 書き出した作品はホームの「作品一覧」でプロジェクト名から探せます。写真アプリに保存したり、ほかのアプリで開いたりするには「共有」を選んでください。",
       "help.entry61.title": "作品広場",
       "help.entry61.desc":
-        "アニメ・イラスト作品をYouTube動画としてコミュニティに投稿し、他のユーザーの作品を閲覧できる機能です。「新着」「ランキング」「フォロー中」「検索」「ブックマーク」の5つのタブで一覧を切り替えられます。「検索」タブでは作品タイトルまたは投稿者名で検索できるほか、タグ検索モードに切り替えるとタグから作品を絞り込めます。タグは投稿者以外のユーザーも自由に追加・削除できます（投稿者がロックしたタグは投稿者本人にしか外せません）。作品詳細画面でタグを押し、「このタグで探す」を選ぶと、同じタグの作品を探せます。\n作品カードをタップするとドラッグ・リサイズできるフローティングプレビューウィンドウが開き、他の画面を操作しながら視聴を続けられます。「詳細へ」ボタンで作品の詳細画面（投稿者・投稿日・タグ編集・ブックマーク・おすすめなど）を開けます。作者名の横の「フォロー」ボタンでフォローすると、「フォロー中」タブでその作者の投稿だけを新着順にまとめて追いかけられます。フォロー中のユーザー、フォロワー、ブックマークした作品の一覧は、本人だけが閲覧できます。他のユーザーにはフォロー数とフォロワー数だけを表示します。フォロー、ブックマークまたはおすすめを行っても、相手にその操作を知らせる個別通知は送信されません。他者の作品（自分の投稿を除く）は「おすすめ」ボタンで紹介でき、フォロー中の作者が誰かの作品をおすすめすると、その作品も「投稿日時」と「おすすめした日時」のうちより新しい方を基準に「フォロー中」タブへ混ざって表示されます（カードに「○○さんがおすすめしました」と表示）。ブックマークした作品は作品広場の「ブックマーク」タブにまとめて表示されるほか、自分の作者ページの「ブックマーク」タブでも確認できます。投稿や投稿者を通報できます。ミュートは自分の表示だけに、ブロックはログイン中の双方の表示に反映します。タブの下の切り替えで「縦画面」を選んで作品をタップすると、その作品から「縦画面モード」で再生し、上へスクロールすると前の作品、下へスクロールすると次の作品に移ります。\n投稿できる本数には1日あたりの上限があり、無料会員は1日1本、プレミアム会員は1日3本までです。一覧の上の「表示フィルター」では「AI画像・AI動画使用」の作品を非表示にできます。画面右上の「非表示設定」（斜線の入った目のアイコン）では、作品タイトルだけを対象にする非表示ワードと、作品広場で作品に設定されたタグだけを対象にする非表示タグを「新規追加」から1件ずつ登録し、ペンで編集、ゴミ箱で削除できます。カンマや#は不要です。これらのフィルターは新着・ランキング・フォロー中（おすすめを含む）・縦画面モード・投稿者ページ・作品詳細・ブックマークに適用されます。「AI画像・AI動画使用」は投稿時に投稿者が申告するもので、投稿後に変更できるのも投稿者本人だけです（「自分の投稿」または作品詳細画面から変更できます）。YouTubeで動画を削除・非公開にした作品は、作品広場にも表示されなくなります（通常1日以内）。非公開にした動画をYouTubeで公開・限定公開に戻すと、作品広場にも再び表示されます。動画を削除した作品は数日のうちに作品広場からも削除され、元に戻せません。",
+        "アニメ・イラスト作品をYouTube動画としてコミュニティに投稿し、他のユーザーの作品を閲覧できる機能です。投稿できるのはNIARIMで書き出した動画だけです。ホームの「作品一覧」（書き出し済み作品）から選んで投稿します。書き出しがまだの場合は、先にプロジェクトから書き出してください（共有プロジェクトは投稿画面の書き出しシートから書き出して投稿できます）。投稿などの操作は、作品広場画面のハンバーガーメニュー（三本線）から開きます。一覧の作品カードには投稿日時が表示されます。「新着」「ランキング」「フォロー中」「検索」「ブックマーク」の5つのタブで一覧を切り替えられます。「検索」タブでは作品タイトルまたは投稿者名で検索できるほか、タグ検索モードに切り替えるとタグから作品を絞り込めます。タグは投稿者以外のユーザーも自由に追加・削除できます（投稿者がロックしたタグは投稿者本人にしか外せません）。作品詳細画面でタグを押し、「このタグで探す」を選ぶと、同じタグの作品を探せます。\n作品カードをタップするとドラッグ・リサイズできるフローティングプレビューウィンドウが開き、他の画面を操作しながら視聴を続けられます。「詳細へ」ボタンで作品の詳細画面（投稿者・投稿日・タグ編集・ブックマーク・おすすめなど）を開けます。スマートフォンの縦画面では、作者・作品情報とタグ、説明文、ブックマーク・おすすめ・「YouTubeでみる」の3つのボタン、コメントの順に並び、通報などのフラグ項目はコメントの下、最下部にあります。作者名の横の「フォロー」ボタンでフォローすると、「フォロー中」タブでその作者の投稿だけを新着順にまとめて追いかけられます。フォロー中のユーザー、フォロワー、ブックマークした作品の一覧は、本人だけが閲覧できます。他のユーザーにはフォロー数とフォロワー数だけを表示します。フォロー、ブックマークまたはおすすめを行っても、相手にその操作を知らせる個別通知は送信されません。他者の作品（自分の投稿を除く）は「おすすめ」ボタンで紹介でき、フォロー中の作者が誰かの作品をおすすめすると、その作品も「投稿日時」と「おすすめした日時」のうちより新しい方を基準に「フォロー中」タブへ混ざって表示されます（カードに「○○さんがおすすめしました」と表示）。ブックマークした作品は作品広場の「ブックマーク」タブにまとめて表示されるほか、自分の作者ページの「ブックマーク」タブでも確認できます（どちらも本人だけが閲覧できます）。投稿や投稿者を通報できます。ミュートは自分の表示だけに、ブロックはログイン中の双方の表示に反映します。タブの下の切り替えで「縦画面」を選んで作品をタップすると、その作品から「縦画面モード」で再生し、上へスクロールすると前の作品、下へスクロールすると次の作品に移ります。\n投稿できる本数には1日あたりの上限があり、無料会員は1日1本、プレミアム会員は1日3本までです。一覧の上の「表示フィルター」では「AI画像・AI動画使用」の作品を非表示にできます。「非表示設定」（斜線の入った目のアイコン）では、作品タイトルだけを対象にする非表示ワードと、作品広場で作品に設定されたタグだけを対象にする非表示タグを「新規追加」から1件ずつ登録し、ペンで編集、ゴミ箱で削除できます。カンマや#は不要です。これらのフィルターは新着・ランキング・フォロー中（おすすめを含む）・縦画面モード・投稿者ページ・作品詳細・ブックマークに適用されます。「AI画像・AI動画使用」は投稿時に投稿者が申告するもので、投稿後に変更できるのも投稿者本人だけです（「自分の投稿」または作品詳細画面から変更できます）。YouTubeで動画を削除・非公開にした作品は、作品広場にも表示されなくなります（通常1日以内）。非公開にした動画をYouTubeで公開・限定公開に戻すと、作品広場にも再び表示されます。YouTubeで限定公開の作品もランキングの対象です。動画を削除した作品は数日のうちに作品広場からも削除され、元に戻せません。",
       "help.entry84.title": "ランキングの集計期間",
       "help.entry84.desc":
-        "ランキングは、その期間に新しく付いたブックマークの数で順位が決まります。デイリーは日本時間の0時から24時、週間は月曜0時から日曜24時、月間は1日0時から月末24時、年間は1月1日0時から12月31日24時までです。期間中はブックマークが付くたびに順位が入れ替わり、期間が終わった時点の順位で確定します。ミッションの判定も、この確定した順位で行います。累計は全期間のブックマーク数の合計で、おすすめの数は累計のみです。",
+        "ランキングは、その期間に新しく付いたブックマークの数で順位が決まります。デイリーは日本時間の0時から24時、週間は月曜0時から日曜24時、月間は1日0時から月末24時、年間は1月1日0時から12月31日24時までです。期間中はブックマークが付くたびに順位が入れ替わり、期間が終わった時点の順位で確定します。ミッションの判定も、この確定した順位で行います。累計は全期間のブックマーク数の合計で、おすすめの数は累計のみです。YouTubeで限定公開の作品もランキングの対象です。",
       "help.entry62.title": "ウォーターマークの再編集",
       "help.entry62.desc":
         "タイムラインの共通レイヤートラックから角度・大きさ・不透明度・表示範囲を調整できます。特典が終了しても配置済みのウォーターマークは作品や書き出しに残ります。設定の変更には有効な特典が必要です。",
@@ -7231,7 +7227,7 @@ export const PAGE_TRANSLATIONS = {
         "90秒を超える作品を全編書き出すには、プレミアムまたは最大尺の特典が必要です。期限後でも先頭90秒を書き出せます。作品データは保存されたままです。 フレームの新規追加・複製は90秒までです。編集履歴が残っていれば、取り消し・やり直しで削除したフレームを復元できます。エンドマーク特典の期限後に新しく書き出すMP4・WebM・AVIには、末尾にNIARIMロゴが5秒付きます。GIFと書き出し済みのファイルには影響しません。書き出し開始時の条件が最後まで適用されます。配置済みのウォーターマーク、適用済みの色補正、自動操作の結果は残ります。保存した自動操作をもう一度実行するには、有効な特典が必要です。",
       "help.entry83.title": "オパール・特典",
       "help.entry83.desc":
-        "ミッションの達成や広告の視聴でオパールを貯め、特典と交換できます。ホーム画面の右上のメニュー（三本線）から「オパール・特典」を開きます。残高を見たりオパールを獲得したりするには、Googleアカウントでのログインが必要です。プレミアム会員もオパールを貯められます。\n「ミッション」タブでは達成したミッションを「受け取る」または「まとめて受け取る」で受け取ります。「累計ログインボーナス」では毎日のオパールと、累計ログイン日数に応じたボーナスを受け取れます。「ウィークリー・マンスリーミッション」は週・月にログインした日数で達成し、「作品広場の滞在ミッション」は作品広場を開いている時間を日本時間で集計します（再生や操作は必要ありません）。ほかに、作品の投稿、ブックマーク、おすすめ、フォロワー、ブックマークランキングのミッションがあります。\n「広告を見てオパールGET」タブではリワード広告を見てオパールを貯められます。再生できる回数は広告の在庫などによって変わります。「特典交換」タブでは特典と期間を選ぶと必要なオパールの合計が表示され、「オパールと引き換え」で交換できます。「コンプリートパック（プレミアム会員と同内容）」も選べます。交換の前に「重複・有効期限を確認」で、特典の重なりと有効期限を確かめられます。オパールの出入りは残高の欄の「取引履歴」で見られます。\n「広告を見てオパールGET」と「特典交換」のタブの残高の欄では、「残高を更新」で残高を読み直せます。「クーポンコードを入力」からクーポンコードを入力すると、オパールを受け取れます（大文字と小文字、空白、ハイフンは区別しません）。「プレゼントボックス」では運営からのプレゼントを受け取れます。",
+        "ミッションの達成や広告の視聴でオパールを貯め、特典と交換できます。ホーム画面の右上のメニュー（三本線）から「オパール・特典」を開きます。残高を見たりオパールを獲得したりするには、Googleアカウントでのログインが必要です。プレミアム会員もオパールを貯められます。\n「ミッション」タブでは達成したミッションを「受け取る」または「まとめて受け取る」で受け取ります。「累計ログインボーナス」では、ログイン中に作品広場を開くと1日1回10オパールを受け取れ（ログインボーナスはミッションより先に表示されます）、累計ログイン日数に応じたボーナスも受け取れます。「ウィークリー・マンスリーミッション」は週・月にログインした日数で達成し、「作品広場の滞在ミッション」は作品広場を開いている時間を日本時間で集計します（再生や操作は必要ありません）。ほかに、作品の投稿、ブックマーク、おすすめ、フォロワー、ブックマークランキングのミッションがあります。\n「広告を見てオパールGET」タブではリワード広告を見てオパールを貯められます。再生できる回数は広告の在庫などによって変わります。「特典交換」タブでは特典と期間を選ぶと必要なオパールの合計が表示され、「オパールと引き換え」で交換できます。「コンプリートパック（プレミアム会員と同内容）」も選べます。交換の前に「重複・有効期限を確認」で、特典の重なりと有効期限を確かめられます。オパールの出入りは残高の欄の「取引履歴」で見られます。\n「広告を見てオパールGET」と「特典交換」のタブの残高の欄では、「残高を更新」で残高を読み直せます。「クーポンコードを入力」からクーポンコードを入力すると、オパールを受け取れます（大文字と小文字、空白、ハイフンは区別しません）。「プレゼントボックス」では運営からのプレゼントを受け取れます。",
       "featuresPage.workspace.title": "作業環境",
       "featuresPage.workspace.lead":
         "利き手や操作スタイルに合わせて、UIそのものをカスタマイズできます。",
@@ -7261,7 +7257,7 @@ export const PAGE_TRANSLATIONS = {
         "テーマ一覧からアプリ全体の配色を選べます。カラーカスタマイズでは6つの基本色を調整でき、色の詳細設定ではメニューや選択中の色などを個別に指定できます。見出し・項目名用フォントと説明文用フォントが分かれており、視認性を保ちながら着せ替えを楽しめます。",
       "help.entry69.title": "ワークスペース設定",
       "help.entry69.desc":
-        "左利きモード（ドッキングパネルを左右反転）、PC/DeXモードの手動切替、手のひらツールの表示条件などをまとめて設定できる画面です。使用端末や利き手に合わせて作業しやすいレイアウトに調整できます。",
+        "左利きモード（ドッキングパネルを左右反転）、PC/DeXモードの手動切替、手のひらツールの表示条件などをまとめて設定できる画面です。使用端末や利き手に合わせて作業しやすいレイアウトに調整できます。PCモードでは、ツールは左側のドックにまとまり、カラーピッカーや太さ・不透明度などはコンパクトなウィンドウで開きます。",
       "help.entry80.title": "ショートカット設定",
       "help.entry80.desc":
         "キーボードや左手デバイスのキーに、ツール（ブラシ・太さまで指定可）や、取り消し・やり直し・再生・コマ送り・全選択・コピー・切り取り・貼り付けなどの操作を割り当てる画面です。キャンバスとタイムラインの両方で使えます。すでにほかの操作に使っているキーの組み合わせを割り当てようとすると、置き換えてよいか確認します。",
@@ -7431,7 +7427,7 @@ export const PAGE_TRANSLATIONS = {
         "A transform tool for the whole layer, opened from the Settings/Edit menu in the top-right of the canvas. Unlike transforming a selection, no selection is needed — drag corners or individual grid points with your finger for a freeform result. The control panel’s density slider can subdivide the mesh up to 10×10, and pinching two different points with two fingers at once gives an intuitive way to rotate or scale.",
       "help.entry16.title": "Color picker",
       "help.entry16.desc":
-        "A color picker that lets you switch between HSV and RGB on one screen. The palette feature lets you save and recall the color set you are using. Palettes can also be shared with other devices via file export or QR code.",
+        "A color picker that lets you switch between HSV and RGB on one screen. The palette feature lets you save and recall the color set you are using. Palettes can also be shared with other devices via file export or QR code. In PC mode it opens in a compact window, so you can pick colors while keeping the canvas wide.",
       "help.entry48.title": "Custom Automations (Action Recording)",
       "help.entry48.desc":
         "Record supported actions on the canvas or timeline as a named sequence that you can run again. Add a new item from Automations to start recording, then reorder or remove steps on the review screen before saving. You can rename, re-record, delete, filter to favorites, export, and import saved automations as JSON files. For a canvas-only automation recorded entirely within one frame, you can run it on the current frame, a specified frame range, or all frames. Frame-range choices are not shown for timeline automations or recordings that span multiple frames.",
@@ -7673,10 +7669,10 @@ export const PAGE_TRANSLATIONS = {
         "Choose “Standard”, “High Quality”, or “Custom” under “Preset”. With “Custom”, you can adjust the FPS. Shows progress while exporting a video or image, and lets you cancel partway through. How long it takes depends on your device’s performance. Find your export by its project name in Works on the home screen. Choose Share to save it to a photo app or open it in another app.",
       "help.entry61.title": "Work Plaza",
       "help.entry61.desc":
-        "Post your animations and illustrations to the community as YouTube videos, and browse works by other users. Switch the list with five tabs: “New”, “Ranking”, “Following”, “Search” and “Bookmarked”. On the “Search” tab, search by work title or creator name, or switch to tag search mode to filter works by tag. Anyone (not just the creator) can add or remove tags, though a tag the creator has locked can only be removed by the creator. On a work’s detail screen, press a tag and choose “Search this tag” to find works with the same tag.\nTapping a work card opens a draggable, resizable floating preview window, so you can keep browsing other screens while it plays. The “Details” button opens the work’s detail screen (creator, post date, tag editing, bookmarking, recommending, and more). Tap the “Follow” button next to a creator’s name to follow them — the “Following” tab then gathers just that creator’s posts, newest first. Only you can view the lists of users you follow, your followers, and works you have bookmarked. Other users see only your following and follower counts. Following, bookmarking, or recommending does not send the other user an individual notification about that action. You can recommend anyone else’s work (except your own) with the “Repost” button; when a creator you follow reposts someone else’s work, that work also appears in your “Following” tab, sorted by whichever is more recent — its original post date or its recommendation date (the card shows “Recommended by …”). Bookmarked works appear together under the “Bookmarked” tab of Work Plaza, and also under the “Bookmarks” tab on your own creator page. You can report posts and creators. Muting affects your view only. Blocking hides each person’s posts from the other while signed in. Choose “Portrait” in the switch under the tabs and tap a work to watch it in “Portrait mode”: scroll up for the previous work and down for the next.\nThere is a daily limit on how many works you can post: 1 per day for free members, 3 per day for Premium members. The “Display filters” button above the list lets you hide works marked “Contains generative-AI images or video”. With the “Visibility filters” button at the top right (the eye icon with a slash), you can add hidden-title keywords (matched against work titles only) and hidden tags (matched only against Work Plaza tags), one entry at a time using “Add new”. Edit with the pencil or delete with the trash icon; no commas or # needed. These filters apply to New, Ranking, Following (including recommendations), portrait mode, creator pages, work details, and bookmarks. “Contains generative-AI images or video” is declared by the poster when posting, and only the poster can change it afterwards (from “My Posts” or the work’s detail screen). Works whose video you delete or make private on YouTube also stop appearing in the Work Plaza (usually within a day). If you set a private video back to public or unlisted on YouTube, its work appears again. A work whose video you deleted is deleted from the Work Plaza within a few days and cannot be restored.",
+        "Post your animations and illustrations to the community as YouTube videos, and browse works by other users. Only videos exported from NIARIM can be posted: choose one from “Works” on Home (your exported works). If you have not exported yet, export from a project first (shared projects can be exported and posted from the export sheet on the posting screen). Posting and other actions open from the hamburger menu (three lines) on the Work Plaza screen. Work cards in the list show the posting date and time. Switch the list with five tabs: “New”, “Ranking”, “Following”, “Search” and “Bookmarked”. On the “Search” tab, search by work title or creator name, or switch to tag search mode to filter works by tag. Anyone (not just the creator) can add or remove tags, though a tag the creator has locked can only be removed by the creator. On a work’s detail screen, press a tag and choose “Search this tag” to find works with the same tag.\nTapping a work card opens a draggable, resizable floating preview window, so you can keep browsing other screens while it plays. The “Details” button opens the work’s detail screen (creator, post date, tag editing, bookmarking, recommending, and more). On a phone in portrait, the order is: creator and work information with tags, the description, the three buttons (Bookmark, Recommend, and “Watch on YouTube”), then comments, with the flag items such as reporting below the comments, at the very bottom. Tap the “Follow” button next to a creator’s name to follow them — the “Following” tab then gathers just that creator’s posts, newest first. Only you can view the lists of users you follow, your followers, and works you have bookmarked. Other users see only your following and follower counts. Following, bookmarking, or recommending does not send the other user an individual notification about that action. You can recommend anyone else’s work (except your own) with the “Recommend” button; when a creator you follow recommends someone else’s work, that work also appears in your “Following” tab, sorted by whichever is more recent — its original post date or its recommendation date (the card shows “Recommended by …”). Bookmarked works appear together under the “Bookmarked” tab of Work Plaza, and also under the “Bookmarks” tab on your own creator page. You can report posts and creators. Muting affects your view only. Blocking hides each person’s posts from the other while signed in. Choose “Portrait” in the switch under the tabs and tap a work to watch it in “Portrait mode”: scroll up for the previous work and down for the next.\nThere is a daily limit on how many works you can post: 1 per day for free members, 3 per day for Premium members. The “Display filters” button above the list lets you hide works marked “Contains generative-AI images or video”. With the “Visibility filters” button (the eye icon with a slash), you can add hidden-title keywords (matched against work titles only) and hidden tags (matched only against Work Plaza tags), one entry at a time using “Add new”. Edit with the pencil or delete with the trash icon; no commas or # needed. These filters apply to New, Ranking, Following (including recommendations), portrait mode, creator pages, work details, and bookmarks. “Contains generative-AI images or video” is declared by the poster when posting, and only the poster can change it afterwards (from “My Posts” or the work’s detail screen). Works whose video you delete or make private on YouTube also stop appearing in the Work Plaza (usually within a day). If you set a private video back to public or unlisted on YouTube, its work appears again. A work whose video you deleted is deleted from the Work Plaza within a few days and cannot be restored. Works that are unlisted on YouTube are also included in the rankings.",
       "help.entry84.title": "How ranking periods work",
       "help.entry84.desc":
-        "Rankings are based on the number of new bookmarks added during each period. Daily runs from 00:00 to 24:00 Japan time, weekly from Monday 00:00 to Sunday 24:00, monthly from 00:00 on the 1st to 24:00 on the last day of the month, and yearly from 00:00 on January 1 to 24:00 on December 31. Rankings update in real time as bookmarks are added, and are finalized at the end of each period. Missions are judged using these finalized rankings. All-time is the total number of bookmarks ever received, and recommendations are counted all-time only.",
+        "Rankings are based on the number of new bookmarks added during each period. Daily runs from 00:00 to 24:00 Japan time, weekly from Monday 00:00 to Sunday 24:00, monthly from 00:00 on the 1st to 24:00 on the last day of the month, and yearly from 00:00 on January 1 to 24:00 on December 31. Rankings update in real time as bookmarks are added, and are finalized at the end of each period. Missions are judged using these finalized rankings. All-time is the total number of bookmarks ever received, and recommendations are counted all-time only. Works that are unlisted on YouTube are also included in the rankings.",
       "help.entry62.title": "Re-editing a watermark",
       "help.entry62.desc":
         "Adjust angle, size, opacity, and display range from the common layer track in the timeline. Placed watermarks stay in projects and exports after expiry. An active benefit is required to change these settings.",
@@ -7691,7 +7687,7 @@ export const PAGE_TRANSLATIONS = {
         "Exporting all of a project longer than 90 seconds requires Premium or the extended duration benefit. You can export the first 90 seconds. Adding or duplicating frames is limited to 90 seconds. While edit history is available, Undo and Redo can restore deleted frames. Once the end mark benefit expires, new MP4, WebM, and AVI exports include a five-second NIARIM logo at the end. GIFs and previously exported files are unaffected. The conditions at the start of an export apply until it finishes. Placed watermarks, applied color corrections, and the results of automations remain. Running a saved automation again requires an active benefit.",
       "help.entry83.title": "Opals & rewards",
       "help.entry83.desc":
-        "Collect Opals by completing missions and watching ads, then exchange them for benefits. Open the menu (three lines) at the top right of Home and choose “Opals & rewards”. To see your balance and earn Opals, sign in with your Google account. Premium members can also earn Opals.\nOn the “Missions” tab, claim completed missions with “Claim” or “Claim all”. “Cumulative login bonuses” give you Opals every day and bonuses based on your total login days. “Weekly & monthly missions” are completed by the number of days you sign in during a week or month, and “Work Plaza open-time missions” count the time Work Plaza is open, in Japan time (no need to play videos or touch the screen). There are also missions for posting works, bookmarks, recommendations, followers and the bookmark ranking.\nOn the “Watch ads for Opals” tab, watch rewarded ads to earn Opals. How many ads can be played depends on ad availability and other factors. On the “Redeem benefits” tab, choose benefits and a duration to see the total Opals required, then exchange with “Redeem Opals”. You can also choose the “Complete Benefits Pack (same as Premium membership)”. Before redeeming, “Check overlaps and expiry” lets you check overlapping benefits and expiry dates. “Opal history” in the balance area shows the Opals you received and spent.\nIn the balance area of the “Watch ads for Opals” and “Redeem benefits” tabs, “Refresh balance” reloads your balance. Use “Enter a coupon code” to enter a coupon code and receive Opals (case, spaces and hyphens do not matter). In the “Present box”, you can receive presents from the NIARIM team.",
+        "Collect Opals by completing missions and watching ads, then exchange them for benefits. Open the menu (three lines) at the top right of Home and choose “Opals & rewards”. To see your balance and earn Opals, sign in with your Google account. Premium members can also earn Opals.\nOn the “Missions” tab, claim completed missions with “Claim” or “Claim all”. “Cumulative login bonuses” give you 10 Opals once a day when you open the Work Plaza while signed in (the login bonus is shown before missions), plus bonuses based on your total login days. “Weekly & monthly missions” are completed by the number of days you sign in during a week or month, and “Work Plaza open-time missions” count the time Work Plaza is open, in Japan time (no need to play videos or touch the screen). There are also missions for posting works, bookmarks, recommendations, followers and the bookmark ranking.\nOn the “Watch ads for Opals” tab, watch rewarded ads to earn Opals. How many ads can be played depends on ad availability and other factors. On the “Redeem benefits” tab, choose benefits and a duration to see the total Opals required, then exchange with “Redeem Opals”. You can also choose the “Complete Benefits Pack (same as Premium membership)”. Before redeeming, “Check overlaps and expiry” lets you check overlapping benefits and expiry dates. “Opal history” in the balance area shows the Opals you received and spent.\nIn the balance area of the “Watch ads for Opals” and “Redeem benefits” tabs, “Refresh balance” reloads your balance. Use “Enter a coupon code” to enter a coupon code and receive Opals (case, spaces and hyphens do not matter). In the “Present box”, you can receive presents from the NIARIM team.",
       "featuresPage.workspace.title": "Workspace",
       "featuresPage.workspace.lead":
         "Customize the UI itself to match your dominant hand and your way of working.",
@@ -7721,7 +7717,7 @@ export const PAGE_TRANSLATIONS = {
         "Choose the app’s overall color scheme from the theme list. Customize six basic colors, or use Advanced color settings to set colors such as menu text and selection separately. Headings/labels and body text use separate fonts, so you can enjoy re-skinning the app while keeping it readable.",
       "help.entry69.title": "Workspace settings",
       "help.entry69.desc":
-        "Gathers settings such as left-handed mode (mirrors the docked panels), manually switching PC/DeX mode, and when the pan tool is shown. Adjust the layout to suit your device and dominant hand.",
+        "Gathers settings such as left-handed mode (mirrors the docked panels), manually switching PC/DeX mode, and when the pan tool is shown. Adjust the layout to suit your device and dominant hand. In PC mode, tools are gathered in the dock on the left, and the color picker, thickness/opacity controls and similar tools open in compact windows.",
       "help.entry80.title": "Shortcuts",
       "help.entry80.desc":
         "Assign keys on a keyboard or shortcut device (such as a left-hand keypad) to tools (down to a specific brush and size) or to actions such as undo, redo, play, frame stepping, select all, copy, cut and paste. Shortcuts work in both Canvas and Timeline. If a key combination is already used by another action, you’re asked before it’s replaced.",
@@ -7891,7 +7887,7 @@ export const PAGE_TRANSLATIONS = {
         "从画布右上角的设置/编辑菜单打开的、以整个图层为对象的变形工具。与选区变形不同，不需要选区，可以用手指单独拖动角点或网格点做出自由的变形。控制面板的分割数滑块最多可将网格细分为10×10，用两根手指同时捏住不同的点，即可直观地进行旋转、缩放操作。",
       "help.entry16.title": "取色器",
       "help.entry16.desc":
-        "可在同一界面中切换HSV与RGB来选色的取色器。调色板功能可保存、调用正在使用的配色组合。调色板也可以通过文件导出或二维码与其他设备共享。",
+        "可在同一界面中切换HSV与RGB来选色的取色器。调色板功能可保存、调用正在使用的配色组合。调色板也可以通过文件导出或二维码与其他设备共享。在 PC 模式下会以紧凑窗口打开，可以在保持画布宽敞的同时选色。",
       "help.entry48.title": "自定义自动操作（操作录制）",
       "help.entry48.desc":
         "将在画布或时间轴上进行的受支持操作录制为命名步骤，以便重复执行。从“自动操作”中新建自动操作并开始录制，停止后可在检查界面中调整步骤顺序或删除步骤，再进行保存。已保存的自动操作可以重命名、重新录制、删除、仅筛选星标项，还能以JSON文件导出和导入。仅包含画布操作且全部录制于同一帧的自动操作，可在执行时选择当前帧、指定帧范围或所有帧。时间轴自动操作以及跨越多帧的录制不会显示帧范围选项。",
@@ -8122,10 +8118,10 @@ export const PAGE_TRANSLATIONS = {
         "在“预设”中选择“标准”“高画质”或“自定义”。选择“自定义”后，可以调整帧率（FPS）。导出视频、图片期间会显示进度，也可以中途取消。所需时间会因设备性能而异。 在首页的“作品列表”中，可以按项目名称查找导出的文件。选择“分享”即可将文件保存到相册或用其他应用打开。",
       "help.entry61.title": "作品广场",
       "help.entry61.desc":
-        "可以将动画、插画作品以YouTube视频的形式发布到社区，并浏览其他用户的作品。可以切换“最新”“排行榜”“关注”“搜索”“已收藏”五个标签页。在“搜索”标签页中可以按作品标题或投稿者名称搜索，切换到标签搜索模式后可按标签筛选作品。标签不仅投稿者本人，其他用户也可以自由添加或删除（投稿者锁定的标签只能由投稿者本人解锁）。在作品详情页面点击标签并选择“搜索此标签”，即可找到相同标签的作品。\n点击作品卡片会打开可拖动、可调整大小的悬浮预览窗口，可以在继续操作其他界面的同时观看。点击“详情”按钮可打开作品详情页面（投稿者、发布日期、标签编辑、收藏、推荐等）。点击投稿者名称旁的“关注”按钮即可将其加入关注列表，“关注”标签页会按从新到旧的顺序汇总显示该作者的作品。仅本人可查看关注的用户列表、粉丝列表和已收藏的作品列表。其他用户只能看到关注数和粉丝数。关注、收藏或推荐时，系统不会向对方发送有关该操作的单独通知。除自己发布的作品外，都可以用“推荐”按钮把作品推荐出去；当关注的作者推荐了他人的作品时，该作品也会以“发布日期”和“推荐日期”中较新的一方为基准，混入“关注”标签页中显示（卡片上会显示“○○推荐了”）。收藏的作品会汇总显示在作品广场的“已收藏”标签页中，也可以在自己的投稿者页面的“收藏”标签页中查看。你可以举报作品和用户。隐藏只影响自己的显示，屏蔽则会在登录作品广场期间，让双方都看不到对方的投稿。在标签页下方的切换中选择“竖屏”后点按作品，即可从该作品开始以“竖屏模式”播放，向上滚动切换到上一个作品，向下滚动切换到下一个作品。\n每日可发布的作品数量有上限，免费会员每天1个，Premium 会员每天3个。点击列表上方的“显示筛选”按钮，可以隐藏“包含生成式 AI 图像或视频”的作品。在界面右上角的“隐藏设置”按钮（带斜线的眼睛图标）中，可以通过“新增”逐条登记只匹配作品标题的隐藏标题关键词，以及只匹配作品广场标签的隐藏标签。可用编辑图标修改或垃圾桶图标删除，无需输入逗号或 #。这些筛选适用于“最新”“排行榜”“关注”（含推荐）、竖屏模式、投稿者页面、作品详情和收藏。“包含生成式 AI 图像或视频”由投稿者在发布时自行声明，发布后也只有投稿者本人可以更改（可在“我的投稿”或作品详情页面中更改）。在 YouTube 上删除视频或设为私享的作品，也会从作品广场中隐藏（通常在一天内）。设为私享的视频在 YouTube 上恢复为公开或不公开列出后，作品会重新显示。删除了视频的作品会在几天内从作品广场中删除，且无法恢复。",
+        "可以将动画、插画作品以YouTube视频的形式发布到社区，并浏览其他用户的作品。可以发布的只有从 NIARIM 导出的视频：请从主页的“作品一览”（已导出的作品）中选择发布。如果尚未导出，请先从项目导出（共享项目可以从发布界面的导出面板导出并发布）。发布等操作从作品广场界面的汉堡菜单（三条横线）打开。列表中的作品卡片会显示发布日期和时间。可以切换“最新”“排行榜”“关注”“搜索”“已收藏”五个标签页。在“搜索”标签页中可以按作品标题或投稿者名称搜索，切换到标签搜索模式后可按标签筛选作品。标签不仅投稿者本人，其他用户也可以自由添加或删除（投稿者锁定的标签只能由投稿者本人解锁）。在作品详情页面点击标签并选择“搜索此标签”，即可找到相同标签的作品。\n点击作品卡片会打开可拖动、可调整大小的悬浮预览窗口，可以在继续操作其他界面的同时观看。点击“详情”按钮可打开作品详情页面（投稿者、发布日期、标签编辑、收藏、推荐等）。在手机竖屏上，顺序为：作者与作品信息及标签、说明文、收藏·推荐·“在 YouTube 观看”三个按钮、评论，举报等标记项目位于评论下方、页面最底部。点击投稿者名称旁的“关注”按钮即可将其加入关注列表，“关注”标签页会按从新到旧的顺序汇总显示该作者的作品。仅本人可查看关注的用户列表、粉丝列表和已收藏的作品列表。其他用户只能看到关注数和粉丝数。关注、收藏或推荐时，系统不会向对方发送有关该操作的单独通知。除自己发布的作品外，都可以用“推荐”按钮把作品推荐出去；当关注的作者推荐了他人的作品时，该作品也会以“发布日期”和“推荐日期”中较新的一方为基准，混入“关注”标签页中显示（卡片上会显示“○○推荐了”）。收藏的作品会汇总显示在作品广场的“已收藏”标签页中，也可以在自己的投稿者页面的“收藏”标签页中查看。你可以举报作品和用户。隐藏只影响自己的显示，屏蔽则会在登录作品广场期间，让双方都看不到对方的投稿。在标签页下方的切换中选择“竖屏”后点按作品，即可从该作品开始以“竖屏模式”播放，向上滚动切换到上一个作品，向下滚动切换到下一个作品。\n每日可发布的作品数量有上限，免费会员每天1个，Premium 会员每天3个。点击列表上方的“显示筛选”按钮，可以隐藏“包含生成式 AI 图像或视频”的作品。在“隐藏设置”按钮（带斜线的眼睛图标）中，可以通过“新增”逐条登记只匹配作品标题的隐藏标题关键词，以及只匹配作品广场标签的隐藏标签。可用编辑图标修改或垃圾桶图标删除，无需输入逗号或 #。这些筛选适用于“最新”“排行榜”“关注”（含推荐）、竖屏模式、投稿者页面、作品详情和收藏。“包含生成式 AI 图像或视频”由投稿者在发布时自行声明，发布后也只有投稿者本人可以更改（可在“我的投稿”或作品详情页面中更改）。在 YouTube 上删除视频或设为私享的作品，也会从作品广场中隐藏（通常在一天内）。设为私享的视频在 YouTube 上恢复为公开或不公开列出后，作品会重新显示。删除了视频的作品会在几天内从作品广场中删除，且无法恢复。 在 YouTube 上设为不公开列出的作品也属于排行榜的对象。",
       "help.entry84.title": "排行榜统计期间",
       "help.entry84.desc":
-        "排行榜按每个期间内新增的收藏数决定名次。每日为日本时间0时至24时，每周为周一0时至周日24时，每月为1日0时至月末24时，每年为1月1日0时至12月31日24时。期间内每新增一个收藏，名次都会实时变化，并在期间结束时确定最终名次。任务判定也以这一最终名次为准。累计为全部期间的收藏总数，推荐数只有累计。",
+        "排行榜按每个期间内新增的收藏数决定名次。每日为日本时间0时至24时，每周为周一0时至周日24时，每月为1日0时至月末24时，每年为1月1日0时至12月31日24时。期间内每新增一个收藏，名次都会实时变化，并在期间结束时确定最终名次。任务判定也以这一最终名次为准。累计为全部期间的收藏总数，推荐数只有累计。在 YouTube 上设为不公开列出的作品也属于排行榜的对象。",
       "help.entry62.title": "重新编辑水印",
       "help.entry62.desc":
         "可在时间轴的公共图层轨道调整角度、大小、不透明度及显示范围。到期后，已放置的水印仍会保留在作品及导出文件中。更改设置需要有效权益。",
@@ -8140,7 +8136,7 @@ export const PAGE_TRANSLATIONS = {
         "完整导出超过90秒的作品需要 Premium 会员或时长延长权益。你也可以导出开头90秒。 添加和复制帧时适用 90 秒上限。编辑记录仍在时，可以通过撤销与重做恢复已删除的帧。片尾标记权益到期后，新导出的 MP4、WebM 和 AVI 末尾会添加 5 秒 NIARIM 标志。GIF 和已导出的文件不受影响。导出开始时的条件适用到处理结束。已放置的水印、已应用的调色和自动操作结果都会保留。再次运行已保存的自动操作需要有效权益。",
       "help.entry83.title": "欧泊与奖励",
       "help.entry83.desc":
-        "完成任务、观看广告即可积攒欧泊，并用来兑换权益。从主页右上角的菜单（三条横线）打开“欧泊与奖励”。查看余额和获取欧泊需要使用 Google 账号登录。Premium 会员也能积攒欧泊。\n在“任务”标签页中，可通过“领取”或“全部领取”领取已达成任务的奖励。“累计登录奖励”可领取每日的欧泊，以及按累计登录天数发放的奖励。“每周·每月任务”按一周或一个月内的登录天数达成；“作品广场停留任务”按日本时间统计作品广场的打开时长（无需播放或操作）。此外还有发布作品、收藏、推荐、关注者和收藏榜的任务。\n在“看广告赚欧泊”标签页中，可观看激励广告积攒欧泊。可播放的次数会因广告库存等而不同。在“兑换权益”标签页中选择权益和期限后，会显示所需欧泊的合计，点击“用欧泊兑换”即可兑换。也可以选择“全功能组合包（与 Premium 会员内容相同）”。兑换前可通过“查看重复与有效期”确认权益是否重复以及有效期。获得和使用的欧泊可在余额区域的“欧泊记录”中查看。\n在“看广告赚欧泊”和“兑换权益”标签页的余额区域，可用“刷新余额”重新读取余额。通过“输入兑换码”输入兑换码即可领取欧泊（不区分大小写、空格和连字符）。在“礼物箱”中可以领取运营方发放的礼物。",
+        "完成任务、观看广告即可积攒欧泊，并用来兑换权益。从主页右上角的菜单（三条横线）打开“欧泊与奖励”。查看余额和获取欧泊需要使用 Google 账号登录。Premium 会员也能积攒欧泊。\n在“任务”标签页中，可通过“领取”或“全部领取”领取已达成任务的奖励。“累计登录奖励”在登录状态下打开作品广场时，每天可领取1次10欧泊（登录奖励会先于任务显示），还可以领取按累计登录天数发放的奖励。“每周·每月任务”按一周或一个月内的登录天数达成；“作品广场停留任务”按日本时间统计作品广场的打开时长（无需播放或操作）。此外还有发布作品、收藏、推荐、关注者和收藏榜的任务。\n在“看广告赚欧泊”标签页中，可观看激励广告积攒欧泊。可播放的次数会因广告库存等而不同。在“兑换权益”标签页中选择权益和期限后，会显示所需欧泊的合计，点击“用欧泊兑换”即可兑换。也可以选择“全功能组合包（与 Premium 会员内容相同）”。兑换前可通过“查看重复与有效期”确认权益是否重复以及有效期。获得和使用的欧泊可在余额区域的“欧泊记录”中查看。\n在“看广告赚欧泊”和“兑换权益”标签页的余额区域，可用“刷新余额”重新读取余额。通过“输入兑换码”输入兑换码即可领取欧泊（不区分大小写、空格和连字符）。在“礼物箱”中可以领取运营方发放的礼物。",
       "featuresPage.workspace.title": "工作环境",
       "featuresPage.workspace.lead": "可根据惯用手与操作习惯，自定义整个界面。",
       "featuresPage.workspace.item1.title": "工作区",
@@ -8168,7 +8164,7 @@ export const PAGE_TRANSLATIONS = {
         "可以从主题列表中选择应用的整体配色。你可以调整六种基础颜色，也可以在高级颜色设置中单独设置菜单文字、选中状态等颜色。标题、项目名称用字体与说明文字用字体是分开的，能在保持可读性的同时享受换装乐趣。",
       "help.entry69.title": "工作区设置",
       "help.entry69.desc":
-        "汇集了左手模式（左右翻转停靠面板）、手动切换电脑/DeX模式、手掌工具显示条件等设置的界面。可以根据所用设备和惯用手调整成更方便操作的布局。",
+        "汇集了左手模式（左右翻转停靠面板）、手动切换电脑/DeX模式、手掌工具显示条件等设置的界面。可以根据所用设备和惯用手调整成更方便操作的布局。在 PC 模式下，工具集中在左侧停靠栏中，取色器、粗细/不透明度等会以紧凑窗口打开。",
       "help.entry80.title": "快捷键设置",
       "help.entry80.desc":
         "可以为键盘或左手设备的按键分配工具（可细到具体画笔和粗细），或撤销、重做、播放、逐帧移动、全选、复制、剪切、粘贴等操作。画布和时间轴中都可以使用。如果要分配的组合键已用于其他操作，会先确认是否替换。",
@@ -8336,7 +8332,7 @@ export const PAGE_TRANSLATIONS = {
         "從畫布右上角的設定/編輯選單開啟的、以整個圖層為對象的變形工具。與選取範圍變形不同，不需要選取範圍，可以用手指單獨拖曳角點或網格點做出自由的變形。控制面板的分割數滑桿最多可將網格細分為10×10，用兩根手指同時捏住不同的點，即可直覺地進行旋轉、縮放操作。",
       "help.entry16.title": "取色器",
       "help.entry16.desc":
-        "可在同一畫面中切換HSV與RGB來選色的取色器。調色盤功能可儲存、叫出正在使用的配色組合。調色盤也可以透過檔案匯出或QR code與其他裝置共享。",
+        "可在同一畫面中切換HSV與RGB來選色的取色器。調色盤功能可儲存、叫出正在使用的配色組合。調色盤也可以透過檔案匯出或QR code與其他裝置共享。在 PC 模式下會以緊湊視窗開啟，可以在保持畫布寬敞的同時選色。",
       "help.entry48.title": "自訂自動操作（操作錄製）",
       "help.entry48.desc":
         "將在畫布或時間軸上進行的支援操作錄製為命名步驟，以便重複執行。從「自動操作」新增項目開始錄製，停止後可在檢查畫面調整步驟順序或刪除步驟，再進行儲存。已儲存的自動操作可以重新命名、重新錄製、刪除、僅篩選我的最愛，還能以JSON檔案匯出和匯入。僅包含畫布操作且全部錄製於同一影格的自動操作，可在執行時選擇目前影格、指定影格範圍或所有影格。時間軸自動操作以及跨越多個影格的錄製不會顯示影格範圍選項。",
@@ -8568,10 +8564,10 @@ export const PAGE_TRANSLATIONS = {
         "在「預設集」中選取「標準」「高畫質」或「自訂」。選取「自訂」後，可以調整影格率（FPS）。匯出影片、圖片期間會顯示進度，也可以中途取消。所需時間會依裝置效能而異。 在首頁的「作品列表」可用專案名稱搜尋匯出的檔案。選取「分享」即可存到相簿或用其他 App 開啟。",
       "help.entry61.title": "作品廣場",
       "help.entry61.desc":
-        "可以將動畫、插畫作品以YouTube影片的形式發佈到社群，並瀏覽其他使用者的作品。可以切換「最新」「排行榜」「追蹤」「搜尋」「已收藏」五個分頁。在「搜尋」分頁中可以依作品標題或投稿者名稱搜尋，切換到標籤搜尋模式後可依標籤篩選作品。標籤不僅投稿者本人，其他使用者也可以自由新增或刪除（投稿者鎖定的標籤只能由投稿者本人解鎖）。在作品詳情畫面點擊標籤並選擇「搜尋此標籤」，即可找到相同標籤的作品。\n點擊作品卡片會開啟可拖曳、可調整大小的浮動預覽視窗，可以在繼續操作其他畫面的同時觀看。點擊「詳情」按鈕可開啟作品詳情畫面（投稿者、發佈日期、標籤編輯、收藏、推薦等）。點擊投稿者名稱旁的「追蹤」按鈕即可將其加入追蹤清單，「追蹤」分頁會依從新到舊的順序彙整顯示該作者的作品。僅本人可查看追蹤的使用者清單、粉絲清單與已收藏的作品清單。其他使用者僅能看到追蹤數與粉絲數。追蹤、收藏或推薦時，系統不會向對方傳送有關該操作的個別通知。除自己發佈的作品外，都可以用「推薦」按鈕把作品推薦出去；當追蹤的作者推薦了他人的作品時，該作品也會以「發佈日期」和「推薦日期」中較新的一方為基準，混入「追蹤」分頁中顯示（卡片上會顯示「○○推薦了」）。收藏的作品會彙整顯示在作品廣場的「已收藏」分頁中，也可以在自己的投稿者頁面的「收藏」分頁中查看。你可以檢舉作品和使用者。靜音只影響自己的畫面，封鎖會在雙方登入後隱藏對方的投稿。在分頁下方的切換中選擇「直向」後點按作品，即可從該作品開始以「直向模式」播放，向上捲動切換到上一個作品，向下捲動切換到下一個作品。\n每日可發佈的作品數量有上限，免費會員每天1個，Premium 會員每天3個。點擊清單上方的「顯示篩選」按鈕，可以隱藏「包含生成式 AI 圖像或影片」的作品。在畫面右上角的「隱藏設定」按鈕（帶斜線的眼睛圖示）中，可以透過「新增」逐條登錄只比對作品標題的隱藏標題關鍵字，以及只比對作品廣場標籤的隱藏標籤。可用編輯圖示修改或垃圾桶圖示刪除，無需輸入逗號或 #。這些篩選適用於「最新」「排行榜」「追蹤」（含推薦）、直向模式、投稿者頁面、作品詳情和收藏。「包含生成式 AI 圖像或影片」由投稿者在發佈時自行聲明，發佈後也只有投稿者本人可以變更（可在「我的投稿」或作品詳情畫面中變更）。在 YouTube 上刪除影片或設為私人的作品，也會從作品廣場中隱藏（通常在一天內）。設為私人的影片在 YouTube 上恢復為公開或不公開列出後，作品會重新顯示。刪除了影片的作品會在幾天內從作品廣場中刪除，且無法復原。",
+        "可以將動畫、插畫作品以YouTube影片的形式發佈到社群，並瀏覽其他使用者的作品。可以發佈的只有從 NIARIM 匯出的影片：請從首頁的「作品一覽」（已匯出的作品）中選擇發佈。如果尚未匯出，請先從專案匯出（共享專案可以從發佈畫面的匯出面板匯出並發佈）。發佈等操作從作品廣場畫面的漢堡選單（三條橫線）開啟。清單中的作品卡片會顯示發佈日期與時間。可以切換「最新」「排行榜」「追蹤」「搜尋」「已收藏」五個分頁。在「搜尋」分頁中可以依作品標題或投稿者名稱搜尋，切換到標籤搜尋模式後可依標籤篩選作品。標籤不僅投稿者本人，其他使用者也可以自由新增或刪除（投稿者鎖定的標籤只能由投稿者本人解鎖）。在作品詳情畫面點擊標籤並選擇「搜尋此標籤」，即可找到相同標籤的作品。\n點擊作品卡片會開啟可拖曳、可調整大小的浮動預覽視窗，可以在繼續操作其他畫面的同時觀看。點擊「詳情」按鈕可開啟作品詳情畫面（投稿者、發佈日期、標籤編輯、收藏、推薦等）。在手機直向畫面上，順序為：作者與作品資訊及標籤、說明文、收藏·推薦·「在 YouTube 觀看」三個按鈕、留言，檢舉等標記項目位於留言下方、頁面最底部。點擊投稿者名稱旁的「追蹤」按鈕即可將其加入追蹤清單，「追蹤」分頁會依從新到舊的順序彙整顯示該作者的作品。僅本人可查看追蹤的使用者清單、粉絲清單與已收藏的作品清單。其他使用者僅能看到追蹤數與粉絲數。追蹤、收藏或推薦時，系統不會向對方傳送有關該操作的個別通知。除自己發佈的作品外，都可以用「推薦」按鈕把作品推薦出去；當追蹤的作者推薦了他人的作品時，該作品也會以「發佈日期」和「推薦日期」中較新的一方為基準，混入「追蹤」分頁中顯示（卡片上會顯示「○○推薦了」）。收藏的作品會彙整顯示在作品廣場的「已收藏」分頁中，也可以在自己的投稿者頁面的「收藏」分頁中查看。你可以檢舉作品和使用者。靜音只影響自己的畫面，封鎖會在雙方登入後隱藏對方的投稿。在分頁下方的切換中選擇「直向」後點按作品，即可從該作品開始以「直向模式」播放，向上捲動切換到上一個作品，向下捲動切換到下一個作品。\n每日可發佈的作品數量有上限，免費會員每天1個，Premium 會員每天3個。點擊清單上方的「顯示篩選」按鈕，可以隱藏「包含生成式 AI 圖像或影片」的作品。在「隱藏設定」按鈕（帶斜線的眼睛圖示）中，可以透過「新增」逐條登錄只比對作品標題的隱藏標題關鍵字，以及只比對作品廣場標籤的隱藏標籤。可用編輯圖示修改或垃圾桶圖示刪除，無需輸入逗號或 #。這些篩選適用於「最新」「排行榜」「追蹤」（含推薦）、直向模式、投稿者頁面、作品詳情和收藏。「包含生成式 AI 圖像或影片」由投稿者在發佈時自行聲明，發佈後也只有投稿者本人可以變更（可在「我的投稿」或作品詳情畫面中變更）。在 YouTube 上刪除影片或設為私人的作品，也會從作品廣場中隱藏（通常在一天內）。設為私人的影片在 YouTube 上恢復為公開或不公開列出後，作品會重新顯示。刪除了影片的作品會在幾天內從作品廣場中刪除，且無法復原。 在 YouTube 上設為不公開列出的作品也屬於排行榜的對象。",
       "help.entry84.title": "排行榜統計期間",
       "help.entry84.desc":
-        "排行榜依每個期間內新增的書籤數決定名次。每日為日本時間0時至24時，每週為週一0時至週日24時，每月為1日0時至月末24時，每年為1月1日0時至12月31日24時。期間內每新增一個書籤，名次都會即時變化，並在期間結束時確定最終名次。任務判定也以這一最終名次為準。累計為全部期間的書籤總數，推薦數只有累計。",
+        "排行榜依每個期間內新增的書籤數決定名次。每日為日本時間0時至24時，每週為週一0時至週日24時，每月為1日0時至月末24時，每年為1月1日0時至12月31日24時。期間內每新增一個書籤，名次都會即時變化，並在期間結束時確定最終名次。任務判定也以這一最終名次為準。累計為全部期間的書籤總數，推薦數只有累計。在 YouTube 上設為不公開列出的作品也屬於排行榜的對象。",
       "help.entry62.title": "重新編輯浮水印",
       "help.entry62.desc":
         "可在時間軸的共用圖層軌道調整角度、大小、不透明度及顯示範圍。到期後，已放置的浮水印仍保留在作品與匯出檔案中。更改設定需要有效權益。",
@@ -8586,7 +8582,7 @@ export const PAGE_TRANSLATIONS = {
         "完整匯出超過90秒的作品需要 Premium 或延長片長權益。你也可以匯出開頭90秒。 新增和複製影格時適用 90 秒上限。編輯記錄仍在時，可以透過復原與重做還原已刪除的影格。片尾標記權益到期後，新匯出的 MP4、WebM 和 AVI 末尾會加上 5 秒 NIARIM 標誌。GIF 和已匯出的檔案不受影響。匯出開始時的條件適用到處理結束。已放置的浮水印、已套用的調色和自動操作結果都會保留。再次執行已儲存的自動操作需要有效權益。",
       "help.entry83.title": "歐泊與獎勵",
       "help.entry83.desc":
-        "完成任務、觀看廣告即可累積歐泊，並用來兌換權益。從首頁右上角的選單（三條橫線）開啟「歐泊與獎勵」。查看餘額和獲得歐泊需要使用 Google 帳號登入。Premium 會員也能累積歐泊。\n在「任務」分頁中，可透過「領取」或「全部領取」領取已達成任務的獎勵。「累計登入獎勵」可領取每日的歐泊，以及依累計登入天數發放的獎勵。「每週·每月任務」依一週或一個月內的登入天數達成；「作品廣場停留任務」依日本時間統計作品廣場的開啟時長（無需播放或操作）。此外還有發佈作品、收藏、推薦、追蹤者和收藏榜的任務。\n在「看廣告賺歐泊」分頁中，可觀看獎勵廣告累積歐泊。可播放的次數會因廣告庫存等而不同。在「兌換權益」分頁中選擇權益和期間後，會顯示所需歐泊的合計，點擊「用歐泊兌換」即可兌換。也可以選擇「全功能組合包（與Premium會員內容相同）」。兌換前可透過「查看重複與有效期限」確認權益是否重複以及有效期限。獲得和使用的歐泊可在餘額區域的「歐泊紀錄」中查看。\n在「看廣告賺歐泊」和「兌換權益」分頁的餘額區域，可用「重新整理餘額」重新讀取餘額。透過「輸入兌換碼」輸入兌換碼即可領取歐泊（不區分大小寫、空格和連字號）。在「禮物箱」中可以領取營運團隊發放的禮物。",
+        "完成任務、觀看廣告即可累積歐泊，並用來兌換權益。從首頁右上角的選單（三條橫線）開啟「歐泊與獎勵」。查看餘額和獲得歐泊需要使用 Google 帳號登入。Premium 會員也能累積歐泊。\n在「任務」分頁中，可透過「領取」或「全部領取」領取已達成任務的獎勵。「累計登入獎勵」在登入狀態下開啟作品廣場時，每天可領取1次10歐泊（登入獎勵會先於任務顯示），還可以領取依累計登入天數發放的獎勵。「每週·每月任務」依一週或一個月內的登入天數達成；「作品廣場停留任務」依日本時間統計作品廣場的開啟時長（無需播放或操作）。此外還有發佈作品、收藏、推薦、追蹤者和收藏榜的任務。\n在「看廣告賺歐泊」分頁中，可觀看獎勵廣告累積歐泊。可播放的次數會因廣告庫存等而不同。在「兌換權益」分頁中選擇權益和期間後，會顯示所需歐泊的合計，點擊「用歐泊兌換」即可兌換。也可以選擇「全功能組合包（與Premium會員內容相同）」。兌換前可透過「查看重複與有效期限」確認權益是否重複以及有效期限。獲得和使用的歐泊可在餘額區域的「歐泊紀錄」中查看。\n在「看廣告賺歐泊」和「兌換權益」分頁的餘額區域，可用「重新整理餘額」重新讀取餘額。透過「輸入兌換碼」輸入兌換碼即可領取歐泊（不區分大小寫、空格和連字號）。在「禮物箱」中可以領取營運團隊發放的禮物。",
       "featuresPage.workspace.title": "工作環境",
       "featuresPage.workspace.lead": "可依慣用手與操作習慣，自訂整個介面。",
       "featuresPage.workspace.item1.title": "工作區",
@@ -8614,7 +8610,7 @@ export const PAGE_TRANSLATIONS = {
         "可以從主題清單選擇 App 的整體配色。你可以調整六種基本色，也可以在進階色彩設定中個別設定選單文字、選取狀態等色彩。標題、項目名稱用字型與說明文字用字型是分開的，能在保持可讀性的同時享受換裝樂趣。",
       "help.entry69.title": "工作區設定",
       "help.entry69.desc":
-        "彙集了左手模式（左右翻轉停靠面板）、手動切換電腦/DeX模式、手掌工具顯示條件等設定的畫面。可以依所用裝置和慣用手調整成更方便操作的版面。",
+        "彙集了左手模式（左右翻轉停靠面板）、手動切換電腦/DeX模式、手掌工具顯示條件等設定的畫面。可以依所用裝置和慣用手調整成更方便操作的版面。在 PC 模式下，工具集中在左側停靠列中，取色盤、粗細/不透明度等會以緊湊視窗開啟。",
       "help.entry80.title": "快捷鍵設定",
       "help.entry80.desc":
         "可以為鍵盤或左手裝置的按鍵分配工具（可細到具體筆刷和粗細），或復原、取消復原、播放、逐格移動、全選、複製、剪下、貼上等操作。畫布和時間軸中都可以使用。如果要分配的組合鍵已用於其他操作，會先確認是否替換。",
@@ -8783,7 +8779,7 @@ export const PAGE_TRANSLATIONS = {
         "캔버스 오른쪽 위의 설정/편집 메뉴에서 열 수 있는, 레이어 전체를 대상으로 하는 변형 도구입니다. 선택 범위 변형과 달리 선택 범위가 필요 없으며, 모서리나 격자점을 손가락으로 개별적으로 드래그해 자유로운 형태로 변형할 수 있습니다. 컨트롤 패널의 분할 수 슬라이더로 메시를 최대 10×10까지 세밀하게 나눌 수 있고, 두 손가락으로 각각 다른 점을 동시에 잡으면 회전·확대축소 같은 조작도 직관적으로 할 수 있습니다.",
       "help.entry16.title": "컬러 피커",
       "help.entry16.desc":
-        "HSV와 RGB를 한 화면에서 전환하며 색을 고를 수 있는 컬러 피커입니다. 팔레트 기능으로 사용 중인 색상 세트를 저장하고 불러올 수 있습니다. 팔레트는 파일 내보내기나 QR 코드로 다른 기기와 공유할 수도 있습니다.",
+        "HSV와 RGB를 한 화면에서 전환하며 색을 고를 수 있는 컬러 피커입니다. 팔레트 기능으로 사용 중인 색상 세트를 저장하고 불러올 수 있습니다. 팔레트는 파일 내보내기나 QR 코드로 다른 기기와 공유할 수도 있습니다. PC 모드에서는 컴팩트한 창으로 열려 캔버스를 넓게 유지한 채 색을 고를 수 있습니다.",
       "help.entry48.title": "사용자 지정 자동 작업(동작 기록)",
       "help.entry48.desc":
         "캔버스나 타임라인에서 지원되는 동작을 이름이 있는 순서로 기록해 반복 실행하는 기능입니다. 자동 작업에서 새 항목을 추가해 기록을 시작하고, 중지 후 검토 화면에서 순서를 바꾸거나 단계를 삭제한 뒤 저장합니다. 저장한 자동 작업은 이름 변경, 다시 기록, 삭제, 즐겨찾기 필터링이 가능하며 JSON 파일로 내보내고 가져올 수도 있습니다. 캔버스 동작만 같은 한 프레임 안에서 기록한 자동 작업은 실행할 때 현재 프레임, 지정한 프레임 범위, 모든 프레임 중에서 선택할 수 있습니다. 타임라인 자동 작업이나 여러 프레임에 걸친 기록에는 프레임 범위 선택이 표시되지 않습니다.",
@@ -9024,10 +9020,10 @@ export const PAGE_TRANSLATIONS = {
         "'프리셋'에서 '표준', '고화질', '커스텀'를 선택할 수 있습니다. '커스텀'에서는 FPS를 조정할 수 있습니다. 동영상·이미지를 내보내는 동안 진행 상황이 표시되며, 도중에 취소할 수도 있습니다. 내보내기에 걸리는 시간은 기기 성능에 따라 달라집니다. 홈 화면의 작품 목록에서 프로젝트 이름으로 내보낸 파일을 찾을 수 있습니다. 사진 앱에 저장하거나 다른 앱에서 열려면 공유를 선택하세요.",
       "help.entry61.title": "작품 광장",
       "help.entry61.desc":
-        "애니메이션·일러스트 작품을 YouTube 동영상으로 커뮤니티에 게시하고, 다른 사용자의 작품을 둘러볼 수 있는 기능입니다. “신작”·“랭킹”·“팔로잉”·“검색”·“북마크됨”의 5개 탭으로 목록을 전환할 수 있습니다. “검색” 탭에서는 작품 제목 또는 게시자 이름으로 검색할 수 있으며, 태그 검색 모드로 전환하면 태그로 작품을 좁혀볼 수 있습니다. 태그는 게시자 외의 사용자도 자유롭게 추가·삭제할 수 있습니다(게시자가 잠근 태그는 게시자 본인만 해제할 수 있습니다). 작품 상세 화면에서 태그를 누르고 “이 태그로 찾기”를 선택하면 같은 태그의 작품을 찾을 수 있습니다.\n작품 카드를 탭하면 드래그·크기 조절이 가능한 플로팅 미리보기 창이 열려 다른 화면을 조작하면서도 계속 시청할 수 있습니다. “상세보기” 버튼으로 작품의 상세 화면(게시자·게시일·태그 편집·북마크·추천 등)을 열 수 있습니다. 게시자 이름 옆의 “팔로우” 버튼을 누르면 팔로우가 되어, “팔로잉” 탭에서 그 작가의 게시물만 최신순으로 모아 볼 수 있습니다. 팔로잉 목록, 팔로워 목록, 북마크한 작품 목록은 본인만 볼 수 있습니다. 다른 사용자에게는 팔로잉 수와 팔로워 수만 표시합니다. 팔로우, 북마크 또는 추천을 해도 상대방에게 해당 작업에 대한 개별 알림이 전송되지 않습니다. 다른 사람의 작품(자신의 게시물은 제외)은 “추천” 버튼으로 소개할 수 있으며, 팔로우 중인 작가가 누군가의 작품을 추천하면 그 작품도 “게시일”과 “추천한 날짜” 중 더 최근인 쪽을 기준으로 “팔로잉” 탭에 섞여 표시됩니다(카드에 “○○님이 추천했습니다”이라고 표시). 북마크한 작품은 작품 광장의 “북마크됨” 탭에 모아서 표시되며, 내 게시자 페이지의 “북마크” 탭에서도 확인할 수 있습니다. 작품과 사용자를 신고할 수 있습니다. 숨기기는 내 화면에만 적용되며, 차단은 로그인 상태에서 서로의 게시물을 숨깁니다. 탭 아래의 전환에서 “세로 화면”을 고른 뒤 작품을 탭하면 그 작품부터 “세로 화면 모드”로 재생하며, 위로 스크롤하면 이전 작품, 아래로 스크롤하면 다음 작품으로 넘어갑니다.\n하루에 게시할 수 있는 작품 수에는 상한이 있으며, 무료 회원은 하루 1개, 프리미엄 회원은 하루 3개까지입니다. 목록 위의 “표시 필터” 버튼으로 “생성형 AI 이미지·동영상 포함” 작품을 숨길 수 있습니다. 화면 오른쪽 위의 “숨김 설정” 버튼(사선이 그어진 눈 아이콘)에서는 작품 제목만을 대상으로 하는 숨길 제목 키워드와 작품 광장에서 작품에 붙은 태그만을 대상으로 하는 숨길 태그를 “새로 추가”로 하나씩 등록하고 연필 아이콘으로 수정하거나 휴지통 아이콘으로 삭제할 수 있습니다. 쉼표나 #은 필요하지 않습니다. 이 필터는 신작·랭킹·팔로잉(추천 포함)·세로 화면 모드·게시자 페이지·작품 상세·북마크에 적용됩니다. “생성형 AI 이미지·동영상 포함”은 게시할 때 게시자가 직접 표시하는 항목이며, 게시한 후에도 게시자 본인만 변경할 수 있습니다(“내 게시물” 또는 작품 상세 화면에서 변경). YouTube에서 동영상을 삭제하거나 비공개로 한 작품은 작품 광장에도 표시되지 않습니다(보통 하루 이내). 비공개로 한 동영상을 YouTube에서 공개 또는 일부 공개로 되돌리면 다시 표시됩니다. 동영상을 삭제한 작품은 며칠 안에 작품 광장에서도 삭제되며 되돌릴 수 없습니다.",
+        "애니메이션·일러스트 작품을 YouTube 동영상으로 커뮤니티에 게시하고, 다른 사용자의 작품을 둘러볼 수 있는 기능입니다. 게시할 수 있는 것은 NIARIM에서 내보낸 동영상뿐입니다. 홈의 “작품 목록”(내보낸 작품)에서 골라 게시합니다. 아직 내보내지 않았다면 먼저 프로젝트에서 내보내세요(공유 프로젝트는 게시 화면의 내보내기 시트에서 내보내 게시할 수 있습니다). 게시 등의 조작은 작품 광장 화면의 햄버거 메뉴(줄 세 개)에서 엽니다. 목록의 작품 카드에는 게시 일시가 표시됩니다. “신작”·“랭킹”·“팔로잉”·“검색”·“북마크됨”의 5개 탭으로 목록을 전환할 수 있습니다. “검색” 탭에서는 작품 제목 또는 게시자 이름으로 검색할 수 있으며, 태그 검색 모드로 전환하면 태그로 작품을 좁혀볼 수 있습니다. 태그는 게시자 외의 사용자도 자유롭게 추가·삭제할 수 있습니다(게시자가 잠근 태그는 게시자 본인만 해제할 수 있습니다). 작품 상세 화면에서 태그를 누르고 “이 태그로 찾기”를 선택하면 같은 태그의 작품을 찾을 수 있습니다.\n작품 카드를 탭하면 드래그·크기 조절이 가능한 플로팅 미리보기 창이 열려 다른 화면을 조작하면서도 계속 시청할 수 있습니다. “상세보기” 버튼으로 작품의 상세 화면(게시자·게시일·태그 편집·북마크·추천 등)을 열 수 있습니다. 스마트폰 세로 화면에서는 작가·작품 정보와 태그, 설명문, 북마크·추천·“YouTube에서 보기”의 세 버튼, 댓글 순으로 나열되며, 신고 등의 플래그 항목은 댓글 아래 맨 아래에 있습니다. 게시자 이름 옆의 “팔로우” 버튼을 누르면 팔로우가 되어, “팔로잉” 탭에서 그 작가의 게시물만 최신순으로 모아 볼 수 있습니다. 팔로잉 목록, 팔로워 목록, 북마크한 작품 목록은 본인만 볼 수 있습니다. 다른 사용자에게는 팔로잉 수와 팔로워 수만 표시합니다. 팔로우, 북마크 또는 추천을 해도 상대방에게 해당 작업에 대한 개별 알림이 전송되지 않습니다. 다른 사람의 작품(자신의 게시물은 제외)은 “추천” 버튼으로 소개할 수 있으며, 팔로우 중인 작가가 누군가의 작품을 추천하면 그 작품도 “게시일”과 “추천한 날짜” 중 더 최근인 쪽을 기준으로 “팔로잉” 탭에 섞여 표시됩니다(카드에 “○○님이 추천했습니다”이라고 표시). 북마크한 작품은 작품 광장의 “북마크됨” 탭에 모아서 표시되며, 내 게시자 페이지의 “북마크” 탭에서도 확인할 수 있습니다. 작품과 사용자를 신고할 수 있습니다. 숨기기는 내 화면에만 적용되며, 차단은 로그인 상태에서 서로의 게시물을 숨깁니다. 탭 아래의 전환에서 “세로 화면”을 고른 뒤 작품을 탭하면 그 작품부터 “세로 화면 모드”로 재생하며, 위로 스크롤하면 이전 작품, 아래로 스크롤하면 다음 작품으로 넘어갑니다.\n하루에 게시할 수 있는 작품 수에는 상한이 있으며, 무료 회원은 하루 1개, 프리미엄 회원은 하루 3개까지입니다. 목록 위의 “표시 필터” 버튼으로 “생성형 AI 이미지·동영상 포함” 작품을 숨길 수 있습니다. “숨김 설정” 버튼(사선이 그어진 눈 아이콘)에서는 작품 제목만을 대상으로 하는 숨길 제목 키워드와 작품 광장에서 작품에 붙은 태그만을 대상으로 하는 숨길 태그를 “새로 추가”로 하나씩 등록하고 연필 아이콘으로 수정하거나 휴지통 아이콘으로 삭제할 수 있습니다. 쉼표나 #은 필요하지 않습니다. 이 필터는 신작·랭킹·팔로잉(추천 포함)·세로 화면 모드·게시자 페이지·작품 상세·북마크에 적용됩니다. “생성형 AI 이미지·동영상 포함”은 게시할 때 게시자가 직접 표시하는 항목이며, 게시한 후에도 게시자 본인만 변경할 수 있습니다(“내 게시물” 또는 작품 상세 화면에서 변경). YouTube에서 동영상을 삭제하거나 비공개로 한 작품은 작품 광장에도 표시되지 않습니다(보통 하루 이내). 비공개로 한 동영상을 YouTube에서 공개 또는 일부 공개로 되돌리면 다시 표시됩니다. 동영상을 삭제한 작품은 며칠 안에 작품 광장에서도 삭제되며 되돌릴 수 없습니다. YouTube에서 일부 공개인 작품도 랭킹 대상입니다.",
       "help.entry84.title": "랭킹 집계 기간",
       "help.entry84.desc":
-        "랭킹은 각 기간에 새로 받은 북마크 수로 순위가 정해집니다. 데일리는 일본 시간 0시부터 24시, 주간은 월요일 0시부터 일요일 24시, 월간은 1일 0시부터 말일 24시, 연간은 1월 1일 0시부터 12월 31일 24시까지입니다. 기간 중에는 북마크가 추가될 때마다 순위가 바뀌고, 기간이 끝나는 시점의 순위로 확정됩니다. 미션 판정도 이 확정된 순위로 합니다. 누적은 전체 기간의 북마크 수 합계이며, 추천 수는 누적만 있습니다.",
+        "랭킹은 각 기간에 새로 받은 북마크 수로 순위가 정해집니다. 데일리는 일본 시간 0시부터 24시, 주간은 월요일 0시부터 일요일 24시, 월간은 1일 0시부터 말일 24시, 연간은 1월 1일 0시부터 12월 31일 24시까지입니다. 기간 중에는 북마크가 추가될 때마다 순위가 바뀌고, 기간이 끝나는 시점의 순위로 확정됩니다. 미션 판정도 이 확정된 순위로 합니다. 누적은 전체 기간의 북마크 수 합계이며, 추천 수는 누적만 있습니다. YouTube에서 일부 공개인 작품도 랭킹 대상입니다.",
       "help.entry62.title": "워터마크 재편집",
       "help.entry62.desc":
         "공통 레이어 트랙에서 각도, 크기, 불투명도, 표시 범위를 조정합니다. 만료 후에도 배치한 워터마크는 작품과 내보내기 결과에 남습니다. 설정을 변경하려면 활성 혜택이 필요합니다.",
@@ -9042,7 +9038,7 @@ export const PAGE_TRANSLATIONS = {
         "90초가 넘는 작품 전체를 내보내려면 프리미엄이나 최대 길이 혜택이 필요합니다. 만료 후에도 처음 90초는 내보낼 수 있습니다. 작품 데이터는 그대로 저장되어 있습니다. 프레임을 새로 추가하거나 복제하는 것은 90초까지만 가능합니다. 편집 기록이 남아 있으면 실행 취소와 다시 실행으로 삭제한 프레임을 복구할 수 있습니다. 엔드마크 혜택 만료 후 새로 내보내는 MP4·WebM·AVI 끝에는 5초간 NIARIM 로고가 붙습니다. GIF와 이미 내보낸 파일에는 영향이 없습니다. 내보내기를 시작할 때의 조건이 그 내보내기가 끝날 때까지 적용됩니다. 배치한 워터마크, 적용한 색 보정, 자동 작업의 결과는 남습니다. 저장한 자동 작업을 다시 실행하려면 유효한 혜택이 필요합니다.",
       "help.entry83.title": "오팔·혜택",
       "help.entry83.desc":
-        "미션을 달성하거나 광고를 보고 오팔을 모아 혜택과 교환할 수 있습니다. 홈 화면 오른쪽 위의 메뉴(줄 세 개)에서 “오팔·혜택”을 엽니다. 잔액을 확인하거나 오팔을 획득하려면 Google 계정으로 로그인해야 합니다. Premium 회원도 오팔을 모을 수 있습니다.\n“미션” 탭에서는 달성한 미션을 “받기” 또는 “모두 받기”로 받습니다. “누적 로그인 보너스”에서는 매일 받는 오팔과 누적 로그인 일수에 따른 보너스를 받을 수 있습니다. “주간 및 월간 미션”은 한 주·한 달 동안 로그인한 일수로 달성하며, “작품 광장 체류 미션”은 작품 광장을 열어 둔 시간을 일본 시간 기준으로 집계합니다(재생이나 조작은 필요 없습니다). 그 밖에 작품 게시, 북마크, 추천, 팔로워, 북마크 순위 미션이 있습니다.\n“광고 보고 오팔 받기” 탭에서는 보상형 광고를 보고 오팔을 모을 수 있습니다. 재생할 수 있는 횟수는 광고 재고 등에 따라 달라집니다. “혜택 교환” 탭에서는 혜택과 기간을 선택하면 필요한 오팔 합계가 표시되며, “오팔로 교환”으로 교환할 수 있습니다. “혜택 컴플리트 팩 (Premium 회원과 동일한 구성)”도 선택할 수 있습니다. 교환하기 전에 “중복·만료 확인”으로 혜택의 중복과 만료일을 확인할 수 있습니다. 받은 오팔과 사용한 오팔은 잔액 영역의 “오팔 거래 내역”에서 볼 수 있습니다.\n“광고 보고 오팔 받기”와 “혜택 교환” 탭의 잔액 영역에서는 “잔액 새로고침”으로 잔액을 다시 불러올 수 있습니다. “쿠폰 코드 입력”에서 쿠폰 코드를 입력하면 오팔을 받을 수 있습니다(대문자와 소문자, 공백, 하이픈은 구분하지 않습니다). “선물함”에서는 운영자가 보낸 선물을 받을 수 있습니다.",
+        "미션을 달성하거나 광고를 보고 오팔을 모아 혜택과 교환할 수 있습니다. 홈 화면 오른쪽 위의 메뉴(줄 세 개)에서 “오팔·혜택”을 엽니다. 잔액을 확인하거나 오팔을 획득하려면 Google 계정으로 로그인해야 합니다. Premium 회원도 오팔을 모을 수 있습니다.\n“미션” 탭에서는 달성한 미션을 “받기” 또는 “모두 받기”로 받습니다. “누적 로그인 보너스”에서는 로그인한 상태에서 작품 광장을 열면 하루 1회 10오팔을 받을 수 있고(로그인 보너스는 미션보다 먼저 표시됩니다), 누적 로그인 일수에 따른 보너스도 받을 수 있습니다. “주간 및 월간 미션”은 한 주·한 달 동안 로그인한 일수로 달성하며, “작품 광장 체류 미션”은 작품 광장을 열어 둔 시간을 일본 시간 기준으로 집계합니다(재생이나 조작은 필요 없습니다). 그 밖에 작품 게시, 북마크, 추천, 팔로워, 북마크 순위 미션이 있습니다.\n“광고 보고 오팔 받기” 탭에서는 보상형 광고를 보고 오팔을 모을 수 있습니다. 재생할 수 있는 횟수는 광고 재고 등에 따라 달라집니다. “혜택 교환” 탭에서는 혜택과 기간을 선택하면 필요한 오팔 합계가 표시되며, “오팔로 교환”으로 교환할 수 있습니다. “혜택 컴플리트 팩 (Premium 회원과 동일한 구성)”도 선택할 수 있습니다. 교환하기 전에 “중복·만료 확인”으로 혜택의 중복과 만료일을 확인할 수 있습니다. 받은 오팔과 사용한 오팔은 잔액 영역의 “오팔 거래 내역”에서 볼 수 있습니다.\n“광고 보고 오팔 받기”와 “혜택 교환” 탭의 잔액 영역에서는 “잔액 새로고침”으로 잔액을 다시 불러올 수 있습니다. “쿠폰 코드 입력”에서 쿠폰 코드를 입력하면 오팔을 받을 수 있습니다(대문자와 소문자, 공백, 하이픈은 구분하지 않습니다). “선물함”에서는 운영자가 보낸 선물을 받을 수 있습니다.",
       "featuresPage.workspace.title": "작업 환경",
       "featuresPage.workspace.lead":
         "주로 쓰는 손과 조작 스타일에 맞춰 UI 자체를 커스터마이즈할 수 있습니다.",
@@ -9072,7 +9068,7 @@ export const PAGE_TRANSLATIONS = {
         "테마 목록에서 앱 전체의 색 구성을 선택할 수 있습니다. 기본 색 6개를 조정하거나 색상 상세 설정에서 메뉴 글자와 선택 표시 등의 색을 따로 지정할 수 있습니다.제목·항목명용 폰트와 설명문용 폰트가 나뉘어 있어, 가독성을 유지하면서 꾸미기를 즐길 수 있습니다.",
       "help.entry69.title": "작업 공간 설정",
       "help.entry69.desc":
-        "왼손잡이 모드(도킹 패널 좌우 반전), PC/DeX 모드 수동 전환, 손바닥 도구 표시 조건 등을 한꺼번에 설정할 수 있는 화면입니다. 사용하는 기기와 주로 쓰는 손에 맞춰 작업하기 쉬운 레이아웃으로 조정할 수 있습니다.",
+        "왼손잡이 모드(도킹 패널 좌우 반전), PC/DeX 모드 수동 전환, 손바닥 도구 표시 조건 등을 한꺼번에 설정할 수 있는 화면입니다. 사용하는 기기와 주로 쓰는 손에 맞춰 작업하기 쉬운 레이아웃으로 조정할 수 있습니다. PC 모드에서는 도구가 왼쪽 도크에 모이고, 컬러 피커와 두께·불투명도 등은 컴팩트한 창으로 열립니다.",
       "help.entry80.title": "단축키 설정",
       "help.entry80.desc":
         "키보드나 왼손 장치의 키에 도구(브러시와 굵기까지 지정 가능)나 실행 취소, 다시 실행, 재생, 프레임 이동, 전체 선택, 복사, 잘라내기, 붙여넣기 같은 동작을 할당하는 화면입니다. 캔버스와 타임라인 모두에서 사용할 수 있습니다. 이미 다른 동작에 쓰고 있는 키 조합을 할당하려 하면 바꿔도 되는지 확인합니다.",
@@ -9242,7 +9238,7 @@ export const PAGE_TRANSLATIONS = {
         "Un outil de transformation pour tout le calque, accessible depuis le menu « Paramètres/Édition » en haut à droite du canevas. Contrairement à la transformation d’une sélection, aucune sélection n’est nécessaire : faites glisser les coins ou des points de la grille individuellement avec le doigt pour un résultat libre. Le curseur de densité du panneau de contrôle peut subdiviser la grille jusqu’à 10×10, et pincer deux points différents avec deux doigts à la fois offre un moyen intuitif de pivoter ou redimensionner.",
       "help.entry16.title": "Sélecteur de couleur",
       "help.entry16.desc":
-        "Un sélecteur de couleur qui permet de basculer entre HSV et RGB sur un seul écran. La fonction palette permet d’enregistrer et de rappeler l’ensemble de couleurs utilisé. Les palettes peuvent aussi être partagées avec d’autres appareils via l’export de fichier ou un code QR.",
+        "Un sélecteur de couleur qui permet de basculer entre HSV et RGB sur un seul écran. La fonction palette permet d’enregistrer et de rappeler l’ensemble de couleurs utilisé. Les palettes peuvent aussi être partagées avec d’autres appareils via l’export de fichier ou un code QR. En mode PC, il s’ouvre dans une fenêtre compacte, pour choisir les couleurs en gardant un canevas bien large.",
       "help.entry48.title":
         "Automatisations personnalisées (enregistrement d’actions)",
       "help.entry48.desc":
@@ -9494,10 +9490,10 @@ export const PAGE_TRANSLATIONS = {
         "Dans « Préréglage », choisissez « Standard », « Haute qualité » ou « Personnalisé ». Le mode « Personnalisé » permet de régler les images par seconde (i/s). Affiche la progression pendant l’export d’une vidéo ou d’une image, et permet d’annuler en cours de route. Le temps nécessaire dépend des performances de l’appareil. Dans Œuvres, sur l’écran d’accueil, recherchez le fichier par le nom du projet. Choisissez Partager pour l’enregistrer dans une app photo ou l’ouvrir dans une autre application.",
       "help.entry61.title": "Place des œuvres",
       "help.entry61.desc":
-        "Publiez vos animations et illustrations dans la communauté sous forme de vidéos YouTube, et parcourez les œuvres des autres utilisateurs. Basculez entre les onglets « Nouveautés », « Classement », « Abonnements », « Recherche » et « Favoris ». Dans l’onglet « Recherche », effectuez une recherche par titre d’œuvre ou nom du créateur, ou passez en mode recherche par tag pour filtrer les œuvres par tag. N’importe quel utilisateur (pas seulement le créateur) peut ajouter ou retirer des tags, mais un tag verrouillé par le créateur ne peut être retiré que par lui. Sur l’écran de détails d’une œuvre, touchez un tag puis « Rechercher ce tag » pour trouver les œuvres portant le même tag.\nToucher une carte d’œuvre ouvre une fenêtre d’aperçu flottante déplaçable et redimensionnable, pour continuer à naviguer sur d’autres écrans pendant la lecture. Le bouton « Détails » ouvre l’écran de détails de l’œuvre (créateur, date de publication, modification des tags, mise en favori, recommandation, etc.). Toucher le bouton « Suivre » à côté du nom d’un créateur l’ajoute à vos abonnements : l’onglet « Abonnements » regroupe alors, des plus récentes aux plus anciennes, uniquement les publications des créateurs que vous suivez. Vous seul pouvez consulter les listes des personnes que vous suivez, de vos abonnés et des œuvres que vous avez mises en favori. Les autres utilisateurs ne voient que le nombre d’abonnements et d’abonnés. Suivre une personne, mettre une œuvre en favori ou la recommander ne déclenche aucune notification individuelle à l’autre utilisateur concernant cette action. Vous pouvez recommander l’œuvre de n’importe qui d’autre (sauf la vôtre) avec le bouton « Recommander » ; lorsqu’un créateur que vous suivez recommande l’œuvre de quelqu’un d’autre, cette œuvre apparaît aussi dans votre onglet « Abonnements », triée selon la date la plus récente — sa date de publication d’origine ou sa date de recommandation (la carte affiche « Recommandé par… »). Les œuvres mises en favori apparaissent regroupées dans l’onglet « Favoris » de la Place des œuvres, ainsi que dans l’onglet « Favoris » de votre propre page de créateur. Vous pouvez signaler des œuvres ou des comptes. Le masquage agit sur votre affichage seulement. Le blocage agit sur l’affichage des deux comptes lorsqu’ils sont connectés : chacun ne voit plus les publications de l’autre. Choisissez « Vertical » dans le sélecteur sous les onglets, puis touchez une œuvre pour la regarder en « mode vertical » : faites défiler vers le haut pour l’œuvre précédente et vers le bas pour la suivante.\nLe nombre de publications par jour est limité : 1 par jour pour les membres gratuits, 3 par jour pour les membres Premium. Le bouton « Filtres d’affichage », au-dessus de la liste, permet de masquer les œuvres marquées « Contient des images ou vidéos générées par IA ». Le bouton « Paramètres de masquage » en haut à droite (l’icône d’œil barré) permet d’ajouter des mots masqués (comparés uniquement au titre de l’œuvre) et des tags masqués (comparés uniquement aux tags de la Place des œuvres), un par un avec « Ajouter ». Modifiez avec le crayon ou supprimez avec la corbeille ; aucune virgule ni # nécessaire. Ces filtres s’appliquent aux onglets « Nouveautés », « Classement » et « Abonnements » (recommandations compris), au mode vertical, aux pages des créateurs, aux détails des œuvres et aux favoris. La mention « Contient des images ou vidéos générées par IA » est déclarée par l’auteur au moment de la publication, et lui seul peut la modifier ensuite (depuis « Mes publications » ou l’écran de détails de l’œuvre). Si vous supprimez la vidéo d’une œuvre ou la rendez privée sur YouTube, l’œuvre n’apparaît plus non plus sur la Place des œuvres (généralement en moins d’une journée). Si une vidéo privée redevient publique ou non répertoriée sur YouTube, l’œuvre réapparaît. Une œuvre dont vous avez supprimé la vidéo est supprimée de la Place des œuvres en quelques jours et ne peut pas être restaurée.",
+        "Publiez vos animations et illustrations dans la communauté sous forme de vidéos YouTube, et parcourez les œuvres des autres utilisateurs. Seules les vidéos exportées depuis NIARIM peuvent être publiées : choisissez-en une dans « Œuvres » sur l’accueil (vos œuvres exportées). Si vous ne l’avez pas encore exportée, exportez-la d’abord depuis un projet (les projets partagés peuvent être exportés et publiés depuis la feuille d’export de l’écran de publication). La publication et les autres actions s’ouvrent depuis le menu hamburger (trois traits) de l’écran de la Place des œuvres. Les cartes de la liste affichent la date et l’heure de publication. Basculez entre les onglets « Nouveautés », « Classement », « Abonnements », « Recherche » et « Favoris ». Dans l’onglet « Recherche », effectuez une recherche par titre d’œuvre ou nom du créateur, ou passez en mode recherche par tag pour filtrer les œuvres par tag. N’importe quel utilisateur (pas seulement le créateur) peut ajouter ou retirer des tags, mais un tag verrouillé par le créateur ne peut être retiré que par lui. Sur l’écran de détails d’une œuvre, touchez un tag puis « Rechercher ce tag » pour trouver les œuvres portant le même tag.\nToucher une carte d’œuvre ouvre une fenêtre d’aperçu flottante déplaçable et redimensionnable, pour continuer à naviguer sur d’autres écrans pendant la lecture. Le bouton « Détails » ouvre l’écran de détails de l’œuvre (créateur, date de publication, modification des tags, mise en favori, recommandation, etc.). Sur un téléphone en portrait, l’ordre est : les informations sur le créateur et l’œuvre avec les tags, la description, les trois boutons (Favori, Recommander et « Regarder sur YouTube »), puis les commentaires, et les éléments de signalement sous les commentaires, tout en bas. Toucher le bouton « Suivre » à côté du nom d’un créateur l’ajoute à vos abonnements : l’onglet « Abonnements » regroupe alors, des plus récentes aux plus anciennes, uniquement les publications des créateurs que vous suivez. Vous seul pouvez consulter les listes des personnes que vous suivez, de vos abonnés et des œuvres que vous avez mises en favori. Les autres utilisateurs ne voient que le nombre d’abonnements et d’abonnés. Suivre une personne, mettre une œuvre en favori ou la recommander ne déclenche aucune notification individuelle à l’autre utilisateur concernant cette action. Vous pouvez recommander l’œuvre de n’importe qui d’autre (sauf la vôtre) avec le bouton « Recommander » ; lorsqu’un créateur que vous suivez recommande l’œuvre de quelqu’un d’autre, cette œuvre apparaît aussi dans votre onglet « Abonnements », triée selon la date la plus récente — sa date de publication d’origine ou sa date de recommandation (la carte affiche « Recommandé par… »). Les œuvres mises en favori apparaissent regroupées dans l’onglet « Favoris » de la Place des œuvres, ainsi que dans l’onglet « Favoris » de votre propre page de créateur. Vous pouvez signaler des œuvres ou des comptes. Le masquage agit sur votre affichage seulement. Le blocage agit sur l’affichage des deux comptes lorsqu’ils sont connectés : chacun ne voit plus les publications de l’autre. Choisissez « Vertical » dans le sélecteur sous les onglets, puis touchez une œuvre pour la regarder en « mode vertical » : faites défiler vers le haut pour l’œuvre précédente et vers le bas pour la suivante.\nLe nombre de publications par jour est limité : 1 par jour pour les membres gratuits, 3 par jour pour les membres Premium. Le bouton « Filtres d’affichage », au-dessus de la liste, permet de masquer les œuvres marquées « Contient des images ou vidéos générées par IA ». Le bouton « Paramètres de masquage » (l’icône d’œil barré) permet d’ajouter des mots masqués (comparés uniquement au titre de l’œuvre) et des tags masqués (comparés uniquement aux tags de la Place des œuvres), un par un avec « Ajouter ». Modifiez avec le crayon ou supprimez avec la corbeille ; aucune virgule ni # nécessaire. Ces filtres s’appliquent aux onglets « Nouveautés », « Classement » et « Abonnements » (recommandations compris), au mode vertical, aux pages des créateurs, aux détails des œuvres et aux favoris. La mention « Contient des images ou vidéos générées par IA » est déclarée par l’auteur au moment de la publication, et lui seul peut la modifier ensuite (depuis « Mes publications » ou l’écran de détails de l’œuvre). Si vous supprimez la vidéo d’une œuvre ou la rendez privée sur YouTube, l’œuvre n’apparaît plus non plus sur la Place des œuvres (généralement en moins d’une journée). Si une vidéo privée redevient publique ou non répertoriée sur YouTube, l’œuvre réapparaît. Une œuvre dont vous avez supprimé la vidéo est supprimée de la Place des œuvres en quelques jours et ne peut pas être restaurée. Les œuvres non répertoriées sur YouTube sont aussi incluses dans les classements.",
       "help.entry84.title": "Périodes de classement",
       "help.entry84.desc":
-        "Les classements sont basés sur le nombre de nouveaux favoris ajoutés pendant chaque période. Le classement quotidien va de 00 h 00 à 24 h 00 (heure du Japon), l'hebdomadaire du lundi 00 h 00 au dimanche 24 h 00, le mensuel du 1er à 00 h 00 au dernier jour du mois à 24 h 00, et l'annuel du 1er janvier à 00 h 00 au 31 décembre à 24 h 00. Les classements évoluent en temps réel à chaque nouveau favori et sont figés à la fin de chaque période. Les missions sont jugées sur ces classements finaux. Le total cumule tous les favoris reçus, et les recommandations ne sont comptés qu'en total.",
+        "Les classements sont basés sur le nombre de nouveaux favoris ajoutés pendant chaque période. Le classement quotidien va de 00 h 00 à 24 h 00 (heure du Japon), l'hebdomadaire du lundi 00 h 00 au dimanche 24 h 00, le mensuel du 1er à 00 h 00 au dernier jour du mois à 24 h 00, et l'annuel du 1er janvier à 00 h 00 au 31 décembre à 24 h 00. Les classements évoluent en temps réel à chaque nouveau favori et sont figés à la fin de chaque période. Les missions sont jugées sur ces classements finaux. Le total cumule tous les favoris reçus, et les recommandations ne sont comptés qu'en total. Les œuvres non répertoriées sur YouTube sont aussi incluses dans les classements.",
       "help.entry62.title": "Rééditer un filigrane",
       "help.entry62.desc":
         "Modifiez l’angle, la taille, l’opacité et la plage dans la piste des calques communs de la timeline. Même après la fin de l’avantage, les filigranes déjà placés restent dans les projets et les exports. Un avantage actif est requis pour modifier ces réglages.",
@@ -9512,7 +9508,7 @@ export const PAGE_TRANSLATIONS = {
         "L’export intégral d’un projet de plus de 90 secondes nécessite Premium ou l’avantage de durée étendue. Vous pouvez exporter les 90 premières secondes. La limite de 90 secondes s’applique à l’ajout ou à la duplication d’images. Tant que l’historique est disponible, Annuler et Rétablir permettent de récupérer des images supprimées. Après expiration de l’avantage lié à la marque de fin, les nouvelles exportations MP4, WebM et AVI se terminent par cinq secondes de logo NIARIM. Les GIF et les fichiers déjà exportés sont préservés. Les conditions de départ s’appliquent jusqu’à la fin de l’exportation. Les filigranes posés, les corrections appliquées et les résultats des automatisations sont conservés. Un avantage actif est nécessaire pour relancer une automatisation enregistrée.",
       "help.entry83.title": "Opales et bonus",
       "help.entry83.desc":
-        "Gagnez des opales en accomplissant des missions et en regardant des publicités, puis échangez-les contre des avantages. Ouvrez le menu (trois traits) en haut à droite de l’accueil et choisissez « Opales et bonus ». Pour voir votre solde et gagner des opales, connectez-vous avec votre compte Google. Les abonnés Premium peuvent aussi cumuler des opales.\nDans l’onglet « Missions », récupérez les missions accomplies avec « Réclamer » ou « Tout réclamer ». Les « Bonus de connexion cumulés » donnent des opales chaque jour et des bonus selon le total de vos jours de connexion. Les « Missions de la semaine et du mois » s’accomplissent selon le nombre de jours où vous vous connectez dans la semaine ou le mois, et les « Missions de temps sur la Place des œuvres » comptent le temps passé avec la Place des œuvres ouverte, à l’heure du Japon (aucune lecture ni action requise). Il existe aussi des missions pour la publication d’œuvres, les favoris, les recommandations, les abonnés et le classement des favoris.\nDans l’onglet « Voir des pubs pour des opales », regardez des publicités récompensées pour gagner des opales. Le nombre de publicités pouvant être lues dépend notamment de leur disponibilité. Dans l’onglet « Échanger des avantages », choisissez des avantages et une durée pour voir le total d’opales nécessaires, puis échangez-les avec « Échanger les opales ». Vous pouvez aussi choisir le « Pack complet d’avantages (comme l’abonnement Premium) ». Avant l’échange, « Vérifier les doublons et l’expiration » permet de vérifier les avantages qui se recoupent et les dates d’expiration. « Historique des opales », dans la zone du solde, montre les opales reçues et dépensées.\nDans la zone du solde des onglets « Voir des pubs pour des opales » et « Échanger des avantages », « Actualiser le solde » recharge votre solde. « Saisir un code promo » permet de saisir un code promo pour recevoir des opales (majuscules, minuscules, espaces et tirets sont ignorés). La « Boîte à cadeaux » permet de recevoir les cadeaux de l’équipe NIARIM.",
+        "Gagnez des opales en accomplissant des missions et en regardant des publicités, puis échangez-les contre des avantages. Ouvrez le menu (trois traits) en haut à droite de l’accueil et choisissez « Opales et bonus ». Pour voir votre solde et gagner des opales, connectez-vous avec votre compte Google. Les abonnés Premium peuvent aussi cumuler des opales.\nDans l’onglet « Missions », récupérez les missions accomplies avec « Réclamer » ou « Tout réclamer ». Les « Bonus de connexion cumulés » donnent 10 opales une fois par jour lorsque vous ouvrez la Place des œuvres en étant connecté (le bonus de connexion s’affiche avant les missions), ainsi que des bonus selon le total de vos jours de connexion. Les « Missions de la semaine et du mois » s’accomplissent selon le nombre de jours où vous vous connectez dans la semaine ou le mois, et les « Missions de temps sur la Place des œuvres » comptent le temps passé avec la Place des œuvres ouverte, à l’heure du Japon (aucune lecture ni action requise). Il existe aussi des missions pour la publication d’œuvres, les favoris, les recommandations, les abonnés et le classement des favoris.\nDans l’onglet « Voir des pubs pour des opales », regardez des publicités récompensées pour gagner des opales. Le nombre de publicités pouvant être lues dépend notamment de leur disponibilité. Dans l’onglet « Échanger des avantages », choisissez des avantages et une durée pour voir le total d’opales nécessaires, puis échangez-les avec « Échanger les opales ». Vous pouvez aussi choisir le « Pack complet d’avantages (comme l’abonnement Premium) ». Avant l’échange, « Vérifier les doublons et l’expiration » permet de vérifier les avantages qui se recoupent et les dates d’expiration. « Historique des opales », dans la zone du solde, montre les opales reçues et dépensées.\nDans la zone du solde des onglets « Voir des pubs pour des opales » et « Échanger des avantages », « Actualiser le solde » recharge votre solde. « Saisir un code promo » permet de saisir un code promo pour recevoir des opales (majuscules, minuscules, espaces et tirets sont ignorés). La « Boîte à cadeaux » permet de recevoir les cadeaux de l’équipe NIARIM.",
       "featuresPage.workspace.title": "Espace de travail",
       "featuresPage.workspace.lead":
         "Personnalisez l’interface elle-même selon votre main directrice et votre façon de travailler.",
@@ -9542,7 +9538,7 @@ export const PAGE_TRANSLATIONS = {
         "Choisissez la palette de l’application dans la liste des thèmes. Personnalisez six couleurs de base ou utilisez les réglages avancés pour définir séparément la couleur du texte des menus, de la sélection et d’autres éléments. Les titres/libellés et le texte courant utilisent des polices distinctes, ce qui permet de changer l’apparence de l’app tout en gardant une bonne lisibilité.",
       "help.entry69.title": "Réglages de l’espace de travail",
       "help.entry69.desc":
-        "Regroupe des réglages comme le mode gaucher (inverse les panneaux ancrés), le basculement manuel du mode PC/DeX, et les conditions d’affichage de l’outil main. Ajustez la disposition selon votre appareil et votre main dominante.",
+        "Regroupe des réglages comme le mode gaucher (inverse les panneaux ancrés), le basculement manuel du mode PC/DeX, et les conditions d’affichage de l’outil main. Ajustez la disposition selon votre appareil et votre main dominante. En mode PC, les outils sont regroupés dans le panneau ancré à gauche, et le sélecteur de couleur, l’épaisseur/l’opacité et les outils similaires s’ouvrent dans des fenêtres compactes.",
       "help.entry80.title": "Raccourcis",
       "help.entry80.desc":
         "Attribuez des touches du clavier ou d’un périphérique main gauche à des outils (jusqu’à un pinceau et une taille précis) ou à des actions comme annuler, rétablir, lire, avancer image par image, tout sélectionner, copier, couper et coller. Les raccourcis fonctionnent sur le canevas comme dans la timeline. Si une combinaison est déjà utilisée par une autre action, une confirmation vous est demandée avant de la remplacer.",
@@ -9715,7 +9711,7 @@ export const PAGE_TRANSLATIONS = {
         "Una herramienta de transformación para toda la capa, que se abre desde el menú «Ajustes/Editar» de la esquina superior derecha del lienzo. A diferencia de transformar una selección, no hace falta seleccionar nada: arrastra las esquinas o puntos individuales de la cuadrícula con el dedo para un resultado libre. El control deslizante de densidad del panel puede subdividir la malla hasta 10×10, y pellizcar dos puntos distintos con dos dedos a la vez ofrece una forma intuitiva de rotar o escalar.",
       "help.entry16.title": "Selector de color",
       "help.entry16.desc":
-        "Un selector de color que te permite alternar entre HSV y RGB en una sola pantalla. La función de paleta te permite guardar y recuperar el conjunto de colores que estás usando. Las paletas también se pueden compartir con otros dispositivos mediante exportación de archivo o código QR.",
+        "Un selector de color que te permite alternar entre HSV y RGB en una sola pantalla. La función de paleta te permite guardar y recuperar el conjunto de colores que estás usando. Las paletas también se pueden compartir con otros dispositivos mediante exportación de archivo o código QR. En modo PC se abre en una ventana compacta, para elegir colores manteniendo amplio el lienzo.",
       "help.entry48.title":
         "Automatización personalizada (grabación de acciones)",
       "help.entry48.desc":
@@ -9962,10 +9958,10 @@ export const PAGE_TRANSLATIONS = {
         "En «Preajuste», elige «Estándar», «Alta calidad» o «Personalizado». Con «Personalizado» puedes ajustar los fotogramas por segundo (FPS). Muestra el progreso al exportar un vídeo o una imagen, y permite cancelar a mitad de camino. El tiempo que tarda depende del rendimiento del dispositivo. Busca el archivo por el nombre del proyecto en Obras, en la pantalla de inicio. Elige Compartir para guardarlo en Fotos o abrirlo en otra aplicación.",
       "help.entry61.title": "Plaza de Obras",
       "help.entry61.desc":
-        "Publica tus animaciones e ilustraciones en la comunidad como vídeos de YouTube y explora las obras de otros usuarios. Cambia entre las pestañas «Novedades», «Ranking», «Siguiendo», «Buscar» y «Marcadores». En la pestaña «Buscar», busca por título de la obra o nombre del creador, o cambia al modo de búsqueda por etiquetas para filtrar obras por etiqueta. Cualquier usuario (no solo el creador) puede añadir o quitar etiquetas, aunque las etiquetas que bloquea quien publica solo puede quitarlas esa misma persona. En la pantalla de detalles de una obra, toca una etiqueta y elige «Buscar esta etiqueta» para encontrar obras con la misma etiqueta.\nAl tocar una tarjeta de obra se abre una ventana de vista previa flotante que se puede arrastrar y redimensionar, para seguir explorando otras pantallas mientras se reproduce. El botón «Detalles» abre la pantalla de detalles de la obra (creador, fecha de publicación, edición de etiquetas, marcador, recomendación y más). Toca el botón «Seguir» junto al nombre de un creador para añadirlo a tus seguidos: la pestaña «Siguiendo» reúne solo las publicaciones de los creadores que sigues, de la más reciente a la más antigua. Solo tú puedes ver las listas de usuarios a los que sigues, de tus seguidores y de obras que has marcado. Los demás usuarios solo ven las cifras de seguidos y seguidores. Seguir, marcar o recomendar no envía al otro usuario una notificación individual sobre esa acción. Puedes recomendar la obra de cualquier otra persona (excepto la tuya propia) con el botón «Recomendar»; cuando un creador al que sigues recomienda la obra de otra persona, esa obra también aparece en tu pestaña «Siguiendo», ordenada según lo que sea más reciente —su fecha de publicación original o su fecha de recomendación— (la tarjeta muestra «Recomendado por…»). Las obras marcadas aparecen juntas en la pestaña «Marcadores» de la Plaza de Obras, y también en la pestaña «Marcadores» de tu propia página de creador. Puedes denunciar obras y cuentas. Ocultar a un creador solo cambia lo que ves. El bloqueo oculta a ambas cuentas las publicaciones de la otra al iniciar sesión. Si elige «Vertical» en el selector bajo las pestañas y toca una obra, se reproduce en «modo vertical»: desplácese hacia arriba para ver la obra anterior y hacia abajo para ver la siguiente.\nHay un límite diario de publicaciones: 1 al día para miembros gratuitos y 3 al día para miembros Premium. El botón «Filtros de visualización», encima de la lista, te permite ocultar las obras con la indicación «Contiene imágenes o vídeo de IA generativa». Con el botón «Opciones de ocultación» de la parte superior derecha (el icono de un ojo tachado) puedes añadir palabras ocultas del título (solo se comparan con el título de la obra) y etiquetas ocultas (solo se comparan con las etiquetas de la Plaza de Obras) de una en una con «Añadir nuevo». Edita con el lápiz o elimina con la papelera; no hacen falta comas ni #. Estos filtros se aplican a «Novedades», «Ranking», «Siguiendo» (incluidas las recomendaciones), el modo vertical, las páginas de los creadores, los detalles de las obras y los marcadores. «Contiene imágenes o vídeo de IA generativa» lo declara quien publica en el momento de publicar, y después solo esa persona puede cambiarlo (desde «Mis publicaciones» o la pantalla de detalles de la obra). Las obras cuyo vídeo eliminas o haces privado en YouTube también dejan de aparecer en la Plaza de Obras (normalmente en un día). Si un vídeo privado vuelve a ser público o no listado en YouTube, su obra vuelve a aparecer. Las obras cuyo vídeo has eliminado se eliminan de la Plaza de Obras en unos días y no se pueden recuperar.",
+        "Publica tus animaciones e ilustraciones en la comunidad como vídeos de YouTube y explora las obras de otros usuarios. Solo se pueden publicar vídeos exportados desde NIARIM: elige uno en «Obras» de Inicio (tus obras exportadas). Si aún no lo has exportado, expórtalo primero desde un proyecto (los proyectos compartidos se pueden exportar y publicar desde la hoja de exportación de la pantalla de publicación). La publicación y otras acciones se abren desde el menú hamburguesa (tres líneas) de la pantalla de la Plaza de Obras. Las tarjetas de la lista muestran la fecha y hora de publicación. Cambia entre las pestañas «Novedades», «Ranking», «Siguiendo», «Buscar» y «Marcadores». En la pestaña «Buscar», busca por título de la obra o nombre del creador, o cambia al modo de búsqueda por etiquetas para filtrar obras por etiqueta. Cualquier usuario (no solo el creador) puede añadir o quitar etiquetas, aunque las etiquetas que bloquea quien publica solo puede quitarlas esa misma persona. En la pantalla de detalles de una obra, toca una etiqueta y elige «Buscar esta etiqueta» para encontrar obras con la misma etiqueta.\nAl tocar una tarjeta de obra se abre una ventana de vista previa flotante que se puede arrastrar y redimensionar, para seguir explorando otras pantallas mientras se reproduce. El botón «Detalles» abre la pantalla de detalles de la obra (creador, fecha de publicación, edición de etiquetas, marcador, recomendación y más). En un teléfono en vertical, el orden es: información del creador y de la obra con las etiquetas, la descripción, los tres botones (Marcador, Recomendar y «Ver en YouTube»), luego los comentarios, y los elementos de aviso, como denunciar, debajo de los comentarios, al final del todo. Toca el botón «Seguir» junto al nombre de un creador para añadirlo a tus seguidos: la pestaña «Siguiendo» reúne solo las publicaciones de los creadores que sigues, de la más reciente a la más antigua. Solo tú puedes ver las listas de usuarios a los que sigues, de tus seguidores y de obras que has marcado. Los demás usuarios solo ven las cifras de seguidos y seguidores. Seguir, marcar o recomendar no envía al otro usuario una notificación individual sobre esa acción. Puedes recomendar la obra de cualquier otra persona (excepto la tuya propia) con el botón «Recomendar»; cuando un creador al que sigues recomienda la obra de otra persona, esa obra también aparece en tu pestaña «Siguiendo», ordenada según lo que sea más reciente —su fecha de publicación original o su fecha de recomendación— (la tarjeta muestra «Recomendado por…»). Las obras marcadas aparecen juntas en la pestaña «Marcadores» de la Plaza de Obras, y también en la pestaña «Marcadores» de tu propia página de creador. Puedes denunciar obras y cuentas. Ocultar a un creador solo cambia lo que ves. El bloqueo oculta a ambas cuentas las publicaciones de la otra al iniciar sesión. Si elige «Vertical» en el selector bajo las pestañas y toca una obra, se reproduce en «modo vertical»: desplácese hacia arriba para ver la obra anterior y hacia abajo para ver la siguiente.\nHay un límite diario de publicaciones: 1 al día para miembros gratuitos y 3 al día para miembros Premium. El botón «Filtros de visualización», encima de la lista, te permite ocultar las obras con la indicación «Contiene imágenes o vídeo de IA generativa». Con el botón «Opciones de ocultación» (el icono de un ojo tachado) puedes añadir palabras ocultas del título (solo se comparan con el título de la obra) y etiquetas ocultas (solo se comparan con las etiquetas de la Plaza de Obras) de una en una con «Añadir nuevo». Edita con el lápiz o elimina con la papelera; no hacen falta comas ni #. Estos filtros se aplican a «Novedades», «Ranking», «Siguiendo» (incluidas las recomendaciones), el modo vertical, las páginas de los creadores, los detalles de las obras y los marcadores. «Contiene imágenes o vídeo de IA generativa» lo declara quien publica en el momento de publicar, y después solo esa persona puede cambiarlo (desde «Mis publicaciones» o la pantalla de detalles de la obra). Las obras cuyo vídeo eliminas o haces privado en YouTube también dejan de aparecer en la Plaza de Obras (normalmente en un día). Si un vídeo privado vuelve a ser público o no listado en YouTube, su obra vuelve a aparecer. Las obras cuyo vídeo has eliminado se eliminan de la Plaza de Obras en unos días y no se pueden recuperar. Las obras no listadas en YouTube también entran en las clasificaciones.",
       "help.entry84.title": "Periodos de clasificación",
       "help.entry84.desc":
-        "Las clasificaciones se basan en el número de marcadores nuevos añadidos en cada periodo. La diaria va de 00:00 a 24:00 (hora de Japón), la semanal del lunes 00:00 al domingo 24:00, la mensual del día 1 a las 00:00 al último día del mes a las 24:00, y la anual del 1 de enero a las 00:00 al 31 de diciembre a las 24:00. Las clasificaciones cambian en tiempo real con cada marcador nuevo y se fijan al final de cada periodo. Las misiones se juzgan con estas clasificaciones finales. El total suma todos los marcadores recibidos, y las recomendaciones solo se cuentan en el total.",
+        "Las clasificaciones se basan en el número de marcadores nuevos añadidos en cada periodo. La diaria va de 00:00 a 24:00 (hora de Japón), la semanal del lunes 00:00 al domingo 24:00, la mensual del día 1 a las 00:00 al último día del mes a las 24:00, y la anual del 1 de enero a las 00:00 al 31 de diciembre a las 24:00. Las clasificaciones cambian en tiempo real con cada marcador nuevo y se fijan al final de cada periodo. Las misiones se juzgan con estas clasificaciones finales. El total suma todos los marcadores recibidos, y las recomendaciones solo se cuentan en el total. Las obras no listadas en YouTube también entran en las clasificaciones.",
       "help.entry62.title": "Reeditar una marca de agua",
       "help.entry62.desc":
         "Ajusta el ángulo, el tamaño, la opacidad y el rango de visualización desde la pista de capas comunes de la línea de tiempo. Las marcas de agua ya colocadas se conservan en el proyecto y en las exportaciones aunque la ventaja termine. Para cambiar estos ajustes necesitas una ventaja activa.",
@@ -9980,7 +9976,7 @@ export const PAGE_TRANSLATIONS = {
         "Para exportar por completo un proyecto de más de 90 segundos necesitas Premium o la ventaja de duración ampliada. Puedes exportar los primeros 90 segundos. Al añadir o duplicar fotogramas se aplica el límite de 90 segundos. Mientras se conserve el historial, puedes usar Deshacer y Rehacer para restaurar fotogramas eliminados. Al vencer la ventaja de la marca final, las nuevas exportaciones MP4, WebM y AVI incluyen cinco segundos con el logotipo de NIARIM. Los GIF y los archivos ya exportados se conservan. La exportación conserva las condiciones del inicio hasta terminar. Se mantienen las marcas de agua colocadas, las correcciones aplicadas y los resultados de las automatizaciones. Para volver a ejecutar una automatización guardada necesitas una ventaja activa.",
       "help.entry83.title": "Ópalos y premios",
       "help.entry83.desc":
-        "Consigue ópalos completando misiones y viendo anuncios, y canjéalos por ventajas. Abre el menú (tres líneas) de arriba a la derecha de Inicio y elige «Ópalos y premios». Para ver tu saldo y ganar ópalos, inicia sesión con tu cuenta de Google. Los miembros Premium también pueden acumular ópalos.\nEn la pestaña «Misiones», recoge las misiones completadas con «Reclamar» o «Reclamar todo». Los «Bonos de acceso acumulado» dan ópalos cada día y bonos según el total de días con sesión iniciada. Las «Misiones semanales y mensuales» se completan según los días en que inicias sesión en una semana o un mes, y las «Misiones de tiempo en la Plaza de Obras» cuentan el tiempo con la Plaza de Obras abierta, en hora de Japón (no hace falta reproducir ni tocar nada). También hay misiones de publicación de obras, marcadores, recomendaciones, seguidores y el ranking de marcadores.\nEn la pestaña «Ver anuncios por ópalos», mira anuncios con recompensa para ganar ópalos. El número de anuncios que se pueden reproducir depende de su disponibilidad, entre otras cosas. En la pestaña «Canjear ventajas», elige ventajas y una duración para ver el total de ópalos necesarios, y canjéalos con «Canjear ópalos». También puedes elegir el «Paquete completo (igual que Premium)». Antes de canjear, «Revisar solapes y vigencia» te permite comprobar las ventajas que se solapan y las fechas de vencimiento. «Historial de ópalos», en la zona del saldo, muestra los ópalos recibidos y gastados.\nEn la zona del saldo de las pestañas «Ver anuncios por ópalos» y «Canjear ventajas», «Actualizar saldo» vuelve a cargar el saldo. Con «Introducir un código de cupón» puedes introducir un código de cupón y recibir ópalos (no importan las mayúsculas, los espacios ni los guiones). En el «Buzón de regalos» puedes recibir los regalos del equipo de NIARIM.",
+        "Consigue ópalos completando misiones y viendo anuncios, y canjéalos por ventajas. Abre el menú (tres líneas) de arriba a la derecha de Inicio y elige «Ópalos y premios». Para ver tu saldo y ganar ópalos, inicia sesión con tu cuenta de Google. Los miembros Premium también pueden acumular ópalos.\nEn la pestaña «Misiones», recoge las misiones completadas con «Reclamar» o «Reclamar todo». Los «Bonos de acceso acumulado» dan 10 ópalos una vez al día al abrir la Plaza de Obras con la sesión iniciada (el bono de acceso se muestra antes que las misiones), además de bonos según el total de días con sesión iniciada. Las «Misiones semanales y mensuales» se completan según los días en que inicias sesión en una semana o un mes, y las «Misiones de tiempo en la Plaza de Obras» cuentan el tiempo con la Plaza de Obras abierta, en hora de Japón (no hace falta reproducir ni tocar nada). También hay misiones de publicación de obras, marcadores, recomendaciones, seguidores y el ranking de marcadores.\nEn la pestaña «Ver anuncios por ópalos», mira anuncios con recompensa para ganar ópalos. El número de anuncios que se pueden reproducir depende de su disponibilidad, entre otras cosas. En la pestaña «Canjear ventajas», elige ventajas y una duración para ver el total de ópalos necesarios, y canjéalos con «Canjear ópalos». También puedes elegir el «Paquete completo (igual que Premium)». Antes de canjear, «Revisar solapes y vigencia» te permite comprobar las ventajas que se solapan y las fechas de vencimiento. «Historial de ópalos», en la zona del saldo, muestra los ópalos recibidos y gastados.\nEn la zona del saldo de las pestañas «Ver anuncios por ópalos» y «Canjear ventajas», «Actualizar saldo» vuelve a cargar el saldo. Con «Introducir un código de cupón» puedes introducir un código de cupón y recibir ópalos (no importan las mayúsculas, los espacios ni los guiones). En el «Buzón de regalos» puedes recibir los regalos del equipo de NIARIM.",
       "featuresPage.workspace.title": "Espacio de trabajo",
       "featuresPage.workspace.lead":
         "Personaliza la propia interfaz según tu mano dominante y tu forma de trabajar.",
@@ -10010,7 +10006,7 @@ export const PAGE_TRANSLATIONS = {
         "Elige la paleta general de la aplicación en la lista de temas. Personaliza seis colores básicos o usa los ajustes avanzados de color para definir por separado colores como el texto de los menús y la selección. Los títulos/etiquetas y el texto de cuerpo usan fuentes distintas, así que puedes cambiar el aspecto de la app manteniendo la legibilidad.",
       "help.entry69.title": "Ajustes del espacio de trabajo",
       "help.entry69.desc":
-        "Reúne ajustes como el modo zurdo (invierte los paneles acoplados), el cambio manual entre modo PC/DeX y cuándo se muestra la herramienta de mano. Ajusta el diseño según tu dispositivo y tu mano dominante.",
+        "Reúne ajustes como el modo zurdo (invierte los paneles acoplados), el cambio manual entre modo PC/DeX y cuándo se muestra la herramienta de mano. Ajusta el diseño según tu dispositivo y tu mano dominante. En modo PC, las herramientas se reúnen en el panel acoplado de la izquierda, y el selector de color, el grosor/la opacidad y herramientas similares se abren en ventanas compactas.",
       "help.entry80.title": "Atajos",
       "help.entry80.desc":
         "Asigna teclas del teclado o de un dispositivo de mano izquierda a herramientas (hasta un pincel y un tamaño concretos) o a acciones como deshacer, rehacer, reproducir, avanzar fotograma a fotograma, seleccionar todo, copiar, cortar y pegar. Los atajos funcionan en el lienzo y en la línea de tiempo. Si una combinación ya se usa para otra acción, se te pregunta antes de sustituirla.",
@@ -10361,13 +10357,13 @@ export const PAGE_TRANSLATIONS = {
       "coins.missions": "ミッション",
       "coins.benefits": "オパールの使い方",
       "coins.earnLead":
-        "毎日のログインや作品づくり、広告の視聴など、いつもの活動を楽しみながらオパールを集められます。",
+        "作品広場を開くログインボーナスや作品づくり、広告の視聴など、いつもの活動を楽しみながらオパールを集められます。",
       "coins.ad": "広告を見てオパールをGET",
       "coins.adBody":
         "オパールがあと少し足りないときにも便利。アプリ内の対象広告を見ることでオパールを受け取れます。",
-      "coins.daily": "毎日のログイン",
+      "coins.daily": "作品広場のログインボーナス",
       "coins.dailyBody":
-        "アプリを開く楽しみが、オパールにもつながります。ログインを重ねると、うれしいボーナスも。",
+        "ログイン中に作品広場を開くと、1日1回10オパールを受け取れます。ログインボーナスはミッションより先に表示されます。ログイン日数を重ねると、うれしいボーナスも。",
       "coins.bonusSummary": "ログイン日数について",
       "coins.bonusIntro":
         "ログインした日数が積み重なると、節目ごとのボーナスを楽しめます。毎日続けられなくても、これまでの累計ログイン日数はそのままです。",
@@ -10440,7 +10436,7 @@ export const PAGE_TRANSLATIONS = {
       "coins.catalogCaution":
         "使いたい機能と期間に応じた必要オパール数です。単品とコンプリートパックを一つの表で比較できます。",
       "coins.rateNote":
-        "参考レートは100オパール＝1円相当。換金はできません。毎日のログインで10オパール、対象のリワード広告1回で10オパール、ほかのミッションでもオパールをもらえます。",
+        "参考レートは100オパール＝1円相当。換金はできません。ログイン中に作品広場を開くと1日1回10オパール、対象のリワード広告1回で10オパール、ほかのミッションでもオパールをもらえます。",
       "coins.packCaption":
         "コンプリートパックは、制作機能6つと全広告非表示をまとめたものです。どの期間も、単品で全部そろえた場合の半額です。",
       "coins.tableCaption":
@@ -10522,13 +10518,13 @@ export const PAGE_TRANSLATIONS = {
       "coins.missions": "Missions",
       "coins.benefits": "How to use Opals",
       "coins.earnLead":
-        "Earn Opals as you enjoy your usual activities, from daily sign-ins and creating artwork to watching eligible ads.",
+        "Earn Opals as you enjoy your usual activities, from the login bonus for opening the Work Plaza and creating artwork to watching eligible ads.",
       "coins.ad": "Watch an ad, collect Opals",
       "coins.adBody":
         "Just a few Opals short? Eligible in-app ads offer another way to collect Opals.",
-      "coins.daily": "Daily sign-ins",
+      "coins.daily": "Work Plaza login bonus",
       "coins.dailyBody":
-        "Opening NIARIM can be rewarding too. Sign in over time to enjoy extra bonuses.",
+        "Open the Work Plaza while signed in to receive 10 Opals once a day. The login bonus is shown before missions, and accumulating login days brings extra bonuses.",
       "coins.bonusSummary": "About cumulative sign-in bonuses",
       "coins.bonusIntro":
         "Enjoy bonuses as your total sign-in days reach new milestones. Missing a day does not erase your progress.",
@@ -10600,7 +10596,7 @@ export const PAGE_TRANSLATIONS = {
       "coins.catalogCaution":
         "Compare individual tools and the Complete Pack for each duration.",
       "coins.rateNote":
-        "Reference only: 100 Opals correspond to ¥1; Opals cannot be cashed out. Daily sign-in grants 10, eligible rewarded ads grant 10 per view, and missions offer more.",
+        "Reference only: 100 Opals correspond to ¥1; Opals cannot be cashed out. Opening the Work Plaza while signed in grants 10 once a day, eligible rewarded ads grant 10 per view, and missions offer more.",
       "coins.packCaption":
         "The Complete Pack bundles the six creation features and the removal of all ads. For every period it costs half of exchanging them one by one.",
       "coins.tableCaption":
@@ -10681,12 +10677,12 @@ export const PAGE_TRANSLATIONS = {
       "coins.missions": "任务",
       "coins.benefits": "欧泊怎么用",
       "coins.earnLead":
-        "通过每日登录、创作作品和观看指定广告，在享受应用的同时收集欧泊。",
+        "通过打开作品广场的登录奖励、创作作品和观看指定广告，在享受应用的同时收集欧泊。",
       "coins.ad": "看广告，领欧泊",
       "coins.adBody": "欧泊还差一点？也可以通过观看应用内指定广告获取欧泊。",
-      "coins.daily": "每日登录",
+      "coins.daily": "作品广场登录奖励",
       "coins.dailyBody":
-        "打开 NIARIM 也有惊喜。积累登录天数，还能享受额外奖励。",
+        "在登录状态下打开作品广场，每天可领取1次10欧泊。登录奖励会先于任务显示，积累登录天数还能享受额外奖励。",
       "coins.bonusSummary": "累计登录奖励介绍",
       "coins.bonusIntro":
         "累计登录天数达到新的节点，就能享受对应奖励。即使中断几天，累计天数也不会清零。",
@@ -10749,7 +10745,7 @@ export const PAGE_TRANSLATIONS = {
       "coins.catalog": "兑换所需欧泊",
       "coins.catalogCaution": "在同一张表中比较单项功能与全功能组合包。",
       "coins.rateNote":
-        "参考换算为100欧泊约等于1日元，不能兑换现金。每日登录得10欧泊，符合条件的激励广告每次得10欧泊，完成任务还可获得更多。",
+        "参考换算为100欧泊约等于1日元，不能兑换现金。登录状态下打开作品广场每天得10欧泊，符合条件的激励广告每次得10欧泊，完成任务还可获得更多。",
       "coins.packCaption":
         "全功能组合包包含6项制作功能和移除所有广告。每个期限的价格都是逐项全部兑换的一半。",
       "coins.tableCaption":
@@ -10829,13 +10825,13 @@ export const PAGE_TRANSLATIONS = {
       "coins.missions": "任務",
       "coins.benefits": "歐泊怎麼用",
       "coins.earnLead":
-        "透過每日登入、創作作品和觀看指定廣告，在享受應用程式的同時收集歐泊。",
+        "透過開啟作品廣場的登入獎勵、創作作品和觀看指定廣告，在享受應用程式的同時收集歐泊。",
       "coins.ad": "看廣告，領歐泊",
       "coins.adBody":
         "歐泊還差一點？也可以透過觀看應用程式內的指定廣告取得歐泊。",
-      "coins.daily": "每日登入",
+      "coins.daily": "作品廣場登入獎勵",
       "coins.dailyBody":
-        "打開 NIARIM 也有驚喜。累積登入日數，還能享受額外獎勵。",
+        "在登入狀態下開啟作品廣場，每天可領取1次10歐泊。登入獎勵會先於任務顯示，累積登入日數還能享受額外獎勵。",
       "coins.bonusSummary": "累計登入獎勵介紹",
       "coins.bonusIntro":
         "累計登入日數達到新目標，就能享受對應獎勵。即使中斷幾天，累計日數也不會歸零。",
@@ -10901,7 +10897,7 @@ export const PAGE_TRANSLATIONS = {
       "coins.catalog": "兌換所需歐泊",
       "coins.catalogCaution": "在同一表格比較單項功能與全功能組合包。",
       "coins.rateNote":
-        "參考換算為100歐泊約等於1日圓，不能兌換現金。每日登入得10歐泊，符合條件的獎勵廣告每次得10歐泊，完成任務還能獲得更多。",
+        "參考換算為100歐泊約等於1日圓，不能兌換現金。登入狀態下開啟作品廣場每天得10歐泊，符合條件的獎勵廣告每次得10歐泊，完成任務還能獲得更多。",
       "coins.packCaption":
         "全功能組合包包含6項製作功能與移除所有廣告。每個期限的價格都是逐項全部兌換的一半。",
       "coins.tableCaption":
@@ -10982,13 +10978,13 @@ export const PAGE_TRANSLATIONS = {
       "coins.missions": "미션",
       "coins.benefits": "오팔 사용 방법",
       "coins.earnLead":
-        "매일 로그인하고 작품을 만들고 대상 광고를 시청하며 평소 활동으로 오팔을 모아 보세요.",
+        "작품 광장을 여는 로그인 보너스와 작품 만들기, 대상 광고 시청 등 평소 활동으로 오팔을 모아 보세요.",
       "coins.ad": "광고를 보고 오팔 받기",
       "coins.adBody":
         "오팔이 조금 부족할 때도 좋아요. 앱 안에서 대상 광고를 시청하고 오팔을 받을 수 있어요.",
-      "coins.daily": "매일 로그인",
+      "coins.daily": "작품 광장 로그인 보너스",
       "coins.dailyBody":
-        "NIARIM을 여는 즐거움도 오팔로 이어져요. 로그인이 쌓이면 추가 보너스도 있어요.",
+        "로그인한 상태에서 작품 광장을 열면 하루 1회 10오팔을 받을 수 있어요. 로그인 보너스는 미션보다 먼저 표시되고, 로그인 일수가 쌓이면 추가 보너스도 있어요.",
       "coins.bonusSummary": "누적 로그인 보너스",
       "coins.bonusIntro":
         "누적 로그인 일수가 목표에 도달하면 추가 보너스를 즐길 수 있어요. 하루 쉬어도 누적 기록은 사라지지 않아요.",
@@ -11059,7 +11055,7 @@ export const PAGE_TRANSLATIONS = {
       "coins.catalogCaution":
         "단일 기능과 컴플리트 팩의 기간별 가격을 한 표에서 비교하세요.",
       "coins.rateNote":
-        "참고 기준은 100오팔=1엔이며 현금 교환은 불가능합니다. 매일 로그인 10오팔, 대상 보상형 광고 1회당 10오팔, 미션으로도 획득할 수 있습니다.",
+        "참고 기준은 100오팔=1엔이며 현금 교환은 불가능합니다. 로그인한 상태에서 작품 광장을 열면 하루 1회 10오팔, 대상 보상형 광고 1회당 10오팔, 미션으로도 획득할 수 있습니다.",
       "coins.packCaption":
         "컴플리트 팩은 제작 기능 6개와 모든 광고 제거를 묶은 것입니다. 어느 기간이든 하나씩 모두 교환할 때의 절반입니다.",
       "coins.tableCaption":
@@ -11142,13 +11138,13 @@ export const PAGE_TRANSLATIONS = {
       "coins.missions": "Missions",
       "coins.benefits": "Utiliser les opales",
       "coins.earnLead":
-        "Gagnez des opales en vous connectant, en créant et en regardant des publicités éligibles.",
+        "Gagnez des opales grâce au bonus de connexion en ouvrant la Place des œuvres, en créant et en regardant des publicités éligibles.",
       "coins.ad": "Regardez une publicité, gagnez des opales",
       "coins.adBody":
         "Il vous manque quelques opales ? Les publicités proposées dans l’application permettent d’en obtenir.",
-      "coins.daily": "Connexions quotidiennes",
+      "coins.daily": "Bonus de connexion de la Place des œuvres",
       "coins.dailyBody":
-        "Ouvrir NIARIM peut aussi rapporter des opales. Cumulez les connexions pour profiter de bonus.",
+        "Ouvrez la Place des œuvres en étant connecté pour recevoir 10 opales une fois par jour. Le bonus de connexion s’affiche avant les missions, et cumuler les jours de connexion apporte des bonus supplémentaires.",
       "coins.bonusSummary": "À propos des bonus de connexion",
       "coins.bonusIntro":
         "Des bonus vous attendent à certains paliers de connexions cumulées. Une journée manquée n’efface pas vos progrès.",
@@ -11220,7 +11216,7 @@ export const PAGE_TRANSLATIONS = {
       "coins.catalogCaution":
         "Comparez les outils seuls et le Pack complet dans un seul tableau.",
       "coins.rateNote":
-        "À titre indicatif, 100 opales correspondent à 1 ¥ ; elles ne sont pas convertibles en argent. Connexion quotidienne : 10 opales, annonce récompensée éligible : 10 opales, plus les missions.",
+        "À titre indicatif, 100 opales correspondent à 1 ¥ ; elles ne sont pas convertibles en argent. Ouverture de la Place des œuvres en étant connecté : 10 opales une fois par jour, annonce récompensée éligible : 10 opales, plus les missions.",
       "coins.packCaption":
         "Le pack complet réunit les six fonctions de création et la suppression de toutes les publicités. Pour chaque durée, il coûte la moitié du total à l’unité.",
       "coins.tableCaption":
@@ -11304,13 +11300,13 @@ export const PAGE_TRANSLATIONS = {
       "coins.missions": "Misiones",
       "coins.benefits": "Cómo usar los ópalos",
       "coins.earnLead":
-        "Reúne ópalos con tus inicios de sesión, tus obras y los anuncios que admiten recompensas.",
+        "Reúne ópalos con el bono de acceso al abrir la Plaza de Obras, tus obras y los anuncios que admiten recompensas.",
       "coins.ad": "Mira un anuncio y gana ópalos",
       "coins.adBody":
         "¿Necesitas más ópalos? Los anuncios disponibles en la app son otra forma de conseguirlos.",
-      "coins.daily": "Inicios de sesión diarios",
+      "coins.daily": "Bono de acceso de la Plaza de Obras",
       "coins.dailyBody":
-        "Abrir NIARIM también puede tener premio. Acumula inicios para disfrutar de bonificaciones.",
+        "Abre la Plaza de Obras con la sesión iniciada para recibir 10 ópalos una vez al día. El bono de acceso se muestra antes que las misiones, y acumular días de acceso trae bonificaciones extra.",
       "coins.bonusSummary": "Bonificaciones por inicios acumulados",
       "coins.bonusIntro":
         "Consigue bonificaciones al alcanzar hitos de inicios de sesión. Saltarte un día no borra tu progreso.",
@@ -11382,7 +11378,7 @@ export const PAGE_TRANSLATIONS = {
       "coins.catalogCaution":
         "Compara funciones individuales y el Paquete completo en una sola tabla.",
       "coins.rateNote":
-        "Referencia: 100 ópalos equivalen a 1 ¥; no se pueden cambiar por dinero. Inicio diario: 10 ópalos, anuncio recompensado válido: 10 ópalos y más con misiones.",
+        "Referencia: 100 ópalos equivalen a 1 ¥; no se pueden cambiar por dinero. Abrir la Plaza de Obras con la sesión iniciada: 10 ópalos una vez al día, anuncio recompensado válido: 10 ópalos y más con misiones.",
       "coins.packCaption":
         "El paquete completo reúne las seis funciones de creación y la eliminación de todos los anuncios. En todos los periodos cuesta la mitad que canjearlos por separado.",
       "coins.tableCaption":
@@ -11515,7 +11511,7 @@ export const PAGE_TRANSLATIONS = {
       "narrative.premium.2.body":
         "NIARIMのエンドマークは、MP4・WebM・AVIの本編末尾に付く5秒のロゴです。エンドマーク特典が有効な間は、作品ごとに表示を切り替えられます。期限後も作品の設定は保存されます。GIFには付きません。",
       "premiumPage.start.step1":
-        "アプリのメニューから「契約状態」を開き、「プレミアム会員について詳しく見る」を選びます。プレミアムの機能を選んだときに表示される「プレミアム会員の詳細を見る」からも開けます。",
+        "ホーム画面のハンバーガーメニュー（三本線）から「契約状態」を開き、「プレミアム会員について詳しく見る」を選びます。プレミアムの機能を選んだときに表示される「プレミアム会員の詳細を見る」からも開けます。",
       "premiumPage.start.step2":
         "「月額プラン」か「年額プラン」を選びます。購入には、Googleアカウントでのログインが必要です。",
       "premiumPage.start.step3":
@@ -11625,7 +11621,7 @@ export const PAGE_TRANSLATIONS = {
       "narrative.premium.2.body":
         "The NIARIM end mark is a five-second logo appended to MP4, WebM, and AVI exports. While the benefit is active, you can show or hide it per project. Project preferences are kept after expiry. GIFs do not include it.",
       "premiumPage.start.step1":
-        "In the app, open “Membership status” from the menu and choose “Learn about Premium”. You can also get there from “Learn about Premium membership”, shown when you choose a Premium feature.",
+        "In the app, open “Membership status” from the hamburger menu (three lines) on Home and choose “Learn about Premium”. You can also get there from “Learn about Premium membership”, shown when you choose a Premium feature.",
       "premiumPage.start.step2":
         "Choose the “Monthly Plan” or the “Yearly Plan”. Purchasing requires signing in with your Google account.",
       "premiumPage.start.step3":
@@ -11733,7 +11729,7 @@ export const PAGE_TRANSLATIONS = {
       "narrative.premium.2.body":
         "NIARIM 片尾标记是 MP4、WebM 和 AVI 末尾的 5 秒标志。片尾标记权益有效时可按作品切换显示。到期后仍保留设置。GIF 不添加片尾标记。",
       "premiumPage.start.step1":
-        "在应用的菜单中打开“会员状态”，选择“了解 Premium 会员”。选择 Premium 功能时显示的“了解 Premium 会员详情”也可以打开。",
+        "在应用主页的汉堡菜单（三条横线）中打开“会员状态”，选择“了解 Premium 会员”。选择 Premium 功能时显示的“了解 Premium 会员详情”也可以打开。",
       "premiumPage.start.step2":
         "选择“月付套餐”或“年付套餐”。购买需要使用Google账号登录。",
       "premiumPage.start.step3":
@@ -11840,7 +11836,7 @@ export const PAGE_TRANSLATIONS = {
       "narrative.premium.2.body":
         "NIARIM 片尾標記是 MP4、WebM 和 AVI 末尾的 5 秒標誌。片尾標記權益有效時，可依作品切換顯示。到期後仍保留作品的設定。GIF 不會加上片尾標記。",
       "premiumPage.start.step1":
-        "在應用程式的選單中開啟「會員狀態」，選擇「了解 Premium 會員」。選擇 Premium 功能時顯示的「了解 Premium 會員詳情」也可以開啟。",
+        "在應用程式首頁的漢堡選單（三條橫線）中開啟「會員狀態」，選擇「了解 Premium 會員」。選擇 Premium 功能時顯示的「了解 Premium 會員詳情」也可以開啟。",
       "premiumPage.start.step2":
         "選擇「月繳方案」或「年繳方案」。購買需要使用Google帳戶登入。",
       "premiumPage.start.step3":
@@ -11950,7 +11946,7 @@ export const PAGE_TRANSLATIONS = {
       "narrative.premium.2.body":
         "NIARIM 엔드마크는 MP4, WebM, AVI 본편 끝에 붙는 5초 로고입니다. 엔드마크 혜택이 유효한 동안에는 작품별로 표시 여부를 바꿀 수 있습니다. 만료 후에도 작품의 설정은 저장되며, GIF에는 붙지 않습니다.",
       "premiumPage.start.step1":
-        "앱의 메뉴에서 “계약 상태”를 열고 “프리미엄 회원 자세히 보기”를 선택합니다. 프리미엄 기능을 선택했을 때 표시되는 같은 이름의 버튼에서도 열 수 있습니다.",
+        "앱 홈 화면의 햄버거 메뉴(줄 세 개)에서 “계약 상태”를 열고 “프리미엄 회원 자세히 보기”를 선택합니다. 프리미엄 기능을 선택했을 때 표시되는 같은 이름의 버튼에서도 열 수 있습니다.",
       "premiumPage.start.step2":
         "“월간 플랜” 또는 “연간 플랜”을 선택합니다. 구매하려면 Google 계정으로 로그인해야 합니다.",
       "premiumPage.start.step3":
@@ -12064,7 +12060,7 @@ export const PAGE_TRANSLATIONS = {
       "narrative.premium.2.body":
         "La marque de fin NIARIM est un logo de cinq secondes ajouté à la fin des exports MP4, WebM et AVI. Tant que l’avantage de la marque de fin est actif, vous pouvez l’afficher ou la masquer pour chaque projet. Le réglage du projet est conservé après expiration. Elle n’est pas ajoutée aux GIF.",
       "premiumPage.start.step1":
-        "Dans l’application, ouvrez « Statut d’adhésion » depuis le menu, puis choisissez « Découvrir Premium ». Vous pouvez aussi passer par « En savoir plus sur l’abonnement Premium », affiché lorsque vous choisissez une fonctionnalité Premium.",
+        "Dans l’application, ouvrez « Statut d’adhésion » depuis le menu hamburger (trois traits) de l’accueil, puis choisissez « Découvrir Premium ». Vous pouvez aussi passer par « En savoir plus sur l’abonnement Premium », affiché lorsque vous choisissez une fonctionnalité Premium.",
       "premiumPage.start.step2":
         "Choisissez la « Formule mensuelle » ou la « Formule annuelle ». L’achat nécessite de vous connecter avec votre compte Google.",
       "premiumPage.start.step3":
@@ -12181,7 +12177,7 @@ export const PAGE_TRANSLATIONS = {
       "narrative.premium.2.body":
         "La marca final de NIARIM dura cinco segundos y se añade a MP4, WebM y AVI. Mientras la ventaja de la marca final esté activa, puedes mostrarla u ocultarla por proyecto. El ajuste se conserva al caducar. Los GIF no la incluyen.",
       "premiumPage.start.step1":
-        "En la app, abre «Estado de membresía» desde el menú y elige «Conocer Premium». También puedes llegar desde «Más información sobre la suscripción Premium», que aparece al elegir una función Premium.",
+        "En la app, abre «Estado de membresía» desde el menú hamburguesa (tres líneas) de Inicio y elige «Conocer Premium». También puedes llegar desde «Más información sobre la suscripción Premium», que aparece al elegir una función Premium.",
       "premiumPage.start.step2":
         "Elige el «Plan mensual» o el «Plan anual». Para comprar, debes iniciar sesión con tu cuenta de Google.",
       "premiumPage.start.step3":
@@ -12239,7 +12235,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "サポート",
       "nav.download": "ダウンロード",
       "footer.privacy": "プライバシーポリシー",
-      "legal.updated": "最終更新日：2026年12月8日",
+      "legal.updated": "最終更新日：2026年12月12日",
       "legal.notice.privacy":
         "第1条から第9条はNIARIMアプリの正式なプライバシーポリシーと共通の内容です。公式サイトでの情報の取扱いは、最後の節に記載しています。",
       "legal.privacy.art1.title": "第1条（本ポリシーの位置づけ）",
@@ -12268,7 +12264,7 @@ export const PAGE_TRANSLATIONS = {
       "legal.privacy.art6.body":
         "本アプリが利用する次のサービスの提供者は日本国外の事業者であり、情報が日本国外のサーバーで処理される場合があります。\n・Google LLC（米国）：Google AdMob、Google Play Billing、Googleアカウントでのログイン、YouTube、Firebase Cloud Messaging\n・Amazon Web Services, Inc.（米国）：開発者のサーバーの運用（サーバーは日本の東京リージョンに置いています）\n・GitHub, Inc.（米国）：追加フォントのダウンロード\n・Meta Platforms, Inc.（米国）：通報の内容と通報された作品の公開情報（タイトル・説明・タグ・サムネイル・投稿者名）を確認の補助のために Muse へ送ることがあります（通報した人を特定する情報は送りません）\n・Resend, Inc.（米国）：通報の知らせのメールの送信（通報の内容と作品の公開情報）、およびお問い合わせの送信と、お問い合わせへの返信\n・Cloudflare, Inc.（米国）：公式サイトとお問い合わせフォームの配信\n米国の個人情報の保護に関する制度は、個人情報保護委員会が公表している「外国における個人情報の保護に関する制度等の調査」で確認できます。各事業者は、それぞれのプライバシーポリシーに従って情報を取り扱います。",
       "legal.privacy.art7.body":
-        '1. 本アプリは、ユーザーが自らの意思でGoogleアカウントでログインし、「作品広場」機能（利用規約第12条）、オパール（ログインボーナス・ミッション・特典との交換）またはプレミアムの購入の確認を利用する場合に限り、以下の情報を開発者のサーバーで管理します。\n・投稿作品を識別・表示するための情報（YouTube動画ID、タイトル、統計情報、投稿日時、タグ等）\n・ログインしたユーザーに発行するNIARIM User ID（Googleアカウントとは別に本アプリ内部で発行する識別子）\n・ログイン状態を保つためのセッション記録（セッショントークンのSHA-256ハッシュ値、発行日時、最終利用日時、有効期限。有効期限は発行または延長から365日で、利用に応じて延長します。セッショントークンそのものはサーバーに保存しません。ログアウトまたはアカウントの削除で失効・削除します）\n・連携したYouTubeチャンネルの公開情報（チャンネル名、チャンネルアイコンの画像URL）。これは投稿者名・アイコンの表示に用いるため、開発者のサーバーに複製して保持します\n・通報機能を利用した場合の通報内容および通報者のNIARIM User ID\n・規約に反する投稿への対応の記録（非表示にした作品の数、投稿の停止の状態）\n・ブロックした相手のNIARIM User ID\n・フォローした相手のNIARIM User ID、およびフォロー数・フォロワー数\n・ブックマークした作品のIDおよびブックマークした日時\n・おすすめした作品のIDおよびおすすめした日時\n・作品に付けられたタグ（第4項参照）\n・プッシュ通知を有効にした場合の端末トークン（通知の宛先を特定するための識別子。通知の送信のみに用います）\n・プレミアムの購入を確認するための情報（購入した商品のID、Google Playが発行する購入トークンのSHA-256ハッシュ値、確認の結果と有効期限）\n・オパールの残高と増減の履歴、ログインボーナス・ミッションの達成と受け取りの記録、特典との交換の記録\n・リワード広告を最後まで見たことの確認の記録（Google AdMobから届く報酬の確認の取引ID・報酬の量・日時）\n・リワード広告の国別単価を判定するため、送信元のIPアドレスから導出した国コード（ISO）のみを報酬の受付記録に保存します。IPアドレス自体は保存しません\n2. 投稿された動画ファイル本体はYouTube上に保存され、開発者のサーバーには保存されません。\n3. 前2項の情報は、本条の機能の提供（ログイン状態の維持、作品の一覧表示・ランキング・検索、通報への対応、投稿上限の管理、フォロー・ブックマーク・おすすめの反映、通知の送信、プレミアムの購入の確認、オパールの付与・交換と不正な付与の防止等）の目的の範囲内でのみ利用します。開発者はこれらの情報を広告配信の目的で第三者へ提供しません。\n4. タグは、投稿者以外のユーザーも追加・削除できます（投稿者は自分の作品のタグをロックして編集を禁止できます）。タグは作品広場上で公開され、誰が付けたかは表示されません。\n5. フォロー中のユーザー、フォロワー、ブックマークした作品の一覧は、本人だけが閲覧できます。他のユーザーには、フォロー数とフォロワー数だけを表示します。フォロー、ブックマークまたはおすすめを行っても、相手にその操作を知らせる個別通知は送信されません。\n6. 投稿作品を非公開にした場合、またはYouTube上で動画が非公開・削除された場合、当該作品は作品広場の一覧・ランキングに表示されなくなります。YouTube上で動画が削除されたことを確認した場合は、開発者のサーバーからも当該作品の記録を削除します（同じ動画が再び投稿されないようにするための作品IDのみの記録は残します）。NIARIMのアカウント（NIARIM User ID）は、アプリの設定または公式サイトのプライバシーポリシーから開く削除ページで、Googleアカウントによる本人確認のうえ、ユーザー自身の操作で削除できます。削除すると、当該アカウントに結びつく作品広場の投稿・フォロー・ブックマーク・おすすめ・ブロック・通報、オパールの残高・履歴・特典、通知と端末トークン、ログインセッション等を順次削除し、元に戻すことはできません。削除後は、次のものだけを保持します：古いログインを受け付けないためのGoogleアカウントの識別子のハッシュ値（2時間）、手続きの完了を確認するための個人を識別しない記号（24時間）、広告報酬の二重付与を防ぐための、個人を識別する情報を取り除いた受付記録（既存の有効期限まで）、削除した作品が再び表示されないようにするための作品IDのみの記録。障害時に一時的に保存したデータは7日以内、サーバーの記録（ログ）は1か月以内に自動で削除されます。端末内の作品、YouTube上の動画、Google Playの定期購入は本削除の対象外のため、それぞれの場所で管理・解約してください。その他の記録の削除を希望する場合は、第9条の窓口へご連絡ください。\n7. 開発者は、前各項の情報を守るため、サーバーとの通信を暗号化し、サーバーの情報を扱える者とその権限を必要な範囲に限っています。\n8. 本条の機能を利用しない場合、本条に基づく情報の取扱いは発生しません。（第2条の原則どおり、開発者のサーバーへの送信は行われません。ただし、公式サイトのお問い合わせフォームから送られたお問い合わせと、support@<span class="mail-domain">miranima-studio.com</span>へ直接送られたメールは、第9条第4項のとおり開発者のサーバーに保存します。）',
+        '1. 本アプリは、ユーザーが自らの意思でGoogleアカウントでログインし、「作品広場」機能（利用規約第12条）、オパール（ログインボーナス・ミッション・特典との交換）またはプレミアムの購入の確認を利用する場合に限り、以下の情報を開発者のサーバーで管理します。\n・投稿作品を識別・表示するための情報（YouTube動画ID、タイトル、統計情報、投稿日時、タグ等）\n・ログインしたユーザーに発行するNIARIM User ID（Googleアカウントとは別に本アプリ内部で発行する識別子）\n・ログイン状態を保つためのセッション記録（セッショントークンのSHA-256ハッシュ値、発行日時、最終利用日時、有効期限。有効期限は発行または延長から365日で、利用に応じて延長します。セッショントークンそのものはサーバーに保存しません。ログアウトまたはアカウントの削除で失効・削除します）\n・連携したYouTubeチャンネルの公開情報（チャンネル名、チャンネルアイコンの画像URL）。これは投稿者名・アイコンの表示に用いるため、開発者のサーバーに複製して保持します\n・通報機能を利用した場合の通報内容および通報者のNIARIM User ID\n・規約に反する投稿への対応の記録（非表示にした作品の数、投稿の停止の状態）\n・ブロックした相手のNIARIM User ID\n・フォローした相手のNIARIM User ID、およびフォロー数・フォロワー数\n・ブックマークした作品のIDおよびブックマークした日時\n・おすすめした作品のIDおよびおすすめした日時\n・作品に付けられたタグ（第4項参照）\n・プッシュ通知を有効にした場合の端末トークン（通知の宛先を特定するための識別子。通知の送信のみに用います）\n・プレミアムの購入を確認するための情報（購入した商品のID、Google Playが発行する購入トークンのSHA-256ハッシュ値、確認の結果と有効期限）\n・オパールの残高と増減の履歴、ログインボーナス・ミッションの達成と受け取りの記録、特典との交換の記録\n・リワード広告を最後まで見たことの確認の記録（Google AdMobから届く報酬の確認の取引ID・報酬の量・日時）\n・リワード広告の国別単価を判定するため、送信元のIPアドレスから導出した国コード（ISO）のみを報酬の受付記録に保存します。IPアドレス自体は保存しません\n2. 投稿された動画ファイル本体はYouTube上に保存され、開発者のサーバーには保存されません。\n3. 前2項の情報は、本条の機能の提供（ログイン状態の維持、作品の一覧表示・ランキング・検索、通報への対応、投稿上限の管理、フォロー・ブックマーク・おすすめの反映、通知の送信、プレミアムの購入の確認、オパールの付与・交換と不正な付与の防止等）の目的の範囲内でのみ利用します。開発者はこれらの情報を広告配信の目的で第三者へ提供しません。\n4. タグは、投稿者以外のユーザーも追加・削除できます（投稿者は自分の作品のタグをロックして編集を禁止できます）。タグは作品広場上で公開され、誰が付けたかは表示されません。\n5. フォロー中のユーザー、フォロワー、ブックマークした作品の一覧は、本人だけが閲覧できます。他のユーザーには、フォロー数とフォロワー数だけを表示します。フォロー、ブックマークまたはおすすめを行っても、相手にその操作を知らせる個別通知は送信されません。\n6. YouTubeで限定公開の作品もランキングの対象です。投稿作品を非公開にした場合、またはYouTube上で動画が非公開・削除された場合、当該作品は作品広場の一覧・ランキングに表示されなくなります。YouTube上で動画が削除されたことを確認した場合は、開発者のサーバーからも当該作品の記録を削除します（同じ動画が再び投稿されないようにするための作品IDのみの記録は残します）。NIARIMのアカウント（NIARIM User ID）は、アプリの設定または公式サイトのプライバシーポリシーから開く削除ページで、Googleアカウントによる本人確認のうえ、ユーザー自身の操作で削除できます。削除すると、当該アカウントに結びつく作品広場の投稿・フォロー・ブックマーク・おすすめ・ブロック・通報、オパールの残高・履歴・特典、通知と端末トークン、ログインセッション等を順次削除し、元に戻すことはできません。削除後は、次のものだけを保持します：古いログインを受け付けないためのGoogleアカウントの識別子のハッシュ値（2時間）、手続きの完了を確認するための個人を識別しない記号（24時間）、広告報酬の二重付与を防ぐための、個人を識別する情報を取り除いた受付記録（既存の有効期限まで）、削除した作品が再び表示されないようにするための作品IDのみの記録。障害時に一時的に保存したデータは7日以内、サーバーの記録（ログ）は1か月以内に自動で削除されます。端末内の作品、YouTube上の動画、Google Playの定期購入は本削除の対象外のため、それぞれの場所で管理・解約してください。その他の記録の削除を希望する場合は、第9条の窓口へご連絡ください。\n7. 開発者は、前各項の情報を守るため、サーバーとの通信を暗号化し、サーバーの情報を扱える者とその権限を必要な範囲に限っています。\n8. 本条の機能を利用しない場合、本条に基づく情報の取扱いは発生しません。（第2条の原則どおり、開発者のサーバーへの送信は行われません。ただし、公式サイトのお問い合わせフォームから送られたお問い合わせと、support@<span class="mail-domain">miranima-studio.com</span>へ直接送られたメールは、第9条第4項のとおり開発者のサーバーに保存します。）',
       "legal.privacy.art8.body":
         "開発者は、法令の改正、本アプリの内容の変更その他必要と判断した場合、本ポリシーを変更することがあります。本ポリシーを変更する場合、変更内容および効力発生日を、本アプリ内その他適切な方法により、事前に周知します。",
       "legal.privacy.art9.body.html":
@@ -12312,7 +12308,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "Support",
       "nav.download": "Download",
       "footer.privacy": "Privacy Policy",
-      "legal.updated": "Last updated: December 8, 2026",
+      "legal.updated": "Last updated: December 12, 2026",
       "legal.notice.privacy":
         "Articles 1 to 9 are shared with the official Privacy Policy inside the NIARIM app. How this website handles information is described in the last section.",
       "legal.privacy.art1.title": "Article 1 (Purpose of This Policy)",
@@ -12346,7 +12342,7 @@ export const PAGE_TRANSLATIONS = {
       "legal.privacy.art6.body":
         "The providers of the following services used by the App are businesses outside Japan, and information may be processed on servers outside Japan.\n・Google LLC (United States): Google AdMob, Google Play Billing, sign-in with a Google account, YouTube, Firebase Cloud Messaging\n・Amazon Web Services, Inc. (United States): operation of the developer’s servers (the servers are located in the Tokyo region, Japan)\n・GitHub, Inc. (United States): downloading additional fonts\n・Meta Platforms, Inc. (United States): the content of a report and the public information of the reported work (title, description, tags, thumbnail and the poster’s name) may be sent to Muse to help review it (no information identifying the reporter is sent)\n・Resend, Inc. (United States): sending report notification emails (the content of the report and the public information of the work) and sending inquiries and replies to inquiries\n・Cloudflare, Inc. (United States): delivery of the official website and the contact form\nThe personal information protection system of the United States can be checked in the “Survey of personal information protection systems in foreign countries” published by Japan’s Personal Information Protection Commission. Each provider handles information in accordance with its own privacy policy.",
       "legal.privacy.art7.body":
-        '1. Only when a user chooses, of their own accord, to sign in with a Google account and use the “Work Plaza” feature (Article 12 of the Terms of Service), Opals (login bonuses, missions and exchanges for rewards) or the verification of premium purchases, the developer manages the following information on its servers:\n・Information needed to identify and display a posted work (YouTube video ID, title, statistics, posting date and time, tags, etc.)\n・The NIARIM User ID issued to a signed-in user (an identifier issued within the App, separate from the Google account)\n・Session records used to keep you signed in (the SHA-256 hash of the session token, and the dates and times it was issued and last used and when it expires. A session expires 365 days after it is issued or extended, and is extended as you use the App. The session token itself is not stored on the servers. Sessions are revoked and deleted when you sign out or delete your account)\n・Public information about the linked YouTube channel (channel name and channel icon image URL). This is copied to and retained on the developer’s servers in order to display the poster’s name and icon\n・The content of any report submitted using the reporting feature, and the reporting user’s NIARIM User ID\n・Records of actions taken against posts that violate the Terms (the number of works hidden and whether posting is suspended)\n・The NIARIM User ID of any user you block\n・The NIARIM User ID of any user you follow, and your following and follower counts\n・The IDs of works you bookmark and the date and time of each bookmark\n・The IDs of works you recommend and the date and time of each recommendation\n・Tags attached to a work (see paragraph 4)\n・If you enable push notifications, your device token (an identifier for determining where notifications are delivered; used solely to send notifications)\n・Information for verifying premium purchases (the ID of the purchased product, the SHA-256 hash of the purchase token issued by Google Play, and the verification result and expiry date)\n・Opal balances and the history of increases and decreases, records of login bonuses and missions achieved and claimed, and records of exchanges for rewards\n・Records confirming that a rewarded ad was watched to the end (the transaction ID, reward amount, and date and time of the reward confirmation sent by Google AdMob)\n・Only the country code (ISO) derived from the source IP address is stored in the reward receipt record, to determine the country-specific rate for rewarded ads. The IP address itself is not stored\n2. The video file itself is stored on YouTube, not on the developer’s servers.\n3. The information described in the preceding two paragraphs is used only for the purposes of providing the features in this Article (keeping you signed in, displaying listings, rankings and search results, responding to reports, managing posting limits, reflecting follows, bookmarks and recommendations, sending notifications, verifying premium purchases, granting and exchanging Opals and preventing improper grants, etc.). The developer does not provide this information to third parties for advertising purposes.\n4. Tags may be added or removed by users other than the poster (a poster may lock the tags on their own work to prohibit editing). Tags are public on the Work Plaza, and the identity of the user who added a tag is not displayed.\n5. Only you can view the lists of users you follow, your followers, and works you have bookmarked. Other users see only your following and follower counts. Following, bookmarking, or recommending does not send the other user an individual notification about that action.\n6. If you make a posted work private, or if its video is made private or deleted on YouTube, that work will no longer appear in the Work Plaza listings or rankings. If the developer confirms that the video has been deleted on YouTube, that work’s records are also deleted from the developer’s servers (a record containing only the work’s ID is kept so that the same video cannot be posted again). You can delete your NIARIM account (NIARIM User ID) yourself on the deletion page, which opens from the app’s settings or from the privacy policy on the official website, after confirming your identity with your Google account. Deleting the account erases, in turn, the Work Plaza posts, follows, bookmarks, recommendations, blocks, and reports linked to it, your Opal balance, history, and benefits, and your notifications, device tokens and sign-in sessions, among other data; this cannot be undone. After the deletion, the developer keeps only the following: a hash of your Google account identifier to reject old sign-ins (2 hours), a code that does not identify you to confirm that the request is complete (24 hours), ad reward receipt records with identifying information removed to prevent duplicate rewards (until their existing expiry), and records containing only the IDs of deleted works so that they do not reappear. Data saved aside during outages is deleted automatically within 7 days, and server logs within 1 month. Works on your device, videos on YouTube, and Google Play subscriptions are not covered by this deletion; please manage or cancel them where they are. To request deletion of any other records, please contact us using the channel described in Article 9.\n7. To protect the information in the preceding paragraphs, the developer encrypts communication with its servers and limits who can handle the information on its servers, and with what permissions, to what is necessary.\n8. If a user does not use the features in this Article, no handling of information under this Article occurs. (In line with the principle in Article 2, nothing is transmitted to the developer’s servers. However, inquiries sent through the contact form on the official website and emails sent directly to support@<span class="mail-domain">miranima-studio.com</span> are stored on the developer’s servers as described in Article 9, paragraph 4.)',
+        '1. Only when a user chooses, of their own accord, to sign in with a Google account and use the “Work Plaza” feature (Article 12 of the Terms of Service), Opals (login bonuses, missions and exchanges for rewards) or the verification of premium purchases, the developer manages the following information on its servers:\n・Information needed to identify and display a posted work (YouTube video ID, title, statistics, posting date and time, tags, etc.)\n・The NIARIM User ID issued to a signed-in user (an identifier issued within the App, separate from the Google account)\n・Session records used to keep you signed in (the SHA-256 hash of the session token, and the dates and times it was issued and last used and when it expires. A session expires 365 days after it is issued or extended, and is extended as you use the App. The session token itself is not stored on the servers. Sessions are revoked and deleted when you sign out or delete your account)\n・Public information about the linked YouTube channel (channel name and channel icon image URL). This is copied to and retained on the developer’s servers in order to display the poster’s name and icon\n・The content of any report submitted using the reporting feature, and the reporting user’s NIARIM User ID\n・Records of actions taken against posts that violate the Terms (the number of works hidden and whether posting is suspended)\n・The NIARIM User ID of any user you block\n・The NIARIM User ID of any user you follow, and your following and follower counts\n・The IDs of works you bookmark and the date and time of each bookmark\n・The IDs of works you recommend and the date and time of each recommendation\n・Tags attached to a work (see paragraph 4)\n・If you enable push notifications, your device token (an identifier for determining where notifications are delivered; used solely to send notifications)\n・Information for verifying premium purchases (the ID of the purchased product, the SHA-256 hash of the purchase token issued by Google Play, and the verification result and expiry date)\n・Opal balances and the history of increases and decreases, records of login bonuses and missions achieved and claimed, and records of exchanges for rewards\n・Records confirming that a rewarded ad was watched to the end (the transaction ID, reward amount, and date and time of the reward confirmation sent by Google AdMob)\n・Only the country code (ISO) derived from the source IP address is stored in the reward receipt record, to determine the country-specific rate for rewarded ads. The IP address itself is not stored\n2. The video file itself is stored on YouTube, not on the developer’s servers.\n3. The information described in the preceding two paragraphs is used only for the purposes of providing the features in this Article (keeping you signed in, displaying listings, rankings and search results, responding to reports, managing posting limits, reflecting follows, bookmarks and recommendations, sending notifications, verifying premium purchases, granting and exchanging Opals and preventing improper grants, etc.). The developer does not provide this information to third parties for advertising purposes.\n4. Tags may be added or removed by users other than the poster (a poster may lock the tags on their own work to prohibit editing). Tags are public on the Work Plaza, and the identity of the user who added a tag is not displayed.\n5. Only you can view the lists of users you follow, your followers, and works you have bookmarked. Other users see only your following and follower counts. Following, bookmarking, or recommending does not send the other user an individual notification about that action.\n6. Works that are unlisted on YouTube are also included in the rankings. If you make a posted work private, or if its video is made private or deleted on YouTube, that work will no longer appear in the Work Plaza listings or rankings. If the developer confirms that the video has been deleted on YouTube, that work’s records are also deleted from the developer’s servers (a record containing only the work’s ID is kept so that the same video cannot be posted again). You can delete your NIARIM account (NIARIM User ID) yourself on the deletion page, which opens from the app’s settings or from the privacy policy on the official website, after confirming your identity with your Google account. Deleting the account erases, in turn, the Work Plaza posts, follows, bookmarks, recommendations, blocks, and reports linked to it, your Opal balance, history, and benefits, and your notifications, device tokens and sign-in sessions, among other data; this cannot be undone. After the deletion, the developer keeps only the following: a hash of your Google account identifier to reject old sign-ins (2 hours), a code that does not identify you to confirm that the request is complete (24 hours), ad reward receipt records with identifying information removed to prevent duplicate rewards (until their existing expiry), and records containing only the IDs of deleted works so that they do not reappear. Data saved aside during outages is deleted automatically within 7 days, and server logs within 1 month. Works on your device, videos on YouTube, and Google Play subscriptions are not covered by this deletion; please manage or cancel them where they are. To request deletion of any other records, please contact us using the channel described in Article 9.\n7. To protect the information in the preceding paragraphs, the developer encrypts communication with its servers and limits who can handle the information on its servers, and with what permissions, to what is necessary.\n8. If a user does not use the features in this Article, no handling of information under this Article occurs. (In line with the principle in Article 2, nothing is transmitted to the developer’s servers. However, inquiries sent through the contact form on the official website and emails sent directly to support@<span class="mail-domain">miranima-studio.com</span> are stored on the developer’s servers as described in Article 9, paragraph 4.)',
       "legal.privacy.art8.body":
         "The developer may change this Policy in the event of a change in applicable laws, a change in the content of the App, or other circumstances the developer deems necessary. When changing this Policy, the developer will give advance notice of the content of the change and its effective date, within the App or by other appropriate means.",
       "legal.privacy.art9.body.html":
@@ -12390,7 +12386,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "支持",
       "nav.download": "下载",
       "footer.privacy": "隐私政策",
-      "legal.updated": "最后更新日期：2026年12月8日",
+      "legal.updated": "最后更新日期：2026年12月12日",
       "legal.notice.privacy":
         "第1条至第9条与NIARIM应用内的正式隐私政策内容相同。本网站中的信息处理方式记载于最后一节。",
       "legal.privacy.art1.title": "第1条（本政策的定位）",
@@ -12419,7 +12415,7 @@ export const PAGE_TRANSLATIONS = {
       "legal.privacy.art6.body":
         "本应用所使用的以下服务的提供者为日本境外的企业，信息可能会在日本境外的服务器上处理。\n• Google LLC（美国）：Google AdMob、Google Play Billing、使用Google账号登录、YouTube、Firebase Cloud Messaging\n• Amazon Web Services, Inc.（美国）：运营开发者的服务器（服务器位于日本东京区域）\n• GitHub, Inc.（美国）：下载附加字体\n• Meta Platforms, Inc.（美国）：可能会将举报内容和被举报作品的公开信息（标题、说明、标签、缩略图、发布者名称）发送给 Muse 以协助审核（不会发送可识别举报者的信息）\n• Resend, Inc.（美国）：发送举报通知邮件（举报内容和作品的公开信息）以及发送咨询和对咨询的回复\n• Cloudflare, Inc.（美国）：发布官方网站和咨询表单\n美国的个人信息保护制度，可在日本个人信息保护委员会公布的“外国个人信息保护制度等调查”中查阅。各提供者按照其各自的隐私政策处理信息。",
       "legal.privacy.art7.body":
-        '1. 仅当用户出于自身意愿使用Google账号登录，并使用“作品广场”功能（使用条款第12条）、欧泊（登录奖励、任务、兑换权益）或Premium购买确认时，本应用才会在开发者的服务器上管理以下信息。\n• 用于识别和展示已发布作品的信息（YouTube 视频 ID、标题、统计信息、发布时间、标签等）\n• 向已登录用户发放的 NIARIM User ID（与 Google 账号分开、在本应用内部发放的标识符）\n• 用于保持登录状态的会话记录（会话令牌的 SHA-256 哈希值，以及发放时间、最后使用时间和到期时间。会话自发放或延长之日起365天后到期，并会随您的使用而延长。会话令牌本身不会保存在服务器上。退出登录或删除账号时，会话将被撤销并删除）\n• 已关联 YouTube 频道的公开信息（频道名称、频道图标的图片 URL）。为展示发布者名称与图标，会复制并保存在开发者的服务器上\n• 使用举报功能时的举报内容以及举报者的 NIARIM User ID\n• 对违反条款的发布所采取措施的记录（被隐藏的作品数、发布停止的状态）\n• 所屏蔽对象的 NIARIM User ID\n• 所关注对象的 NIARIM User ID，以及关注数与粉丝数\n• 已收藏作品的 ID 及收藏时间\n• 已推荐作品的 ID 及推荐时间\n• 作品上的标签（参见第4款）\n• 启用推送通知时的设备令牌（确定通知送达对象的标识符，仅用于发送通知）\n• 用于确认Premium购买的信息（所购商品的ID、Google Play发放的购买令牌的 SHA-256 哈希值、确认结果及到期日）\n• 欧泊余额及增减记录、登录奖励和任务的达成与领取记录、兑换权益的记录\n• 确认已看完激励广告的记录（Google AdMob发送的奖励确认的交易ID、奖励数量及日期时间）\n• 为判定激励广告的国家单价，仅将从来源 IP 地址导出的国家代码（ISO）保存在奖励接收记录中。IP 地址本身不保存\n2. 已发布的视频文件本身保存在 YouTube 上，不保存在开发者的服务器上。\n3. 前两款所述信息仅在提供本条功能所需的范围内使用（保持登录状态、作品列表展示、排行、搜索、举报处理、发布上限管理、关注、收藏、推荐的体现、通知发送、Premium购买确认、欧泊的发放与兑换以及防止不当发放等）。开发者不会为广告投放目的向第三方提供这些信息。\n4. 标签也可由发布者以外的用户添加或删除（发布者可锁定自己作品的标签以禁止编辑）。标签在作品广场上公开，且不显示由谁添加。\n5. 仅本人可查看关注的用户列表、粉丝列表和已收藏的作品列表。其他用户只能看到关注数和粉丝数。关注、收藏或推荐时，系统不会向对方发送有关该操作的单独通知。\n6. 将已发布作品设为非公开后，或视频在YouTube上被设为非公开或被删除后，该作品将不再显示在作品广场的列表与排行中。确认视频已在YouTube上被删除时，开发者也会从其服务器上删除该作品的记录（为防止同一视频被再次发布，会保留仅含作品ID的记录）。NIARIM账号（NIARIM User ID）可在从应用的设置或官方网站的隐私政策打开的删除页面中，通过Google账号确认本人身份后，由用户自行删除。删除后，将依次删除与该账号相关的作品广场投稿、关注、收藏、推荐、屏蔽、举报，欧泊的余额、记录与权益，以及通知、设备令牌与登录会话等，且无法恢复。删除后仅保留以下内容：用于不再接受旧登录、由Google账号标识符生成且无法还原的值（2小时）、用于确认手续完成且不识别个人的代码（24小时）、为防止重复发放广告奖励而去除个人识别信息的接收记录（至原有效期为止），以及为防止已删除作品再次显示而仅含作品ID的记录。故障时临时保存的数据将在7天内、服务器的记录（日志）将在1个月内自动删除。设备中的作品、YouTube上的视频、Google Play的订阅不在本删除范围内，请在各自的位置管理或取消。如希望删除其他记录，请通过第9条的联系方式与我们联系。\n7. 为保护前述各款的信息，开发者对与服务器之间的通信进行加密，并将可处理服务器信息的人员及其权限限制在必要的范围内。\n8. 不使用本条所述功能时，不会发生本条所述的信息处理。（依照第2条的原则，不会向开发者的服务器发送任何内容。但通过官方网站的咨询表单发送的咨询以及直接发送到 support@<span class="mail-domain">miranima-studio.com</span> 的邮件，将依照第9条第4款保存在开发者的服务器上。）',
+        '1. 仅当用户出于自身意愿使用Google账号登录，并使用“作品广场”功能（使用条款第12条）、欧泊（登录奖励、任务、兑换权益）或Premium购买确认时，本应用才会在开发者的服务器上管理以下信息。\n• 用于识别和展示已发布作品的信息（YouTube 视频 ID、标题、统计信息、发布时间、标签等）\n• 向已登录用户发放的 NIARIM User ID（与 Google 账号分开、在本应用内部发放的标识符）\n• 用于保持登录状态的会话记录（会话令牌的 SHA-256 哈希值，以及发放时间、最后使用时间和到期时间。会话自发放或延长之日起365天后到期，并会随您的使用而延长。会话令牌本身不会保存在服务器上。退出登录或删除账号时，会话将被撤销并删除）\n• 已关联 YouTube 频道的公开信息（频道名称、频道图标的图片 URL）。为展示发布者名称与图标，会复制并保存在开发者的服务器上\n• 使用举报功能时的举报内容以及举报者的 NIARIM User ID\n• 对违反条款的发布所采取措施的记录（被隐藏的作品数、发布停止的状态）\n• 所屏蔽对象的 NIARIM User ID\n• 所关注对象的 NIARIM User ID，以及关注数与粉丝数\n• 已收藏作品的 ID 及收藏时间\n• 已推荐作品的 ID 及推荐时间\n• 作品上的标签（参见第4款）\n• 启用推送通知时的设备令牌（确定通知送达对象的标识符，仅用于发送通知）\n• 用于确认Premium购买的信息（所购商品的ID、Google Play发放的购买令牌的 SHA-256 哈希值、确认结果及到期日）\n• 欧泊余额及增减记录、登录奖励和任务的达成与领取记录、兑换权益的记录\n• 确认已看完激励广告的记录（Google AdMob发送的奖励确认的交易ID、奖励数量及日期时间）\n• 为判定激励广告的国家单价，仅将从来源 IP 地址导出的国家代码（ISO）保存在奖励接收记录中。IP 地址本身不保存\n2. 已发布的视频文件本身保存在 YouTube 上，不保存在开发者的服务器上。\n3. 前两款所述信息仅在提供本条功能所需的范围内使用（保持登录状态、作品列表展示、排行、搜索、举报处理、发布上限管理、关注、收藏、推荐的体现、通知发送、Premium购买确认、欧泊的发放与兑换以及防止不当发放等）。开发者不会为广告投放目的向第三方提供这些信息。\n4. 标签也可由发布者以外的用户添加或删除（发布者可锁定自己作品的标签以禁止编辑）。标签在作品广场上公开，且不显示由谁添加。\n5. 仅本人可查看关注的用户列表、粉丝列表和已收藏的作品列表。其他用户只能看到关注数和粉丝数。关注、收藏或推荐时，系统不会向对方发送有关该操作的单独通知。\n6. 在YouTube上设为不公开列出的作品也属于排行榜的对象。将已发布作品设为非公开后，或视频在YouTube上被设为非公开或被删除后，该作品将不再显示在作品广场的列表与排行中。确认视频已在YouTube上被删除时，开发者也会从其服务器上删除该作品的记录（为防止同一视频被再次发布，会保留仅含作品ID的记录）。NIARIM账号（NIARIM User ID）可在从应用的设置或官方网站的隐私政策打开的删除页面中，通过Google账号确认本人身份后，由用户自行删除。删除后，将依次删除与该账号相关的作品广场投稿、关注、收藏、推荐、屏蔽、举报，欧泊的余额、记录与权益，以及通知、设备令牌与登录会话等，且无法恢复。删除后仅保留以下内容：用于不再接受旧登录、由Google账号标识符生成且无法还原的值（2小时）、用于确认手续完成且不识别个人的代码（24小时）、为防止重复发放广告奖励而去除个人识别信息的接收记录（至原有效期为止），以及为防止已删除作品再次显示而仅含作品ID的记录。故障时临时保存的数据将在7天内、服务器的记录（日志）将在1个月内自动删除。设备中的作品、YouTube上的视频、Google Play的订阅不在本删除范围内，请在各自的位置管理或取消。如希望删除其他记录，请通过第9条的联系方式与我们联系。\n7. 为保护前述各款的信息，开发者对与服务器之间的通信进行加密，并将可处理服务器信息的人员及其权限限制在必要的范围内。\n8. 不使用本条所述功能时，不会发生本条所述的信息处理。（依照第2条的原则，不会向开发者的服务器发送任何内容。但通过官方网站的咨询表单发送的咨询以及直接发送到 support@<span class="mail-domain">miranima-studio.com</span> 的邮件，将依照第9条第4款保存在开发者的服务器上。）',
       "legal.privacy.art8.body":
         "因法令修订、本应用内容变更或其他开发者认为必要的情形，开发者可能变更本政策。变更本政策时，开发者将事先通过本应用内或其他适当方式，公告变更内容及生效日期。",
       "legal.privacy.art9.body.html":
@@ -12462,7 +12458,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "支援",
       "nav.download": "下載",
       "footer.privacy": "隱私權政策",
-      "legal.updated": "最後更新日期：2026年12月8日",
+      "legal.updated": "最後更新日期：2026年12月12日",
       "legal.notice.privacy":
         "第1條至第9條與NIARIM應用程式內的正式隱私權政策內容相同。本網站中之資訊處理方式記載於最後一節。",
       "legal.privacy.art1.title": "第1條（本政策之定位）",
@@ -12491,7 +12487,7 @@ export const PAGE_TRANSLATIONS = {
       "legal.privacy.art6.body":
         "本應用程式所使用之下列服務之提供者為日本境外之企業，資訊可能於日本境外之伺服器上處理。\n• Google LLC（美國）：Google AdMob、Google Play Billing、使用Google帳戶登入、YouTube、Firebase Cloud Messaging\n• Amazon Web Services, Inc.（美國）：營運開發者之伺服器（伺服器位於日本東京區域）\n• GitHub, Inc.（美國）：下載附加字型\n• Meta Platforms, Inc.（美國）：可能會將檢舉內容與被檢舉作品之公開資訊（標題、說明、標籤、縮圖、發布者名稱）傳送予 Muse 以協助審核（不會傳送可識別檢舉者之資訊）\n• Resend, Inc.（美國）：傳送檢舉通知郵件（檢舉內容與作品之公開資訊）以及傳送諮詢與對諮詢之回覆\n• Cloudflare, Inc.（美國）：發布官方網站與聯絡表單\n美國之個人資料保護制度，可於日本個人情報保護委員會所公布之「外國個人資料保護制度等調查」中查閱。各提供者依其各自之隱私權政策處理資訊。",
       "legal.privacy.art7.body":
-        '1. 僅當使用者出於自身意願使用Google帳戶登入，並使用「作品廣場」功能（使用條款第12條）、歐泊（登入獎勵、任務、兌換權益）或Premium購買確認時，本應用程式才會於開發者之伺服器上管理下列資訊。\n• 用以識別及顯示已發布作品之資訊（YouTube 影片 ID、標題、統計資訊、發布時間、標籤等）\n• 向已登入使用者核發之 NIARIM User ID（與 Google 帳戶分開、於本應用程式內部核發之識別碼）\n• 用以保持登入狀態之工作階段紀錄（工作階段權杖之 SHA-256 雜湊值，以及核發時間、最後使用時間與到期時間。工作階段自核發或延長之日起365天後到期，並會隨您的使用而延長。工作階段權杖本身不會保存於伺服器。登出或刪除帳戶時，工作階段將被撤銷並刪除）\n• 已連結 YouTube 頻道之公開資訊（頻道名稱、頻道圖示之圖片 URL）。為顯示發布者名稱與圖示，將複製並保存於開發者之伺服器\n• 使用檢舉功能時之檢舉內容以及檢舉者之 NIARIM User ID\n• 對違反條款之發布所採取措施之紀錄（被隱藏之作品數、發布停止之狀態）\n• 所封鎖對象之 NIARIM User ID\n• 所追蹤對象之 NIARIM User ID，以及追蹤數與粉絲數\n• 已收藏作品之 ID 及收藏時間\n• 已推薦作品之 ID 及推薦時間\n• 作品上之標籤（參見第4項）\n• 啟用推播通知時之裝置權杖（用以確定通知送達對象之識別碼，僅用於傳送通知）\n• 用於確認Premium購買之資訊（所購商品之ID、Google Play核發之購買權杖的 SHA-256 雜湊值、確認結果及到期日）\n• 歐泊餘額及增減紀錄、登入獎勵與任務之達成及領取紀錄、兌換權益之紀錄\n• 確認已看完獎勵廣告之紀錄（Google AdMob傳送之獎勵確認之交易ID、獎勵數量及日期時間）\n• 為判定獎勵廣告的國家單價，僅將自來源 IP 位址導出之國家代碼（ISO）保存於獎勵接收紀錄中。IP 位址本身不保存\n2. 已發布之影片檔案本身保存於 YouTube 上，不保存於開發者之伺服器。\n3. 前二項所述資訊僅於提供本條功能所需之範圍內使用（保持登入狀態、作品清單顯示、排行、搜尋、檢舉處理、發布上限管理、追蹤、收藏、推薦之反映、通知傳送、Premium購買確認、歐泊之發放與兌換及防止不當發放等）。開發者不會為廣告投放之目的向第三方提供此等資訊。\n4. 標籤亦得由發布者以外之使用者新增或刪除（發布者得鎖定自身作品之標籤以禁止編輯）。標籤於作品廣場上公開，且不顯示係由何人新增。\n5. 僅本人可查看追蹤的使用者清單、粉絲清單與已收藏的作品清單。其他使用者僅能看到追蹤數與粉絲數。追蹤、收藏或推薦時，系統不會向對方傳送有關該操作的個別通知。\n6. 將已發布作品設為非公開後，或影片於YouTube上被設為非公開或遭刪除後，該作品將不再顯示於作品廣場之清單與排行中。確認影片已於YouTube上遭刪除時，開發者亦將自其伺服器刪除該作品之紀錄（為防止同一影片再次被發布，將保留僅含作品ID之紀錄）。NIARIM帳號（NIARIM User ID）可於從應用程式之設定或官方網站之隱私權政策開啟之刪除頁面中，透過Google帳戶確認本人身分後，由使用者自行刪除。刪除後，將依序刪除與該帳號相關之作品廣場投稿、追蹤、收藏、推薦、封鎖、檢舉，歐泊之餘額、紀錄與權益，以及通知、裝置權杖與登入工作階段等，且無法復原。刪除後僅保留以下內容：用於不再接受舊登入、由Google帳戶識別碼產生且無法還原之值（2小時）、用於確認手續完成且不識別個人之代碼（24小時）、為防止重複發放廣告獎勵而去除個人識別資訊之接收紀錄（至原有效期限為止），以及為防止已刪除作品再次顯示而僅含作品ID之紀錄。故障時暫存之資料將於7天內、伺服器之紀錄（日誌）將於1個月內自動刪除。裝置中之作品、YouTube上之影片、Google Play之訂閱不在本刪除範圍內，請於各自之處管理或取消。如欲刪除其他紀錄，請透過第9條之聯絡方式與我們聯繫。\n7. 為保護前述各項之資訊，開發者對與伺服器之間的通訊進行加密，並將可處理伺服器資訊之人員及其權限限於必要範圍。\n8. 未使用本條所述功能時，不會發生本條所述之資訊處理。（依第2條之原則，不會向開發者之伺服器傳送任何內容。但透過官方網站之聯絡表單送出之詢問及直接寄至 support@<span class="mail-domain">miranima-studio.com</span> 之電子郵件，將依第9條第4項儲存於開發者之伺服器。）',
+        '1. 僅當使用者出於自身意願使用Google帳戶登入，並使用「作品廣場」功能（使用條款第12條）、歐泊（登入獎勵、任務、兌換權益）或Premium購買確認時，本應用程式才會於開發者之伺服器上管理下列資訊。\n• 用以識別及顯示已發布作品之資訊（YouTube 影片 ID、標題、統計資訊、發布時間、標籤等）\n• 向已登入使用者核發之 NIARIM User ID（與 Google 帳戶分開、於本應用程式內部核發之識別碼）\n• 用以保持登入狀態之工作階段紀錄（工作階段權杖之 SHA-256 雜湊值，以及核發時間、最後使用時間與到期時間。工作階段自核發或延長之日起365天後到期，並會隨您的使用而延長。工作階段權杖本身不會保存於伺服器。登出或刪除帳戶時，工作階段將被撤銷並刪除）\n• 已連結 YouTube 頻道之公開資訊（頻道名稱、頻道圖示之圖片 URL）。為顯示發布者名稱與圖示，將複製並保存於開發者之伺服器\n• 使用檢舉功能時之檢舉內容以及檢舉者之 NIARIM User ID\n• 對違反條款之發布所採取措施之紀錄（被隱藏之作品數、發布停止之狀態）\n• 所封鎖對象之 NIARIM User ID\n• 所追蹤對象之 NIARIM User ID，以及追蹤數與粉絲數\n• 已收藏作品之 ID 及收藏時間\n• 已推薦作品之 ID 及推薦時間\n• 作品上之標籤（參見第4項）\n• 啟用推播通知時之裝置權杖（用以確定通知送達對象之識別碼，僅用於傳送通知）\n• 用於確認Premium購買之資訊（所購商品之ID、Google Play核發之購買權杖的 SHA-256 雜湊值、確認結果及到期日）\n• 歐泊餘額及增減紀錄、登入獎勵與任務之達成及領取紀錄、兌換權益之紀錄\n• 確認已看完獎勵廣告之紀錄（Google AdMob傳送之獎勵確認之交易ID、獎勵數量及日期時間）\n• 為判定獎勵廣告的國家單價，僅將自來源 IP 位址導出之國家代碼（ISO）保存於獎勵接收紀錄中。IP 位址本身不保存\n2. 已發布之影片檔案本身保存於 YouTube 上，不保存於開發者之伺服器。\n3. 前二項所述資訊僅於提供本條功能所需之範圍內使用（保持登入狀態、作品清單顯示、排行、搜尋、檢舉處理、發布上限管理、追蹤、收藏、推薦之反映、通知傳送、Premium購買確認、歐泊之發放與兌換及防止不當發放等）。開發者不會為廣告投放之目的向第三方提供此等資訊。\n4. 標籤亦得由發布者以外之使用者新增或刪除（發布者得鎖定自身作品之標籤以禁止編輯）。標籤於作品廣場上公開，且不顯示係由何人新增。\n5. 僅本人可查看追蹤的使用者清單、粉絲清單與已收藏的作品清單。其他使用者僅能看到追蹤數與粉絲數。追蹤、收藏或推薦時，系統不會向對方傳送有關該操作的個別通知。\n6. 於YouTube上設為不公開列出之作品亦屬於排行榜之對象。將已發布作品設為非公開後，或影片於YouTube上被設為非公開或遭刪除後，該作品將不再顯示於作品廣場之清單與排行中。確認影片已於YouTube上遭刪除時，開發者亦將自其伺服器刪除該作品之紀錄（為防止同一影片再次被發布，將保留僅含作品ID之紀錄）。NIARIM帳號（NIARIM User ID）可於從應用程式之設定或官方網站之隱私權政策開啟之刪除頁面中，透過Google帳戶確認本人身分後，由使用者自行刪除。刪除後，將依序刪除與該帳號相關之作品廣場投稿、追蹤、收藏、推薦、封鎖、檢舉，歐泊之餘額、紀錄與權益，以及通知、裝置權杖與登入工作階段等，且無法復原。刪除後僅保留以下內容：用於不再接受舊登入、由Google帳戶識別碼產生且無法還原之值（2小時）、用於確認手續完成且不識別個人之代碼（24小時）、為防止重複發放廣告獎勵而去除個人識別資訊之接收紀錄（至原有效期限為止），以及為防止已刪除作品再次顯示而僅含作品ID之紀錄。故障時暫存之資料將於7天內、伺服器之紀錄（日誌）將於1個月內自動刪除。裝置中之作品、YouTube上之影片、Google Play之訂閱不在本刪除範圍內，請於各自之處管理或取消。如欲刪除其他紀錄，請透過第9條之聯絡方式與我們聯繫。\n7. 為保護前述各項之資訊，開發者對與伺服器之間的通訊進行加密，並將可處理伺服器資訊之人員及其權限限於必要範圍。\n8. 未使用本條所述功能時，不會發生本條所述之資訊處理。（依第2條之原則，不會向開發者之伺服器傳送任何內容。但透過官方網站之聯絡表單送出之詢問及直接寄至 support@<span class="mail-domain">miranima-studio.com</span> 之電子郵件，將依第9條第4項儲存於開發者之伺服器。）',
       "legal.privacy.art8.body":
         "因法令修正、本應用程式內容變更或其他開發者認有必要之情形，開發者得變更本政策。變更本政策時，開發者將事先透過本應用程式內或其他適當方式，公告變更內容及生效日期。",
       "legal.privacy.art9.body.html":
@@ -12535,7 +12531,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "지원",
       "nav.download": "다운로드",
       "footer.privacy": "개인정보처리방침",
-      "legal.updated": "최종 업데이트: 2026년 12월 8일",
+      "legal.updated": "최종 업데이트: 2026년 12월 12일",
       "legal.notice.privacy":
         "제1조부터 제9조는 NIARIM 앱 내 공식 개인정보처리방침과 동일한 내용입니다. 본 사이트에서의 정보 취급은 마지막 항목에 기재되어 있습니다.",
       "legal.privacy.art1.title": "제1조(본 정책의 위치)",
@@ -12564,7 +12560,7 @@ export const PAGE_TRANSLATIONS = {
       "legal.privacy.art6.body":
         "본 앱이 이용하는 다음 서비스의 제공자는 일본 밖의 사업자이며, 정보가 일본 밖의 서버에서 처리될 수 있습니다.\n·Google LLC(미국): Google AdMob, Google Play Billing, Google 계정 로그인, YouTube, Firebase Cloud Messaging\n·Amazon Web Services, Inc.(미국): 개발자의 서버 운용(서버는 일본 도쿄 리전에 있습니다)\n·GitHub, Inc.(미국): 추가 글꼴 다운로드\n·Meta Platforms, Inc.(미국): 신고 내용과 신고된 작품의 공개 정보(제목·설명·태그·썸네일·게시자명)를 확인에 참고하기 위해 Muse에 보낼 수 있습니다(신고자를 특정하는 정보는 보내지 않습니다)\n·Resend, Inc.(미국): 신고 알림 메일 전송(신고 내용과 작품의 공개 정보) 및 문의 전송과 문의 답변 전송\n·Cloudflare, Inc.(미국): 공식 사이트와 문의 양식 배포\n미국의 개인정보 보호 제도는 일본 개인정보보호위원회가 공표하는 “외국의 개인정보 보호 제도 등에 관한 조사”에서 확인할 수 있습니다. 각 사업자는 각자의 개인정보처리방침에 따라 정보를 취급합니다.",
       "legal.privacy.art7.body":
-        '1. 본 앱은 사용자가 스스로의 의사로 Google 계정으로 로그인하여 “작품 광장” 기능(이용약관 제12조), 오팔(로그인 보너스·미션·혜택 교환) 또는 프리미엄 구매 확인을 이용하는 경우에 한하여, 다음 정보를 개발자의 서버에서 관리합니다.\n·게시 작품을 식별·표시하기 위한 정보(YouTube 동영상 ID, 제목, 통계 정보, 게시 일시, 태그 등)\n·로그인한 사용자에게 발급되는 NIARIM User ID(Google 계정과는 별도로 본 앱 내부에서 발급하는 식별자)\n·로그인 상태를 유지하기 위한 세션 기록(세션 토큰의 SHA-256 해시값, 발급 일시, 최종 이용 일시, 만료 일시. 세션은 발급 또는 연장 후 365일이 지나면 만료되며, 앱 이용에 따라 연장됩니다. 세션 토큰 자체는 서버에 저장하지 않습니다. 로그아웃하거나 계정을 삭제하면 세션을 무효화하고 삭제합니다)\n·연동한 YouTube 채널의 공개 정보(채널명, 채널 아이콘의 이미지 URL). 이는 게시자명·아이콘 표시에 사용하기 위해 개발자의 서버에 복제하여 보관합니다\n·신고 기능을 이용한 경우의 신고 내용 및 신고자의 NIARIM User ID\n·약관을 위반한 게시물에 대한 조치 기록(비공개로 한 작품 수, 게시 정지 상태)\n·차단한 상대방의 NIARIM User ID\n·팔로우한 상대방의 NIARIM User ID 및 팔로잉 수·팔로워 수\n·북마크한 작품의 ID 및 북마크한 일시\n·추천한 작품의 ID 및 추천한 일시\n·작품에 부여된 태그(제4항 참조)\n·푸시 알림을 활성화한 경우의 단말기 토큰(알림의 수신처를 특정하기 위한 식별자. 알림 전송에만 사용합니다)\n·프리미엄 구매를 확인하기 위한 정보(구매한 상품의 ID, Google Play가 발급하는 구매 토큰의 SHA-256 해시값, 확인 결과와 만료일)\n·오팔 잔액과 증감 내역, 로그인 보너스·미션의 달성과 수령 기록, 혜택 교환 기록\n·보상형 광고를 끝까지 시청했음을 확인한 기록(Google AdMob이 보내는 보상 확인의 거래 ID·보상량·일시)\n·보상형 광고의 국가별 단가를 판단하기 위해, 송신원 IP 주소에서 도출한 국가 코드(ISO)만을 보상 수신 기록에 저장합니다. IP 주소 자체는 저장하지 않습니다\n2. 게시된 동영상 파일 자체는 YouTube상에 저장되며, 개발자의 서버에는 저장되지 않습니다.\n3. 전 2항의 정보는 본 조 기능의 제공(로그인 상태 유지, 작품 목록 표시·랭킹·검색, 신고 대응, 게시 상한 관리, 팔로우·북마크·추천의 반영, 알림 전송, 프리미엄 구매 확인, 오팔의 지급·교환과 부정한 지급 방지 등) 목적 범위 내에서만 이용합니다. 개발자는 이러한 정보를 광고 배포 목적으로 제3자에게 제공하지 않습니다.\n4. 태그는 게시자 이외의 사용자도 추가·삭제할 수 있습니다(게시자는 자신의 작품의 태그를 잠가 편집을 금지할 수 있습니다). 태그는 작품 광장에서 공개되며, 누가 부여했는지는 표시되지 않습니다.\n5. 팔로잉 목록, 팔로워 목록, 북마크한 작품 목록은 본인만 볼 수 있습니다. 다른 사용자에게는 팔로잉 수와 팔로워 수만 표시합니다. 팔로우, 북마크 또는 추천을 해도 상대방에게 해당 작업에 대한 개별 알림이 전송되지 않습니다.\n6. 게시 작품을 비공개로 한 경우 또는 YouTube에서 동영상이 비공개 또는 삭제된 경우, 해당 작품은 작품 광장의 목록·랭킹에 표시되지 않게 됩니다. YouTube에서 동영상이 삭제된 것을 확인한 경우에는 개발자의 서버에서도 해당 작품의 기록을 삭제합니다(같은 동영상이 다시 게시되지 않도록 하기 위한 작품 ID만의 기록은 남깁니다). NIARIM 계정(NIARIM User ID)은 앱의 설정 또는 공식 사이트의 개인정보처리방침에서 여는 삭제 페이지에서, Google 계정으로 본인 확인을 한 뒤 사용자가 직접 삭제할 수 있습니다. 삭제하면 해당 계정에 연결된 작품 광장의 게시물·팔로우·북마크·추천·차단·신고, 오팔의 잔액·이력·혜택, 알림과 단말기 토큰, 로그인 세션 등을 순차적으로 삭제하며, 되돌릴 수 없습니다. 삭제 후에는 다음만 보관합니다: 이전 로그인을 거부하기 위한 Google 계정 식별자의 해시값(2시간), 절차의 완료를 확인하기 위한 개인을 식별하지 않는 코드(24시간), 광고 보상의 중복 지급을 막기 위해 개인을 식별하는 정보를 제거한 수신 기록(기존 유효 기간까지), 삭제한 작품이 다시 표시되지 않도록 하기 위한 작품 ID만의 기록. 장애 시 보관한 데이터는 7일 이내, 서버의 기록(로그)은 1개월 이내에 자동으로 삭제됩니다. 기기 안의 작품, YouTube의 동영상, Google Play의 정기 결제는 이 삭제의 대상이 아니므로 각각의 장소에서 관리·해지해 주십시오. 그 밖의 기록 삭제를 원하시는 경우에는 제9조의 창구로 연락해 주십시오.\n7. 개발자는 앞의 각 항의 정보를 보호하기 위해 서버와의 통신을 암호화하고, 서버의 정보를 취급할 수 있는 사람과 권한을 필요한 범위로 한정합니다.\n8. 본 조의 기능을 이용하지 않는 경우, 본 조에 따른 정보 취급은 발생하지 않습니다(제2조의 원칙대로 개발자의 서버로 전송되지 않습니다. 다만 공식 사이트의 문의 양식으로 보낸 문의와 support@<span class="mail-domain">miranima-studio.com</span>으로 직접 보낸 이메일은 제9조 제4항과 같이 개발자의 서버에 저장합니다).',
+        '1. 본 앱은 사용자가 스스로의 의사로 Google 계정으로 로그인하여 “작품 광장” 기능(이용약관 제12조), 오팔(로그인 보너스·미션·혜택 교환) 또는 프리미엄 구매 확인을 이용하는 경우에 한하여, 다음 정보를 개발자의 서버에서 관리합니다.\n·게시 작품을 식별·표시하기 위한 정보(YouTube 동영상 ID, 제목, 통계 정보, 게시 일시, 태그 등)\n·로그인한 사용자에게 발급되는 NIARIM User ID(Google 계정과는 별도로 본 앱 내부에서 발급하는 식별자)\n·로그인 상태를 유지하기 위한 세션 기록(세션 토큰의 SHA-256 해시값, 발급 일시, 최종 이용 일시, 만료 일시. 세션은 발급 또는 연장 후 365일이 지나면 만료되며, 앱 이용에 따라 연장됩니다. 세션 토큰 자체는 서버에 저장하지 않습니다. 로그아웃하거나 계정을 삭제하면 세션을 무효화하고 삭제합니다)\n·연동한 YouTube 채널의 공개 정보(채널명, 채널 아이콘의 이미지 URL). 이는 게시자명·아이콘 표시에 사용하기 위해 개발자의 서버에 복제하여 보관합니다\n·신고 기능을 이용한 경우의 신고 내용 및 신고자의 NIARIM User ID\n·약관을 위반한 게시물에 대한 조치 기록(비공개로 한 작품 수, 게시 정지 상태)\n·차단한 상대방의 NIARIM User ID\n·팔로우한 상대방의 NIARIM User ID 및 팔로잉 수·팔로워 수\n·북마크한 작품의 ID 및 북마크한 일시\n·추천한 작품의 ID 및 추천한 일시\n·작품에 부여된 태그(제4항 참조)\n·푸시 알림을 활성화한 경우의 단말기 토큰(알림의 수신처를 특정하기 위한 식별자. 알림 전송에만 사용합니다)\n·프리미엄 구매를 확인하기 위한 정보(구매한 상품의 ID, Google Play가 발급하는 구매 토큰의 SHA-256 해시값, 확인 결과와 만료일)\n·오팔 잔액과 증감 내역, 로그인 보너스·미션의 달성과 수령 기록, 혜택 교환 기록\n·보상형 광고를 끝까지 시청했음을 확인한 기록(Google AdMob이 보내는 보상 확인의 거래 ID·보상량·일시)\n·보상형 광고의 국가별 단가를 판단하기 위해, 송신원 IP 주소에서 도출한 국가 코드(ISO)만을 보상 수신 기록에 저장합니다. IP 주소 자체는 저장하지 않습니다\n2. 게시된 동영상 파일 자체는 YouTube상에 저장되며, 개발자의 서버에는 저장되지 않습니다.\n3. 전 2항의 정보는 본 조 기능의 제공(로그인 상태 유지, 작품 목록 표시·랭킹·검색, 신고 대응, 게시 상한 관리, 팔로우·북마크·추천의 반영, 알림 전송, 프리미엄 구매 확인, 오팔의 지급·교환과 부정한 지급 방지 등) 목적 범위 내에서만 이용합니다. 개발자는 이러한 정보를 광고 배포 목적으로 제3자에게 제공하지 않습니다.\n4. 태그는 게시자 이외의 사용자도 추가·삭제할 수 있습니다(게시자는 자신의 작품의 태그를 잠가 편집을 금지할 수 있습니다). 태그는 작품 광장에서 공개되며, 누가 부여했는지는 표시되지 않습니다.\n5. 팔로잉 목록, 팔로워 목록, 북마크한 작품 목록은 본인만 볼 수 있습니다. 다른 사용자에게는 팔로잉 수와 팔로워 수만 표시합니다. 팔로우, 북마크 또는 추천을 해도 상대방에게 해당 작업에 대한 개별 알림이 전송되지 않습니다.\n6. YouTube에서 일부 공개인 작품도 랭킹 대상입니다. 게시 작품을 비공개로 한 경우 또는 YouTube에서 동영상이 비공개 또는 삭제된 경우, 해당 작품은 작품 광장의 목록·랭킹에 표시되지 않게 됩니다. YouTube에서 동영상이 삭제된 것을 확인한 경우에는 개발자의 서버에서도 해당 작품의 기록을 삭제합니다(같은 동영상이 다시 게시되지 않도록 하기 위한 작품 ID만의 기록은 남깁니다). NIARIM 계정(NIARIM User ID)은 앱의 설정 또는 공식 사이트의 개인정보처리방침에서 여는 삭제 페이지에서, Google 계정으로 본인 확인을 한 뒤 사용자가 직접 삭제할 수 있습니다. 삭제하면 해당 계정에 연결된 작품 광장의 게시물·팔로우·북마크·추천·차단·신고, 오팔의 잔액·이력·혜택, 알림과 단말기 토큰, 로그인 세션 등을 순차적으로 삭제하며, 되돌릴 수 없습니다. 삭제 후에는 다음만 보관합니다: 이전 로그인을 거부하기 위한 Google 계정 식별자의 해시값(2시간), 절차의 완료를 확인하기 위한 개인을 식별하지 않는 코드(24시간), 광고 보상의 중복 지급을 막기 위해 개인을 식별하는 정보를 제거한 수신 기록(기존 유효 기간까지), 삭제한 작품이 다시 표시되지 않도록 하기 위한 작품 ID만의 기록. 장애 시 보관한 데이터는 7일 이내, 서버의 기록(로그)은 1개월 이내에 자동으로 삭제됩니다. 기기 안의 작품, YouTube의 동영상, Google Play의 정기 결제는 이 삭제의 대상이 아니므로 각각의 장소에서 관리·해지해 주십시오. 그 밖의 기록 삭제를 원하시는 경우에는 제9조의 창구로 연락해 주십시오.\n7. 개발자는 앞의 각 항의 정보를 보호하기 위해 서버와의 통신을 암호화하고, 서버의 정보를 취급할 수 있는 사람과 권한을 필요한 범위로 한정합니다.\n8. 본 조의 기능을 이용하지 않는 경우, 본 조에 따른 정보 취급은 발생하지 않습니다(제2조의 원칙대로 개발자의 서버로 전송되지 않습니다. 다만 공식 사이트의 문의 양식으로 보낸 문의와 support@<span class="mail-domain">miranima-studio.com</span>으로 직접 보낸 이메일은 제9조 제4항과 같이 개발자의 서버에 저장합니다).',
       "legal.privacy.art8.body":
         "개발자는 법령 개정, 본 앱 내용의 변경 기타 필요하다고 판단한 경우, 본 방침을 변경할 수 있습니다. 본 방침을 변경하는 경우, 변경 내용 및 효력 발생일을 본 앱 내 기타 적절한 방법으로 사전에 고지합니다.",
       "legal.privacy.art9.body.html":
@@ -12608,7 +12604,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "Aide",
       "nav.download": "Télécharger",
       "footer.privacy": "Politique de confidentialité",
-      "legal.updated": "Dernière mise à jour : 8 décembre 2026",
+      "legal.updated": "Dernière mise à jour : 12 décembre 2026",
       "legal.notice.privacy":
         "Les articles 1 à 9 sont identiques à la politique de confidentialité officielle de l’application NIARIM. Le traitement de l’information par ce site est décrit dans la dernière section.",
       "legal.privacy.art1.title": "Article 1 (Objet de la présente Politique)",
@@ -12645,7 +12641,7 @@ export const PAGE_TRANSLATIONS = {
       "legal.privacy.art6.body":
         "Les fournisseurs des services suivants utilisés par l’Application sont des entreprises établies hors du Japon, et les informations peuvent être traitées sur des serveurs situés hors du Japon.\n・Google LLC (États-Unis) : Google AdMob, Google Play Billing, connexion avec un compte Google, YouTube, Firebase Cloud Messaging\n・Amazon Web Services, Inc. (États-Unis) : exploitation des serveurs du développeur (les serveurs se trouvent dans la région de Tokyo, au Japon)\n・GitHub, Inc. (États-Unis) : téléchargement de polices supplémentaires\n・Meta Platforms, Inc. (États-Unis) : le contenu d’un signalement et les informations publiques de l’œuvre signalée (titre, description, tags, miniature et nom de l’auteur) peuvent être envoyés à Muse pour aider à l’examiner (aucune information permettant d’identifier l’auteur du signalement n’est envoyée)\n・Resend, Inc. (États-Unis) : envoi des e-mails d’alerte de signalement (contenu du signalement et informations publiques de l’œuvre) et envoi des demandes de contact et des réponses à ces demandes\n・Cloudflare, Inc. (États-Unis) : diffusion du site officiel et du formulaire de contact\nLe régime de protection des informations personnelles des États-Unis peut être consulté dans l’« Enquête sur les régimes de protection des informations personnelles à l’étranger » publiée par la Commission japonaise de protection des informations personnelles. Chaque fournisseur traite les informations conformément à sa propre politique de confidentialité.",
       "legal.privacy.art7.body":
-        '1. Uniquement lorsqu’un utilisateur choisit, de sa propre initiative, de se connecter avec un compte Google et d’utiliser la fonction « Place des œuvres » (article 12 des Conditions d’utilisation), les opales (bonus de connexion, missions et échanges contre des avantages) ou la vérification des achats premium, le développeur gère les informations suivantes sur ses serveurs :\n・Les informations nécessaires pour identifier et afficher une œuvre publiée (identifiant de la vidéo YouTube, titre, statistiques, date et heure de publication, tags, etc.)\n・Le NIARIM User ID émis pour un utilisateur connecté (un identifiant émis au sein de l’Application, distinct du compte Google)\n・Enregistrements de session permettant de vous maintenir connecté (le hachage SHA-256 du jeton de session, ainsi que les dates et heures d’émission, de dernière utilisation et d’expiration. Une session expire 365 jours après son émission ou sa prolongation, et elle est prolongée au fur et à mesure de votre utilisation de l’Application. Le jeton de session lui-même n’est pas conservé sur les serveurs. Les sessions sont révoquées et supprimées lorsque vous vous déconnectez ou supprimez votre compte)\n・Les informations publiques de la chaîne YouTube associée (nom de la chaîne et URL de l’image de l’icône de la chaîne). Elles sont copiées et conservées sur les serveurs du développeur afin d’afficher le nom et l’icône de l’auteur\n・Le contenu de tout signalement effectué au moyen de la fonction de signalement, ainsi que le NIARIM User ID de l’auteur du signalement\n・Historique des mesures prises contre les publications contraires aux Conditions (nombre d’œuvres masquées et suspension éventuelle de la publication)\n・Le NIARIM User ID de tout utilisateur que vous bloquez\n・Le NIARIM User ID de tout utilisateur que vous suivez, ainsi que vos nombres d’abonnements et d’abonnés\n・Les identifiants des œuvres que vous mettez en favori et la date et l’heure de chaque mise en favori\n・Les identifiants des œuvres que vous recommandez et la date et l’heure de chaque recommandation\n・Les tags attachés à une œuvre (voir le paragraphe 4)\n・Si vous activez les notifications push, le jeton de votre appareil (un identifiant permettant de déterminer la destination de la notification ; utilisé uniquement pour envoyer des notifications)\n・Les informations permettant de vérifier les achats premium (l’identifiant du produit acheté, l’empreinte SHA-256 du jeton d’achat émis par Google Play, ainsi que le résultat de la vérification et la date d’expiration)\n・Le solde d’opales et l’historique de ses variations, les enregistrements des bonus de connexion et des missions accomplies et réclamées, et les enregistrements des échanges contre des avantages\n・Les enregistrements confirmant qu’une publicité avec récompense a été regardée jusqu’au bout (l’identifiant de transaction, le montant de la récompense ainsi que la date et l’heure de la confirmation envoyée par Google AdMob)\n・Pour déterminer le tarif par pays des publicités avec récompense, seul le code pays (ISO) déduit de l’adresse IP d’origine est conservé dans l’enregistrement de réception de la récompense. L’adresse IP elle-même n’est pas conservée\n2. Le fichier vidéo lui-même est stocké sur YouTube, et non sur les serveurs du développeur.\n3. Les informations décrites aux deux paragraphes précédents ne sont utilisées que pour fournir les fonctions du présent article (maintien de votre connexion, affichage des listes, des classements et des résultats de recherche, traitement des signalements, gestion des limites de publication, prise en compte des abonnements, favoris et recommandations, envoi des notifications, vérification des achats premium, attribution et échange d’opales et prévention des attributions indues, etc.). Le développeur ne communique pas ces informations à des tiers à des fins publicitaires.\n4. Les tags peuvent être ajoutés ou supprimés par des utilisateurs autres que l’auteur (l’auteur peut verrouiller les tags de sa propre œuvre pour en interdire la modification). Les tags sont publics sur la Place des œuvres et l’identité de l’utilisateur ayant ajouté un tag n’est pas affichée.\n5. Vous seul pouvez consulter les listes des personnes que vous suivez, de vos abonnés et des œuvres que vous avez mises en favori. Les autres utilisateurs ne voient que le nombre d’abonnements et d’abonnés. Suivre une personne, mettre une œuvre en favori ou la recommander ne déclenche aucune notification individuelle à l’autre utilisateur concernant cette action.\n6. Si vous rendez privée une œuvre publiée, ou si sa vidéo est rendue privée ou supprimée sur YouTube, l’œuvre n’apparaîtra plus dans les listes ni les classements de la Place des œuvres. Si le développeur constate que la vidéo a été supprimée sur YouTube, il supprime également les enregistrements de cette œuvre de ses serveurs (un enregistrement contenant uniquement l’identifiant de l’œuvre est conservé afin que la même vidéo ne puisse pas être publiée à nouveau). Vous pouvez supprimer vous-même votre compte NIARIM (NIARIM User ID) sur la page de suppression, accessible depuis les réglages de l’application ou depuis la politique de confidentialité du site officiel, après avoir confirmé votre identité avec votre compte Google. La suppression du compte efface progressivement les publications de la Place des œuvres, les abonnements à d’autres utilisateurs, les favoris, les recommandations, les blocages et les signalements qui y sont liés, le solde, l’historique et les avantages en opales, ainsi que les notifications, les jetons d’appareil et les sessions de connexion, entre autres données ; elle est irréversible. Après la suppression, nous ne conservons que les éléments suivants : une empreinte (hash) de l’identifiant de votre compte Google pour refuser les anciennes connexions (2 heures), un code qui ne vous identifie pas pour confirmer la fin de la demande (24 heures), les reçus de récompenses publicitaires dont les informations d’identification ont été retirées, pour éviter les doubles récompenses (jusqu’à leur expiration prévue), et des enregistrements contenant uniquement les identifiants des œuvres supprimées afin qu’elles ne réapparaissent pas. Les données mises de côté lors d’incidents sont supprimées automatiquement sous 7 jours, et les journaux du serveur sous 1 mois. Les œuvres présentes sur votre appareil, les vidéos sur YouTube et les abonnements Google Play ne sont pas concernés par cette suppression ; gérez-les ou résiliez-les à l’endroit correspondant. Pour demander la suppression de tout autre enregistrement, veuillez nous contacter par le moyen décrit à l’article 9.\n7. Pour protéger les informations des paragraphes précédents, le développeur chiffre les communications avec ses serveurs et limite au nécessaire les personnes pouvant traiter les informations sur ses serveurs ainsi que leurs droits.\n8. Si un utilisateur n’utilise pas les fonctions du présent article, aucun traitement d’informations au titre du présent article n’a lieu. (Conformément au principe de l’article 2, rien n’est transmis aux serveurs du développeur. Toutefois, les messages envoyés au moyen du formulaire de contact du site officiel et les e-mails envoyés directement à support@<span class="mail-domain">miranima-studio.com</span> sont enregistrés sur les serveurs du développeur, comme indiqué à l’article 9, paragraphe 4.)',
+        '1. Uniquement lorsqu’un utilisateur choisit, de sa propre initiative, de se connecter avec un compte Google et d’utiliser la fonction « Place des œuvres » (article 12 des Conditions d’utilisation), les opales (bonus de connexion, missions et échanges contre des avantages) ou la vérification des achats premium, le développeur gère les informations suivantes sur ses serveurs :\n・Les informations nécessaires pour identifier et afficher une œuvre publiée (identifiant de la vidéo YouTube, titre, statistiques, date et heure de publication, tags, etc.)\n・Le NIARIM User ID émis pour un utilisateur connecté (un identifiant émis au sein de l’Application, distinct du compte Google)\n・Enregistrements de session permettant de vous maintenir connecté (le hachage SHA-256 du jeton de session, ainsi que les dates et heures d’émission, de dernière utilisation et d’expiration. Une session expire 365 jours après son émission ou sa prolongation, et elle est prolongée au fur et à mesure de votre utilisation de l’Application. Le jeton de session lui-même n’est pas conservé sur les serveurs. Les sessions sont révoquées et supprimées lorsque vous vous déconnectez ou supprimez votre compte)\n・Les informations publiques de la chaîne YouTube associée (nom de la chaîne et URL de l’image de l’icône de la chaîne). Elles sont copiées et conservées sur les serveurs du développeur afin d’afficher le nom et l’icône de l’auteur\n・Le contenu de tout signalement effectué au moyen de la fonction de signalement, ainsi que le NIARIM User ID de l’auteur du signalement\n・Historique des mesures prises contre les publications contraires aux Conditions (nombre d’œuvres masquées et suspension éventuelle de la publication)\n・Le NIARIM User ID de tout utilisateur que vous bloquez\n・Le NIARIM User ID de tout utilisateur que vous suivez, ainsi que vos nombres d’abonnements et d’abonnés\n・Les identifiants des œuvres que vous mettez en favori et la date et l’heure de chaque mise en favori\n・Les identifiants des œuvres que vous recommandez et la date et l’heure de chaque recommandation\n・Les tags attachés à une œuvre (voir le paragraphe 4)\n・Si vous activez les notifications push, le jeton de votre appareil (un identifiant permettant de déterminer la destination de la notification ; utilisé uniquement pour envoyer des notifications)\n・Les informations permettant de vérifier les achats premium (l’identifiant du produit acheté, l’empreinte SHA-256 du jeton d’achat émis par Google Play, ainsi que le résultat de la vérification et la date d’expiration)\n・Le solde d’opales et l’historique de ses variations, les enregistrements des bonus de connexion et des missions accomplies et réclamées, et les enregistrements des échanges contre des avantages\n・Les enregistrements confirmant qu’une publicité avec récompense a été regardée jusqu’au bout (l’identifiant de transaction, le montant de la récompense ainsi que la date et l’heure de la confirmation envoyée par Google AdMob)\n・Pour déterminer le tarif par pays des publicités avec récompense, seul le code pays (ISO) déduit de l’adresse IP d’origine est conservé dans l’enregistrement de réception de la récompense. L’adresse IP elle-même n’est pas conservée\n2. Le fichier vidéo lui-même est stocké sur YouTube, et non sur les serveurs du développeur.\n3. Les informations décrites aux deux paragraphes précédents ne sont utilisées que pour fournir les fonctions du présent article (maintien de votre connexion, affichage des listes, des classements et des résultats de recherche, traitement des signalements, gestion des limites de publication, prise en compte des abonnements, favoris et recommandations, envoi des notifications, vérification des achats premium, attribution et échange d’opales et prévention des attributions indues, etc.). Le développeur ne communique pas ces informations à des tiers à des fins publicitaires.\n4. Les tags peuvent être ajoutés ou supprimés par des utilisateurs autres que l’auteur (l’auteur peut verrouiller les tags de sa propre œuvre pour en interdire la modification). Les tags sont publics sur la Place des œuvres et l’identité de l’utilisateur ayant ajouté un tag n’est pas affichée.\n5. Vous seul pouvez consulter les listes des personnes que vous suivez, de vos abonnés et des œuvres que vous avez mises en favori. Les autres utilisateurs ne voient que le nombre d’abonnements et d’abonnés. Suivre une personne, mettre une œuvre en favori ou la recommander ne déclenche aucune notification individuelle à l’autre utilisateur concernant cette action.\n6. Les œuvres non répertoriées sur YouTube sont aussi incluses dans les classements. Si vous rendez privée une œuvre publiée, ou si sa vidéo est rendue privée ou supprimée sur YouTube, l’œuvre n’apparaîtra plus dans les listes ni les classements de la Place des œuvres. Si le développeur constate que la vidéo a été supprimée sur YouTube, il supprime également les enregistrements de cette œuvre de ses serveurs (un enregistrement contenant uniquement l’identifiant de l’œuvre est conservé afin que la même vidéo ne puisse pas être publiée à nouveau). Vous pouvez supprimer vous-même votre compte NIARIM (NIARIM User ID) sur la page de suppression, accessible depuis les réglages de l’application ou depuis la politique de confidentialité du site officiel, après avoir confirmé votre identité avec votre compte Google. La suppression du compte efface progressivement les publications de la Place des œuvres, les abonnements à d’autres utilisateurs, les favoris, les recommandations, les blocages et les signalements qui y sont liés, le solde, l’historique et les avantages en opales, ainsi que les notifications, les jetons d’appareil et les sessions de connexion, entre autres données ; elle est irréversible. Après la suppression, nous ne conservons que les éléments suivants : une empreinte (hash) de l’identifiant de votre compte Google pour refuser les anciennes connexions (2 heures), un code qui ne vous identifie pas pour confirmer la fin de la demande (24 heures), les reçus de récompenses publicitaires dont les informations d’identification ont été retirées, pour éviter les doubles récompenses (jusqu’à leur expiration prévue), et des enregistrements contenant uniquement les identifiants des œuvres supprimées afin qu’elles ne réapparaissent pas. Les données mises de côté lors d’incidents sont supprimées automatiquement sous 7 jours, et les journaux du serveur sous 1 mois. Les œuvres présentes sur votre appareil, les vidéos sur YouTube et les abonnements Google Play ne sont pas concernés par cette suppression ; gérez-les ou résiliez-les à l’endroit correspondant. Pour demander la suppression de tout autre enregistrement, veuillez nous contacter par le moyen décrit à l’article 9.\n7. Pour protéger les informations des paragraphes précédents, le développeur chiffre les communications avec ses serveurs et limite au nécessaire les personnes pouvant traiter les informations sur ses serveurs ainsi que leurs droits.\n8. Si un utilisateur n’utilise pas les fonctions du présent article, aucun traitement d’informations au titre du présent article n’a lieu. (Conformément au principe de l’article 2, rien n’est transmis aux serveurs du développeur. Toutefois, les messages envoyés au moyen du formulaire de contact du site officiel et les e-mails envoyés directement à support@<span class="mail-domain">miranima-studio.com</span> sont enregistrés sur les serveurs du développeur, comme indiqué à l’article 9, paragraphe 4.)',
       "legal.privacy.art8.body":
         "Le développeur peut modifier la présente Politique en cas de changement de la législation applicable, de modification du contenu de l’Application ou pour toute autre raison qu’il juge nécessaire. En cas de modification de la présente Politique, le développeur en communiquera au préalable le contenu et la date d’entrée en vigueur, dans l’Application ou par tout autre moyen approprié.",
       "legal.privacy.art9.body.html":
@@ -12691,7 +12687,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "Ayuda",
       "nav.download": "Descargar",
       "footer.privacy": "Política de privacidad",
-      "legal.updated": "Última actualización: 8 de diciembre de 2026",
+      "legal.updated": "Última actualización: 12 de diciembre de 2026",
       "legal.notice.privacy":
         "Los artículos 1 a 9 son los mismos que la política de privacidad oficial dentro de la app NIARIM. El tratamiento de la información en este sitio se describe en la última sección.",
       "legal.privacy.art1.title": "Artículo 1 (Finalidad de esta Política)",
@@ -12728,7 +12724,7 @@ export const PAGE_TRANSLATIONS = {
       "legal.privacy.art6.body":
         "Los proveedores de los siguientes servicios que utiliza la Aplicación son empresas situadas fuera de Japón, y la información puede tratarse en servidores situados fuera de Japón.\n・Google LLC (Estados Unidos): Google AdMob, Google Play Billing, inicio de sesión con una cuenta de Google, YouTube, Firebase Cloud Messaging\n・Amazon Web Services, Inc. (Estados Unidos): funcionamiento de los servidores del desarrollador (los servidores se encuentran en la región de Tokio, Japón)\n・GitHub, Inc. (Estados Unidos): descarga de fuentes adicionales\n・Meta Platforms, Inc. (Estados Unidos): el contenido de una denuncia y la información pública de la obra denunciada (título, descripción, etiquetas, miniatura y nombre del autor) pueden enviarse a Muse para ayudar a revisarla (no se envía información que identifique al denunciante)\n・Resend, Inc. (Estados Unidos): envío de los correos de aviso de denuncias (el contenido de la denuncia y la información pública de la obra) y envío de consultas y de respuestas a las consultas\n・Cloudflare, Inc. (Estados Unidos): distribución del sitio web oficial y del formulario de contacto\nEl sistema de protección de la información personal de Estados Unidos puede consultarse en el «Estudio sobre los sistemas de protección de la información personal en países extranjeros» que publica la Comisión de Protección de la Información Personal de Japón. Cada proveedor trata la información conforme a su propia política de privacidad.",
       "legal.privacy.art7.body":
-        '1. Únicamente cuando un usuario decide, por su propia voluntad, iniciar sesión con una cuenta de Google y utilizar la función «Plaza de Obras» (artículo 12 de los Términos de Servicio), los ópalos (bonos de acceso, misiones y canjes por recompensas) o la verificación de compras premium, el desarrollador gestiona la siguiente información en sus servidores:\n・Información necesaria para identificar y mostrar una obra publicada (ID del vídeo de YouTube, título, estadísticas, fecha y hora de publicación, etiquetas, etc.)\n・El NIARIM User ID emitido para un usuario que ha iniciado sesión (un identificador emitido dentro de la Aplicación, distinto de la cuenta de Google)\n・Registros de sesión para mantener su sesión iniciada (el hash SHA-256 del token de sesión, y las fechas y horas de emisión, último uso y caducidad. La sesión caduca a los 365 días de su emisión o prórroga, y se prorroga con el uso de la Aplicación. El token de sesión en sí no se guarda en los servidores. Las sesiones se revocan y eliminan al cerrar sesión o eliminar su cuenta)\n・Información pública del canal de YouTube vinculado (nombre del canal y URL de la imagen del icono del canal). Se copia y conserva en los servidores del desarrollador para mostrar el nombre y el icono del autor\n・El contenido de cualquier denuncia enviada mediante la función de denuncia y el NIARIM User ID del denunciante\n・Registros de las medidas tomadas ante publicaciones que infringen los Términos (número de obras ocultadas y si la publicación está suspendida)\n・El NIARIM User ID de cualquier usuario que usted bloquee\n・El NIARIM User ID de cualquier usuario que usted siga, así como su número de seguidos y de seguidores\n・Los ID de las obras que usted marca y la fecha y hora de cada marcador\n・Los ID de las obras que usted recomienda y la fecha y hora de cada recomendación\n・Las etiquetas asociadas a una obra (véase el apartado 4)\n・Si usted activa las notificaciones push, el token de su dispositivo (un identificador para determinar el destino de la notificación; se utiliza únicamente para enviar notificaciones)\n・La información para verificar las compras premium (el ID del producto comprado, el hash SHA-256 del token de compra emitido por Google Play, y el resultado de la verificación y la fecha de caducidad)\n・El saldo de ópalos y el historial de sus aumentos y disminuciones, los registros de bonos de acceso y de misiones logradas y reclamadas, y los registros de canjes por recompensas\n・Los registros que confirman que se ha visto un anuncio con recompensa hasta el final (el ID de transacción, la cantidad de la recompensa y la fecha y hora de la confirmación enviada por Google AdMob)\n・Para determinar la tarifa por país de los anuncios con recompensa, solo se guarda en el registro de recepción de la recompensa el código de país (ISO) derivado de la dirección IP de origen. La dirección IP en sí no se guarda\n2. El archivo de vídeo en sí se almacena en YouTube, no en los servidores del desarrollador.\n3. La información descrita en los dos apartados anteriores se utiliza únicamente para prestar las funciones de este artículo (mantener su sesión iniciada, mostrar listados, clasificaciones y resultados de búsqueda, atender denuncias, gestionar los límites de publicación, reflejar seguimientos, marcadores y recomendaciones, enviar notificaciones, verificar compras premium, otorgar y canjear ópalos y evitar otorgamientos indebidos, etc.). El desarrollador no facilita esta información a terceros con fines publicitarios.\n4. Las etiquetas pueden ser añadidas o eliminadas por usuarios distintos del autor (el autor puede bloquear las etiquetas de su propia obra para impedir su edición). Las etiquetas son públicas en la Plaza de Obras y no se muestra qué usuario añadió cada una.\n5. Solo usted puede ver las listas de usuarios a los que sigue, de sus seguidores y de las obras que ha marcado. Los demás usuarios solo ven las cifras de seguidos y seguidores. Seguir, marcar o recomendar no envía al otro usuario una notificación individual sobre esa acción.\n6. Si usted hace privada una obra publicada, o si su vídeo se hace privado o se elimina en YouTube, esa obra dejará de aparecer en los listados y clasificaciones de la Plaza de Obras. Si el desarrollador confirma que el vídeo se ha eliminado en YouTube, los registros de esa obra también se eliminan de los servidores del desarrollador (se conserva un registro que solo contiene el ID de la obra para que el mismo vídeo no pueda volver a publicarse). Puede eliminar personalmente su cuenta de NIARIM (NIARIM User ID) en la página de eliminación, que se abre desde los ajustes de la aplicación o desde la política de privacidad del sitio web oficial, tras verificar su identidad con su cuenta de Google. Al eliminar la cuenta se borran progresivamente las publicaciones de la Plaza de Obras, los seguimientos, las obras marcadas, las recomendaciones, los bloqueos y las denuncias vinculados a ella, el saldo, el historial y las ventajas de ópalos, y las notificaciones, los tokens del dispositivo y las sesiones de inicio de sesión, entre otros datos; no se puede deshacer. Tras la eliminación, el desarrollador solo conserva lo siguiente: un hash del identificador de su cuenta de Google para rechazar inicios de sesión antiguos (2 horas), un código que no permite su identificación para confirmar que la solicitud se completó (24 horas), los registros de recepción de recompensas por anuncios sin datos que permitan su identificación, para evitar recompensas duplicadas (hasta su caducidad actual), y registros que solo contienen los ID de las obras eliminadas para que no vuelvan a aparecer. Los datos apartados durante incidencias se borran automáticamente en un plazo de 7 días, y los registros del servidor en un plazo de 1 mes. Las obras de su dispositivo, los vídeos de YouTube y las suscripciones de Google Play no se incluyen en esta eliminación; gestiónelos o cancélelos en cada lugar. Para solicitar la eliminación de cualquier otro registro, póngase en contacto con nosotros por la vía descrita en el artículo 9.\n7. Para proteger la información de los apartados anteriores, el desarrollador cifra las comunicaciones con sus servidores y limita a lo necesario quién puede tratar la información en sus servidores y con qué permisos.\n8. Si un usuario no utiliza las funciones de este artículo, no se produce ningún tratamiento de información conforme a este artículo. (Conforme al principio del artículo 2, no se transmite nada a los servidores del desarrollador. No obstante, las consultas enviadas mediante el formulario de contacto del sitio web oficial y los correos enviados directamente a support@<span class="mail-domain">miranima-studio.com</span> se guardan en los servidores del desarrollador según lo indicado en el artículo 9, apartado 4.)',
+        '1. Únicamente cuando un usuario decide, por su propia voluntad, iniciar sesión con una cuenta de Google y utilizar la función «Plaza de Obras» (artículo 12 de los Términos de Servicio), los ópalos (bonos de acceso, misiones y canjes por recompensas) o la verificación de compras premium, el desarrollador gestiona la siguiente información en sus servidores:\n・Información necesaria para identificar y mostrar una obra publicada (ID del vídeo de YouTube, título, estadísticas, fecha y hora de publicación, etiquetas, etc.)\n・El NIARIM User ID emitido para un usuario que ha iniciado sesión (un identificador emitido dentro de la Aplicación, distinto de la cuenta de Google)\n・Registros de sesión para mantener su sesión iniciada (el hash SHA-256 del token de sesión, y las fechas y horas de emisión, último uso y caducidad. La sesión caduca a los 365 días de su emisión o prórroga, y se prorroga con el uso de la Aplicación. El token de sesión en sí no se guarda en los servidores. Las sesiones se revocan y eliminan al cerrar sesión o eliminar su cuenta)\n・Información pública del canal de YouTube vinculado (nombre del canal y URL de la imagen del icono del canal). Se copia y conserva en los servidores del desarrollador para mostrar el nombre y el icono del autor\n・El contenido de cualquier denuncia enviada mediante la función de denuncia y el NIARIM User ID del denunciante\n・Registros de las medidas tomadas ante publicaciones que infringen los Términos (número de obras ocultadas y si la publicación está suspendida)\n・El NIARIM User ID de cualquier usuario que usted bloquee\n・El NIARIM User ID de cualquier usuario que usted siga, así como su número de seguidos y de seguidores\n・Los ID de las obras que usted marca y la fecha y hora de cada marcador\n・Los ID de las obras que usted recomienda y la fecha y hora de cada recomendación\n・Las etiquetas asociadas a una obra (véase el apartado 4)\n・Si usted activa las notificaciones push, el token de su dispositivo (un identificador para determinar el destino de la notificación; se utiliza únicamente para enviar notificaciones)\n・La información para verificar las compras premium (el ID del producto comprado, el hash SHA-256 del token de compra emitido por Google Play, y el resultado de la verificación y la fecha de caducidad)\n・El saldo de ópalos y el historial de sus aumentos y disminuciones, los registros de bonos de acceso y de misiones logradas y reclamadas, y los registros de canjes por recompensas\n・Los registros que confirman que se ha visto un anuncio con recompensa hasta el final (el ID de transacción, la cantidad de la recompensa y la fecha y hora de la confirmación enviada por Google AdMob)\n・Para determinar la tarifa por país de los anuncios con recompensa, solo se guarda en el registro de recepción de la recompensa el código de país (ISO) derivado de la dirección IP de origen. La dirección IP en sí no se guarda\n2. El archivo de vídeo en sí se almacena en YouTube, no en los servidores del desarrollador.\n3. La información descrita en los dos apartados anteriores se utiliza únicamente para prestar las funciones de este artículo (mantener su sesión iniciada, mostrar listados, clasificaciones y resultados de búsqueda, atender denuncias, gestionar los límites de publicación, reflejar seguimientos, marcadores y recomendaciones, enviar notificaciones, verificar compras premium, otorgar y canjear ópalos y evitar otorgamientos indebidos, etc.). El desarrollador no facilita esta información a terceros con fines publicitarios.\n4. Las etiquetas pueden ser añadidas o eliminadas por usuarios distintos del autor (el autor puede bloquear las etiquetas de su propia obra para impedir su edición). Las etiquetas son públicas en la Plaza de Obras y no se muestra qué usuario añadió cada una.\n5. Solo usted puede ver las listas de usuarios a los que sigue, de sus seguidores y de las obras que ha marcado. Los demás usuarios solo ven las cifras de seguidos y seguidores. Seguir, marcar o recomendar no envía al otro usuario una notificación individual sobre esa acción.\n6. Las obras no listadas en YouTube también entran en las clasificaciones. Si usted hace privada una obra publicada, o si su vídeo se hace privado o se elimina en YouTube, esa obra dejará de aparecer en los listados y clasificaciones de la Plaza de Obras. Si el desarrollador confirma que el vídeo se ha eliminado en YouTube, los registros de esa obra también se eliminan de los servidores del desarrollador (se conserva un registro que solo contiene el ID de la obra para que el mismo vídeo no pueda volver a publicarse). Puede eliminar personalmente su cuenta de NIARIM (NIARIM User ID) en la página de eliminación, que se abre desde los ajustes de la aplicación o desde la política de privacidad del sitio web oficial, tras verificar su identidad con su cuenta de Google. Al eliminar la cuenta se borran progresivamente las publicaciones de la Plaza de Obras, los seguimientos, las obras marcadas, las recomendaciones, los bloqueos y las denuncias vinculados a ella, el saldo, el historial y las ventajas de ópalos, y las notificaciones, los tokens del dispositivo y las sesiones de inicio de sesión, entre otros datos; no se puede deshacer. Tras la eliminación, el desarrollador solo conserva lo siguiente: un hash del identificador de su cuenta de Google para rechazar inicios de sesión antiguos (2 horas), un código que no permite su identificación para confirmar que la solicitud se completó (24 horas), los registros de recepción de recompensas por anuncios sin datos que permitan su identificación, para evitar recompensas duplicadas (hasta su caducidad actual), y registros que solo contienen los ID de las obras eliminadas para que no vuelvan a aparecer. Los datos apartados durante incidencias se borran automáticamente en un plazo de 7 días, y los registros del servidor en un plazo de 1 mes. Las obras de su dispositivo, los vídeos de YouTube y las suscripciones de Google Play no se incluyen en esta eliminación; gestiónelos o cancélelos en cada lugar. Para solicitar la eliminación de cualquier otro registro, póngase en contacto con nosotros por la vía descrita en el artículo 9.\n7. Para proteger la información de los apartados anteriores, el desarrollador cifra las comunicaciones con sus servidores y limita a lo necesario quién puede tratar la información en sus servidores y con qué permisos.\n8. Si un usuario no utiliza las funciones de este artículo, no se produce ningún tratamiento de información conforme a este artículo. (Conforme al principio del artículo 2, no se transmite nada a los servidores del desarrollador. No obstante, las consultas enviadas mediante el formulario de contacto del sitio web oficial y los correos enviados directamente a support@<span class="mail-domain">miranima-studio.com</span> se guardan en los servidores del desarrollador según lo indicado en el artículo 9, apartado 4.)',
       "legal.privacy.art8.body":
         "El desarrollador podrá modificar esta Política en caso de cambios en la legislación aplicable, cambios en el contenido de la Aplicación u otras circunstancias que considere necesarias. Al modificar esta Política, el desarrollador comunicará con antelación el contenido de la modificación y su fecha de entrada en vigor, dentro de la Aplicación o por otros medios adecuados.",
       "legal.privacy.art9.body.html":
@@ -12774,7 +12770,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "サポート",
       "nav.download": "ダウンロード",
       "footer.terms": "利用規約",
-      "legal.updated": "最終更新日：2026年12月8日",
+      "legal.updated": "最終更新日：2026年12月12日",
       "legal.notice.terms":
         "本文はNIARIMアプリの正式な利用規約と共通の内容です（フォント・OSSライセンス等の記載を除く）。",
       "legal.terms.art1.title": "第1条（適用）",
@@ -12816,7 +12812,7 @@ export const PAGE_TRANSLATIONS = {
       "legal.terms.art11.body":
         "1. 開発者は、法令の改正、本アプリの内容の変更その他必要と判断した場合、本規約を変更することがあります。\n2. 本規約を変更する場合、変更内容および効力発生日を、本アプリ内その他適切な方法により、事前に周知します。\n3. 変更後の本規約は、法令上認められる範囲において、前項の効力発生日から適用されます。",
       "legal.terms.art12.body":
-        '1. 本アプリは、ユーザーが作成したアニメーション作品を、ユーザー自身のGoogleアカウントを通じてYouTubeへ投稿し、「作品広場」上で公開・閲覧できる機能（以下「本コミュニティ機能」といいます。）を任意で提供します。作品の閲覧・作成自体は、本コミュニティ機能を利用しなくても行えます。\n2. 投稿された動画ファイル本体はYouTube上に保存され、開発者のサーバーには保存されません。一方、投稿作品の識別・表示に必要な情報（YouTube動画ID、タイトル、統計情報、通報情報等）、および投稿・通報・ブロック機能の利用にあたり発行されるNIARIM User ID（Googleアカウントとは別に本アプリ内部で発行する識別子）は、開発者のサーバーで管理します。\n3. 本コミュニティ機能のうち、作品の投稿、通報およびユーザーのブロックには、Googleアカウントによるログインが必要です。\n4. 投稿できる作品数には1日あたりの上限があります。（無料会員・プレミアム会員で上限が異なります。）当該上限は、運営上の都合により変更されることがあります。\n5. ユーザーは、他のユーザーが投稿した作品のうち、法令もしくは公序良俗に違反する、または第3条各号に該当するおそれがあると考えるものについて、本アプリ内の通報機能を通じて開発者に報告できます。開発者は、通報の内容を確認のうえ、合理的な理由に基づき当該作品の一覧からの非表示その他の必要な措置を講じることがあります。虚偽の通報または通報機能の濫用は禁止します。通報が重なった作品または重大な違反のおそれがある作品は、確認が終わるまで一時的に非表示にすることがあります。開発者は、本規約に反する投稿を繰り返したユーザーについて、作品広場への投稿を停止することがあります。これらの措置への異議は、お問い合わせフォームまたはメール（support@<span class="mail-domain">miranima-studio.com</span>）で受け付けます。\n6. ユーザーが投稿を非公開にした場合、または本アプリにおけるGoogleアカウント連携を解除した場合でも、当該投稿に対応するYouTube動画は削除されません。YouTube上の動画の削除等は、ユーザーがYouTube上で行うものとします。また、YouTube側で動画が非公開または削除された場合、当該作品は作品広場上でも表示されなくなります。\n7. 本コミュニティ機能の利用にあたっては、本規約に加えて<a href=\"https://www.youtube.com/t/terms\">YouTubeの利用規約</a>および<a href=\"https://www.youtube.com/howyoutubeworks/policies/community-guidelines/\">コミュニティガイドライン</a>が適用されます。\n8. ユーザーは、他のユーザーをフォローし、他のユーザーの作品をブックマークまたはおすすめできます。フォロー中のユーザー、フォロワー、ブックマークした作品の一覧は、本人だけが閲覧できます。他のユーザーには、フォロー数とフォロワー数だけを表示します。フォロー、ブックマークまたはおすすめを行っても、相手にその操作を知らせる個別通知は送信されません。\n9. 作品に付けるタグは、投稿者以外のユーザーも追加・削除できます。投稿者は、自分の作品のタグをロックして他のユーザーによる編集を禁止できます。ユーザーは、他人を誹謗中傷するタグ、作品の内容と無関係なタグその他不適切なタグを付けてはなりません。開発者は、不適切なタグを削除することがあります。\n10. 開発者は、本人の作品の投稿・公開やミッション達成などに関する通知を、本アプリ内の通知一覧に表示します。端末の通知が許可されている場合は、プッシュ通知が送信されることがあります。プッシュ通知は本アプリまたは端末の設定から無効にできます。\n11. ユーザーは、本コミュニティ機能を、他のユーザーへの嫌がらせ、宣伝・勧誘、その他本来の目的（作品の公開と閲覧）から外れる目的で利用してはなりません。 ミュートは自分の表示だけに反映されます。ブロックすると、作品広場にログイン中の双方に相手の投稿が表示されなくなります。どちらの操作でも相手に通知は送られません。',
+        '1. 本アプリは、ユーザーが作成したアニメーション作品を、ユーザー自身のGoogleアカウントを通じてYouTubeへ投稿し、「作品広場」上で公開・閲覧できる機能（以下「本コミュニティ機能」といいます。）を任意で提供します。作品の閲覧・作成自体は、本コミュニティ機能を利用しなくても行えます。\n2. 投稿された動画ファイル本体はYouTube上に保存され、開発者のサーバーには保存されません。一方、投稿作品の識別・表示に必要な情報（YouTube動画ID、タイトル、統計情報、通報情報等）、および投稿・通報・ブロック機能の利用にあたり発行されるNIARIM User ID（Googleアカウントとは別に本アプリ内部で発行する識別子）は、開発者のサーバーで管理します。\n3. 本コミュニティ機能のうち、作品の投稿、通報およびユーザーのブロックには、Googleアカウントによるログインが必要です。\n4. 投稿できる作品数には1日あたりの上限があります。（無料会員・プレミアム会員で上限が異なります。）当該上限は、運営上の都合により変更されることがあります。\n5. ユーザーは、他のユーザーが投稿した作品のうち、法令もしくは公序良俗に違反する、または第3条各号に該当するおそれがあると考えるものについて、本アプリ内の通報機能を通じて開発者に報告できます。開発者は、通報の内容を確認のうえ、合理的な理由に基づき当該作品の一覧からの非表示その他の必要な措置を講じることがあります。虚偽の通報または通報機能の濫用は禁止します。通報が重なった作品または重大な違反のおそれがある作品は、確認が終わるまで一時的に非表示にすることがあります。開発者は、本規約に反する投稿を繰り返したユーザーについて、作品広場への投稿を停止することがあります。これらの措置への異議は、お問い合わせフォームまたはメール（support@<span class="mail-domain">miranima-studio.com</span>）で受け付けます。\n6. ユーザーが投稿を非公開にした場合、または本アプリにおけるGoogleアカウント連携を解除した場合でも、当該投稿に対応するYouTube動画は削除されません。YouTube上の動画の削除等は、ユーザーがYouTube上で行うものとします。また、YouTube側で動画が非公開または削除された場合、当該作品は作品広場上でも表示されなくなります。YouTubeで限定公開の作品は、作品広場に表示され、ランキングの対象にもなります。\n7. 本コミュニティ機能の利用にあたっては、本規約に加えて<a href="https://www.youtube.com/t/terms">YouTubeの利用規約</a>および<a href="https://www.youtube.com/howyoutubeworks/policies/community-guidelines/">コミュニティガイドライン</a>が適用されます。\n8. ユーザーは、他のユーザーをフォローし、他のユーザーの作品をブックマークまたはおすすめできます。フォロー中のユーザー、フォロワー、ブックマークした作品の一覧は、本人だけが閲覧できます。他のユーザーには、フォロー数とフォロワー数だけを表示します。フォロー、ブックマークまたはおすすめを行っても、相手にその操作を知らせる個別通知は送信されません。\n9. 作品に付けるタグは、投稿者以外のユーザーも追加・削除できます。投稿者は、自分の作品のタグをロックして他のユーザーによる編集を禁止できます。ユーザーは、他人を誹謗中傷するタグ、作品の内容と無関係なタグその他不適切なタグを付けてはなりません。開発者は、不適切なタグを削除することがあります。\n10. 開発者は、本人の作品の投稿・公開やミッション達成などに関する通知を、本アプリ内の通知一覧に表示します。端末の通知が許可されている場合は、プッシュ通知が送信されることがあります。プッシュ通知は本アプリまたは端末の設定から無効にできます。\n11. ユーザーは、本コミュニティ機能を、他のユーザーへの嫌がらせ、宣伝・勧誘、その他本来の目的（作品の公開と閲覧）から外れる目的で利用してはなりません。 ミュートは自分の表示だけに反映されます。ブロックすると、作品広場にログイン中の双方に相手の投稿が表示されなくなります。どちらの操作でも相手に通知は送られません。',
       "legal.terms.art13.body":
         "1. 本規約の解釈にあたっては、日本法を準拠法とします。\n2. 本アプリに関して紛争が生じた場合には、訴額に応じて開発者の所在地を管轄する地方裁判所または簡易裁判所を第一審の専属的合意管轄裁判所とします。",
       "legal.terms.contact.body.html":
@@ -12857,7 +12853,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "Support",
       "nav.download": "Download",
       "footer.terms": "Terms of Service",
-      "legal.updated": "Last updated: December 8, 2026",
+      "legal.updated": "Last updated: December 12, 2026",
       "legal.notice.terms":
         "This text is shared with the official Terms of Service inside the NIARIM app (excluding font/OSS license credits).",
       "legal.terms.art1.title": "Article 1 (Application)",
@@ -12902,7 +12898,7 @@ export const PAGE_TRANSLATIONS = {
       "legal.terms.art11.body":
         "1. The developer may amend these Terms in the event of a change in applicable laws, a change in the content of the App, or other circumstances the developer deems necessary.\n2. When amending these Terms, the developer will give advance notice of the content of the amendment and its effective date, within the App or by other appropriate means.\n3. The amended Terms will apply from the effective date referred to in the preceding paragraph, to the extent permitted by law.",
       "legal.terms.art12.body":
-        '1. The App optionally provides a feature that lets users post animation works they have created, via their own Google account, to YouTube, and publish and browse them on “the Work Plaza” (the “Community Feature”). Browsing and creating works is possible without using the Community Feature.\n2. The video files themselves are stored on YouTube, not on the developer’s servers. However, the information needed to identify and display posted works (YouTube video ID, title, statistics, report information, etc.) and the NIARIM User ID issued for use of the posting, reporting, and blocking features (an identifier issued within the App, separate from the Google account) are managed on the developer’s servers.\n3. Posting works, reporting, and blocking other users under the Community Feature require the user to be signed in with a Google account.\n4. There is a daily limit on the number of works that can be posted (the limit differs between free members and Premium members). This limit may be changed for operational reasons.\n5. If a user believes another user’s posted work violates the law or public order and morals, or may fall under any item of Article 3, the user may report it to the developer through the App’s reporting feature. After reviewing a report, the developer may take necessary measures, such as hiding the work from listings, for reasonable cause. False reports and abuse of the reporting feature are prohibited. Works that receive several reports or that may involve a serious violation may be hidden temporarily until they are reviewed. The developer may suspend posting to the Work Plaza for users who repeatedly post content that violates these Terms. Objections to these measures can be sent through the contact form or by email (support@<span class="mail-domain">miranima-studio.com</span>).\n6. Even if a user makes a post private, or disconnects their Google account from the App, the corresponding YouTube video will not be deleted. Deleting the video, or taking any similar action, shall be done by the user on YouTube. If a video is made private or deleted on YouTube’s side, the work will also stop being displayed on the Work Plaza.\n7. Use of the Community Feature is subject to <a href=\"https://www.youtube.com/t/terms\">YouTube’s Terms of Service</a> and <a href=\"https://www.youtube.com/howyoutubeworks/policies/community-guidelines/\">Community Guidelines</a>, in addition to these Terms.\n8. Users may follow other users and may bookmark or recommend other users’ works. Only you can view the lists of users you follow, your followers, and works you have bookmarked. Other users see only your following and follower counts. Following, bookmarking, or recommending does not send the other user an individual notification about that action.\n9. Tags attached to a work may be added or removed by users other than the poster. A poster may lock the tags on their own work to prohibit editing by other users. Users must not attach tags that defame others, tags unrelated to the content of the work, or otherwise inappropriate tags. The developer may remove inappropriate tags.\n10. The developer displays notices about your own work submissions, publications, mission achievements, and similar events in the App’s notification list. If your device allows notifications, the App may send push notifications. Push notifications can be disabled in the App or device settings.\n11. Users must not use the Community Feature to harass other users, for advertising or solicitation, or for any other purpose outside its intended purpose (publishing and viewing works). Muting changes only what you see. Blocking hides each account’s posts from the other while they are signed in to the Work Plaza. Neither action sends a notification to the other user.',
+        '1. The App optionally provides a feature that lets users post animation works they have created, via their own Google account, to YouTube, and publish and browse them on “the Work Plaza” (the “Community Feature”). Browsing and creating works is possible without using the Community Feature.\n2. The video files themselves are stored on YouTube, not on the developer’s servers. However, the information needed to identify and display posted works (YouTube video ID, title, statistics, report information, etc.) and the NIARIM User ID issued for use of the posting, reporting, and blocking features (an identifier issued within the App, separate from the Google account) are managed on the developer’s servers.\n3. Posting works, reporting, and blocking other users under the Community Feature require the user to be signed in with a Google account.\n4. There is a daily limit on the number of works that can be posted (the limit differs between free members and Premium members). This limit may be changed for operational reasons.\n5. If a user believes another user’s posted work violates the law or public order and morals, or may fall under any item of Article 3, the user may report it to the developer through the App’s reporting feature. After reviewing a report, the developer may take necessary measures, such as hiding the work from listings, for reasonable cause. False reports and abuse of the reporting feature are prohibited. Works that receive several reports or that may involve a serious violation may be hidden temporarily until they are reviewed. The developer may suspend posting to the Work Plaza for users who repeatedly post content that violates these Terms. Objections to these measures can be sent through the contact form or by email (support@<span class="mail-domain">miranima-studio.com</span>).\n6. Even if a user makes a post private, or disconnects their Google account from the App, the corresponding YouTube video will not be deleted. Deleting the video, or taking any similar action, shall be done by the user on YouTube. If a video is made private or deleted on YouTube’s side, the work will also stop being displayed on the Work Plaza. Works that are unlisted on YouTube are displayed on the Work Plaza and are also included in the rankings.\n7. Use of the Community Feature is subject to <a href="https://www.youtube.com/t/terms">YouTube’s Terms of Service</a> and <a href="https://www.youtube.com/howyoutubeworks/policies/community-guidelines/">Community Guidelines</a>, in addition to these Terms.\n8. Users may follow other users and may bookmark or recommend other users’ works. Only you can view the lists of users you follow, your followers, and works you have bookmarked. Other users see only your following and follower counts. Following, bookmarking, or recommending does not send the other user an individual notification about that action.\n9. Tags attached to a work may be added or removed by users other than the poster. A poster may lock the tags on their own work to prohibit editing by other users. Users must not attach tags that defame others, tags unrelated to the content of the work, or otherwise inappropriate tags. The developer may remove inappropriate tags.\n10. The developer displays notices about your own work submissions, publications, mission achievements, and similar events in the App’s notification list. If your device allows notifications, the App may send push notifications. Push notifications can be disabled in the App or device settings.\n11. Users must not use the Community Feature to harass other users, for advertising or solicitation, or for any other purpose outside its intended purpose (publishing and viewing works). Muting changes only what you see. Blocking hides each account’s posts from the other while they are signed in to the Work Plaza. Neither action sends a notification to the other user.',
       "legal.terms.art13.body":
         "1. These Terms shall be governed by and construed in accordance with the laws of Japan.\n2. In the event a dispute arises in connection with the App, the district court or summary court having jurisdiction over the developer’s place of business, depending on the amount in dispute, shall have exclusive agreed jurisdiction as the court of first instance.",
       "legal.terms.contact.body.html":
@@ -12943,7 +12939,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "支持",
       "nav.download": "下载",
       "footer.terms": "使用条款",
-      "legal.updated": "最后更新日期：2026年12月8日",
+      "legal.updated": "最后更新日期：2026年12月12日",
       "legal.notice.terms":
         "本文与NIARIM应用内的正式使用条款内容相同（不含字体/开源许可等信息）。",
       "legal.terms.art1.title": "第1条（适用）",
@@ -12985,7 +12981,7 @@ export const PAGE_TRANSLATIONS = {
       "legal.terms.art11.body":
         "1. 因法令修订、本应用内容变更或其他开发者认为必要的情形，开发者可能变更本条款。\n2. 变更本条款时，开发者将事先通过本应用内或其他适当方式，公告变更内容及生效日期。\n3. 变更后的本条款，在法令允许的范围内，自前项所述生效日期起适用。",
       "legal.terms.art12.body":
-        '1. 本应用以可选功能的形式提供以下功能：用户可通过自己的Google账号，将自己制作的动画作品发布至YouTube，并在“作品广场”上公开、浏览（以下称“本社区功能”）。即使不使用本社区功能，用户也可以浏览和制作作品。\n2. 已发布的视频文件本身保存在YouTube上，不会保存在开发者的服务器上。另一方面，用于识别、显示已发布作品所需的信息（YouTube视频ID、标题、统计信息、举报信息等），以及用户使用发布、举报、屏蔽功能时颁发的NIARIM User ID（与Google账号不同、由本应用内部颁发的识别码），由开发者的服务器管理。\n3. 本社区功能中的作品发布、举报以及屏蔽其他用户，均需通过Google账号登录。\n4. 可发布的作品数量设有每日上限（免费会员与Premium会员的上限不同）。该上限可能因运营原因而变更。\n5. 若用户认为其他用户发布的作品违反法令或公序良俗，或可能符合第3条各项所述情形，可通过本应用内的举报功能向开发者举报。开发者在确认举报内容后，可基于合理理由，对相关作品采取从列表中隐藏等必要措施。禁止进行虚假举报或滥用举报功能。收到多次举报的作品或可能存在重大违规的作品，可能会在确认完成前被暂时隐藏。对于反复发布违反本条款内容的用户，开发者可能停止其在作品广场的发布。对上述措施的异议，可通过联系表单或电子邮件（support@<span class="mail-domain">miranima-studio.com</span>）提出。\n6. 即使用户将发布内容设为非公开，或解除本应用与Google账号的关联，对应的YouTube视频也不会被删除。删除YouTube上的视频等操作，由用户在YouTube上自行进行。此外，若视频在YouTube一方被设为非公开或被删除，该作品也将不再在作品广场上显示。\n7. 使用本社区功能时，除本条款外，还需遵守<a href=\"https://www.youtube.com/t/terms\">YouTube的服务条款</a>及<a href=\"https://www.youtube.com/howyoutubeworks/policies/community-guidelines/\">社区准则</a>。\n8. 用户可以关注其他用户，并可收藏或推荐其他用户的作品。仅本人可查看关注的用户列表、粉丝列表和已收藏的作品列表。其他用户只能看到关注数和粉丝数。关注、收藏或推荐时，系统不会向对方发送有关该操作的单独通知。\n9. 作品上的标签也可由发布者以外的用户添加或删除。发布者可锁定自己作品的标签，以禁止其他用户编辑。用户不得添加诽谤他人的标签、与作品内容无关的标签或其他不当标签。开发者可能删除不当标签。\n10. 开发者会在本应用的通知列表中显示关于用户本人作品的发布、公开和任务达成等通知。如果设备已允许通知，本应用可能发送推送通知。用户可以在本应用或设备的设置中关闭推送通知。\n11. 用户不得将本社区功能用于骚扰其他用户、宣传、招揽或其他偏离其本来目的（作品的公开与浏览）的目的。 隐藏（静音）只影响用户自己的显示。屏蔽后，双方登录作品广场时都不会看到对方的投稿。这两项操作都不会通知对方。',
+        '1. 本应用以可选功能的形式提供以下功能：用户可通过自己的Google账号，将自己制作的动画作品发布至YouTube，并在“作品广场”上公开、浏览（以下称“本社区功能”）。即使不使用本社区功能，用户也可以浏览和制作作品。\n2. 已发布的视频文件本身保存在YouTube上，不会保存在开发者的服务器上。另一方面，用于识别、显示已发布作品所需的信息（YouTube视频ID、标题、统计信息、举报信息等），以及用户使用发布、举报、屏蔽功能时颁发的NIARIM User ID（与Google账号不同、由本应用内部颁发的识别码），由开发者的服务器管理。\n3. 本社区功能中的作品发布、举报以及屏蔽其他用户，均需通过Google账号登录。\n4. 可发布的作品数量设有每日上限（免费会员与Premium会员的上限不同）。该上限可能因运营原因而变更。\n5. 若用户认为其他用户发布的作品违反法令或公序良俗，或可能符合第3条各项所述情形，可通过本应用内的举报功能向开发者举报。开发者在确认举报内容后，可基于合理理由，对相关作品采取从列表中隐藏等必要措施。禁止进行虚假举报或滥用举报功能。收到多次举报的作品或可能存在重大违规的作品，可能会在确认完成前被暂时隐藏。对于反复发布违反本条款内容的用户，开发者可能停止其在作品广场的发布。对上述措施的异议，可通过联系表单或电子邮件（support@<span class="mail-domain">miranima-studio.com</span>）提出。\n6. 即使用户将发布内容设为非公开，或解除本应用与Google账号的关联，对应的YouTube视频也不会被删除。删除YouTube上的视频等操作，由用户在YouTube上自行进行。此外，若视频在YouTube一方被设为非公开或被删除，该作品也将不再在作品广场上显示。在YouTube上设为不公开列出的作品会在作品广场上显示，也属于排行榜的对象。\n7. 使用本社区功能时，除本条款外，还需遵守<a href="https://www.youtube.com/t/terms">YouTube的服务条款</a>及<a href="https://www.youtube.com/howyoutubeworks/policies/community-guidelines/">社区准则</a>。\n8. 用户可以关注其他用户，并可收藏或推荐其他用户的作品。仅本人可查看关注的用户列表、粉丝列表和已收藏的作品列表。其他用户只能看到关注数和粉丝数。关注、收藏或推荐时，系统不会向对方发送有关该操作的单独通知。\n9. 作品上的标签也可由发布者以外的用户添加或删除。发布者可锁定自己作品的标签，以禁止其他用户编辑。用户不得添加诽谤他人的标签、与作品内容无关的标签或其他不当标签。开发者可能删除不当标签。\n10. 开发者会在本应用的通知列表中显示关于用户本人作品的发布、公开和任务达成等通知。如果设备已允许通知，本应用可能发送推送通知。用户可以在本应用或设备的设置中关闭推送通知。\n11. 用户不得将本社区功能用于骚扰其他用户、宣传、招揽或其他偏离其本来目的（作品的公开与浏览）的目的。 隐藏（静音）只影响用户自己的显示。屏蔽后，双方登录作品广场时都不会看到对方的投稿。这两项操作都不会通知对方。',
       "legal.terms.art13.body":
         "1. 本条款的解释适用日本法律。\n2. 若因本应用产生纠纷，根据诉讼标的额，以管辖开发者所在地的地方法院或简易法院作为第一审的专属协议管辖法院。",
       "legal.terms.contact.body.html":
@@ -13025,7 +13021,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "支援",
       "nav.download": "下載",
       "footer.terms": "使用條款",
-      "legal.updated": "最後更新日期：2026年12月8日",
+      "legal.updated": "最後更新日期：2026年12月12日",
       "legal.notice.terms":
         "本文與NIARIM應用程式內的正式使用條款內容相同（不含字型/開源授權等資訊）。",
       "legal.terms.art1.title": "第1條（適用範圍）",
@@ -13067,7 +13063,7 @@ export const PAGE_TRANSLATIONS = {
       "legal.terms.art11.body":
         "1. 因法令修正、本應用程式內容變更或其他開發者認有必要之情形，開發者得變更本條款。\n2. 變更本條款時，開發者將事先透過本應用程式內或其他適當方式，公告變更內容及生效日期。\n3. 變更後之本條款，於法令允許之範圍內，自前項所定生效日期起適用。",
       "legal.terms.art12.body":
-        '1. 本應用程式以選用功能之形式提供以下功能：使用者可透過自己的Google帳號，將自己製作之動畫作品發布至YouTube，並於「作品廣場」上公開、瀏覽（以下稱「本社群功能」）。縱使不使用本社群功能，使用者仍可瀏覽及製作作品。\n2. 已發布之影片檔案本身保存於YouTube上，不會保存於開發者之伺服器上。另一方面，用於識別、顯示已發布作品所需之資訊（YouTube影片ID、標題、統計資訊、檢舉資訊等），以及使用者利用發布、檢舉、封鎖功能時核發之NIARIM User ID（與Google帳號不同、由本應用程式內部核發之識別碼），由開發者之伺服器管理。\n3. 本社群功能中之作品發布、檢舉以及封鎖其他使用者，均須透過Google帳號登入。\n4. 可發布之作品數量設有每日上限（免費會員與Premium會員之上限不同）。該上限可能因營運原因而變更。\n5. 若使用者認為其他使用者發布之作品違反法令或公序良俗，或可能符合第3條各款所述情形，得透過本應用程式內之檢舉功能向開發者檢舉。開發者於確認檢舉內容後，得基於合理理由，對相關作品採取自列表中隱藏等必要措施。禁止進行虛偽檢舉或濫用檢舉功能。收到多次檢舉之作品或可能涉及重大違規之作品，得於確認完成前暫時隱藏。對於反覆發布違反本條款內容之使用者，開發者得停止其於作品廣場之發布。對上述措施之異議，得透過聯絡表單或電子郵件（support@<span class="mail-domain">miranima-studio.com</span>）提出。\n6. 縱使使用者將發布內容設為非公開，或解除本應用程式與Google帳號之連結，該發布內容所對應之YouTube影片亦不會被刪除。YouTube上影片之刪除等操作，由使用者於YouTube上自行進行。此外，若影片於YouTube端被設為非公開或遭刪除，該作品亦將不再於作品廣場上顯示。\n7. 使用本社群功能時，除本條款外，亦應遵守<a href=\"https://www.youtube.com/t/terms\">YouTube之服務條款</a>及<a href=\"https://www.youtube.com/howyoutubeworks/policies/community-guidelines/\">社群規範</a>。\n8. 使用者得追蹤其他使用者，並得收藏或推薦其他使用者之作品。僅本人可查看追蹤的使用者清單、粉絲清單與已收藏的作品清單。其他使用者僅能看到追蹤數與粉絲數。追蹤、收藏或推薦時，系統不會向對方傳送有關該操作的個別通知。\n9. 作品上之標籤亦得由發布者以外之使用者新增或刪除。發布者得鎖定自身作品之標籤，以禁止其他使用者編輯。使用者不得新增誹謗他人之標籤、與作品內容無關之標籤或其他不當標籤。開發者得刪除不當標籤。\n10. 開發者於本應用程式之通知清單中，顯示與使用者本人作品之投稿、公開及任務達成等相關之通知。若裝置已允許通知，本應用程式可能傳送推播通知。使用者得於本應用程式或裝置之設定中關閉推播通知。\n11. 使用者不得將本社群功能用於騷擾其他使用者、宣傳、招攬或其他偏離其本來目的（作品之公開與瀏覽）之目的。隱藏（靜音）僅影響使用者本人之顯示。封鎖後，雙方於登入作品廣場期間均不會看到對方之投稿。上述兩項操作均不會通知對方。',
+        '1. 本應用程式以選用功能之形式提供以下功能：使用者可透過自己的Google帳號，將自己製作之動畫作品發布至YouTube，並於「作品廣場」上公開、瀏覽（以下稱「本社群功能」）。縱使不使用本社群功能，使用者仍可瀏覽及製作作品。\n2. 已發布之影片檔案本身保存於YouTube上，不會保存於開發者之伺服器上。另一方面，用於識別、顯示已發布作品所需之資訊（YouTube影片ID、標題、統計資訊、檢舉資訊等），以及使用者利用發布、檢舉、封鎖功能時核發之NIARIM User ID（與Google帳號不同、由本應用程式內部核發之識別碼），由開發者之伺服器管理。\n3. 本社群功能中之作品發布、檢舉以及封鎖其他使用者，均須透過Google帳號登入。\n4. 可發布之作品數量設有每日上限（免費會員與Premium會員之上限不同）。該上限可能因營運原因而變更。\n5. 若使用者認為其他使用者發布之作品違反法令或公序良俗，或可能符合第3條各款所述情形，得透過本應用程式內之檢舉功能向開發者檢舉。開發者於確認檢舉內容後，得基於合理理由，對相關作品採取自列表中隱藏等必要措施。禁止進行虛偽檢舉或濫用檢舉功能。收到多次檢舉之作品或可能涉及重大違規之作品，得於確認完成前暫時隱藏。對於反覆發布違反本條款內容之使用者，開發者得停止其於作品廣場之發布。對上述措施之異議，得透過聯絡表單或電子郵件（support@<span class="mail-domain">miranima-studio.com</span>）提出。\n6. 縱使使用者將發布內容設為非公開，或解除本應用程式與Google帳號之連結，該發布內容所對應之YouTube影片亦不會被刪除。YouTube上影片之刪除等操作，由使用者於YouTube上自行進行。此外，若影片於YouTube端被設為非公開或遭刪除，該作品亦將不再於作品廣場上顯示。於YouTube上設為不公開列出之作品會於作品廣場上顯示，亦屬於排行榜之對象。\n7. 使用本社群功能時，除本條款外，亦應遵守<a href="https://www.youtube.com/t/terms">YouTube之服務條款</a>及<a href="https://www.youtube.com/howyoutubeworks/policies/community-guidelines/">社群規範</a>。\n8. 使用者得追蹤其他使用者，並得收藏或推薦其他使用者之作品。僅本人可查看追蹤的使用者清單、粉絲清單與已收藏的作品清單。其他使用者僅能看到追蹤數與粉絲數。追蹤、收藏或推薦時，系統不會向對方傳送有關該操作的個別通知。\n9. 作品上之標籤亦得由發布者以外之使用者新增或刪除。發布者得鎖定自身作品之標籤，以禁止其他使用者編輯。使用者不得新增誹謗他人之標籤、與作品內容無關之標籤或其他不當標籤。開發者得刪除不當標籤。\n10. 開發者於本應用程式之通知清單中，顯示與使用者本人作品之投稿、公開及任務達成等相關之通知。若裝置已允許通知，本應用程式可能傳送推播通知。使用者得於本應用程式或裝置之設定中關閉推播通知。\n11. 使用者不得將本社群功能用於騷擾其他使用者、宣傳、招攬或其他偏離其本來目的（作品之公開與瀏覽）之目的。隱藏（靜音）僅影響使用者本人之顯示。封鎖後，雙方於登入作品廣場期間均不會看到對方之投稿。上述兩項操作均不會通知對方。',
       "legal.terms.art13.body":
         "1. 本條款之解釋以日本法為準據法。\n2. 因本應用程式發生紛爭時，依訴訟標的額，以管轄開發者所在地之地方法院或簡易法院為第一審之專屬合意管轄法院。",
       "legal.terms.contact.body.html":
@@ -13107,7 +13103,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "지원",
       "nav.download": "다운로드",
       "footer.terms": "이용약관",
-      "legal.updated": "최종 업데이트: 2026년 12월 8일",
+      "legal.updated": "최종 업데이트: 2026년 12월 12일",
       "legal.notice.terms":
         "본문은 NIARIM 앱 내 공식 이용약관과 동일한 내용입니다(폰트·OSS 라이선스 등 표기는 제외).",
       "legal.terms.art1.title": "제1조(적용)",
@@ -13149,7 +13145,7 @@ export const PAGE_TRANSLATIONS = {
       "legal.terms.art11.body":
         "1. 개발자는 법령 개정, 본 앱 내용의 변경 기타 필요하다고 판단한 경우, 본 약관을 변경할 수 있습니다.\n2. 본 약관을 변경하는 경우, 변경 내용 및 효력 발생일을 본 앱 내 기타 적절한 방법으로 사전에 고지합니다.\n3. 변경 후의 본 약관은 법령상 인정되는 범위 내에서 전항의 효력 발생일부터 적용됩니다.",
       "legal.terms.art12.body":
-        '1. 본 앱은 사용자가 제작한 애니메이션 작품을 사용자 본인의 Google 계정을 통해 YouTube에 게시하고, “작품 광장”에서 공개·열람할 수 있는 기능(이하 “본 커뮤니티 기능”이라 합니다)을 선택 기능으로 제공합니다. 작품의 열람·제작 자체는 본 커뮤니티 기능을 이용하지 않아도 가능합니다.\n2. 게시된 동영상 파일 자체는 YouTube상에 저장되며, 개발자의 서버에는 저장되지 않습니다. 한편 게시 작품의 식별·표시에 필요한 정보(YouTube 동영상 ID, 제목, 통계 정보, 신고 정보 등) 및 게시·신고·차단 기능 이용 시 발급되는 NIARIM User ID(Google 계정과는 별도로 본 앱 내부에서 발급하는 식별자)는 개발자의 서버에서 관리합니다.\n3. 본 커뮤니티 기능 중 작품 게시, 신고 및 사용자 차단에는 Google 계정을 통한 로그인이 필요합니다.\n4. 게시할 수 있는 작품 수에는 1일당 상한이 있습니다(무료 회원·프리미엄 회원에 따라 상한이 다릅니다). 해당 상한은 운영상의 사정에 따라 변경될 수 있습니다.\n5. 사용자는 다른 사용자가 게시한 작품 중 법령 또는 공서양속에 위반하거나 제3조 각호에 해당할 우려가 있다고 판단되는 작품에 대해, 본 앱 내 신고 기능을 통해 개발자에게 신고할 수 있습니다. 개발자는 신고 내용을 확인한 후, 합리적인 이유에 근거하여 해당 작품을 목록에서 비공개 처리하는 등 필요한 조치를 취할 수 있습니다. 허위 신고 또는 신고 기능의 남용은 금지됩니다. 신고가 여러 건 접수된 작품이나 중대한 위반의 우려가 있는 작품은 확인이 끝날 때까지 일시적으로 비공개 처리될 수 있습니다. 개발자는 본 약관에 위반되는 게시를 반복한 사용자의 작품 광장 게시를 정지할 수 있습니다. 이러한 조치에 대한 이의는 문의 양식 또는 이메일(support@<span class="mail-domain">miranima-studio.com</span>)로 접수합니다.\n6. 사용자가 게시물을 비공개로 하거나 본 앱에서 Google 계정 연동을 해제하더라도, 해당 게시물에 대응하는 YouTube 동영상은 삭제되지 않습니다. YouTube상의 동영상 삭제 등은 사용자가 YouTube에서 하는 것으로 합니다. 또한 YouTube 측에서 동영상이 비공개 또는 삭제된 경우, 해당 작품은 작품 광장에서도 표시되지 않게 됩니다.\n7. 본 커뮤니티 기능의 이용에는 본 약관에 더하여 <a href=\"https://www.youtube.com/t/terms\">YouTube의 이용약관</a> 및 <a href=\"https://www.youtube.com/howyoutubeworks/policies/community-guidelines/\">커뮤니티 가이드라인</a>이 적용됩니다.\n8. 사용자는 다른 사용자를 팔로우할 수 있으며, 다른 사용자의 작품을 북마크 또는 추천할 수 있습니다. 팔로잉 목록, 팔로워 목록, 북마크한 작품 목록은 본인만 볼 수 있습니다. 다른 사용자에게는 팔로잉 수와 팔로워 수만 표시합니다. 팔로우, 북마크 또는 추천을 해도 상대방에게 해당 작업에 대한 개별 알림이 전송되지 않습니다.\n9. 작품에 부여하는 태그는 게시자 이외의 사용자도 추가·삭제할 수 있습니다. 게시자는 자신의 작품의 태그를 잠가 다른 사용자에 의한 편집을 금지할 수 있습니다. 사용자는 타인을 비방하는 태그, 작품의 내용과 무관한 태그 기타 부적절한 태그를 부여해서는 안 됩니다. 개발자는 부적절한 태그를 삭제할 수 있습니다.\n10. 개발자는 본인의 작품 게시·공개, 미션 달성 등에 관한 알림을 본 앱의 알림 목록에 표시합니다. 기기에서 알림을 허용한 경우 푸시 알림이 전송될 수 있습니다. 푸시 알림은 본 앱 또는 기기의 설정에서 끌 수 있습니다.\n11. 사용자는 본 커뮤니티 기능을 다른 사용자에 대한 괴롭힘, 광고·권유 기타 본래의 목적(작품의 공개와 열람)에서 벗어나는 목적으로 이용해서는 안 됩니다. 숨기기는 숨기기를 한 사용자 본인의 화면에만 적용됩니다. 차단하면 작품 광장에 로그인한 상태에서 서로의 게시물이 표시되지 않습니다. 두 작업 모두 상대에게 알림을 보내지 않습니다.',
+        '1. 본 앱은 사용자가 제작한 애니메이션 작품을 사용자 본인의 Google 계정을 통해 YouTube에 게시하고, “작품 광장”에서 공개·열람할 수 있는 기능(이하 “본 커뮤니티 기능”이라 합니다)을 선택 기능으로 제공합니다. 작품의 열람·제작 자체는 본 커뮤니티 기능을 이용하지 않아도 가능합니다.\n2. 게시된 동영상 파일 자체는 YouTube상에 저장되며, 개발자의 서버에는 저장되지 않습니다. 한편 게시 작품의 식별·표시에 필요한 정보(YouTube 동영상 ID, 제목, 통계 정보, 신고 정보 등) 및 게시·신고·차단 기능 이용 시 발급되는 NIARIM User ID(Google 계정과는 별도로 본 앱 내부에서 발급하는 식별자)는 개발자의 서버에서 관리합니다.\n3. 본 커뮤니티 기능 중 작품 게시, 신고 및 사용자 차단에는 Google 계정을 통한 로그인이 필요합니다.\n4. 게시할 수 있는 작품 수에는 1일당 상한이 있습니다(무료 회원·프리미엄 회원에 따라 상한이 다릅니다). 해당 상한은 운영상의 사정에 따라 변경될 수 있습니다.\n5. 사용자는 다른 사용자가 게시한 작품 중 법령 또는 공서양속에 위반하거나 제3조 각호에 해당할 우려가 있다고 판단되는 작품에 대해, 본 앱 내 신고 기능을 통해 개발자에게 신고할 수 있습니다. 개발자는 신고 내용을 확인한 후, 합리적인 이유에 근거하여 해당 작품을 목록에서 비공개 처리하는 등 필요한 조치를 취할 수 있습니다. 허위 신고 또는 신고 기능의 남용은 금지됩니다. 신고가 여러 건 접수된 작품이나 중대한 위반의 우려가 있는 작품은 확인이 끝날 때까지 일시적으로 비공개 처리될 수 있습니다. 개발자는 본 약관에 위반되는 게시를 반복한 사용자의 작품 광장 게시를 정지할 수 있습니다. 이러한 조치에 대한 이의는 문의 양식 또는 이메일(support@<span class="mail-domain">miranima-studio.com</span>)로 접수합니다.\n6. 사용자가 게시물을 비공개로 하거나 본 앱에서 Google 계정 연동을 해제하더라도, 해당 게시물에 대응하는 YouTube 동영상은 삭제되지 않습니다. YouTube상의 동영상 삭제 등은 사용자가 YouTube에서 하는 것으로 합니다. 또한 YouTube 측에서 동영상이 비공개 또는 삭제된 경우, 해당 작품은 작품 광장에서도 표시되지 않게 됩니다. YouTube에서 일부 공개인 작품은 작품 광장에 표시되며 랭킹 대상도 됩니다.\n7. 본 커뮤니티 기능의 이용에는 본 약관에 더하여 <a href="https://www.youtube.com/t/terms">YouTube의 이용약관</a> 및 <a href="https://www.youtube.com/howyoutubeworks/policies/community-guidelines/">커뮤니티 가이드라인</a>이 적용됩니다.\n8. 사용자는 다른 사용자를 팔로우할 수 있으며, 다른 사용자의 작품을 북마크 또는 추천할 수 있습니다. 팔로잉 목록, 팔로워 목록, 북마크한 작품 목록은 본인만 볼 수 있습니다. 다른 사용자에게는 팔로잉 수와 팔로워 수만 표시합니다. 팔로우, 북마크 또는 추천을 해도 상대방에게 해당 작업에 대한 개별 알림이 전송되지 않습니다.\n9. 작품에 부여하는 태그는 게시자 이외의 사용자도 추가·삭제할 수 있습니다. 게시자는 자신의 작품의 태그를 잠가 다른 사용자에 의한 편집을 금지할 수 있습니다. 사용자는 타인을 비방하는 태그, 작품의 내용과 무관한 태그 기타 부적절한 태그를 부여해서는 안 됩니다. 개발자는 부적절한 태그를 삭제할 수 있습니다.\n10. 개발자는 본인의 작품 게시·공개, 미션 달성 등에 관한 알림을 본 앱의 알림 목록에 표시합니다. 기기에서 알림을 허용한 경우 푸시 알림이 전송될 수 있습니다. 푸시 알림은 본 앱 또는 기기의 설정에서 끌 수 있습니다.\n11. 사용자는 본 커뮤니티 기능을 다른 사용자에 대한 괴롭힘, 광고·권유 기타 본래의 목적(작품의 공개와 열람)에서 벗어나는 목적으로 이용해서는 안 됩니다. 숨기기는 숨기기를 한 사용자 본인의 화면에만 적용됩니다. 차단하면 작품 광장에 로그인한 상태에서 서로의 게시물이 표시되지 않습니다. 두 작업 모두 상대에게 알림을 보내지 않습니다.',
       "legal.terms.art13.body":
         "1. 본 약관의 해석에 있어서는 일본법을 준거법으로 합니다.\n2. 본 앱에 관하여 분쟁이 발생한 경우에는, 소송가액에 따라 개발자의 소재지를 관할하는 지방재판소 또는 간이재판소를 제1심의 전속적 합의관할 법원으로 합니다.",
       "legal.terms.contact.body.html":
@@ -13190,7 +13186,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "Aide",
       "nav.download": "Télécharger",
       "footer.terms": "Conditions d’utilisation",
-      "legal.updated": "Dernière mise à jour : 8 décembre 2026",
+      "legal.updated": "Dernière mise à jour : 12 décembre 2026",
       "legal.notice.terms":
         "Ce texte est identique aux conditions d’utilisation officielles de l’application NIARIM (à l’exclusion des mentions de polices/licences open source).",
       "legal.terms.art1.title": "Article 1 (Application)",
@@ -13239,7 +13235,7 @@ export const PAGE_TRANSLATIONS = {
       "legal.terms.art11.body":
         "1. Le développeur peut modifier les présentes Conditions en cas de changement de la législation applicable, de modification du contenu de l’Application ou pour toute autre raison qu’il juge nécessaire.\n2. En cas de modification des présentes Conditions, le développeur en communiquera au préalable le contenu et la date d’entrée en vigueur, dans l’Application ou par tout autre moyen approprié.\n3. Les Conditions modifiées s’appliqueront, dans la mesure permise par la loi, à compter de la date d’entrée en vigueur mentionnée au paragraphe précédent.",
       "legal.terms.art12.body":
-        '1. L’Application propose, à titre facultatif, une fonction permettant à l’utilisateur de publier sur YouTube, via son propre compte Google, les animations qu’il a créées, puis de les publier et de les consulter sur la « Place des œuvres » (la « Fonction Communautaire »). Il est possible de consulter et de créer des œuvres sans utiliser la Fonction Communautaire.\n2. Le fichier vidéo lui-même est stocké sur YouTube, et non sur les serveurs du développeur. En revanche, les informations nécessaires à l’identification et à l’affichage des œuvres publiées (identifiant de la vidéo YouTube, titre, statistiques, informations de signalement, etc.), ainsi que l’identifiant utilisateur NIARIM délivré lors de l’utilisation des fonctions de publication, de signalement et de blocage (un identifiant délivré au sein de l’Application, distinct du compte Google), sont gérés sur les serveurs du développeur.\n3. La publication d’œuvres, le signalement et le blocage d’autres utilisateurs dans le cadre de la Fonction Communautaire nécessitent une connexion via un compte Google.\n4. Le nombre d’œuvres pouvant être publiées est soumis à une limite quotidienne (différente entre les membres gratuits et les membres premium). Cette limite peut être modifiée pour des raisons d’exploitation.\n5. Si un utilisateur estime qu’une œuvre publiée par un autre utilisateur enfreint la loi ou les bonnes mœurs, ou pourrait relever de l’un des points de l’article 3, il peut la signaler au développeur via la fonction de signalement de l’Application. Après examen du signalement, le développeur pourra, pour un motif raisonnable, prendre les mesures nécessaires, telles que le retrait de l’œuvre des listes. Les signalements mensongers et l’usage abusif de la fonction de signalement sont interdits. Les œuvres faisant l’objet de plusieurs signalements ou susceptibles de constituer une infraction grave peuvent être masquées temporairement jusqu’à leur examen. Le développeur peut suspendre la publication sur la Place des œuvres pour les utilisateurs qui publient de manière répétée des contenus contraires aux présentes Conditions. Les contestations de ces mesures peuvent être adressées via le formulaire de contact ou par e-mail (support@<span class="mail-domain">miranima-studio.com</span>).\n6. Même si un utilisateur rend une publication privée ou dissocie son compte Google de l’Application, la vidéo YouTube correspondante n’est pas supprimée. Il appartient à l’utilisateur de supprimer la vidéo, ou d’effectuer toute autre opération similaire, directement sur YouTube. Par ailleurs, si la vidéo est rendue privée ou supprimée du côté de YouTube, l’œuvre cessera également d’être affichée sur la Place des œuvres.\n7. L’utilisation de la Fonction Communautaire est soumise, en plus des présentes Conditions, aux <a href=\"https://www.youtube.com/t/terms\">Conditions d’utilisation</a> et aux <a href=\"https://www.youtube.com/howyoutubeworks/policies/community-guidelines/\">Règles de la communauté</a> de YouTube.\n8. Les utilisateurs peuvent s’abonner à d’autres utilisateurs et mettre en favori ou recommander les œuvres d’autres utilisateurs. Vous seul pouvez consulter les listes des personnes que vous suivez, de vos abonnés et des œuvres que vous avez mises en favori. Les autres utilisateurs ne voient que le nombre d’abonnements et d’abonnés. Suivre une personne, mettre une œuvre en favori ou la recommander ne déclenche aucune notification individuelle à l’autre utilisateur concernant cette action.\n9. Les tags attachés à une œuvre peuvent être ajoutés ou supprimés par des utilisateurs autres que l’auteur. L’auteur peut verrouiller les tags de sa propre œuvre afin d’en interdire la modification par d’autres utilisateurs. Les utilisateurs ne doivent pas ajouter de tags diffamatoires, de tags sans rapport avec le contenu de l’œuvre, ni de tags inappropriés de quelque autre nature. Le développeur peut supprimer les tags inappropriés.\n10. Le développeur affiche dans la liste des notifications de l’Application des avis sur l’envoi et la publication de vos œuvres, les objectifs de mission atteints et les événements similaires. Si votre appareil autorise les notifications, l’Application peut envoyer des notifications push. Vous pouvez les désactiver dans les paramètres de l’Application ou de l’appareil.\n11. Les utilisateurs ne doivent pas utiliser la Fonction Communautaire pour harceler d’autres utilisateurs, à des fins publicitaires ou de démarchage, ni pour tout autre objectif étranger à sa finalité (publier et consulter des œuvres). Le masquage change uniquement votre affichage. En cas de blocage, chacun des deux comptes, lorsqu’il est connecté à la Place des œuvres, ne voit plus les publications de l’autre. Dans les deux cas, aucune notification n’est envoyée à l’autre utilisateur.',
+        '1. L’Application propose, à titre facultatif, une fonction permettant à l’utilisateur de publier sur YouTube, via son propre compte Google, les animations qu’il a créées, puis de les publier et de les consulter sur la « Place des œuvres » (la « Fonction Communautaire »). Il est possible de consulter et de créer des œuvres sans utiliser la Fonction Communautaire.\n2. Le fichier vidéo lui-même est stocké sur YouTube, et non sur les serveurs du développeur. En revanche, les informations nécessaires à l’identification et à l’affichage des œuvres publiées (identifiant de la vidéo YouTube, titre, statistiques, informations de signalement, etc.), ainsi que l’identifiant utilisateur NIARIM délivré lors de l’utilisation des fonctions de publication, de signalement et de blocage (un identifiant délivré au sein de l’Application, distinct du compte Google), sont gérés sur les serveurs du développeur.\n3. La publication d’œuvres, le signalement et le blocage d’autres utilisateurs dans le cadre de la Fonction Communautaire nécessitent une connexion via un compte Google.\n4. Le nombre d’œuvres pouvant être publiées est soumis à une limite quotidienne (différente entre les membres gratuits et les membres premium). Cette limite peut être modifiée pour des raisons d’exploitation.\n5. Si un utilisateur estime qu’une œuvre publiée par un autre utilisateur enfreint la loi ou les bonnes mœurs, ou pourrait relever de l’un des points de l’article 3, il peut la signaler au développeur via la fonction de signalement de l’Application. Après examen du signalement, le développeur pourra, pour un motif raisonnable, prendre les mesures nécessaires, telles que le retrait de l’œuvre des listes. Les signalements mensongers et l’usage abusif de la fonction de signalement sont interdits. Les œuvres faisant l’objet de plusieurs signalements ou susceptibles de constituer une infraction grave peuvent être masquées temporairement jusqu’à leur examen. Le développeur peut suspendre la publication sur la Place des œuvres pour les utilisateurs qui publient de manière répétée des contenus contraires aux présentes Conditions. Les contestations de ces mesures peuvent être adressées via le formulaire de contact ou par e-mail (support@<span class="mail-domain">miranima-studio.com</span>).\n6. Même si un utilisateur rend une publication privée ou dissocie son compte Google de l’Application, la vidéo YouTube correspondante n’est pas supprimée. Il appartient à l’utilisateur de supprimer la vidéo, ou d’effectuer toute autre opération similaire, directement sur YouTube. Par ailleurs, si la vidéo est rendue privée ou supprimée du côté de YouTube, l’œuvre cessera également d’être affichée sur la Place des œuvres. Les œuvres non répertoriées sur YouTube sont affichées sur la Place des œuvres et sont aussi incluses dans les classements.\n7. L’utilisation de la Fonction Communautaire est soumise, en plus des présentes Conditions, aux <a href="https://www.youtube.com/t/terms">Conditions d’utilisation</a> et aux <a href="https://www.youtube.com/howyoutubeworks/policies/community-guidelines/">Règles de la communauté</a> de YouTube.\n8. Les utilisateurs peuvent s’abonner à d’autres utilisateurs et mettre en favori ou recommander les œuvres d’autres utilisateurs. Vous seul pouvez consulter les listes des personnes que vous suivez, de vos abonnés et des œuvres que vous avez mises en favori. Les autres utilisateurs ne voient que le nombre d’abonnements et d’abonnés. Suivre une personne, mettre une œuvre en favori ou la recommander ne déclenche aucune notification individuelle à l’autre utilisateur concernant cette action.\n9. Les tags attachés à une œuvre peuvent être ajoutés ou supprimés par des utilisateurs autres que l’auteur. L’auteur peut verrouiller les tags de sa propre œuvre afin d’en interdire la modification par d’autres utilisateurs. Les utilisateurs ne doivent pas ajouter de tags diffamatoires, de tags sans rapport avec le contenu de l’œuvre, ni de tags inappropriés de quelque autre nature. Le développeur peut supprimer les tags inappropriés.\n10. Le développeur affiche dans la liste des notifications de l’Application des avis sur l’envoi et la publication de vos œuvres, les objectifs de mission atteints et les événements similaires. Si votre appareil autorise les notifications, l’Application peut envoyer des notifications push. Vous pouvez les désactiver dans les paramètres de l’Application ou de l’appareil.\n11. Les utilisateurs ne doivent pas utiliser la Fonction Communautaire pour harceler d’autres utilisateurs, à des fins publicitaires ou de démarchage, ni pour tout autre objectif étranger à sa finalité (publier et consulter des œuvres). Le masquage change uniquement votre affichage. En cas de blocage, chacun des deux comptes, lorsqu’il est connecté à la Place des œuvres, ne voit plus les publications de l’autre. Dans les deux cas, aucune notification n’est envoyée à l’autre utilisateur.',
       "legal.terms.art13.body":
         "1. Les présentes Conditions sont régies et interprétées conformément au droit japonais.\n2. En cas de litige relatif à l’Application, le tribunal de district ou le tribunal sommaire compétent pour le lieu d’établissement du développeur, selon le montant en litige, disposera d’une compétence exclusive convenue en tant que juridiction de première instance.",
       "legal.terms.contact.body.html":
@@ -13282,7 +13278,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "Ayuda",
       "nav.download": "Descargar",
       "footer.terms": "Términos de Servicio",
-      "legal.updated": "Última actualización: 8 de diciembre de 2026",
+      "legal.updated": "Última actualización: 12 de diciembre de 2026",
       "legal.notice.terms":
         "Este texto es el mismo que los términos de servicio oficiales dentro de la app NIARIM (excluyendo los créditos de fuentes/licencias de código abierto).",
       "legal.terms.art1.title": "Artículo 1 (Aplicación)",
@@ -13329,7 +13325,7 @@ export const PAGE_TRANSLATIONS = {
       "legal.terms.art11.body":
         "1. El desarrollador podrá modificar estos Términos en caso de cambios en la legislación aplicable, cambios en el contenido de la Aplicación u otras circunstancias que considere necesarias.\n2. Al modificar estos Términos, el desarrollador comunicará con antelación el contenido de la modificación y su fecha de entrada en vigor, dentro de la Aplicación o por otros medios adecuados.\n3. Los Términos modificados se aplicarán, en la medida permitida por la ley, a partir de la fecha de entrada en vigor mencionada en el párrafo anterior.",
       "legal.terms.art12.body":
-        '1. La Aplicación ofrece de forma opcional una función que permite al usuario subir a YouTube, a través de su propia cuenta de Google, las animaciones que ha creado, y publicarlas y consultarlas en la «Plaza de Obras» (en adelante, la «Función Comunitaria»). Es posible ver y crear obras sin utilizar la Función Comunitaria.\n2. El archivo de vídeo en sí se almacena en YouTube, no en los servidores del desarrollador. En cambio, la información necesaria para identificar y mostrar las obras publicadas (ID del vídeo de YouTube, título, estadísticas, información de denuncias, etc.), así como el NIARIM User ID emitido para el uso de las funciones de publicación, denuncia y bloqueo (un identificador emitido dentro de la Aplicación, distinto de la cuenta de Google), se gestionan en los servidores del desarrollador.\n3. Para publicar obras, enviar denuncias y bloquear a otros usuarios dentro de la Función Comunitaria es necesario haber iniciado sesión con una cuenta de Google.\n4. Existe un límite diario en el número de obras que se pueden publicar (el límite difiere entre los miembros gratuitos y los miembros premium). Dicho límite puede modificarse por razones operativas.\n5. Si un usuario considera que una obra publicada por otro usuario infringe la ley, el orden público o las buenas costumbres, o puede estar comprendida en alguno de los supuestos del artículo 3, puede denunciarla al desarrollador a través de la función de denuncia de la Aplicación. Tras revisar el contenido de la denuncia, el desarrollador podrá adoptar, por razones justificadas, las medidas necesarias, como ocultar dicha obra de los listados. Quedan prohibidas las denuncias falsas y el uso abusivo de la función de denuncia. Las obras que reciban varias denuncias o que puedan suponer una infracción grave podrán ocultarse temporalmente hasta que se revisen. El desarrollador podrá suspender la publicación en la Plaza de Obras a los usuarios que publiquen reiteradamente contenido contrario a estos Términos. Las objeciones a estas medidas pueden enviarse mediante el formulario de contacto o por correo electrónico (support@<span class="mail-domain">miranima-studio.com</span>).\n6. Aunque el usuario haga privada una publicación o desvincule su cuenta de Google de la Aplicación, el vídeo de YouTube correspondiente a dicha publicación no se eliminará. El propio usuario deberá realizar en YouTube la eliminación del vídeo u otras gestiones similares. Asimismo, si el vídeo se hace privado o se elimina en YouTube, la obra dejará también de mostrarse en la Plaza de Obras.\n7. El uso de la Función Comunitaria está sujeto, además de a estos Términos, a las <a href=\"https://www.youtube.com/t/terms\">Condiciones del Servicio</a> y las <a href=\"https://www.youtube.com/howyoutubeworks/policies/community-guidelines/\">Normas de la Comunidad</a> de YouTube.\n8. Los usuarios pueden seguir a otros usuarios y marcar o recomendar obras de otros usuarios. Solo el propio usuario puede ver las listas de usuarios a los que sigue, de sus seguidores y de las obras que ha marcado. Los demás usuarios solo ven las cifras de seguidos y seguidores. Seguir, marcar o recomendar no envía al otro usuario una notificación individual sobre esa acción.\n9. Las etiquetas asociadas a una obra pueden ser añadidas o eliminadas por usuarios distintos del autor. El autor puede bloquear las etiquetas de su propia obra para impedir su edición por otros usuarios. Los usuarios no deben añadir etiquetas que difamen a terceros, etiquetas ajenas al contenido de la obra ni etiquetas inapropiadas de cualquier otro tipo. El desarrollador podrá eliminar las etiquetas inapropiadas.\n10. El desarrollador muestra avisos sobre el envío y la publicación de las obras del propio usuario, los logros de misiones y eventos similares en la lista de notificaciones de la Aplicación. Si el dispositivo permite las notificaciones, la Aplicación puede enviar notificaciones push. Las notificaciones push pueden desactivarse en los ajustes de la Aplicación o del dispositivo.\n11. Los usuarios no deben utilizar la Función Comunitaria para acosar a otros usuarios, para publicidad o captación, ni para ningún otro fin ajeno a su finalidad prevista (publicar y ver obras). Ocultar a un creador (silenciar) solo afecta a lo que ve el propio usuario. Al bloquear, ninguna de las dos cuentas ve las publicaciones de la otra mientras tenga la sesión iniciada en la Plaza de Obras. Ninguna de estas acciones envía avisos a la otra persona.',
+        '1. La Aplicación ofrece de forma opcional una función que permite al usuario subir a YouTube, a través de su propia cuenta de Google, las animaciones que ha creado, y publicarlas y consultarlas en la «Plaza de Obras» (en adelante, la «Función Comunitaria»). Es posible ver y crear obras sin utilizar la Función Comunitaria.\n2. El archivo de vídeo en sí se almacena en YouTube, no en los servidores del desarrollador. En cambio, la información necesaria para identificar y mostrar las obras publicadas (ID del vídeo de YouTube, título, estadísticas, información de denuncias, etc.), así como el NIARIM User ID emitido para el uso de las funciones de publicación, denuncia y bloqueo (un identificador emitido dentro de la Aplicación, distinto de la cuenta de Google), se gestionan en los servidores del desarrollador.\n3. Para publicar obras, enviar denuncias y bloquear a otros usuarios dentro de la Función Comunitaria es necesario haber iniciado sesión con una cuenta de Google.\n4. Existe un límite diario en el número de obras que se pueden publicar (el límite difiere entre los miembros gratuitos y los miembros premium). Dicho límite puede modificarse por razones operativas.\n5. Si un usuario considera que una obra publicada por otro usuario infringe la ley, el orden público o las buenas costumbres, o puede estar comprendida en alguno de los supuestos del artículo 3, puede denunciarla al desarrollador a través de la función de denuncia de la Aplicación. Tras revisar el contenido de la denuncia, el desarrollador podrá adoptar, por razones justificadas, las medidas necesarias, como ocultar dicha obra de los listados. Quedan prohibidas las denuncias falsas y el uso abusivo de la función de denuncia. Las obras que reciban varias denuncias o que puedan suponer una infracción grave podrán ocultarse temporalmente hasta que se revisen. El desarrollador podrá suspender la publicación en la Plaza de Obras a los usuarios que publiquen reiteradamente contenido contrario a estos Términos. Las objeciones a estas medidas pueden enviarse mediante el formulario de contacto o por correo electrónico (support@<span class="mail-domain">miranima-studio.com</span>).\n6. Aunque el usuario haga privada una publicación o desvincule su cuenta de Google de la Aplicación, el vídeo de YouTube correspondiente a dicha publicación no se eliminará. El propio usuario deberá realizar en YouTube la eliminación del vídeo u otras gestiones similares. Asimismo, si el vídeo se hace privado o se elimina en YouTube, la obra dejará también de mostrarse en la Plaza de Obras. Las obras no listadas en YouTube se muestran en la Plaza de Obras y también entran en las clasificaciones.\n7. El uso de la Función Comunitaria está sujeto, además de a estos Términos, a las <a href="https://www.youtube.com/t/terms">Condiciones del Servicio</a> y las <a href="https://www.youtube.com/howyoutubeworks/policies/community-guidelines/">Normas de la Comunidad</a> de YouTube.\n8. Los usuarios pueden seguir a otros usuarios y marcar o recomendar obras de otros usuarios. Solo el propio usuario puede ver las listas de usuarios a los que sigue, de sus seguidores y de las obras que ha marcado. Los demás usuarios solo ven las cifras de seguidos y seguidores. Seguir, marcar o recomendar no envía al otro usuario una notificación individual sobre esa acción.\n9. Las etiquetas asociadas a una obra pueden ser añadidas o eliminadas por usuarios distintos del autor. El autor puede bloquear las etiquetas de su propia obra para impedir su edición por otros usuarios. Los usuarios no deben añadir etiquetas que difamen a terceros, etiquetas ajenas al contenido de la obra ni etiquetas inapropiadas de cualquier otro tipo. El desarrollador podrá eliminar las etiquetas inapropiadas.\n10. El desarrollador muestra avisos sobre el envío y la publicación de las obras del propio usuario, los logros de misiones y eventos similares en la lista de notificaciones de la Aplicación. Si el dispositivo permite las notificaciones, la Aplicación puede enviar notificaciones push. Las notificaciones push pueden desactivarse en los ajustes de la Aplicación o del dispositivo.\n11. Los usuarios no deben utilizar la Función Comunitaria para acosar a otros usuarios, para publicidad o captación, ni para ningún otro fin ajeno a su finalidad prevista (publicar y ver obras). Ocultar a un creador (silenciar) solo afecta a lo que ve el propio usuario. Al bloquear, ninguna de las dos cuentas ve las publicaciones de la otra mientras tenga la sesión iniciada en la Plaza de Obras. Ninguna de estas acciones envía avisos a la otra persona.',
       "legal.terms.art13.body":
         "1. Estos Términos se regirán e interpretarán conforme a las leyes de Japón.\n2. En caso de que surja una disputa relacionada con la Aplicación, el tribunal de distrito o el tribunal sumario que tenga jurisdicción sobre el lugar de establecimiento del desarrollador, según la cuantía del litigio, tendrá jurisdicción exclusiva convenida como tribunal de primera instancia.",
       "legal.terms.contact.body.html":
@@ -13890,6 +13886,8 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.retry": "やり直す",
       "accountDeletion.noscript":
         "本人確認と削除を続けるには、ブラウザでJavaScriptを有効にしてください。",
+      "accountDeletion.help.html":
+        'アプリの設定からもアカウントを削除できます。本人確認ができない場合や手続きでお困りの場合は、<a href="/contact/">お問い合わせフォーム</a>または <a href="mailto:support@miranima-studio.com">support@miranima-studio.com</a> へご連絡ください。',
       "footer.privacy": "プライバシーポリシー",
     },
     en: {
@@ -13915,6 +13913,8 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.retry": "Start again",
       "accountDeletion.noscript":
         "To verify your identity and continue with the deletion, turn on JavaScript in your browser.",
+      "accountDeletion.help.html":
+        'You can also delete your account from the app settings. If you cannot verify your identity or have trouble with the procedure, contact us via the <a href="/contact/">contact form</a> or at <a href="mailto:support@miranima-studio.com">support@miranima-studio.com</a>.',
       "footer.privacy": "Privacy Policy",
     },
     "zh-Hans": {
@@ -13937,6 +13937,8 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.retry": "重新开始",
       "accountDeletion.noscript":
         "如需继续进行身份验证和删除，请在浏览器中启用 JavaScript。",
+      "accountDeletion.help.html":
+        '也可以从应用的设置中删除账号。如果无法验证身份或手续遇到困难，请通过<a href="/contact/">联系表单</a>或 <a href="mailto:support@miranima-studio.com">support@miranima-studio.com</a> 与我们联系。',
       "footer.privacy": "隐私政策",
     },
     "zh-Hant": {
@@ -13959,6 +13961,8 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.retry": "重新開始",
       "accountDeletion.noscript":
         "如需繼續進行身分驗證和刪除，請在瀏覽器中啟用 JavaScript。",
+      "accountDeletion.help.html":
+        '也可以從應用程式的設定中刪除帳號。如果無法驗證身分或手續遇到困難，請透過<a href="/contact/">聯絡表單</a>或 <a href="mailto:support@miranima-studio.com">support@miranima-studio.com</a> 與我們聯絡。',
       "footer.privacy": "隱私權政策",
     },
     ko: {
@@ -13983,6 +13987,8 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.retry": "처음부터 다시 시작",
       "accountDeletion.noscript":
         "본인 확인과 삭제를 계속하려면 브라우저에서 JavaScript를 켜 주세요.",
+      "accountDeletion.help.html":
+        '앱 설정에서도 계정을 삭제할 수 있습니다. 본인 확인이 되지 않거나 절차에 어려움이 있으면 <a href="/contact/">문의 양식</a> 또는 <a href="mailto:support@miranima-studio.com">support@miranima-studio.com</a>으로 연락해 주세요.',
       "footer.privacy": "개인정보처리방침",
     },
     fr: {
@@ -14008,6 +14014,8 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.retry": "Recommencer",
       "accountDeletion.noscript":
         "Pour vérifier votre identité et poursuivre la suppression, activez JavaScript dans votre navigateur.",
+      "accountDeletion.help.html":
+        'Vous pouvez aussi supprimer votre compte depuis les réglages de l’application. Si vous ne pouvez pas vérifier votre identité ou si la procédure vous pose problème, contactez-nous via le <a href="/contact/">formulaire de contact</a> ou à <a href="mailto:support@miranima-studio.com">support@miranima-studio.com</a>.',
       "footer.privacy": "Politique de confidentialité",
     },
     es: {
@@ -14033,6 +14041,8 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.retry": "Volver a empezar",
       "accountDeletion.noscript":
         "Para verificar tu identidad y continuar con la eliminación, activa JavaScript en tu navegador.",
+      "accountDeletion.help.html":
+        'También puedes eliminar tu cuenta desde los ajustes de la app. Si no puedes verificar tu identidad o tienes problemas con el procedimiento, contáctanos mediante el <a href="/contact/">formulario de contacto</a> o en <a href="mailto:support@miranima-studio.com">support@miranima-studio.com</a>.',
       "footer.privacy": "Política de privacidad",
     },
   },

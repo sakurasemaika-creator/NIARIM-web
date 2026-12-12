@@ -25,7 +25,7 @@
         "投稿されたばかりの作品を新着順でチェック。まだ知られていない作品の中から、あなた好みの作品が見つかるかもしれません。",
       "narrative.community.3.heading": "NIARIMのブックマークランキング",
       "narrative.community.3.body":
-        "ランキングは、その期間に新しく付いたブックマークの数で順位が決まります。デイリーは日本時間の0時から24時、週間は月曜0時から日曜24時、月間は1日0時から月末24時、年間は1月1日0時から12月31日24時までです。期間中はブックマークが付くたびに順位が入れ替わり、期間が終わった時点の順位で確定します。ミッションの判定も、この確定した順位で行います。累計は全期間のブックマーク数の合計で、おすすめの数は累計のみです。",
+        "ランキングは、その期間に新しく付いたブックマークの数で順位が決まります。デイリーは日本時間の0時から24時、週間は月曜0時から日曜24時、月間は1日0時から月末24時、年間は1月1日0時から12月31日24時までです。期間中はブックマークが付くたびに順位が入れ替わり、期間が終わった時点の順位で確定します。ミッションの判定も、この確定した順位で行います。累計は全期間のブックマーク数の合計で、おすすめの数は累計のみです。YouTubeで限定公開の作品もランキングの対象です。",
       "communityPage.tabs.latest": "新着",
       "communityPage.tabs.daily": "デイリー",
       "communityPage.tabs.weekly": "週間",
@@ -36,7 +36,7 @@
       "communityLive.side.landscape": "横画面",
       "communityLive.side.portrait": "縦画面",
       "communityPage.ranking.note":
-        "NIARIMアプリと同じ公開データを使い、日間・週間・月間・年間・累計のブックマークランキングと、累計おすすめランキングを表示します。",
+        "NIARIMアプリと同じデータを使い、日間・週間・月間・年間・累計のブックマークランキングと、累計おすすめランキングを表示します。YouTubeで限定公開の作品もランキングの対象です。",
       "communityLive.loading": "作品を読み込んでいます。",
       "communityPage.search.title": "探し方はいろいろ",
       "communityPage.search.lead":
@@ -63,7 +63,7 @@
       "communityPage.advanced.preview.title":
         "フローティングプレビュー・作品詳細",
       "communityPage.advanced.preview.body":
-        "作品カードをタップしても、いきなり別の画面に切り替わりません。画面の隅に小さなプレビューウィンドウが表示され、動画を再生したままほかの画面を見て回れます。ドラッグで移動、リサイズも自由。「詳細へ」をタップすると、投稿日・投稿者・タグ・ブックマーク数などをまとめた作品詳細画面を確認できます。",
+        "作品カードをタップしても、いきなり別の画面に切り替わりません。画面の隅に小さなプレビューウィンドウが表示され、動画を再生したままほかの画面を見て回れます。ドラッグで移動、リサイズも自由。「詳細へ」をタップすると、投稿日・投稿者・タグ・ブックマーク数などをまとめた作品詳細画面を確認できます。一覧の作品カードには投稿日時が表示されます。スマートフォンの縦画面の詳細では、作者・作品情報とタグ、説明文、ブックマーク・おすすめ・「YouTubeでみる」の3つのボタン、コメントの順に並び、通報などのフラグ項目はコメントの下、最下部にあります。",
       "communityPage.advanced.shorts.title": "横画面と縦画面",
       "communityPage.advanced.shorts.body":
         "作品広場は横画面と縦画面の作品に分かれていて、タブの下の切り替えで表示する側を選べます。ランキングでは横画面と縦画面の作品を別々に数え、ブックマークの数が同じ作品は同じ順位になります。アプリで「縦画面」を選んで作品をタップすると、その作品から「縦画面モード」で再生し、上へスクロールすると前の作品、下へスクロールすると次の作品に移ります。",
@@ -72,7 +72,7 @@
         "新着やランキング、フォロー中の作者の作品まで、作品広場の画面をスマートフォンとPCの両方でご紹介します。",
       "communityPage.screens.new.title": "新着",
       "communityPage.screens.new.body":
-        "投稿されたばかりの作品を新着順にチェックできます。横画面と縦画面を切り替えて、まだ知られていない作品と出会えます。",
+        "投稿されたばかりの作品を新着順にチェックできます。横画面と縦画面を切り替えて、まだ知られていない作品と出会えます。作品カードには投稿日時が表示されます。",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.spCaption": "スマートフォン",
       "communityPage.screens.ranking.title": "ランキング",
@@ -99,7 +99,7 @@
       "communityPage.cta.link": "アプリをダウンロード",
       "narrative.community.7.heading": "作品投稿の方法",
       "narrative.community.7.body":
-        "完成した作品は、「作品広場」に投稿できます。自分の作品を誰かにみてもらう。誰かが気に入ってブックマークしてくれるかもしれませんし、ランキングに入るかもしれません。無料会員は1日1作品まで。プレミアムなら1日3作品まで投稿できます。作品をつくったら、次は誰かに届けてみましょう。",
+        "NIARIMで書き出した動画だけを「作品広場」に投稿できます。ホームの「作品一覧」（書き出し済み作品）から選んで投稿します。自分の作品を誰かにみてもらう。誰かが気に入ってブックマークしてくれるかもしれませんし、ランキングに入るかもしれません。無料会員は1日1作品まで。プレミアムなら1日3作品まで投稿できます。作品をつくったら、次は誰かに届けてみましょう。",
       "narrative.community.8.heading": "Googleアカウントでログイン",
       "narrative.community.8.body":
         "NIARIM独自の会員登録は必要ありません。作品の投稿とブックマークは、Googleアカウントでログインすると利用できます。作品をみるだけならログイン不要です。",
@@ -189,7 +189,7 @@
         "Check freshly posted work in order of newest first. You might find something you love among pieces nobody’s discovered yet.",
       "narrative.community.3.heading": "Check what’s trending on the rankings",
       "narrative.community.3.body":
-        "Rankings are based on the number of new bookmarks added during each period. Daily runs from 00:00 to 24:00 Japan time, weekly from Monday 00:00 to Sunday 24:00, monthly from 00:00 on the 1st to 24:00 on the last day of the month, and yearly from 00:00 on January 1 to 24:00 on December 31. Rankings update in real time as bookmarks are added, and are finalized at the end of each period. Missions are judged using these finalized rankings. All-time is the total number of bookmarks ever received, and recommendations are counted all-time only.",
+        "Rankings are based on the number of new bookmarks added during each period. Daily runs from 00:00 to 24:00 Japan time, weekly from Monday 00:00 to Sunday 24:00, monthly from 00:00 on the 1st to 24:00 on the last day of the month, and yearly from 00:00 on January 1 to 24:00 on December 31. Rankings update in real time as bookmarks are added, and are finalized at the end of each period. Missions are judged using these finalized rankings. All-time is the total number of bookmarks ever received, and recommendations are counted all-time only. Works that are unlisted on YouTube are also included in the rankings.",
       "communityPage.tabs.latest": "New",
       "communityPage.tabs.daily": "Daily",
       "communityPage.tabs.weekly": "Weekly",
@@ -200,7 +200,7 @@
       "communityLive.side.landscape": "Landscape",
       "communityLive.side.portrait": "Portrait",
       "communityPage.ranking.note":
-        "Using the same public data as the NIARIM app, this page shows bookmark rankings (daily, weekly, monthly, yearly and all-time) plus an all-time recommendation ranking.",
+        "Using the same data as the NIARIM app, this page shows bookmark rankings (daily, weekly, monthly, yearly and all-time) plus an all-time recommendation ranking. Works that are unlisted on YouTube are also included in the rankings.",
       "communityLive.loading": "Loading published works...",
       "communityPage.search.title": "More ways to discover",
       "communityPage.search.lead":
@@ -226,7 +226,7 @@
         'You can follow the creators you like. Switch to the "Following" tab to catch up on just their new work. You can share other people’s work with "Recommend", and when someone you follow recommends a work it appears in your Following tab too, labeled "Recommended by …". Only you can view the lists of users you follow, your followers, and works you have bookmarked. Other users see only your following and follower counts. Following, bookmarking, or recommending does not send the other user an individual notification about that action.',
       "communityPage.advanced.preview.title": "Floating preview & work details",
       "communityPage.advanced.preview.body":
-        'Tapping a work card doesn’t jump straight to another screen. A small preview window appears in the corner, letting the video keep playing while you browse elsewhere. Drag it around or resize it freely. Tap "Details" to see the full work-detail screen with post date, author, tags, and bookmark count.',
+        'Tapping a work card doesn’t jump straight to another screen. A small preview window appears in the corner, letting the video keep playing while you browse elsewhere. Drag it around or resize it freely. Tap "Details" to see the full work-detail screen with post date, author, tags, and bookmark count. Work cards in the list show the posting date and time. On a phone in portrait, the detail order is: creator and work information with tags, the description, the three buttons (Bookmark, Recommend, and “Watch on YouTube”), then comments, with the flag items such as reporting below the comments, at the very bottom.',
       "communityPage.advanced.shorts.title": "Landscape and portrait",
       "communityPage.advanced.shorts.body":
         "The Work Plaza is split into landscape and portrait works: choose which side to show with the switch under the tabs. Rankings count landscape and portrait works separately, and works with the same number of bookmarks share a place. In the app, choose “Portrait” and tap a work to watch it in “Portrait mode”: scroll up for the previous work and down for the next.",
@@ -235,7 +235,7 @@
         "From new arrivals and rankings to work by creators you follow — here are the Work Plaza screens on both smartphone and PC.",
       "communityPage.screens.new.title": "New arrivals",
       "communityPage.screens.new.body":
-        "Check the latest posted works in order. Switch between landscape and portrait to discover works nobody knows yet.",
+        "Check the latest posted works in order. Switch between landscape and portrait to discover works nobody knows yet. Work cards show the posting date and time.",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.spCaption": "Smartphone",
       "communityPage.screens.ranking.title": "Rankings",
@@ -262,7 +262,7 @@
       "communityPage.cta.link": "Download the App",
       "narrative.community.7.heading": "Post your own work.",
       "narrative.community.7.body":
-        "Finished work can be posted to the Work Plaza. Let someone else see what you made. Someone might love it enough to bookmark it, and it might even land in the rankings. Free members can post up to 1 piece a day; Premium members up to 3. Once you’ve made something, it’s time to share it with someone.",
+        "Only videos exported from NIARIM can be posted to the Work Plaza: choose one from “Works” on Home (your exported works). Let someone else see what you made. Someone might love it enough to bookmark it, and it might even land in the rankings. Free members can post up to 1 piece a day; Premium members up to 3. Once you’ve made something, it’s time to share it with someone.",
       "narrative.community.8.heading": "Logging in stays simple, too.",
       "narrative.community.8.body":
         "There’s no separate NIARIM account to register for. Sign in with a Google account to post and bookmark works. You don’t need to log in at all just to browse.",
@@ -354,7 +354,7 @@
         "按最新发布顺序查看刚刚上传的作品。也许能在还未被大众发现的作品中，找到你喜欢的那一部。",
       "narrative.community.3.heading": "从排行榜，看看现在的热门作品",
       "narrative.community.3.body":
-        "排行榜按每个期间内新增的收藏数决定名次。每日为日本时间0时至24时，每周为周一0时至周日24时，每月为1日0时至月末24时，每年为1月1日0时至12月31日24时。期间内每新增一个收藏，名次都会实时变化，并在期间结束时确定最终名次。任务判定也以这一最终名次为准。累计为全部期间的收藏总数，推荐数只有累计。",
+        "排行榜按每个期间内新增的收藏数决定名次。每日为日本时间0时至24时，每周为周一0时至周日24时，每月为1日0时至月末24时，每年为1月1日0时至12月31日24时。期间内每新增一个收藏，名次都会实时变化，并在期间结束时确定最终名次。任务判定也以这一最终名次为准。累计为全部期间的收藏总数，推荐数只有累计。在 YouTube 上设为不公开列出的作品也属于排行榜的对象。",
       "communityPage.tabs.latest": "新作",
       "communityPage.tabs.daily": "每日",
       "communityPage.tabs.weekly": "周度",
@@ -365,7 +365,7 @@
       "communityLive.side.landscape": "横屏",
       "communityLive.side.portrait": "竖屏",
       "communityPage.ranking.note":
-        "使用与 NIARIM 应用相同的公开数据，显示每日、每周、每月、每年及累计收藏排行榜，以及累计推荐排行榜。",
+        "使用与 NIARIM 应用相同的数据，显示每日、每周、每月、每年及累计收藏排行榜，以及累计推荐排行榜。在 YouTube 上设为不公开列出的作品也属于排行榜的对象。",
       "communityLive.loading": "正在读取公开作品……",
       "communityPage.search.title": "多种发现方式",
       "communityPage.search.lead":
@@ -391,7 +391,7 @@
         "可以关注喜欢的作者。切换到“关注”标签，即可只追看该作者的新作品。他人的作品可通过“推荐”介绍出去；关注的作者推荐了某个作品时，该作品也会标注“○○推荐”并出现在“关注”标签中。仅本人可查看关注的用户列表、粉丝列表和已收藏的作品列表。其他用户只能看到关注数和粉丝数。关注、收藏或推荐时，系统不会向对方发送有关该操作的单独通知。",
       "communityPage.advanced.preview.title": "悬浮预览与作品详情",
       "communityPage.advanced.preview.body":
-        "点击作品卡片不会立即跳转到其他界面。屏幕角落会出现一个小型预览窗口，让视频继续播放的同时可以浏览其他界面。可自由拖动、调整大小。点击“查看详情”即可看到汇总了投稿日期、投稿者、标签、收藏数等信息的作品详情页面。",
+        "点击作品卡片不会立即跳转到其他界面。屏幕角落会出现一个小型预览窗口，让视频继续播放的同时可以浏览其他界面。可自由拖动、调整大小。点击“查看详情”即可看到汇总了投稿日期、投稿者、标签、收藏数等信息的作品详情页面。列表中的作品卡片会显示发布日期和时间。在手机竖屏的详情中，顺序为：作者与作品信息及标签、说明文、收藏·推荐·“在 YouTube 观看”三个按钮、评论，举报等标记项目位于评论下方、页面最底部。",
       "communityPage.advanced.shorts.title": "横屏和竖屏",
       "communityPage.advanced.shorts.body":
         "作品广场分为横屏作品和竖屏作品，可以在标签页下方的切换中选择要显示的一侧。排行榜中横屏作品和竖屏作品分别计算，收藏数相同的作品名次相同。在应用中选择“竖屏”后点按作品，即可从该作品开始以“竖屏模式”播放，向上滚动切换到上一个作品，向下滚动切换到下一个作品。",
@@ -400,7 +400,7 @@
         "从最新作品、排行榜到关注作者的作品，这里同时介绍智能手机和 PC 上的作品广场界面。",
       "communityPage.screens.new.title": "最新",
       "communityPage.screens.new.body":
-        "按发布时间查看刚投稿的作品。可以在横屏和竖屏之间切换，遇见尚未被发现的作品。",
+        "按发布时间查看刚投稿的作品。可以在横屏和竖屏之间切换，遇见尚未被发现的作品。作品卡片会显示发布日期和时间。",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.spCaption": "智能手机",
       "communityPage.screens.ranking.title": "排行榜",
@@ -427,7 +427,7 @@
       "communityPage.cta.link": "下载应用",
       "narrative.community.7.heading": "发布你自己的作品吧。",
       "narrative.community.7.body":
-        "完成的作品可以发布到“作品广场”。让别人看到你创作的作品。也许会有人喜欢并收藏它，甚至进入排行榜。免费会员每天最多可发布1部作品，Premium 会员每天最多可发布3部。创作完成后，不妨把它分享给某个人。",
+        "只有从 NIARIM 导出的视频才能发布到“作品广场”：请从主页的“作品一览”（已导出的作品）中选择。让别人看到你创作的作品。也许会有人喜欢并收藏它，甚至进入排行榜。免费会员每天最多可发布1部作品，Premium 会员每天最多可发布3部。创作完成后，不妨把它分享给某个人。",
       "narrative.community.8.heading": "登录也很简单。",
       "narrative.community.8.body":
         "无需注册NIARIM专属账号。使用 Google 账号登录后，即可发布和收藏作品。仅浏览作品则无需登录。",
@@ -521,7 +521,7 @@
         "依最新發布順序查看剛剛上傳的作品。也許能在還未被大眾發現的作品中，找到你喜歡的那一部。",
       "narrative.community.3.heading": "從排行榜，看看現在的熱門作品",
       "narrative.community.3.body":
-        "排行榜依每個期間內新增的書籤數決定名次。每日為日本時間0時至24時，每週為週一0時至週日24時，每月為1日0時至月末24時，每年為1月1日0時至12月31日24時。期間內每新增一個書籤，名次都會即時變化，並在期間結束時確定最終名次。任務判定也以這一最終名次為準。累計為全部期間的書籤總數，推薦數只有累計。",
+        "排行榜依每個期間內新增的書籤數決定名次。每日為日本時間0時至24時，每週為週一0時至週日24時，每月為1日0時至月末24時，每年為1月1日0時至12月31日24時。期間內每新增一個書籤，名次都會即時變化，並在期間結束時確定最終名次。任務判定也以這一最終名次為準。累計為全部期間的書籤總數，推薦數只有累計。在 YouTube 上設為不公開列出的作品也屬於排行榜的對象。",
       "communityPage.tabs.latest": "新作",
       "communityPage.tabs.daily": "每日",
       "communityPage.tabs.weekly": "每週",
@@ -532,7 +532,7 @@
       "communityLive.side.landscape": "橫向",
       "communityLive.side.portrait": "直向",
       "communityPage.ranking.note":
-        "使用與 NIARIM 應用相同的公開資料，顯示每日、每週、每月、每年及累計收藏排行榜，以及累計推薦排行榜。",
+        "使用與 NIARIM 應用相同的資料，顯示每日、每週、每月、每年及累計收藏排行榜，以及累計推薦排行榜。在 YouTube 上設為不公開列出的作品也屬於排行榜的對象。",
       "communityLive.loading": "正在讀取公開作品……",
       "communityPage.search.title": "多種發現方式",
       "communityPage.search.lead":
@@ -558,7 +558,7 @@
         "可以追蹤喜歡的作者。切換到「追蹤中」分頁，即可只追看該作者的新作品。他人的作品可透過「推薦」介紹出去；追蹤的作者推薦了某個作品時，該作品也會標註「○○推薦」並出現在「追蹤中」分頁中。僅本人可查看追蹤的使用者清單、粉絲清單與已收藏的作品清單。其他使用者僅能看到追蹤數與粉絲數。追蹤、收藏或推薦時，系統不會向對方傳送有關該操作的個別通知。",
       "communityPage.advanced.preview.title": "浮動預覽與作品詳情",
       "communityPage.advanced.preview.body":
-        "點擊作品卡片不會立即跳轉到其他畫面。螢幕角落會出現一個小型預覽視窗，讓影片繼續播放的同時可以瀏覽其他畫面。可自由拖曳、調整大小。點擊「查看詳情」即可看到彙整了投稿日期、投稿者、標籤、收藏數等資訊的作品詳情畫面。",
+        "點擊作品卡片不會立即跳轉到其他畫面。螢幕角落會出現一個小型預覽視窗，讓影片繼續播放的同時可以瀏覽其他畫面。可自由拖曳、調整大小。點擊「查看詳情」即可看到彙整了投稿日期、投稿者、標籤、收藏數等資訊的作品詳情畫面。清單中的作品卡片會顯示發佈日期與時間。在手機直向畫面的詳情中，順序為：作者與作品資訊及標籤、說明文、收藏·推薦·「在 YouTube 觀看」三個按鈕、留言，檢舉等標記項目位於留言下方、頁面最底部。",
       "communityPage.advanced.shorts.title": "橫向和直向",
       "communityPage.advanced.shorts.body":
         "作品廣場分為橫向作品和直向作品，可以在分頁下方的切換中選擇要顯示的一側。排行榜中橫向作品和直向作品分別計算，收藏數相同的作品名次相同。在應用程式中選擇「直向」後點按作品，即可從該作品開始以「直向模式」播放，向上捲動切換到上一個作品，向下捲動切換到下一個作品。",
@@ -567,7 +567,7 @@
         "從最新作品、排行榜到追蹤作者的作品，這裡同時介紹智慧型手機和 PC 上的作品廣場畫面。",
       "communityPage.screens.new.title": "最新",
       "communityPage.screens.new.body":
-        "依發布時間查看剛投稿的作品。可以在橫向和直向之間切換，遇見尚未被發現的作品。",
+        "依發布時間查看剛投稿的作品。可以在橫向和直向之間切換，遇見尚未被發現的作品。作品卡片會顯示發佈日期與時間。",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.spCaption": "智慧型手機",
       "communityPage.screens.ranking.title": "排行榜",
@@ -594,7 +594,7 @@
       "communityPage.cta.link": "下載應用程式",
       "narrative.community.7.heading": "發布你自己的作品吧。",
       "narrative.community.7.body":
-        "完成的作品可以發布到「作品廣場」。讓別人看到你創作的作品。也許會有人喜歡並收藏它，甚至進入排行榜。免費會員每天最多可發布1部作品，Premium 會員每天最多可發布3部。創作完成後，不妨把它分享給某個人。",
+        "只有從 NIARIM 匯出的影片才能發布到「作品廣場」：請從首頁的「作品一覽」（已匯出的作品）中選擇。讓別人看到你創作的作品。也許會有人喜歡並收藏它，甚至進入排行榜。免費會員每天最多可發布1部作品，Premium 會員每天最多可發布3部。創作完成後，不妨把它分享給某個人。",
       "narrative.community.8.heading": "登入也很簡單。",
       "narrative.community.8.body":
         "不需要註冊NIARIM專屬帳號。使用 Google 帳號登入後，即可發布及收藏作品。僅瀏覽作品則不需要登入。",
@@ -688,7 +688,7 @@
         "막 게시된 작품을 최신순으로 확인. 아직 알려지지 않은 작품 중에서 당신 취향의 작품을 발견할 수 있을지도 모릅니다.",
       "narrative.community.3.heading": "랭킹으로, 지금 화제인 작품을 확인",
       "narrative.community.3.body":
-        "랭킹은 각 기간에 새로 받은 북마크 수로 순위가 정해집니다. 데일리는 일본 시간 0시부터 24시, 주간은 월요일 0시부터 일요일 24시, 월간은 1일 0시부터 말일 24시, 연간은 1월 1일 0시부터 12월 31일 24시까지입니다. 기간 중에는 북마크가 추가될 때마다 순위가 바뀌고, 기간이 끝나는 시점의 순위로 확정됩니다. 미션 판정도 이 확정된 순위로 합니다. 누적은 전체 기간의 북마크 수 합계이며, 추천 수는 누적만 있습니다.",
+        "랭킹은 각 기간에 새로 받은 북마크 수로 순위가 정해집니다. 데일리는 일본 시간 0시부터 24시, 주간은 월요일 0시부터 일요일 24시, 월간은 1일 0시부터 말일 24시, 연간은 1월 1일 0시부터 12월 31일 24시까지입니다. 기간 중에는 북마크가 추가될 때마다 순위가 바뀌고, 기간이 끝나는 시점의 순위로 확정됩니다. 미션 판정도 이 확정된 순위로 합니다. 누적은 전체 기간의 북마크 수 합계이며, 추천 수는 누적만 있습니다. YouTube에서 일부 공개인 작품도 랭킹 대상입니다.",
       "communityPage.tabs.latest": "신작",
       "communityPage.tabs.daily": "일간",
       "communityPage.tabs.weekly": "주간",
@@ -699,7 +699,7 @@
       "communityLive.side.landscape": "가로 화면",
       "communityLive.side.portrait": "세로 화면",
       "communityPage.ranking.note":
-        "NIARIM 앱과 동일한 공개 데이터를 사용해 일간·주간·월간·연간·누적 북마크 랭킹과 누적 추천 랭킹을 표시합니다.",
+        "NIARIM 앱과 동일한 데이터를 사용해 일간·주간·월간·연간·누적 북마크 랭킹과 누적 추천 랭킹을 표시합니다. YouTube에서 일부 공개인 작품도 랭킹 대상입니다.",
       "communityLive.loading": "공개 작품을 불러오는 중...",
       "communityPage.search.title": "다양한 탐색 방법",
       "communityPage.search.lead":
@@ -725,7 +725,7 @@
         "마음에 드는 작가를 팔로우할 수 있습니다. “팔로잉” 탭으로 전환하면 그 작가의 새 작품만 모아서 볼 수 있습니다. 다른 사람의 작품은 “추천”로 소개할 수 있으며, 팔로우 중인 작가가 어떤 작품을 추천하면 그 작품도 “○○님이 추천”로 표시되어 “팔로잉” 탭에 함께 나타납니다. 팔로잉 목록, 팔로워 목록, 북마크한 작품 목록은 본인만 볼 수 있습니다. 다른 사용자에게는 팔로잉 수와 팔로워 수만 표시합니다. 팔로우, 북마크 또는 추천을 해도 상대방에게 해당 작업에 대한 개별 알림이 전송되지 않습니다.",
       "communityPage.advanced.preview.title": "플로팅 미리보기·작품 상세",
       "communityPage.advanced.preview.body":
-        "작품 카드를 탭해도 바로 다른 화면으로 전환되지 않습니다. 화면 구석에 작은 미리보기 창이 표시되어, 영상을 재생한 채로 다른 화면을 둘러볼 수 있습니다. 드래그로 이동하거나 자유롭게 크기를 조절할 수 있습니다. “상세보기”를 탭하면 게시일·작가·태그·북마크 수 등을 정리한 작품 상세 화면을 확인할 수 있습니다.",
+        "작품 카드를 탭해도 바로 다른 화면으로 전환되지 않습니다. 화면 구석에 작은 미리보기 창이 표시되어, 영상을 재생한 채로 다른 화면을 둘러볼 수 있습니다. 드래그로 이동하거나 자유롭게 크기를 조절할 수 있습니다. “상세보기”를 탭하면 게시일·작가·태그·북마크 수 등을 정리한 작품 상세 화면을 확인할 수 있습니다. 목록의 작품 카드에는 게시 일시가 표시됩니다. 스마트폰 세로 화면의 상세에서는 작가·작품 정보와 태그, 설명문, 북마크·추천·“YouTube에서 보기”의 세 버튼, 댓글 순으로 나열되며, 신고 등의 플래그 항목은 댓글 아래 맨 아래에 있습니다.",
       "communityPage.advanced.shorts.title": "가로 화면과 세로 화면",
       "communityPage.advanced.shorts.body":
         "작품 광장은 가로 화면 작품과 세로 화면 작품으로 나뉘며, 탭 아래의 전환에서 표시할 쪽을 고를 수 있습니다. 랭킹에서는 가로 화면과 세로 화면 작품을 따로 집계하며, 북마크 수가 같은 작품은 같은 순위가 됩니다. 앱에서 “세로 화면”을 고른 뒤 작품을 탭하면 그 작품부터 “세로 화면 모드”로 재생하며, 위로 스크롤하면 이전 작품, 아래로 스크롤하면 다음 작품으로 넘어갑니다.",
@@ -734,7 +734,7 @@
         "신작과 랭킹, 팔로우한 작가의 작품까지, 작품 광장의 화면을 스마트폰과 PC 양쪽으로 소개합니다.",
       "communityPage.screens.new.title": "신작",
       "communityPage.screens.new.body":
-        "막 게시된 작품을 최신순으로 확인할 수 있습니다. 가로 화면과 세로 화면을 전환하며 아직 알려지지 않은 작품을 만날 수 있습니다.",
+        "막 게시된 작품을 최신순으로 확인할 수 있습니다. 가로 화면과 세로 화면을 전환하며 아직 알려지지 않은 작품을 만날 수 있습니다. 작품 카드에는 게시 일시가 표시됩니다.",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.spCaption": "스마트폰",
       "communityPage.screens.ranking.title": "랭킹",
@@ -761,7 +761,7 @@
       "communityPage.cta.link": "앱 다운로드",
       "narrative.community.7.heading": "당신의 작품을 게시해 보자.",
       "narrative.community.7.body":
-        "완성된 작품은 “NIARIM 작품 광장”에 게시할 수 있습니다. 자신의 작품을 누군가에게 보여준다. 누군가가 마음에 들어 북마크해 줄지도 모르고, 랭킹에 들어갈지도 모릅니다. 무료 회원은 하루 1작품까지. 프리미엄이라면 하루 3작품까지 게시할 수 있습니다. 작품을 만들었다면, 다음은 누군가에게 전해 보세요.",
+        "NIARIM에서 내보낸 동영상만 “NIARIM 작품 광장”에 게시할 수 있습니다. 홈의 “작품 목록”(내보낸 작품)에서 골라 게시합니다. 자신의 작품을 누군가에게 보여준다. 누군가가 마음에 들어 북마크해 줄지도 모르고, 랭킹에 들어갈지도 모릅니다. 무료 회원은 하루 1작품까지. 프리미엄이라면 하루 3작품까지 게시할 수 있습니다. 작품을 만들었다면, 다음은 누군가에게 전해 보세요.",
       "narrative.community.8.heading": "로그인도 간단하게.",
       "narrative.community.8.body":
         "NIARIM 자체 회원 가입은 필요하지 않습니다. Google 계정으로 로그인하면 작품을 게시하고 북마크할 수 있습니다. 작품을 보기만 한다면 로그인이 필요 없습니다.",
@@ -853,7 +853,7 @@
       "narrative.community.3.heading":
         "Découvrez ce qui fait tendance dans les classements",
       "narrative.community.3.body":
-        "Les classements sont basés sur le nombre de nouveaux favoris ajoutés pendant chaque période. Le classement quotidien va de 00 h 00 à 24 h 00 (heure du Japon), l'hebdomadaire du lundi 00 h 00 au dimanche 24 h 00, le mensuel du 1er à 00 h 00 au dernier jour du mois à 24 h 00, et l'annuel du 1er janvier à 00 h 00 au 31 décembre à 24 h 00. Les classements évoluent en temps réel à chaque nouveau favori et sont figés à la fin de chaque période. Les missions sont jugées sur ces classements finaux. Le total cumule tous les favoris reçus, et les recommandations ne sont comptés qu'en total.",
+        "Les classements sont basés sur le nombre de nouveaux favoris ajoutés pendant chaque période. Le classement quotidien va de 00 h 00 à 24 h 00 (heure du Japon), l'hebdomadaire du lundi 00 h 00 au dimanche 24 h 00, le mensuel du 1er à 00 h 00 au dernier jour du mois à 24 h 00, et l'annuel du 1er janvier à 00 h 00 au 31 décembre à 24 h 00. Les classements évoluent en temps réel à chaque nouveau favori et sont figés à la fin de chaque période. Les missions sont jugées sur ces classements finaux. Le total cumule tous les favoris reçus, et les recommandations ne sont comptés qu'en total. Les œuvres non répertoriées sur YouTube sont aussi incluses dans les classements.",
       "communityPage.tabs.latest": "Nouveautés",
       "communityPage.tabs.daily": "Quotidien",
       "communityPage.tabs.weekly": "Hebdo",
@@ -864,7 +864,7 @@
       "communityLive.side.landscape": "Horizontal",
       "communityLive.side.portrait": "Vertical",
       "communityPage.ranking.note":
-        "Cette page utilise les mêmes données publiques que l’application NIARIM : classements des favoris (quotidien, hebdomadaire, mensuel, annuel et global) et classement global des recommandations.",
+        "Cette page utilise les mêmes données que l’application NIARIM : classements des favoris (quotidien, hebdomadaire, mensuel, annuel et global) et classement global des recommandations. Les œuvres non répertoriées sur YouTube sont aussi incluses dans les classements.",
       "communityLive.loading": "Chargement des œuvres publiques…",
       "communityPage.search.title": "Plusieurs façons de découvrir",
       "communityPage.search.lead":
@@ -893,7 +893,7 @@
       "communityPage.advanced.preview.title":
         "Aperçu flottant et détails de l’œuvre",
       "communityPage.advanced.preview.body":
-        "Toucher une carte d’œuvre ne bascule pas immédiatement vers un autre écran. Une petite fenêtre d’aperçu apparaît dans un coin, laissant la vidéo continuer à jouer pendant que vous parcourez d’autres écrans. Déplacez-la ou redimensionnez-la librement. Touchez « Détails » pour voir l’écran complet avec la date de publication, l’auteur, les tags et le nombre de favoris.",
+        "Toucher une carte d’œuvre ne bascule pas immédiatement vers un autre écran. Une petite fenêtre d’aperçu apparaît dans un coin, laissant la vidéo continuer à jouer pendant que vous parcourez d’autres écrans. Déplacez-la ou redimensionnez-la librement. Touchez « Détails » pour voir l’écran complet avec la date de publication, l’auteur, les tags et le nombre de favoris. Les cartes de la liste affichent la date et l’heure de publication. Sur un téléphone en portrait, l’ordre des détails est : les informations sur le créateur et l’œuvre avec les tags, la description, les trois boutons (Favori, Recommander et « Regarder sur YouTube »), puis les commentaires, et les éléments de signalement sous les commentaires, tout en bas.",
       "communityPage.advanced.shorts.title": "Horizontal et vertical",
       "communityPage.advanced.shorts.body":
         "La Place des œuvres est divisée entre œuvres horizontales et verticales : choisissez le côté à afficher avec le sélecteur sous les onglets. Les classements comptent séparément les œuvres horizontales et verticales, et les œuvres ayant le même nombre de favoris partagent la même place. Dans l’application, choisissez « Vertical », puis touchez une œuvre pour la regarder en « mode vertical » : faites défiler vers le haut pour l’œuvre précédente et vers le bas pour la suivante.",
@@ -902,7 +902,7 @@
         "Des nouveautés et classements aux œuvres des créateurs que vous suivez, voici les écrans de la Place des œuvres sur smartphone et sur PC.",
       "communityPage.screens.new.title": "Nouveautés",
       "communityPage.screens.new.body":
-        "Découvrez les œuvres fraîchement publiées, dans l’ordre. Basculez entre horizontal et vertical pour rencontrer des œuvres encore inconnues.",
+        "Découvrez les œuvres fraîchement publiées, dans l’ordre. Basculez entre horizontal et vertical pour rencontrer des œuvres encore inconnues. Les cartes affichent la date et l’heure de publication.",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.spCaption": "Smartphone",
       "communityPage.screens.ranking.title": "Classements",
@@ -929,7 +929,7 @@
       "communityPage.cta.link": "Télécharger l’application",
       "narrative.community.7.heading": "Publiez votre propre œuvre.",
       "narrative.community.7.body":
-        "Une œuvre terminée peut être publiée dans la Place des œuvres. Laissez quelqu’un d’autre voir ce que vous avez créé. Quelqu’un pourrait l’adorer au point de la mettre en favori, et elle pourrait même se retrouver dans les classements. Les membres gratuits peuvent publier jusqu’à 1 œuvre par jour ; les membres Premium jusqu’à 3. Une fois que vous avez créé quelque chose, il est temps de le partager avec quelqu’un.",
+        "Seules les vidéos exportées depuis NIARIM peuvent être publiées dans la Place des œuvres : choisissez-en une dans « Œuvres » sur l’accueil (vos œuvres exportées). Laissez quelqu’un d’autre voir ce que vous avez créé. Quelqu’un pourrait l’adorer au point de la mettre en favori, et elle pourrait même se retrouver dans les classements. Les membres gratuits peuvent publier jusqu’à 1 œuvre par jour ; les membres Premium jusqu’à 3. Une fois que vous avez créé quelque chose, il est temps de le partager avec quelqu’un.",
       "narrative.community.8.heading": "La connexion reste simple, elle aussi.",
       "narrative.community.8.body":
         "Il n’y a pas de compte NIARIM séparé à créer. Connectez-vous avec un compte Google pour publier des œuvres et les ajouter à vos favoris. Vous n’avez pas besoin de vous connecter du tout pour simplement parcourir.",
@@ -1025,7 +1025,7 @@
       "narrative.community.3.heading":
         "Descubre lo que es tendencia en las clasificaciones",
       "narrative.community.3.body":
-        "Las clasificaciones se basan en el número de marcadores nuevos añadidos en cada periodo. La diaria va de 00:00 a 24:00 (hora de Japón), la semanal del lunes 00:00 al domingo 24:00, la mensual del día 1 a las 00:00 al último día del mes a las 24:00, y la anual del 1 de enero a las 00:00 al 31 de diciembre a las 24:00. Las clasificaciones cambian en tiempo real con cada marcador nuevo y se fijan al final de cada periodo. Las misiones se juzgan con estas clasificaciones finales. El total suma todos los marcadores recibidos, y las recomendaciones solo se cuentan en el total.",
+        "Las clasificaciones se basan en el número de marcadores nuevos añadidos en cada periodo. La diaria va de 00:00 a 24:00 (hora de Japón), la semanal del lunes 00:00 al domingo 24:00, la mensual del día 1 a las 00:00 al último día del mes a las 24:00, y la anual del 1 de enero a las 00:00 al 31 de diciembre a las 24:00. Las clasificaciones cambian en tiempo real con cada marcador nuevo y se fijan al final de cada periodo. Las misiones se juzgan con estas clasificaciones finales. El total suma todos los marcadores recibidos, y las recomendaciones solo se cuentan en el total. Las obras no listadas en YouTube también entran en las clasificaciones.",
       "communityPage.tabs.latest": "Novedades",
       "communityPage.tabs.daily": "Diaria",
       "communityPage.tabs.weekly": "Semanal",
@@ -1036,7 +1036,7 @@
       "communityLive.side.landscape": "Horizontal",
       "communityLive.side.portrait": "Vertical",
       "communityPage.ranking.note":
-        "Esta página usa los mismos datos públicos que la app de NIARIM: rankings de marcadores (diario, semanal, mensual, anual y total), además de un ranking total de recomendaciones.",
+        "Esta página usa los mismos datos que la app de NIARIM: rankings de marcadores (diario, semanal, mensual, anual y total), además de un ranking total de recomendaciones. Las obras no listadas en YouTube también entran en las clasificaciones.",
       "communityLive.loading": "Cargando obras públicas…",
       "communityPage.search.title": "Muchas formas de descubrir",
       "communityPage.search.lead":
@@ -1063,7 +1063,7 @@
       "communityPage.advanced.preview.title":
         "Vista previa flotante y detalles de la obra",
       "communityPage.advanced.preview.body":
-        "Tocar la tarjeta de una obra no te lleva de inmediato a otra pantalla. Aparece una pequeña ventana de vista previa en una esquina, dejando que el vídeo siga reproduciéndose mientras navegas por otras pantallas. Puedes arrastrarla o cambiar su tamaño libremente. Toca «Detalles» para ver la pantalla de detalles de la obra, con la fecha de publicación, el autor, las etiquetas y el número de marcadores.",
+        "Tocar la tarjeta de una obra no te lleva de inmediato a otra pantalla. Aparece una pequeña ventana de vista previa en una esquina, dejando que el vídeo siga reproduciéndose mientras navegas por otras pantallas. Puedes arrastrarla o cambiar su tamaño libremente. Toca «Detalles» para ver la pantalla de detalles de la obra, con la fecha de publicación, el autor, las etiquetas y el número de marcadores. Las tarjetas de la lista muestran la fecha y hora de publicación. En un teléfono en vertical, el orden de los detalles es: información del creador y de la obra con las etiquetas, la descripción, los tres botones (Marcador, Recomendar y «Ver en YouTube»), luego los comentarios, y los elementos de aviso, como denunciar, debajo de los comentarios, al final del todo.",
       "communityPage.advanced.shorts.title": "Horizontal y vertical",
       "communityPage.advanced.shorts.body":
         "La Plaza de Obras se divide en obras horizontales y verticales: elige qué lado mostrar con el selector bajo las pestañas. Las clasificaciones cuentan por separado las obras horizontales y verticales, y las obras con el mismo número de marcadores comparten puesto. En la app, elige «Vertical» y toca una obra para verla en «modo vertical»: desliza hacia arriba para ver la obra anterior y hacia abajo para ver la siguiente.",
@@ -1072,7 +1072,7 @@
         "Desde novedades y clasificaciones hasta las obras de los creadores que sigues: estas son las pantallas de la Plaza de Obras en smartphone y en PC.",
       "communityPage.screens.new.title": "Novedades",
       "communityPage.screens.new.body":
-        "Consulta las obras recién publicadas en orden. Cambia entre horizontal y vertical para descubrir obras aún desconocidas.",
+        "Consulta las obras recién publicadas en orden. Cambia entre horizontal y vertical para descubrir obras aún desconocidas. Las tarjetas muestran la fecha y hora de publicación.",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.spCaption": "Smartphone",
       "communityPage.screens.ranking.title": "Clasificaciones",
@@ -1099,7 +1099,7 @@
       "communityPage.cta.link": "Descargar la app",
       "narrative.community.7.heading": "Publica tu propia obra.",
       "narrative.community.7.body":
-        "Una obra terminada se puede publicar en la Plaza de Obras. Deja que alguien más vea lo que creaste. Alguien podría amarla tanto que la guarde en sus marcadores, e incluso podría llegar a las clasificaciones. Los miembros gratuitos pueden publicar hasta 1 obra al día; los miembros Premium hasta 3. Una vez que has creado algo, es hora de compartirlo con alguien.",
+        "Solo los vídeos exportados desde NIARIM se pueden publicar en la Plaza de Obras: elige uno en «Obras» de Inicio (tus obras exportadas). Deja que alguien más vea lo que creaste. Alguien podría amarla tanto que la guarde en sus marcadores, e incluso podría llegar a las clasificaciones. Los miembros gratuitos pueden publicar hasta 1 obra al día; los miembros Premium hasta 3. Una vez que has creado algo, es hora de compartirlo con alguien.",
       "narrative.community.8.heading": "Iniciar sesión también es simple.",
       "narrative.community.8.body":
         "No hay una cuenta NIARIM separada que crear. Inicia sesión con una cuenta de Google para publicar obras y usar los marcadores. No necesitas iniciar sesión en absoluto solo para explorar.",

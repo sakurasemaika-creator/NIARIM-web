@@ -23,13 +23,13 @@
       "coins.missions": "ミッション",
       "coins.benefits": "オパールの使い方",
       "coins.earnLead":
-        "毎日のログインや作品づくり、広告の視聴など、いつもの活動を楽しみながらオパールを集められます。",
+        "作品広場を開くログインボーナスや作品づくり、広告の視聴など、いつもの活動を楽しみながらオパールを集められます。",
       "coins.ad": "広告を見てオパールをGET",
       "coins.adBody":
         "オパールがあと少し足りないときにも便利。アプリ内の対象広告を見ることでオパールを受け取れます。",
-      "coins.daily": "毎日のログイン",
+      "coins.daily": "作品広場のログインボーナス",
       "coins.dailyBody":
-        "アプリを開く楽しみが、オパールにもつながります。ログインを重ねると、うれしいボーナスも。",
+        "ログイン中に作品広場を開くと、1日1回10オパールを受け取れます。ログインボーナスはミッションより先に表示されます。ログイン日数を重ねると、うれしいボーナスも。",
       "coins.bonusSummary": "ログイン日数について",
       "coins.bonusIntro":
         "ログインした日数が積み重なると、節目ごとのボーナスを楽しめます。毎日続けられなくても、これまでの累計ログイン日数はそのままです。",
@@ -102,7 +102,7 @@
       "coins.catalogCaution":
         "使いたい機能と期間に応じた必要オパール数です。単品とコンプリートパックを一つの表で比較できます。",
       "coins.rateNote":
-        "参考レートは100オパール＝1円相当。換金はできません。毎日のログインで10オパール、対象のリワード広告1回で10オパール、ほかのミッションでもオパールをもらえます。",
+        "参考レートは100オパール＝1円相当。換金はできません。ログイン中に作品広場を開くと1日1回10オパール、対象のリワード広告1回で10オパール、ほかのミッションでもオパールをもらえます。",
       "coins.packCaption":
         "コンプリートパックは、制作機能6つと全広告非表示をまとめたものです。どの期間も、単品で全部そろえた場合の半額です。",
       "coins.tableCaption":
@@ -191,13 +191,13 @@
       "coins.missions": "Missions",
       "coins.benefits": "How to use Opals",
       "coins.earnLead":
-        "Earn Opals as you enjoy your usual activities, from daily sign-ins and creating artwork to watching eligible ads.",
+        "Earn Opals as you enjoy your usual activities, from the login bonus for opening the Work Plaza and creating artwork to watching eligible ads.",
       "coins.ad": "Watch an ad, collect Opals",
       "coins.adBody":
         "Just a few Opals short? Eligible in-app ads offer another way to collect Opals.",
-      "coins.daily": "Daily sign-ins",
+      "coins.daily": "Work Plaza login bonus",
       "coins.dailyBody":
-        "Opening NIARIM can be rewarding too. Sign in over time to enjoy extra bonuses.",
+        "Open the Work Plaza while signed in to receive 10 Opals once a day. The login bonus is shown before missions, and accumulating login days brings extra bonuses.",
       "coins.bonusSummary": "About cumulative sign-in bonuses",
       "coins.bonusIntro":
         "Enjoy bonuses as your total sign-in days reach new milestones. Missing a day does not erase your progress.",
@@ -269,7 +269,7 @@
       "coins.catalogCaution":
         "Compare individual tools and the Complete Pack for each duration.",
       "coins.rateNote":
-        "Reference only: 100 Opals correspond to ¥1; Opals cannot be cashed out. Daily sign-in grants 10, eligible rewarded ads grant 10 per view, and missions offer more.",
+        "Reference only: 100 Opals correspond to ¥1; Opals cannot be cashed out. Opening the Work Plaza while signed in grants 10 once a day, eligible rewarded ads grant 10 per view, and missions offer more.",
       "coins.packCaption":
         "The Complete Pack bundles the six creation features and the removal of all ads. For every period it costs half of exchanging them one by one.",
       "coins.tableCaption":
@@ -357,12 +357,12 @@
       "coins.missions": "任务",
       "coins.benefits": "欧泊怎么用",
       "coins.earnLead":
-        "通过每日登录、创作作品和观看指定广告，在享受应用的同时收集欧泊。",
+        "通过打开作品广场的登录奖励、创作作品和观看指定广告，在享受应用的同时收集欧泊。",
       "coins.ad": "看广告，领欧泊",
       "coins.adBody": "欧泊还差一点？也可以通过观看应用内指定广告获取欧泊。",
-      "coins.daily": "每日登录",
+      "coins.daily": "作品广场登录奖励",
       "coins.dailyBody":
-        "打开 NIARIM 也有惊喜。积累登录天数，还能享受额外奖励。",
+        "在登录状态下打开作品广场，每天可领取1次10欧泊。登录奖励会先于任务显示，积累登录天数还能享受额外奖励。",
       "coins.bonusSummary": "累计登录奖励介绍",
       "coins.bonusIntro":
         "累计登录天数达到新的节点，就能享受对应奖励。即使中断几天，累计天数也不会清零。",
@@ -425,7 +425,7 @@
       "coins.catalog": "兑换所需欧泊",
       "coins.catalogCaution": "在同一张表中比较单项功能与全功能组合包。",
       "coins.rateNote":
-        "参考换算为100欧泊约等于1日元，不能兑换现金。每日登录得10欧泊，符合条件的激励广告每次得10欧泊，完成任务还可获得更多。",
+        "参考换算为100欧泊约等于1日元，不能兑换现金。登录状态下打开作品广场每天得10欧泊，符合条件的激励广告每次得10欧泊，完成任务还可获得更多。",
       "coins.packCaption":
         "全功能组合包包含6项制作功能和移除所有广告。每个期限的价格都是逐项全部兑换的一半。",
       "coins.tableCaption":
@@ -512,13 +512,13 @@
       "coins.missions": "任務",
       "coins.benefits": "歐泊怎麼用",
       "coins.earnLead":
-        "透過每日登入、創作作品和觀看指定廣告，在享受應用程式的同時收集歐泊。",
+        "透過開啟作品廣場的登入獎勵、創作作品和觀看指定廣告，在享受應用程式的同時收集歐泊。",
       "coins.ad": "看廣告，領歐泊",
       "coins.adBody":
         "歐泊還差一點？也可以透過觀看應用程式內的指定廣告取得歐泊。",
-      "coins.daily": "每日登入",
+      "coins.daily": "作品廣場登入獎勵",
       "coins.dailyBody":
-        "打開 NIARIM 也有驚喜。累積登入日數，還能享受額外獎勵。",
+        "在登入狀態下開啟作品廣場，每天可領取1次10歐泊。登入獎勵會先於任務顯示，累積登入日數還能享受額外獎勵。",
       "coins.bonusSummary": "累計登入獎勵介紹",
       "coins.bonusIntro":
         "累計登入日數達到新目標，就能享受對應獎勵。即使中斷幾天，累計日數也不會歸零。",
@@ -584,7 +584,7 @@
       "coins.catalog": "兌換所需歐泊",
       "coins.catalogCaution": "在同一表格比較單項功能與全功能組合包。",
       "coins.rateNote":
-        "參考換算為100歐泊約等於1日圓，不能兌換現金。每日登入得10歐泊，符合條件的獎勵廣告每次得10歐泊，完成任務還能獲得更多。",
+        "參考換算為100歐泊約等於1日圓，不能兌換現金。登入狀態下開啟作品廣場每天得10歐泊，符合條件的獎勵廣告每次得10歐泊，完成任務還能獲得更多。",
       "coins.packCaption":
         "全功能組合包包含6項製作功能與移除所有廣告。每個期限的價格都是逐項全部兌換的一半。",
       "coins.tableCaption":
@@ -672,13 +672,13 @@
       "coins.missions": "미션",
       "coins.benefits": "오팔 사용 방법",
       "coins.earnLead":
-        "매일 로그인하고 작품을 만들고 대상 광고를 시청하며 평소 활동으로 오팔을 모아 보세요.",
+        "작품 광장을 여는 로그인 보너스와 작품 만들기, 대상 광고 시청 등 평소 활동으로 오팔을 모아 보세요.",
       "coins.ad": "광고를 보고 오팔 받기",
       "coins.adBody":
         "오팔이 조금 부족할 때도 좋아요. 앱 안에서 대상 광고를 시청하고 오팔을 받을 수 있어요.",
-      "coins.daily": "매일 로그인",
+      "coins.daily": "작품 광장 로그인 보너스",
       "coins.dailyBody":
-        "NIARIM을 여는 즐거움도 오팔로 이어져요. 로그인이 쌓이면 추가 보너스도 있어요.",
+        "로그인한 상태에서 작품 광장을 열면 하루 1회 10오팔을 받을 수 있어요. 로그인 보너스는 미션보다 먼저 표시되고, 로그인 일수가 쌓이면 추가 보너스도 있어요.",
       "coins.bonusSummary": "누적 로그인 보너스",
       "coins.bonusIntro":
         "누적 로그인 일수가 목표에 도달하면 추가 보너스를 즐길 수 있어요. 하루 쉬어도 누적 기록은 사라지지 않아요.",
@@ -749,7 +749,7 @@
       "coins.catalogCaution":
         "단일 기능과 컴플리트 팩의 기간별 가격을 한 표에서 비교하세요.",
       "coins.rateNote":
-        "참고 기준은 100오팔=1엔이며 현금 교환은 불가능합니다. 매일 로그인 10오팔, 대상 보상형 광고 1회당 10오팔, 미션으로도 획득할 수 있습니다.",
+        "참고 기준은 100오팔=1엔이며 현금 교환은 불가능합니다. 로그인한 상태에서 작품 광장을 열면 하루 1회 10오팔, 대상 보상형 광고 1회당 10오팔, 미션으로도 획득할 수 있습니다.",
       "coins.packCaption":
         "컴플리트 팩은 제작 기능 6개와 모든 광고 제거를 묶은 것입니다. 어느 기간이든 하나씩 모두 교환할 때의 절반입니다.",
       "coins.tableCaption":
@@ -839,13 +839,13 @@
       "coins.missions": "Missions",
       "coins.benefits": "Utiliser les opales",
       "coins.earnLead":
-        "Gagnez des opales en vous connectant, en créant et en regardant des publicités éligibles.",
+        "Gagnez des opales grâce au bonus de connexion en ouvrant la Place des œuvres, en créant et en regardant des publicités éligibles.",
       "coins.ad": "Regardez une publicité, gagnez des opales",
       "coins.adBody":
         "Il vous manque quelques opales ? Les publicités proposées dans l’application permettent d’en obtenir.",
-      "coins.daily": "Connexions quotidiennes",
+      "coins.daily": "Bonus de connexion de la Place des œuvres",
       "coins.dailyBody":
-        "Ouvrir NIARIM peut aussi rapporter des opales. Cumulez les connexions pour profiter de bonus.",
+        "Ouvrez la Place des œuvres en étant connecté pour recevoir 10 opales une fois par jour. Le bonus de connexion s’affiche avant les missions, et cumuler les jours de connexion apporte des bonus supplémentaires.",
       "coins.bonusSummary": "À propos des bonus de connexion",
       "coins.bonusIntro":
         "Des bonus vous attendent à certains paliers de connexions cumulées. Une journée manquée n’efface pas vos progrès.",
@@ -917,7 +917,7 @@
       "coins.catalogCaution":
         "Comparez les outils seuls et le Pack complet dans un seul tableau.",
       "coins.rateNote":
-        "À titre indicatif, 100 opales correspondent à 1 ¥ ; elles ne sont pas convertibles en argent. Connexion quotidienne : 10 opales, annonce récompensée éligible : 10 opales, plus les missions.",
+        "À titre indicatif, 100 opales correspondent à 1 ¥ ; elles ne sont pas convertibles en argent. Ouverture de la Place des œuvres en étant connecté : 10 opales une fois par jour, annonce récompensée éligible : 10 opales, plus les missions.",
       "coins.packCaption":
         "Le pack complet réunit les six fonctions de création et la suppression de toutes les publicités. Pour chaque durée, il coûte la moitié du total à l’unité.",
       "coins.tableCaption":
@@ -1008,13 +1008,13 @@
       "coins.missions": "Misiones",
       "coins.benefits": "Cómo usar los ópalos",
       "coins.earnLead":
-        "Reúne ópalos con tus inicios de sesión, tus obras y los anuncios que admiten recompensas.",
+        "Reúne ópalos con el bono de acceso al abrir la Plaza de Obras, tus obras y los anuncios que admiten recompensas.",
       "coins.ad": "Mira un anuncio y gana ópalos",
       "coins.adBody":
         "¿Necesitas más ópalos? Los anuncios disponibles en la app son otra forma de conseguirlos.",
-      "coins.daily": "Inicios de sesión diarios",
+      "coins.daily": "Bono de acceso de la Plaza de Obras",
       "coins.dailyBody":
-        "Abrir NIARIM también puede tener premio. Acumula inicios para disfrutar de bonificaciones.",
+        "Abre la Plaza de Obras con la sesión iniciada para recibir 10 ópalos una vez al día. El bono de acceso se muestra antes que las misiones, y acumular días de acceso trae bonificaciones extra.",
       "coins.bonusSummary": "Bonificaciones por inicios acumulados",
       "coins.bonusIntro":
         "Consigue bonificaciones al alcanzar hitos de inicios de sesión. Saltarte un día no borra tu progreso.",
@@ -1086,7 +1086,7 @@
       "coins.catalogCaution":
         "Compara funciones individuales y el Paquete completo en una sola tabla.",
       "coins.rateNote":
-        "Referencia: 100 ópalos equivalen a 1 ¥; no se pueden cambiar por dinero. Inicio diario: 10 ópalos, anuncio recompensado válido: 10 ópalos y más con misiones.",
+        "Referencia: 100 ópalos equivalen a 1 ¥; no se pueden cambiar por dinero. Abrir la Plaza de Obras con la sesión iniciada: 10 ópalos una vez al día, anuncio recompensado válido: 10 ópalos y más con misiones.",
       "coins.packCaption":
         "El paquete completo reúne las seis funciones de creación y la eliminación de todos los anuncios. En todos los periodos cuesta la mitad que canjearlos por separado.",
       "coins.tableCaption":

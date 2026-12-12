@@ -14,7 +14,7 @@
       "fontLicenses.derived":
         "Source Han Serif／Noto Serif JPから派生しています。",
       "fontLicenses.fallback":
-        "韓国語・中国語の補完表示にはNoto Serif KR／SCおよびNoto Sans KR／SCのサブセットを使用しています。派生フォントを含め、ライセンスを同梱しています。",
+        "韓国語・中国語の補完表示にはNoto Serif KR／SC／TCおよびNoto Sans KR／SCのサブセットを使用しています。派生フォントを含め、ライセンスを同梱しています。",
       "fontLicenses.fullText": "SIL Open Font License 1.1（全文）",
       "fontLicenses.homeLink": "NIARIM トップページに戻る",
       "meta.font-licenses.title": "フォントライセンス | NIARIM",
@@ -33,7 +33,7 @@
       "fontLicenses.sourceCopyright": "Copyright notice for the source font",
       "fontLicenses.derived": "Derived from Source Han Serif / Noto Serif JP.",
       "fontLicenses.fallback":
-        "Subsets of Noto Serif KR / SC and Noto Sans KR / SC provide Korean and Chinese fallback. The licenses are included with these fonts and their derivatives.",
+        "Subsets of Noto Serif KR / SC / TC and Noto Sans KR / SC provide Korean and Chinese fallback. The licenses are included with these fonts and their derivatives.",
       "fontLicenses.fullText": "SIL Open Font License 1.1 (full text)",
       "fontLicenses.homeLink": "Return to the NIARIM home page",
       "meta.font-licenses.title": "Font licenses | NIARIM",
@@ -52,7 +52,7 @@
       "fontLicenses.sourceCopyright": "原始字体的版权声明",
       "fontLicenses.derived": "派生自 Source Han Serif / Noto Serif JP。",
       "fontLicenses.fallback":
-        "韩语和中文的补充显示使用 Noto Serif KR / SC 和 Noto Sans KR / SC 的子集。这些字体及其衍生字体均附带许可证。",
+        "韩语和中文的补充显示使用 Noto Serif KR / SC / TC 和 Noto Sans KR / SC 的子集。这些字体及其衍生字体均附带许可证。",
       "fontLicenses.fullText": "SIL Open Font License 1.1（全文）",
       "fontLicenses.homeLink": "返回 NIARIM 首页",
       "meta.font-licenses.title": "字体许可证 | NIARIM",
@@ -71,7 +71,7 @@
       "fontLicenses.sourceCopyright": "原始字型的著作權聲明",
       "fontLicenses.derived": "衍生自 Source Han Serif / Noto Serif JP。",
       "fontLicenses.fallback":
-        "韓文與中文的補充顯示採用 Noto Serif KR / SC 與 Noto Sans KR / SC 的子集。這些字型及其衍生字型皆附有授權條款。",
+        "韓文與中文的補充顯示採用 Noto Serif KR / SC / TC 與 Noto Sans KR / SC 的子集。這些字型及其衍生字型皆附有授權條款。",
       "fontLicenses.fullText": "SIL Open Font License 1.1（全文）",
       "fontLicenses.homeLink": "返回 NIARIM 首頁",
       "meta.font-licenses.title": "字型授權 | NIARIM",
@@ -91,7 +91,7 @@
       "fontLicenses.derived":
         "Source Han Serif / Noto Serif JP에서 파생되었습니다.",
       "fontLicenses.fallback":
-        "한국어와 중국어 표기를 보완하기 위해 Noto Serif KR / SC와 Noto Sans KR / SC의 서브셋을 사용합니다. 이 글꼴과 파생 글꼴에 라이선스가 포함되어 있습니다.",
+        "한국어와 중국어 표기를 보완하기 위해 Noto Serif KR / SC / TC와 Noto Sans KR / SC의 서브셋을 사용합니다. 이 글꼴과 파생 글꼴에 라이선스가 포함되어 있습니다.",
       "fontLicenses.fullText": "SIL Open Font License 1.1 전문",
       "fontLicenses.homeLink": "NIARIM 홈페이지로 돌아가기",
       "meta.font-licenses.title": "글꼴 라이선스 | NIARIM",
@@ -111,7 +111,7 @@
         "Mention de droits d’auteur de la police d’origine",
       "fontLicenses.derived": "Dérivée de Source Han Serif / Noto Serif JP.",
       "fontLicenses.fallback":
-        "Des sous-ensembles de Noto Serif KR / SC et de Noto Sans KR / SC complètent l’affichage du coréen et du chinois. Les licences sont fournies avec ces polices et leurs dérivées.",
+        "Des sous-ensembles de Noto Serif KR / SC / TC et de Noto Sans KR / SC complètent l’affichage du coréen et du chinois. Les licences sont fournies avec ces polices et leurs dérivées.",
       "fontLicenses.fullText": "SIL Open Font License 1.1 (texte intégral)",
       "fontLicenses.homeLink": "Retour à l’accueil de NIARIM",
       "meta.font-licenses.title": "Licences des polices | NIARIM",
@@ -131,7 +131,7 @@
         "Aviso de derechos de autor de la fuente original",
       "fontLicenses.derived": "Derivada de Source Han Serif / Noto Serif JP.",
       "fontLicenses.fallback":
-        "Para complementar la visualización del coreano y el chino se usan subconjuntos de Noto Serif KR / SC y Noto Sans KR / SC. Las licencias se incluyen con estas fuentes y sus derivados.",
+        "Para complementar la visualización del coreano y el chino se usan subconjuntos de Noto Serif KR / SC / TC y Noto Sans KR / SC. Las licencias se incluyen con estas fuentes y sus derivados.",
       "fontLicenses.fullText": "SIL Open Font License 1.1 (texto íntegro)",
       "fontLicenses.homeLink": "Volver al inicio de NIARIM",
       "meta.font-licenses.title": "Licencias de las fuentes | NIARIM",

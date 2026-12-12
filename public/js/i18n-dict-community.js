@@ -4,7 +4,7 @@
  * NIARIMアプリの作品広場（docs/AI設計書/29_動画投稿・ランキング機能仕様.md
  * と、その実装）に基づく。アプリで提供している機能として紹介する。
  * - ランキング種類: ブックマーク（累計/年間/月間/週間/デイリー）とおすすめ（累計）、Top50表示
- * - 更新頻度: 初期1日2〜4回、基本1日2回(14章)
+ * - ランキングは期間中にブックマークが付くたびに順位が入れ替わり、期間終了時点の順位で確定する。YouTubeで限定公開の作品も対象
  * - 閲覧(新着・ランキング・作者別一覧含む)はログイン不要、投稿・通報・
  *   ブロックのみGoogleログイン必須(2章)
  */
@@ -57,7 +57,7 @@
       "communityPage.advanced.preview.title":
         "フローティングプレビュー・作品詳細",
       "communityPage.advanced.preview.body":
-        "作品カードをタップしても、いきなり別の画面に切り替わりません。画面の隅に小さなプレビューウィンドウが表示され、動画を再生したままほかの画面を見て回れます。ドラッグで移動、リサイズも自由。「詳細へ」をタップすると、投稿日・投稿者・タグ・ブックマーク数などをまとめた作品詳細画面を確認できます。",
+        "作品カードをタップしても、いきなり別の画面に切り替わりません。画面の隅に小さなプレビューウィンドウが表示され、動画を再生したままほかの画面を見て回れます。ドラッグで移動、リサイズも自由。「詳細へ」をタップすると、投稿日・投稿者・タグ・ブックマーク数などをまとめた作品詳細画面を確認できます。一覧の作品カードには投稿日時が表示されます。スマートフォンの縦画面の詳細では、作者・作品情報とタグ、説明文、ブックマーク・おすすめ・「YouTubeでみる」の3つのボタン、コメントの順に並び、通報などのフラグ項目はコメントの下、最下部にあります。",
       "communityPage.advanced.shorts.title": "横画面と縦画面",
       "communityPage.advanced.shorts.body":
         "作品広場は横画面と縦画面の作品に分かれていて、タブの下の切り替えで表示する側を選べます。ランキングでは横画面と縦画面の作品を別々に数え、ブックマークの数が同じ作品は同じ順位になります。アプリで「縦画面」を選んで作品をタップすると、その作品から「縦画面モード」で再生し、上へスクロールすると前の作品、下へスクロールすると次の作品に移ります。",
@@ -66,7 +66,7 @@
       "communityPage.screens.spCaption": "スマートフォン",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.new.title": "新着",
-      "communityPage.screens.new.body": "投稿されたばかりの作品を新着順にチェックできます。横画面と縦画面を切り替えて、まだ知られていない作品と出会えます。",
+      "communityPage.screens.new.body": "投稿されたばかりの作品を新着順にチェックできます。横画面と縦画面を切り替えて、まだ知られていない作品と出会えます。作品カードには投稿日時が表示されます。",
       "img.plazaNew": "/assets/images/app-captures/plaza-new-ja.webp",
       "img.plazaNewPc": "/assets/images/app-captures/plaza-new-pc-ja.webp",
       "communityPage.screens.ranking.title": "ランキング",
@@ -142,7 +142,7 @@
         "You can follow the creators you like. Switch to the \"Following\" tab to catch up on just their new work. You can share other people’s work with \"Recommend\", and when someone you follow recommends a work it appears in your Following tab too, labeled \"Recommended by …\". Only you can view the lists of users you follow, your followers, and works you have bookmarked. Other users see only your following and follower counts. Following, bookmarking, or recommending does not send the other user an individual notification about that action.",
       "communityPage.advanced.preview.title": "Floating preview & work details",
       "communityPage.advanced.preview.body":
-        'Tapping a work card doesn’t jump straight to another screen. A small preview window appears in the corner, letting the video keep playing while you browse elsewhere. Drag it around or resize it freely. Tap "Details" to see the full work-detail screen with post date, author, tags, and bookmark count.',
+        'Tapping a work card doesn’t jump straight to another screen. A small preview window appears in the corner, letting the video keep playing while you browse elsewhere. Drag it around or resize it freely. Tap "Details" to see the full work-detail screen with post date, author, tags, and bookmark count. Work cards in the list show the posting date and time. On a phone in portrait, the detail order is: creator and work information with tags, the description, the three buttons (Bookmark, Recommend, and “Watch on YouTube”), then comments, with the flag items such as reporting below the comments, at the very bottom.',
       "communityPage.advanced.shorts.title": "Landscape and portrait",
       "communityPage.advanced.shorts.body":
         "The Work Plaza is split into landscape and portrait works: choose which side to show with the switch under the tabs. Rankings count landscape and portrait works separately, and works with the same number of bookmarks share a place. In the app, choose “Portrait” and tap a work to watch it in “Portrait mode”: scroll up for the previous work and down for the next.",
@@ -151,7 +151,7 @@
       "communityPage.screens.spCaption": "Smartphone",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.new.title": "New arrivals",
-      "communityPage.screens.new.body": "Check the latest posted works in order. Switch between landscape and portrait to discover works nobody knows yet.",
+      "communityPage.screens.new.body": "Check the latest posted works in order. Switch between landscape and portrait to discover works nobody knows yet. Work cards show the posting date and time.",
       "img.plazaNew": "/assets/images/app-captures/plaza-new-en.webp",
       "img.plazaNewPc": "/assets/images/app-captures/plaza-new-pc-en.webp",
       "communityPage.screens.ranking.title": "Rankings",
@@ -227,7 +227,7 @@
         "可以关注喜欢的作者。切换到“关注”标签，即可只追看该作者的新作品。他人的作品可通过“推荐”介绍出去；关注的作者推荐了某个作品时，该作品也会标注“○○推荐”并出现在“关注”标签中。仅本人可查看关注的用户列表、粉丝列表和已收藏的作品列表。其他用户只能看到关注数和粉丝数。关注、收藏或推荐时，系统不会向对方发送有关该操作的单独通知。",
       "communityPage.advanced.preview.title": "悬浮预览与作品详情",
       "communityPage.advanced.preview.body":
-        "点击作品卡片不会立即跳转到其他界面。屏幕角落会出现一个小型预览窗口，让视频继续播放的同时可以浏览其他界面。可自由拖动、调整大小。点击“查看详情”即可看到汇总了投稿日期、投稿者、标签、收藏数等信息的作品详情页面。",
+        "点击作品卡片不会立即跳转到其他界面。屏幕角落会出现一个小型预览窗口，让视频继续播放的同时可以浏览其他界面。可自由拖动、调整大小。点击“查看详情”即可看到汇总了投稿日期、投稿者、标签、收藏数等信息的作品详情页面。列表中的作品卡片会显示发布日期和时间。在手机竖屏的详情中，顺序为：作者与作品信息及标签、说明文、收藏·推荐·“在 YouTube 观看”三个按钮、评论，举报等标记项目位于评论下方、页面最底部。",
       "communityPage.advanced.shorts.title": "横屏和竖屏",
       "communityPage.advanced.shorts.body":
         "作品广场分为横屏作品和竖屏作品，可以在标签页下方的切换中选择要显示的一侧。排行榜中横屏作品和竖屏作品分别计算，收藏数相同的作品名次相同。在应用中选择“竖屏”后点按作品，即可从该作品开始以“竖屏模式”播放，向上滚动切换到上一个作品，向下滚动切换到下一个作品。",
@@ -236,7 +236,7 @@
       "communityPage.screens.spCaption": "智能手机",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.new.title": "最新",
-      "communityPage.screens.new.body": "按发布时间查看刚投稿的作品。可以在横屏和竖屏之间切换，遇见尚未被发现的作品。",
+      "communityPage.screens.new.body": "按发布时间查看刚投稿的作品。可以在横屏和竖屏之间切换，遇见尚未被发现的作品。作品卡片会显示发布日期和时间。",
       "img.plazaNew": "/assets/images/app-captures/plaza-new-zh-Hans.webp",
       "img.plazaNewPc": "/assets/images/app-captures/plaza-new-pc-zh-Hans.webp",
       "communityPage.screens.ranking.title": "排行榜",
@@ -312,7 +312,7 @@
         "可以追蹤喜歡的作者。切換到「追蹤中」分頁，即可只追看該作者的新作品。他人的作品可透過「推薦」介紹出去；追蹤的作者推薦了某個作品時，該作品也會標註「○○推薦」並出現在「追蹤中」分頁中。僅本人可查看追蹤的使用者清單、粉絲清單與已收藏的作品清單。其他使用者僅能看到追蹤數與粉絲數。追蹤、收藏或推薦時，系統不會向對方傳送有關該操作的個別通知。",
       "communityPage.advanced.preview.title": "浮動預覽與作品詳情",
       "communityPage.advanced.preview.body":
-        "點擊作品卡片不會立即跳轉到其他畫面。螢幕角落會出現一個小型預覽視窗，讓影片繼續播放的同時可以瀏覽其他畫面。可自由拖曳、調整大小。點擊「查看詳情」即可看到彙整了投稿日期、投稿者、標籤、收藏數等資訊的作品詳情畫面。",
+        "點擊作品卡片不會立即跳轉到其他畫面。螢幕角落會出現一個小型預覽視窗，讓影片繼續播放的同時可以瀏覽其他畫面。可自由拖曳、調整大小。點擊「查看詳情」即可看到彙整了投稿日期、投稿者、標籤、收藏數等資訊的作品詳情畫面。清單中的作品卡片會顯示發佈日期與時間。在手機直向畫面的詳情中，順序為：作者與作品資訊及標籤、說明文、收藏·推薦·「在 YouTube 觀看」三個按鈕、留言，檢舉等標記項目位於留言下方、頁面最底部。",
       "communityPage.advanced.shorts.title": "橫向和直向",
       "communityPage.advanced.shorts.body":
         "作品廣場分為橫向作品和直向作品，可以在分頁下方的切換中選擇要顯示的一側。排行榜中橫向作品和直向作品分別計算，收藏數相同的作品名次相同。在應用程式中選擇「直向」後點按作品，即可從該作品開始以「直向模式」播放，向上捲動切換到上一個作品，向下捲動切換到下一個作品。",
@@ -321,7 +321,7 @@
       "communityPage.screens.spCaption": "智慧型手機",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.new.title": "最新",
-      "communityPage.screens.new.body": "依發布時間查看剛投稿的作品。可以在橫向和直向之間切換，遇見尚未被發現的作品。",
+      "communityPage.screens.new.body": "依發布時間查看剛投稿的作品。可以在橫向和直向之間切換，遇見尚未被發現的作品。作品卡片會顯示發佈日期與時間。",
       "img.plazaNew": "/assets/images/app-captures/plaza-new-zh-Hant.webp",
       "img.plazaNewPc": "/assets/images/app-captures/plaza-new-pc-zh-Hant.webp",
       "communityPage.screens.ranking.title": "排行榜",
@@ -397,7 +397,7 @@
         "마음에 드는 작가를 팔로우할 수 있습니다. “팔로잉” 탭으로 전환하면 그 작가의 새 작품만 모아서 볼 수 있습니다. 다른 사람의 작품은 “추천”로 소개할 수 있으며, 팔로우 중인 작가가 어떤 작품을 추천하면 그 작품도 “○○님이 추천”로 표시되어 “팔로잉” 탭에 함께 나타납니다. 팔로잉 목록, 팔로워 목록, 북마크한 작품 목록은 본인만 볼 수 있습니다. 다른 사용자에게는 팔로잉 수와 팔로워 수만 표시합니다. 팔로우, 북마크 또는 추천을 해도 상대방에게 해당 작업에 대한 개별 알림이 전송되지 않습니다.",
       "communityPage.advanced.preview.title": "플로팅 미리보기·작품 상세",
       "communityPage.advanced.preview.body":
-        "작품 카드를 탭해도 바로 다른 화면으로 전환되지 않습니다. 화면 구석에 작은 미리보기 창이 표시되어, 영상을 재생한 채로 다른 화면을 둘러볼 수 있습니다. 드래그로 이동하거나 자유롭게 크기를 조절할 수 있습니다. “상세보기”를 탭하면 게시일·작가·태그·북마크 수 등을 정리한 작품 상세 화면을 확인할 수 있습니다.",
+        "작품 카드를 탭해도 바로 다른 화면으로 전환되지 않습니다. 화면 구석에 작은 미리보기 창이 표시되어, 영상을 재생한 채로 다른 화면을 둘러볼 수 있습니다. 드래그로 이동하거나 자유롭게 크기를 조절할 수 있습니다. “상세보기”를 탭하면 게시일·작가·태그·북마크 수 등을 정리한 작품 상세 화면을 확인할 수 있습니다. 목록의 작품 카드에는 게시 일시가 표시됩니다. 스마트폰 세로 화면의 상세에서는 작가·작품 정보와 태그, 설명문, 북마크·추천·“YouTube에서 보기”의 세 버튼, 댓글 순으로 나열되며, 신고 등의 플래그 항목은 댓글 아래 맨 아래에 있습니다.",
       "communityPage.advanced.shorts.title": "가로 화면과 세로 화면",
       "communityPage.advanced.shorts.body":
         "작품 광장은 가로 화면 작품과 세로 화면 작품으로 나뉘며, 탭 아래의 전환에서 표시할 쪽을 고를 수 있습니다. 랭킹에서는 가로 화면과 세로 화면 작품을 따로 집계하며, 북마크 수가 같은 작품은 같은 순위가 됩니다. 앱에서 “세로 화면”을 고른 뒤 작품을 탭하면 그 작품부터 “세로 화면 모드”로 재생하며, 위로 스크롤하면 이전 작품, 아래로 스크롤하면 다음 작품으로 넘어갑니다.",
@@ -406,7 +406,7 @@
       "communityPage.screens.spCaption": "스마트폰",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.new.title": "신작",
-      "communityPage.screens.new.body": "막 게시된 작품을 최신순으로 확인할 수 있습니다. 가로 화면과 세로 화면을 전환하며 아직 알려지지 않은 작품을 만날 수 있습니다.",
+      "communityPage.screens.new.body": "막 게시된 작품을 최신순으로 확인할 수 있습니다. 가로 화면과 세로 화면을 전환하며 아직 알려지지 않은 작품을 만날 수 있습니다. 작품 카드에는 게시 일시가 표시됩니다.",
       "img.plazaNew": "/assets/images/app-captures/plaza-new-ko.webp",
       "img.plazaNewPc": "/assets/images/app-captures/plaza-new-pc-ko.webp",
       "communityPage.screens.ranking.title": "랭킹",
@@ -485,7 +485,7 @@
       "communityPage.advanced.preview.title":
         "Aperçu flottant et détails de l’œuvre",
       "communityPage.advanced.preview.body":
-        "Toucher une carte d’œuvre ne bascule pas immédiatement vers un autre écran. Une petite fenêtre d’aperçu apparaît dans un coin, laissant la vidéo continuer à jouer pendant que vous parcourez d’autres écrans. Déplacez-la ou redimensionnez-la librement. Touchez « Détails » pour voir l’écran complet avec la date de publication, l’auteur, les tags et le nombre de favoris.",
+        "Toucher une carte d’œuvre ne bascule pas immédiatement vers un autre écran. Une petite fenêtre d’aperçu apparaît dans un coin, laissant la vidéo continuer à jouer pendant que vous parcourez d’autres écrans. Déplacez-la ou redimensionnez-la librement. Touchez « Détails » pour voir l’écran complet avec la date de publication, l’auteur, les tags et le nombre de favoris. Les cartes de la liste affichent la date et l’heure de publication. Sur un téléphone en portrait, l’ordre des détails est : les informations sur le créateur et l’œuvre avec les tags, la description, les trois boutons (Favori, Recommander et « Regarder sur YouTube »), puis les commentaires, et les éléments de signalement sous les commentaires, tout en bas.",
       "communityPage.advanced.shorts.title": "Horizontal et vertical",
       "communityPage.advanced.shorts.body":
         "La Place des œuvres est divisée entre œuvres horizontales et verticales : choisissez le côté à afficher avec le sélecteur sous les onglets. Les classements comptent séparément les œuvres horizontales et verticales, et les œuvres ayant le même nombre de favoris partagent la même place. Dans l’application, choisissez « Vertical », puis touchez une œuvre pour la regarder en « mode vertical » : faites défiler vers le haut pour l’œuvre précédente et vers le bas pour la suivante.",
@@ -494,7 +494,7 @@
       "communityPage.screens.spCaption": "Smartphone",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.new.title": "Nouveautés",
-      "communityPage.screens.new.body": "Découvrez les œuvres fraîchement publiées, dans l’ordre. Basculez entre horizontal et vertical pour rencontrer des œuvres encore inconnues.",
+      "communityPage.screens.new.body": "Découvrez les œuvres fraîchement publiées, dans l’ordre. Basculez entre horizontal et vertical pour rencontrer des œuvres encore inconnues. Les cartes affichent la date et l’heure de publication.",
       "img.plazaNew": "/assets/images/app-captures/plaza-new-fr.webp",
       "img.plazaNewPc": "/assets/images/app-captures/plaza-new-pc-fr.webp",
       "communityPage.screens.ranking.title": "Classements",
@@ -571,7 +571,7 @@
       "communityPage.advanced.preview.title":
         "Vista previa flotante y detalles de la obra",
       "communityPage.advanced.preview.body":
-        "Tocar la tarjeta de una obra no te lleva de inmediato a otra pantalla. Aparece una pequeña ventana de vista previa en una esquina, dejando que el vídeo siga reproduciéndose mientras navegas por otras pantallas. Puedes arrastrarla o cambiar su tamaño libremente. Toca «Detalles» para ver la pantalla de detalles de la obra, con la fecha de publicación, el autor, las etiquetas y el número de marcadores.",
+        "Tocar la tarjeta de una obra no te lleva de inmediato a otra pantalla. Aparece una pequeña ventana de vista previa en una esquina, dejando que el vídeo siga reproduciéndose mientras navegas por otras pantallas. Puedes arrastrarla o cambiar su tamaño libremente. Toca «Detalles» para ver la pantalla de detalles de la obra, con la fecha de publicación, el autor, las etiquetas y el número de marcadores. Las tarjetas de la lista muestran la fecha y hora de publicación. En un teléfono en vertical, el orden de los detalles es: información del creador y de la obra con las etiquetas, la descripción, los tres botones (Marcador, Recomendar y «Ver en YouTube»), luego los comentarios, y los elementos de aviso, como denunciar, debajo de los comentarios, al final del todo.",
       "communityPage.advanced.shorts.title": "Horizontal y vertical",
       "communityPage.advanced.shorts.body":
         "La Plaza de Obras se divide en obras horizontales y verticales: elige qué lado mostrar con el selector bajo las pestañas. Las clasificaciones cuentan por separado las obras horizontales y verticales, y las obras con el mismo número de marcadores comparten puesto. En la app, elige «Vertical» y toca una obra para verla en «modo vertical»: desliza hacia arriba para ver la obra anterior y hacia abajo para ver la siguiente.",
@@ -580,7 +580,7 @@
       "communityPage.screens.spCaption": "Smartphone",
       "communityPage.screens.pcCaption": "PC / DeX",
       "communityPage.screens.new.title": "Novedades",
-      "communityPage.screens.new.body": "Consulta las obras recién publicadas en orden. Cambia entre horizontal y vertical para descubrir obras aún desconocidas.",
+      "communityPage.screens.new.body": "Consulta las obras recién publicadas en orden. Cambia entre horizontal y vertical para descubrir obras aún desconocidas. Las tarjetas muestran la fecha y hora de publicación.",
       "img.plazaNew": "/assets/images/app-captures/plaza-new-es.webp",
       "img.plazaNewPc": "/assets/images/app-captures/plaza-new-pc-es.webp",
       "communityPage.screens.ranking.title": "Clasificaciones",

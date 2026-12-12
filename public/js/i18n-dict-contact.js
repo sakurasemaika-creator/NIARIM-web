@@ -5,7 +5,7 @@
       "contact.email.support": "NIARIMのサポート",
       "contact.email.studio": "MIRANIMA Studioの総合窓口",
       "contact.email.storageNote.html":
-        "これらのアドレスに届いたメールは、対応のためMIRANIMAのサーバーにも保存します（添付ファイルそのものは保存しません）。サーバーに保存した内容は受け付けてから1年が過ぎると自動で削除し、メールはMIRANIMAのメールボックスに残ります。NIARIMのサポートへのメールの扱いは<a href=\"/privacy/#art9\">プライバシーポリシー第9条第4項</a>にも定めています。",
+        "NIARIMのサポート宛て（support@miranima-studio.com）に届いたメールは、対応のためMIRANIMAのサーバーにも保存します（添付ファイルそのものは保存しません）。MIRANIMA Studioの総合窓口宛て（contact@miranima-studio.com）のメールは、メールボックスで対応します。サーバーに保存した内容は受け付けてから1年が過ぎると自動で削除し、メールはMIRANIMAのメールボックスに残ります。NIARIMのサポートへのメールの扱いは<a href=\"/privacy/#art9\">プライバシーポリシー第9条第4項</a>にも定めています。",
       "contact.form.attachmentRemove": "外す",
       "contact.form.attachmentRemoveNamed": "%sを外す",
       "contact.form.legend": "お問い合わせフォーム",
@@ -23,7 +23,7 @@
       "contact.email.support": "NIARIM support",
       "contact.email.studio": "MIRANIMA Studio general inquiries",
       "contact.email.storageNote.html":
-        "Emails sent to these addresses are also stored on MIRANIMA’s servers so we can handle them (attachments themselves are not stored). The information stored on the servers is deleted automatically once a year has passed since receipt; the emails themselves stay in MIRANIMA’s mailbox. How emails to NIARIM support are handled is also set out in <a href=\"/privacy/#art9\">Article 9, paragraph 4 of the Privacy Policy</a>.",
+        "Emails sent to NIARIM support (support@miranima-studio.com) are also stored on MIRANIMA’s servers so we can handle them (attachments themselves are not stored). Emails to MIRANIMA Studio general inquiries (contact@miranima-studio.com) are handled in the mailbox. The information stored on the servers is deleted automatically once a year has passed since receipt; the emails themselves stay in MIRANIMA’s mailbox. How emails to NIARIM support are handled is also set out in <a href=\"/privacy/#art9\">Article 9, paragraph 4 of the Privacy Policy</a>.",
       "contact.form.attachmentRemove": "Remove",
       "contact.form.attachmentRemoveNamed": "Remove %s",
       "contact.form.legend": "Contact form",
@@ -41,7 +41,7 @@
       "contact.email.support": "NIARIM 支持",
       "contact.email.studio": "MIRANIMA Studio 综合咨询",
       "contact.email.storageNote.html":
-        "发送到这些地址的邮件，为便于处理，也会保存在 MIRANIMA 的服务器上（不保存附件本身）。保存在服务器上的内容自受理起满1年后自动删除，邮件本身仍保留在 MIRANIMA 的邮箱中。发送给 NIARIM 支持的邮件如何处理，另见<a href=\"/privacy/#art9\">隐私政策第9条第4款</a>。",
+        "发送到 NIARIM 支持（support@miranima-studio.com）的邮件，为便于处理，也会保存在 MIRANIMA 的服务器上（不保存附件本身）。发送到 MIRANIMA Studio 综合咨询（contact@miranima-studio.com）的邮件将在邮箱中处理。保存在服务器上的内容自受理起满1年后自动删除，邮件本身仍保留在 MIRANIMA 的邮箱中。发送给 NIARIM 支持的邮件如何处理，另见<a href=\"/privacy/#art9\">隐私政策第9条第4款</a>。",
       "contact.form.attachmentRemove": "移除",
       "contact.form.attachmentRemoveNamed": "移除 %s",
       "contact.form.legend": "联系表单",
@@ -57,7 +57,7 @@
       "contact.email.support": "NIARIM 支援",
       "contact.email.studio": "MIRANIMA Studio 一般聯絡",
       "contact.email.storageNote.html":
-        "寄至這些地址的電子郵件，為便於處理，也會儲存在 MIRANIMA 的伺服器上（不儲存附件本身）。儲存在伺服器上的內容自受理起滿1年後自動刪除，郵件本身仍保留在 MIRANIMA 的信箱中。寄給 NIARIM 支援的郵件如何處理，另見<a href=\"/privacy/#art9\">隱私權政策第9條第4項</a>。",
+        "寄至 NIARIM 支援（support@miranima-studio.com）的電子郵件，為便於處理，也會儲存在 MIRANIMA 的伺服器上（不儲存附件本身）。寄至 MIRANIMA Studio 一般聯絡（contact@miranima-studio.com）的郵件將在信箱中處理。儲存在伺服器上的內容自受理起滿1年後自動刪除，郵件本身仍保留在 MIRANIMA 的信箱中。寄給 NIARIM 支援的郵件如何處理，另見<a href=\"/privacy/#art9\">隱私權政策第9條第4項</a>。",
       "contact.form.attachmentRemove": "移除",
       "contact.form.attachmentRemoveNamed": "移除 %s",
       "contact.form.legend": "聯絡表單",
@@ -73,7 +73,7 @@
       "contact.email.support": "NIARIM 지원",
       "contact.email.studio": "MIRANIMA Studio 일반 문의",
       "contact.email.storageNote.html":
-        "위 주소로 보낸 이메일은 문의에 대응하기 위해 MIRANIMA의 서버에도 저장됩니다(첨부 파일 자체는 저장되지 않습니다). 서버에 저장된 내용은 접수 후 1년이 지나면 자동으로 삭제되며, 이메일 자체는 MIRANIMA의 메일함에 남습니다. NIARIM 지원으로 보낸 이메일의 처리는 <a href=\"/privacy/#art9\">개인정보처리방침 제9조 제4항</a>에서도 정하고 있습니다.",
+        "NIARIM 지원(support@miranima-studio.com)으로 보낸 이메일은 문의에 대응하기 위해 MIRANIMA의 서버에도 저장됩니다(첨부 파일 자체는 저장되지 않습니다). MIRANIMA Studio 일반 문의(contact@miranima-studio.com)로 보낸 이메일은 메일함에서 대응합니다. 서버에 저장된 내용은 접수 후 1년이 지나면 자동으로 삭제되며, 이메일 자체는 MIRANIMA의 메일함에 남습니다. NIARIM 지원으로 보낸 이메일의 처리는 <a href=\"/privacy/#art9\">개인정보처리방침 제9조 제4항</a>에서도 정하고 있습니다.",
       "contact.form.attachmentRemove": "제거",
       "contact.form.attachmentRemoveNamed": "%s 제거",
       "contact.form.legend": "문의 양식",
@@ -92,7 +92,7 @@
       "contact.email.support": "Assistance NIARIM",
       "contact.email.studio": "Demandes générales à MIRANIMA Studio",
       "contact.email.storageNote.html":
-        "Les e-mails envoyés à ces adresses sont aussi enregistrés sur les serveurs de MIRANIMA afin que nous puissions les traiter (les pièces jointes elles-mêmes ne sont pas enregistrées). Les informations enregistrées sur les serveurs sont supprimées automatiquement lorsqu’un an s’est écoulé depuis la réception ; les e-mails eux-mêmes restent dans la boîte de réception de MIRANIMA. Le traitement des e-mails adressés à l’assistance NIARIM est également prévu à l’<a href=\"/privacy/#art9\">article 9, paragraphe 4, de la Politique de confidentialité</a>.",
+        "Les e-mails envoyés à l’assistance NIARIM (support@miranima-studio.com) sont aussi enregistrés sur les serveurs de MIRANIMA afin que nous puissions les traiter (les pièces jointes elles-mêmes ne sont pas enregistrées). Les e-mails adressés aux demandes générales de MIRANIMA Studio (contact@miranima-studio.com) sont traités dans la boîte de réception. Les informations enregistrées sur les serveurs sont supprimées automatiquement lorsqu’un an s’est écoulé depuis la réception ; les e-mails eux-mêmes restent dans la boîte de réception de MIRANIMA. Le traitement des e-mails adressés à l’assistance NIARIM est également prévu à l’<a href=\"/privacy/#art9\">article 9, paragraphe 4, de la Politique de confidentialité</a>.",
       "contact.form.attachmentRemove": "Retirer",
       "contact.form.attachmentRemoveNamed": "Retirer %s",
       "contact.form.legend": "Formulaire de contact",
@@ -111,7 +111,7 @@
       "contact.email.support": "Soporte de NIARIM",
       "contact.email.studio": "Consultas generales a MIRANIMA Studio",
       "contact.email.storageNote.html":
-        "Los correos enviados a estas direcciones también se guardan en los servidores de MIRANIMA para poder atenderlos (los archivos adjuntos en sí no se guardan). La información guardada en los servidores se elimina automáticamente una vez transcurrido un año desde su recepción, y los correos en sí permanecen en el buzón de MIRANIMA. El tratamiento de los correos dirigidos al soporte de NIARIM también se recoge en el <a href=\"/privacy/#art9\">artículo 9, apartado 4, de la Política de privacidad</a>.",
+        "Los correos enviados al soporte de NIARIM (support@miranima-studio.com) también se guardan en los servidores de MIRANIMA para poder atenderlos (los archivos adjuntos en sí no se guardan). Los correos dirigidos a las consultas generales de MIRANIMA Studio (contact@miranima-studio.com) se atienden en el buzón. La información guardada en los servidores se elimina automáticamente una vez transcurrido un año desde su recepción, y los correos en sí permanecen en el buzón de MIRANIMA. El tratamiento de los correos dirigidos al soporte de NIARIM también se recoge en el <a href=\"/privacy/#art9\">artículo 9, apartado 4, de la Política de privacidad</a>.",
       "contact.form.attachmentRemove": "Quitar",
       "contact.form.attachmentRemoveNamed": "Quitar %s",
       "contact.form.legend": "Formulario de contacto",
