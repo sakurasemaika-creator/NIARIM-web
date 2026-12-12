@@ -631,7 +631,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.move.link": "アニメーション機能を詳しく",
       "refresh.share.title": "音声と書き出し",
       "refresh.share.body":
-        "BGMや効果音を入れて、MP4やGIFなどの形式で書き出せます。完成した作品は作品広場に投稿できます。",
+        "BGMや効果音を入れて、MP4やGIFなどの形式で書き出せます。書き出した動画だけを作品広場に投稿できます。",
       "refresh.share.link": "書き出しについて詳しく",
       "top.unique.title": "NIARIMのおすすめ機能",
       "top.unique.brush.title": "ブラシカスタム",
@@ -645,7 +645,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.workspace.link": "制作環境を詳しく見る",
       "refresh.plaza.title": "作品広場（コミュニティ）",
       "refresh.plaza.body":
-        "作品広場では、NIARIMで作った作品を投稿したり、ほかの人の作品を見たりできます。新着やランキング、タグ、作者名から気になる作品を探せます。",
+        "作品広場では、NIARIMで書き出した動画だけを投稿したり、ほかの人の作品を見たりできます。新着やランキング、タグ、作者名から気になる作品を探せます。",
       "refresh.plaza.note":
         "投稿にはGoogleアカウントでのログインが必要です。作品を見るだけならログインは不要です。",
       "refresh.plaza.link": "作品広場を見る",
@@ -759,7 +759,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.move.link": "See the animation tools",
       "refresh.share.title": "Audio and export",
       "refresh.share.body":
-        "Add music and sound effects, then export to MP4, GIF and other formats. Finished work can be posted to the Work Plaza.",
+        "Add music and sound effects, then export to MP4, GIF and other formats. Only exported videos can be posted to the Work Plaza.",
       "refresh.share.link": "See the export options",
       "top.unique.title": "Featured tools in NIARIM",
       "top.unique.brush.title": "Brush customization",
@@ -773,7 +773,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.workspace.link": "Explore workspace options",
       "refresh.plaza.title": "Work Plaza (Community)",
       "refresh.plaza.body":
-        "In the Work Plaza, you can post work made with NIARIM and explore creations by other users. Find something interesting through the latest posts, rankings, tags, and creator names.",
+        "In the Work Plaza, you can post only videos exported from NIARIM and explore creations by other users. Find something interesting through the latest posts, rankings, tags, and creator names.",
       "refresh.plaza.note":
         "Sign in with a Google account to post. You do not need to sign in to browse.",
       "refresh.plaza.link": "See the Work Plaza",
@@ -886,7 +886,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.move.link": "动画功能",
       "refresh.share.title": "音频与导出",
       "refresh.share.body":
-        "加入背景音乐和音效后，可导出为 MP4、GIF 等格式。完成的作品可以发布到作品广场。",
+        "加入背景音乐和音效后，可导出为 MP4、GIF 等格式。只有导出的视频才能发布到作品广场。",
       "refresh.share.link": "导出功能",
       "top.unique.title": "NIARIM 的推荐功能",
       "top.unique.brush.title": "笔刷自定义",
@@ -900,7 +900,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.workspace.link": "工作区详情",
       "refresh.plaza.title": "作品广场（社区）",
       "refresh.plaza.body":
-        "在作品广场，你可以发布用 NIARIM 制作的作品，也可以欣赏其他用户的创作。还可以通过最新发布、排行榜、标签和作者名寻找感兴趣的作品。",
+        "在作品广场，你可以发布从 NIARIM 导出的视频（仅限导出的视频），也可以欣赏其他用户的创作。还可以通过最新发布、排行榜、标签和作者名寻找感兴趣的作品。",
       "refresh.plaza.note":
         "发布作品需要使用 Google 账号登录。仅浏览作品无需登录。",
       "refresh.plaza.link": "查看作品广场",
@@ -1010,7 +1010,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.move.link": "動畫功能",
       "refresh.share.title": "音訊與匯出",
       "refresh.share.body":
-        "加入背景音樂與音效後，可匯出為 MP4、GIF 等格式。完成的作品可以發布到作品廣場。",
+        "加入背景音樂與音效後，可匯出為 MP4、GIF 等格式。只有匯出的影片才能發布到作品廣場。",
       "refresh.share.link": "匯出功能",
       "top.unique.title": "NIARIM 的推薦功能",
       "top.unique.brush.title": "筆刷自訂",
@@ -1024,7 +1024,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.workspace.link": "查看工作環境詳情",
       "refresh.plaza.title": "作品廣場（社群）",
       "refresh.plaza.body":
-        "在作品廣場，你可以發表使用 NIARIM 製作的作品，也能欣賞其他使用者的創作。還可以透過最新發表、排行榜、標籤和作者名稱尋找感興趣的作品。",
+        "在作品廣場，你可以發表從 NIARIM 匯出的影片（僅限匯出的影片），也能欣賞其他使用者的創作。還可以透過最新發表、排行榜、標籤和作者名稱尋找感興趣的作品。",
       "refresh.plaza.note":
         "發表作品需要使用 Google 帳號登入。僅瀏覽作品則不需要登入。",
       "refresh.plaza.link": "查看作品廣場",
@@ -1136,7 +1136,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.move.link": "애니메이션 기능",
       "refresh.share.title": "오디오와 내보내기",
       "refresh.share.body":
-        "BGM과 효과음을 넣고 MP4, GIF 등의 형식으로 내보낼 수 있습니다. 완성한 작품은 작품 광장에 올릴 수 있습니다.",
+        "BGM과 효과음을 넣고 MP4, GIF 등의 형식으로 내보낼 수 있습니다. 내보낸 동영상만 작품 광장에 올릴 수 있습니다.",
       "refresh.share.link": "내보내기 기능",
       "top.unique.title": "NIARIM의 추천 기능",
       "top.unique.brush.title": "브러시 사용자 지정",
@@ -1150,7 +1150,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.workspace.link": "작업 공간 자세히",
       "refresh.plaza.title": "작품 광장 (커뮤니티)",
       "refresh.plaza.body":
-        "작품 광장에서는 NIARIM으로 만든 작품을 게시하고 다른 사람의 작품도 볼 수 있습니다. 최신 작품, 랭킹, 태그, 작가 이름으로 마음에 드는 작품을 찾아보세요.",
+        "작품 광장에서는 NIARIM에서 내보낸 동영상만 게시하고 다른 사람의 작품도 볼 수 있습니다. 최신 작품, 랭킹, 태그, 작가 이름으로 마음에 드는 작품을 찾아보세요.",
       "refresh.plaza.note":
         "작품을 게시하려면 Google 계정으로 로그인해야 합니다. 작품을 둘러보기만 할 때는 로그인할 필요가 없습니다.",
       "refresh.plaza.link": "작품 광장 보기",
@@ -1264,7 +1264,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.move.link": "Voir les outils d’animation",
       "refresh.share.title": "Audio et export",
       "refresh.share.body":
-        "Ajoutez musique et bruitages, puis exportez en MP4, GIF ou d’autres formats. L’œuvre terminée peut être publiée sur la Place des œuvres.",
+        "Ajoutez musique et bruitages, puis exportez en MP4, GIF ou d’autres formats. Seules les vidéos exportées peuvent être publiées sur la Place des œuvres.",
       "refresh.share.link": "Voir l’export",
       "top.unique.title": "Fonctions phares de NIARIM",
       "top.unique.brush.title": "Personnalisation des pinceaux",
@@ -1279,7 +1279,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.workspace.link": "Voir l’espace de travail",
       "refresh.plaza.title": "Place des œuvres (communauté)",
       "refresh.plaza.body":
-        "Dans la Place des œuvres, vous pouvez publier vos créations réalisées avec NIARIM et découvrir celles des autres. Parcourez les nouveautés, les classements, les tags ou les noms des créateurs.",
+        "Dans la Place des œuvres, vous pouvez publier uniquement les vidéos exportées depuis NIARIM et découvrir celles des autres. Parcourez les nouveautés, les classements, les tags ou les noms des créateurs.",
       "refresh.plaza.note":
         "La connexion avec un compte Google est nécessaire pour publier. La consultation ne nécessite pas de connexion.",
       "refresh.plaza.link": "Voir la Place des œuvres",
@@ -1398,7 +1398,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.move.link": "Ver funciones de animación",
       "refresh.share.title": "Audio y exportación",
       "refresh.share.body":
-        "Añade música y efectos de sonido y exporta en MP4, GIF y otros formatos. Puedes publicar la obra terminada en la Plaza de Obras.",
+        "Añade música y efectos de sonido y exporta en MP4, GIF y otros formatos. Solo los vídeos exportados se pueden publicar en la Plaza de Obras.",
       "refresh.share.link": "Ver exportación",
       "top.unique.title": "Funciones destacadas de NIARIM",
       "top.unique.brush.title": "Personalización de pinceles",
@@ -1412,7 +1412,7 @@ export const PAGE_TRANSLATIONS = {
       "refresh.workspace.link": "Ver espacio de trabajo",
       "refresh.plaza.title": "Plaza de Obras (comunidad)",
       "refresh.plaza.body":
-        "En la Plaza de Obras puedes publicar tus creaciones hechas con NIARIM y descubrir las de otras personas. Explora las novedades, las clasificaciones, las etiquetas y los nombres de quienes crean.",
+        "En la Plaza de Obras puedes publicar solo los vídeos exportados desde NIARIM y descubrir las de otras personas. Explora las novedades, las clasificaciones, las etiquetas y los nombres de quienes crean.",
       "refresh.plaza.note":
         "Para publicar, debes iniciar sesión con una cuenta de Google. No necesitas iniciar sesión para explorar.",
       "refresh.plaza.link": "Ver la Plaza de Obras",
@@ -1594,7 +1594,7 @@ export const PAGE_TRANSLATIONS = {
       "about.philosophy.item2.title": "Working to keep the app lightweight",
       "about.philosophy.item2.body":
         "Animation work tends to get heavier as frame and layer counts grow. Alongside common layers, cache management, and storage-reduction tools, we’ve also added performance settings that let you choose a quality preset — or tune individual settings — to match your device, all as part of easing the load it carries. You don’t need any special equipment to start creating seriously.",
-      "about.philosophy.item3.title": "No compromise on creative freedom",
+      "about.philosophy.item3.title": "The editing tools your work needs",
       "about.philosophy.item3.body":
         "While keeping things approachable, we also provide the depth — layers, brushes, finishing filters — for those who want to dig in and craft their work in detail.",
       "about.device.title": "Supported Environment",
@@ -1674,7 +1674,7 @@ export const PAGE_TRANSLATIONS = {
       "about.philosophy.item2.title": "致力于让应用更轻量",
       "about.philosophy.item2.body":
         "随着帧数和图层数量的增加，动画制作容易让数据变得沉重。除了公共图层、缓存管理、释放空间等功能外，NIARIM 还提供性能设置，可以选择画质预设，或按需单独调整各项设置以适配你的设备，努力减轻对设备的负担。不需要特殊设备，也能开始真正的创作。",
-      "about.philosophy.item3.title": "毫不妥协的创作自由度",
+      "about.philosophy.item3.title": "创作所需的编辑功能",
       "about.philosophy.item3.body":
         "在保持易用性的同时，也为想要深入打磨作品的用户准备了图层、画笔、后期滤镜等丰富的自由度。",
       "about.device.title": "支持的环境",
@@ -1753,7 +1753,7 @@ export const PAGE_TRANSLATIONS = {
       "about.philosophy.item2.title": "致力於讓應用程式更輕量",
       "about.philosophy.item2.body":
         "隨著影格數和圖層數量的增加，動畫製作容易讓資料變得沉重。除了共用圖層、快取管理、釋放空間等功能外，NIARIM 還提供效能設定，可以選擇畫質預設集，或依需求單獨調整各項設定以配合你的裝置，努力減輕對裝置的負擔。不需要特殊設備，也能開始真正的創作。",
-      "about.philosophy.item3.title": "毫不妥協的創作自由度",
+      "about.philosophy.item3.title": "創作所需的編輯功能",
       "about.philosophy.item3.body":
         "在保持易用性的同時，也為想要深入琢磨作品的使用者準備了圖層、畫筆、後製濾鏡等豐富的自由度。",
       "about.device.title": "支援的環境",
@@ -1833,7 +1833,7 @@ export const PAGE_TRANSLATIONS = {
       "about.philosophy.item2.title": "앱 경량화를 위한 노력",
       "about.philosophy.item2.body":
         "프레임 수와 레이어 수가 늘어날수록 애니메이션 제작은 데이터가 무거워지기 쉽습니다. NIARIM은 공통 레이어, 캐시 관리, 용량 확보 기능뿐 아니라, 성능 설정에서 화질 프리셋을 고르거나 각 항목을 기기에 맞게 개별 조정할 수 있도록 마련해 기기에 걸리는 부담을 줄이기 위해 노력하며 개발하고 있습니다. 특별한 장비가 없어도 본격적인 제작을 시작할 수 있습니다.",
-      "about.philosophy.item3.title": "타협하지 않는 제작 자유도",
+      "about.philosophy.item3.title": "작품 제작에 필요한 편집 기능",
       "about.philosophy.item3.body":
         "손쉬움을 소중히 하면서도, 레이어와 브러시, 마무리 필터까지 세밀하게 다듬고 싶은 사용자의 요구에도 응할 수 있는 자유도를 갖추고 있습니다.",
       "about.device.title": "지원 환경",
@@ -1914,7 +1914,7 @@ export const PAGE_TRANSLATIONS = {
         "Des efforts pour garder l’application légère",
       "about.philosophy.item2.body":
         "La création d’animation a tendance à alourdir les données à mesure que le nombre d’images et de calques augmente. En plus des calques communs, de la gestion du cache et des outils de libération d’espace, nous avons aussi ajouté des réglages de performance qui permettent de choisir un préréglage de qualité — ou d’ajuster chaque paramètre individuellement — selon votre appareil, pour alléger la charge qu’il supporte. Pas besoin d’équipement particulier pour vous lancer sérieusement.",
-      "about.philosophy.item3.title": "Aucun compromis sur la liberté créative",
+      "about.philosophy.item3.title": "Les outils d’édition nécessaires pour créer",
       "about.philosophy.item3.body":
         "Tout en restant accessible, NIARIM offre aussi la profondeur — calques, pinceaux, filtres de finition — pour celles et ceux qui veulent peaufiner leur œuvre dans le détail.",
       "about.device.title": "Environnements pris en charge",
@@ -1996,7 +1996,7 @@ export const PAGE_TRANSLATIONS = {
       "about.philosophy.item2.title": "Trabajando para mantener la app ligera",
       "about.philosophy.item2.body":
         "Crear animación tiende a generar más datos a medida que aumentan los fotogramas y las capas. Además de las capas comunes, la gestión de caché y las herramientas para liberar espacio, también hemos añadido ajustes de rendimiento que te permiten elegir un preajuste de calidad, o ajustar cada opción individualmente, según tu dispositivo, para aliviar la carga que soporta. No necesitas equipo especial para empezar a crear en serio.",
-      "about.philosophy.item3.title": "Sin concesiones en la libertad creativa",
+      "about.philosophy.item3.title": "Las herramientas de edición que tu obra necesita",
       "about.philosophy.item3.body":
         "Sin dejar de ser accesible, NIARIM también ofrece profundidad —capas, pinceles, filtros de acabado— para quienes quieran perfeccionar su obra al detalle.",
       "about.device.title": "Entornos compatibles",
@@ -2107,7 +2107,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.advanced.preview.title":
         "フローティングプレビュー・作品詳細",
       "communityPage.advanced.preview.body":
-        "作品カードをタップしても、いきなり別の画面に切り替わりません。画面の隅に小さなプレビューウィンドウが表示され、動画を再生したままほかの画面を見て回れます。ドラッグで移動、リサイズも自由。「詳細へ」をタップすると、投稿日・投稿者・タグ・ブックマーク数などをまとめた作品詳細画面を確認できます。一覧の作品カードには投稿日時が表示されます。スマートフォンの縦画面の詳細では、作者・作品情報とタグ、説明文、ブックマーク・おすすめ・「YouTubeでみる」の3つのボタン、コメントの順に並び、通報などのフラグ項目はコメントの下、最下部にあります。",
+        "作品カードをタップしても、いきなり別の画面に切り替わりません。画面の隅に小さなプレビューウィンドウが表示され、動画を再生したままほかの画面を見て回れます。ドラッグで移動、リサイズも自由。「詳細へ」をタップすると、投稿日・投稿者・タグ・ブックマーク数などをまとめた作品詳細画面を確認できます。一覧の作品カードには投稿日時が表示されます。スマートフォンの縦画面の詳細では、作者・作品情報とタグ、説明文、ブックマーク・おすすめ・「YouTubeでみる」の3つのボタン、コメントの順に並び、通報などのフラグ項目はコメントの下、最下部にあります。キッズ向けの動画ではフローティングプレビューは開かず、コメントも無効になっています。",
       "communityPage.advanced.shorts.title": "横画面と縦画面",
       "communityPage.advanced.shorts.body":
         "作品広場は横画面と縦画面の作品に分かれていて、タブの下の切り替えで表示する側を選べます。ランキングでは横画面と縦画面の作品を別々に数え、ブックマークの数が同じ作品は同じ順位になります。アプリで「縦画面」を選んで作品をタップすると、その作品から「縦画面モード」で再生し、上へスクロールすると前の作品、下へスクロールすると次の作品に移ります。",
@@ -2143,7 +2143,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.cta.link": "アプリをダウンロード",
       "narrative.community.7.heading": "作品投稿の方法",
       "narrative.community.7.body":
-        "NIARIMで書き出した動画だけを「作品広場」に投稿できます。ホームの「作品一覧」（書き出し済み作品）から選んで投稿します。自分の作品を誰かにみてもらう。誰かが気に入ってブックマークしてくれるかもしれませんし、ランキングに入るかもしれません。無料会員は1日1作品まで。プレミアムなら1日3作品まで投稿できます。作品をつくったら、次は誰かに届けてみましょう。",
+        "NIARIMで書き出した動画だけを「作品広場」に投稿できます。ホームの「作品一覧」（書き出し済み作品）から選んで投稿します。自分の作品を誰かにみてもらう。誰かが気に入ってブックマークしてくれるかもしれません。無料会員は1日1作品まで。プレミアムなら1日3作品まで投稿できます。作品をつくったら、次は誰かに届けてみましょう。",
       "narrative.community.8.heading": "Googleアカウントでログイン",
       "narrative.community.8.body":
         "NIARIM独自の会員登録は必要ありません。作品の投稿とブックマークは、Googleアカウントでログインすると利用できます。作品をみるだけならログイン不要です。",
@@ -2259,7 +2259,7 @@ export const PAGE_TRANSLATIONS = {
         'You can follow the creators you like. Switch to the "Following" tab to catch up on just their new work. You can share other people’s work with "Recommend", and when someone you follow recommends a work it appears in your Following tab too, labeled "Recommended by …". Only you can view the lists of users you follow, your followers, and works you have bookmarked. Other users see only your following and follower counts. Following, bookmarking, or recommending does not send the other user an individual notification about that action.',
       "communityPage.advanced.preview.title": "Floating preview & work details",
       "communityPage.advanced.preview.body":
-        'Tapping a work card doesn’t jump straight to another screen. A small preview window appears in the corner, letting the video keep playing while you browse elsewhere. Drag it around or resize it freely. Tap "Details" to see the full work-detail screen with post date, author, tags, and bookmark count. Work cards in the list show the posting date and time. On a phone in portrait, the detail order is: creator and work information with tags, the description, the three buttons (Bookmark, Recommend, and “Watch on YouTube”), then comments, with the flag items such as reporting below the comments, at the very bottom.',
+        'Tapping a work card doesn’t jump straight to another screen. A small preview window appears in the corner, letting the video keep playing while you browse elsewhere. Drag it around or resize it freely. Tap "Details" to see the full work-detail screen with post date, author, tags, and bookmark count. Work cards in the list show the posting date and time. On a phone in portrait, the detail order is: creator and work information with tags, the description, the three buttons (Bookmark, Recommend, and “Watch on YouTube”), then comments, with the flag items such as reporting below the comments, at the very bottom. For made-for-kids videos, the floating preview does not open and comments are disabled.',
       "communityPage.advanced.shorts.title": "Landscape and portrait",
       "communityPage.advanced.shorts.body":
         "The Work Plaza is split into landscape and portrait works: choose which side to show with the switch under the tabs. Rankings count landscape and portrait works separately, and works with the same number of bookmarks share a place. In the app, choose “Portrait” and tap a work to watch it in “Portrait mode”: scroll up for the previous work and down for the next.",
@@ -2295,7 +2295,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.cta.link": "Download the App",
       "narrative.community.7.heading": "Post your own work.",
       "narrative.community.7.body":
-        "Only videos exported from NIARIM can be posted to the Work Plaza: choose one from “Works” on Home (your exported works). Let someone else see what you made. Someone might love it enough to bookmark it, and it might even land in the rankings. Free members can post up to 1 piece a day; Premium members up to 3. Once you’ve made something, it’s time to share it with someone.",
+        "Only videos exported from NIARIM can be posted to the Work Plaza: choose one from “Works” on Home (your exported works). Let someone else see what you made. Someone might love it enough to bookmark it. Free members can post up to 1 piece a day; Premium members up to 3. Once you’ve made something, it’s time to share it with someone.",
       "narrative.community.8.heading": "Logging in stays simple, too.",
       "narrative.community.8.body":
         "There’s no separate NIARIM account to register for. Sign in with a Google account to post and bookmark works. You don’t need to log in at all just to browse.",
@@ -2413,7 +2413,7 @@ export const PAGE_TRANSLATIONS = {
         "可以关注喜欢的作者。切换到“关注”标签，即可只追看该作者的新作品。他人的作品可通过“推荐”介绍出去；关注的作者推荐了某个作品时，该作品也会标注“○○推荐”并出现在“关注”标签中。仅本人可查看关注的用户列表、粉丝列表和已收藏的作品列表。其他用户只能看到关注数和粉丝数。关注、收藏或推荐时，系统不会向对方发送有关该操作的单独通知。",
       "communityPage.advanced.preview.title": "悬浮预览与作品详情",
       "communityPage.advanced.preview.body":
-        "点击作品卡片不会立即跳转到其他界面。屏幕角落会出现一个小型预览窗口，让视频继续播放的同时可以浏览其他界面。可自由拖动、调整大小。点击“查看详情”即可看到汇总了投稿日期、投稿者、标签、收藏数等信息的作品详情页面。列表中的作品卡片会显示发布日期和时间。在手机竖屏的详情中，顺序为：作者与作品信息及标签、说明文、收藏·推荐·“在 YouTube 观看”三个按钮、评论，举报等标记项目位于评论下方、页面最底部。",
+        "点击作品卡片不会立即跳转到其他界面。屏幕角落会出现一个小型预览窗口，让视频继续播放的同时可以浏览其他界面。可自由拖动、调整大小。点击“查看详情”即可看到汇总了投稿日期、投稿者、标签、收藏数等信息的作品详情页面。列表中的作品卡片会显示发布日期和时间。在手机竖屏的详情中，顺序为：作者与作品信息及标签、说明文、收藏·推荐·“在 YouTube 观看”三个按钮、评论，举报等标记项目位于评论下方、页面最底部。面向儿童的视频不会打开悬浮预览，评论也已关闭。",
       "communityPage.advanced.shorts.title": "横屏和竖屏",
       "communityPage.advanced.shorts.body":
         "作品广场分为横屏作品和竖屏作品，可以在标签页下方的切换中选择要显示的一侧。排行榜中横屏作品和竖屏作品分别计算，收藏数相同的作品名次相同。在应用中选择“竖屏”后点按作品，即可从该作品开始以“竖屏模式”播放，向上滚动切换到上一个作品，向下滚动切换到下一个作品。",
@@ -2449,7 +2449,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.cta.link": "下载应用",
       "narrative.community.7.heading": "发布你自己的作品吧。",
       "narrative.community.7.body":
-        "只有从 NIARIM 导出的视频才能发布到“作品广场”：请从主页的“作品一览”（已导出的作品）中选择。让别人看到你创作的作品。也许会有人喜欢并收藏它，甚至进入排行榜。免费会员每天最多可发布1部作品，Premium 会员每天最多可发布3部。创作完成后，不妨把它分享给某个人。",
+        "只有从 NIARIM 导出的视频才能发布到“作品广场”：请从主页的“作品一览”（已导出的作品）中选择。让别人看到你创作的作品。也许会有人喜欢并收藏它。免费会员每天最多可发布1部作品，Premium 会员每天最多可发布3部。创作完成后，不妨把它分享给某个人。",
       "narrative.community.8.heading": "登录也很简单。",
       "narrative.community.8.body":
         "无需注册NIARIM专属账号。使用 Google 账号登录后，即可发布和收藏作品。仅浏览作品则无需登录。",
@@ -2569,7 +2569,7 @@ export const PAGE_TRANSLATIONS = {
         "可以追蹤喜歡的作者。切換到「追蹤中」分頁，即可只追看該作者的新作品。他人的作品可透過「推薦」介紹出去；追蹤的作者推薦了某個作品時，該作品也會標註「○○推薦」並出現在「追蹤中」分頁中。僅本人可查看追蹤的使用者清單、粉絲清單與已收藏的作品清單。其他使用者僅能看到追蹤數與粉絲數。追蹤、收藏或推薦時，系統不會向對方傳送有關該操作的個別通知。",
       "communityPage.advanced.preview.title": "浮動預覽與作品詳情",
       "communityPage.advanced.preview.body":
-        "點擊作品卡片不會立即跳轉到其他畫面。螢幕角落會出現一個小型預覽視窗，讓影片繼續播放的同時可以瀏覽其他畫面。可自由拖曳、調整大小。點擊「查看詳情」即可看到彙整了投稿日期、投稿者、標籤、收藏數等資訊的作品詳情畫面。清單中的作品卡片會顯示發佈日期與時間。在手機直向畫面的詳情中，順序為：作者與作品資訊及標籤、說明文、收藏·推薦·「在 YouTube 觀看」三個按鈕、留言，檢舉等標記項目位於留言下方、頁面最底部。",
+        "點擊作品卡片不會立即跳轉到其他畫面。螢幕角落會出現一個小型預覽視窗，讓影片繼續播放的同時可以瀏覽其他畫面。可自由拖曳、調整大小。點擊「查看詳情」即可看到彙整了投稿日期、投稿者、標籤、收藏數等資訊的作品詳情畫面。清單中的作品卡片會顯示發佈日期與時間。在手機直向畫面的詳情中，順序為：作者與作品資訊及標籤、說明文、收藏·推薦·「在 YouTube 觀看」三個按鈕、留言，檢舉等標記項目位於留言下方、頁面最底部。面向兒童的影片不會開啟浮動預覽，留言也已關閉。",
       "communityPage.advanced.shorts.title": "橫向和直向",
       "communityPage.advanced.shorts.body":
         "作品廣場分為橫向作品和直向作品，可以在分頁下方的切換中選擇要顯示的一側。排行榜中橫向作品和直向作品分別計算，收藏數相同的作品名次相同。在應用程式中選擇「直向」後點按作品，即可從該作品開始以「直向模式」播放，向上捲動切換到上一個作品，向下捲動切換到下一個作品。",
@@ -2605,7 +2605,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.cta.link": "下載應用程式",
       "narrative.community.7.heading": "發布你自己的作品吧。",
       "narrative.community.7.body":
-        "只有從 NIARIM 匯出的影片才能發布到「作品廣場」：請從首頁的「作品一覽」（已匯出的作品）中選擇。讓別人看到你創作的作品。也許會有人喜歡並收藏它，甚至進入排行榜。免費會員每天最多可發布1部作品，Premium 會員每天最多可發布3部。創作完成後，不妨把它分享給某個人。",
+        "只有從 NIARIM 匯出的影片才能發布到「作品廣場」：請從首頁的「作品一覽」（已匯出的作品）中選擇。讓別人看到你創作的作品。也許會有人喜歡並收藏它。免費會員每天最多可發布1部作品，Premium 會員每天最多可發布3部。創作完成後，不妨把它分享給某個人。",
       "narrative.community.8.heading": "登入也很簡單。",
       "narrative.community.8.body":
         "不需要註冊NIARIM專屬帳號。使用 Google 帳號登入後，即可發布及收藏作品。僅瀏覽作品則不需要登入。",
@@ -2725,7 +2725,7 @@ export const PAGE_TRANSLATIONS = {
         "마음에 드는 작가를 팔로우할 수 있습니다. “팔로잉” 탭으로 전환하면 그 작가의 새 작품만 모아서 볼 수 있습니다. 다른 사람의 작품은 “추천”로 소개할 수 있으며, 팔로우 중인 작가가 어떤 작품을 추천하면 그 작품도 “○○님이 추천”로 표시되어 “팔로잉” 탭에 함께 나타납니다. 팔로잉 목록, 팔로워 목록, 북마크한 작품 목록은 본인만 볼 수 있습니다. 다른 사용자에게는 팔로잉 수와 팔로워 수만 표시합니다. 팔로우, 북마크 또는 추천을 해도 상대방에게 해당 작업에 대한 개별 알림이 전송되지 않습니다.",
       "communityPage.advanced.preview.title": "플로팅 미리보기·작품 상세",
       "communityPage.advanced.preview.body":
-        "작품 카드를 탭해도 바로 다른 화면으로 전환되지 않습니다. 화면 구석에 작은 미리보기 창이 표시되어, 영상을 재생한 채로 다른 화면을 둘러볼 수 있습니다. 드래그로 이동하거나 자유롭게 크기를 조절할 수 있습니다. “상세보기”를 탭하면 게시일·작가·태그·북마크 수 등을 정리한 작품 상세 화면을 확인할 수 있습니다. 목록의 작품 카드에는 게시 일시가 표시됩니다. 스마트폰 세로 화면의 상세에서는 작가·작품 정보와 태그, 설명문, 북마크·추천·“YouTube에서 보기”의 세 버튼, 댓글 순으로 나열되며, 신고 등의 플래그 항목은 댓글 아래 맨 아래에 있습니다.",
+        "작품 카드를 탭해도 바로 다른 화면으로 전환되지 않습니다. 화면 구석에 작은 미리보기 창이 표시되어, 영상을 재생한 채로 다른 화면을 둘러볼 수 있습니다. 드래그로 이동하거나 자유롭게 크기를 조절할 수 있습니다. “상세보기”를 탭하면 게시일·작가·태그·북마크 수 등을 정리한 작품 상세 화면을 확인할 수 있습니다. 목록의 작품 카드에는 게시 일시가 표시됩니다. 스마트폰 세로 화면의 상세에서는 작가·작품 정보와 태그, 설명문, 북마크·추천·“YouTube에서 보기”의 세 버튼, 댓글 순으로 나열되며, 신고 등의 플래그 항목은 댓글 아래 맨 아래에 있습니다. 아동용 동영상에서는 플로팅 미리보기가 열리지 않으며 댓글도 비활성화되어 있습니다.",
       "communityPage.advanced.shorts.title": "가로 화면과 세로 화면",
       "communityPage.advanced.shorts.body":
         "작품 광장은 가로 화면 작품과 세로 화면 작품으로 나뉘며, 탭 아래의 전환에서 표시할 쪽을 고를 수 있습니다. 랭킹에서는 가로 화면과 세로 화면 작품을 따로 집계하며, 북마크 수가 같은 작품은 같은 순위가 됩니다. 앱에서 “세로 화면”을 고른 뒤 작품을 탭하면 그 작품부터 “세로 화면 모드”로 재생하며, 위로 스크롤하면 이전 작품, 아래로 스크롤하면 다음 작품으로 넘어갑니다.",
@@ -2761,7 +2761,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.cta.link": "앱 다운로드",
       "narrative.community.7.heading": "당신의 작품을 게시해 보자.",
       "narrative.community.7.body":
-        "NIARIM에서 내보낸 동영상만 “NIARIM 작품 광장”에 게시할 수 있습니다. 홈의 “작품 목록”(내보낸 작품)에서 골라 게시합니다. 자신의 작품을 누군가에게 보여준다. 누군가가 마음에 들어 북마크해 줄지도 모르고, 랭킹에 들어갈지도 모릅니다. 무료 회원은 하루 1작품까지. 프리미엄이라면 하루 3작품까지 게시할 수 있습니다. 작품을 만들었다면, 다음은 누군가에게 전해 보세요.",
+        "NIARIM에서 내보낸 동영상만 “NIARIM 작품 광장”에 게시할 수 있습니다. 홈의 “작품 목록”(내보낸 작품)에서 골라 게시합니다. 자신의 작품을 누군가에게 보여준다. 누군가가 마음에 들어 북마크해 줄지도 모릅니다. 무료 회원은 하루 1작품까지. 프리미엄이라면 하루 3작품까지 게시할 수 있습니다. 작품을 만들었다면, 다음은 누군가에게 전해 보세요.",
       "narrative.community.8.heading": "로그인도 간단하게.",
       "narrative.community.8.body":
         "NIARIM 자체 회원 가입은 필요하지 않습니다. Google 계정으로 로그인하면 작품을 게시하고 북마크할 수 있습니다. 작품을 보기만 한다면 로그인이 필요 없습니다.",
@@ -2881,7 +2881,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.advanced.preview.title":
         "Aperçu flottant et détails de l’œuvre",
       "communityPage.advanced.preview.body":
-        "Toucher une carte d’œuvre ne bascule pas immédiatement vers un autre écran. Une petite fenêtre d’aperçu apparaît dans un coin, laissant la vidéo continuer à jouer pendant que vous parcourez d’autres écrans. Déplacez-la ou redimensionnez-la librement. Touchez « Détails » pour voir l’écran complet avec la date de publication, l’auteur, les tags et le nombre de favoris. Les cartes de la liste affichent la date et l’heure de publication. Sur un téléphone en portrait, l’ordre des détails est : les informations sur le créateur et l’œuvre avec les tags, la description, les trois boutons (Favori, Recommander et « Regarder sur YouTube »), puis les commentaires, et les éléments de signalement sous les commentaires, tout en bas.",
+        "Toucher une carte d’œuvre ne bascule pas immédiatement vers un autre écran. Une petite fenêtre d’aperçu apparaît dans un coin, laissant la vidéo continuer à jouer pendant que vous parcourez d’autres écrans. Déplacez-la ou redimensionnez-la librement. Touchez « Détails » pour voir l’écran complet avec la date de publication, l’auteur, les tags et le nombre de favoris. Les cartes de la liste affichent la date et l’heure de publication. Sur un téléphone en portrait, l’ordre des détails est : les informations sur le créateur et l’œuvre avec les tags, la description, les trois boutons (Favori, Recommander et « Regarder sur YouTube »), puis les commentaires, et les éléments de signalement sous les commentaires, tout en bas. Pour les vidéos destinées aux enfants, l’aperçu flottant ne s’ouvre pas et les commentaires sont désactivés.",
       "communityPage.advanced.shorts.title": "Horizontal et vertical",
       "communityPage.advanced.shorts.body":
         "La Place des œuvres est divisée entre œuvres horizontales et verticales : choisissez le côté à afficher avec le sélecteur sous les onglets. Les classements comptent séparément les œuvres horizontales et verticales, et les œuvres ayant le même nombre de favoris partagent la même place. Dans l’application, choisissez « Vertical », puis touchez une œuvre pour la regarder en « mode vertical » : faites défiler vers le haut pour l’œuvre précédente et vers le bas pour la suivante.",
@@ -2917,7 +2917,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.cta.link": "Télécharger l’application",
       "narrative.community.7.heading": "Publiez votre propre œuvre.",
       "narrative.community.7.body":
-        "Seules les vidéos exportées depuis NIARIM peuvent être publiées dans la Place des œuvres : choisissez-en une dans « Œuvres » sur l’accueil (vos œuvres exportées). Laissez quelqu’un d’autre voir ce que vous avez créé. Quelqu’un pourrait l’adorer au point de la mettre en favori, et elle pourrait même se retrouver dans les classements. Les membres gratuits peuvent publier jusqu’à 1 œuvre par jour ; les membres Premium jusqu’à 3. Une fois que vous avez créé quelque chose, il est temps de le partager avec quelqu’un.",
+        "Seules les vidéos exportées depuis NIARIM peuvent être publiées dans la Place des œuvres : choisissez-en une dans « Œuvres » sur l’accueil (vos œuvres exportées). Laissez quelqu’un d’autre voir ce que vous avez créé. Quelqu’un pourrait l’adorer au point de la mettre en favori. Les membres gratuits peuvent publier jusqu’à 1 œuvre par jour ; les membres Premium jusqu’à 3. Une fois que vous avez créé quelque chose, il est temps de le partager avec quelqu’un.",
       "narrative.community.8.heading": "La connexion reste simple, elle aussi.",
       "narrative.community.8.body":
         "Il n’y a pas de compte NIARIM séparé à créer. Connectez-vous avec un compte Google pour publier des œuvres et les ajouter à vos favoris. Vous n’avez pas besoin de vous connecter du tout pour simplement parcourir.",
@@ -3038,7 +3038,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.advanced.preview.title":
         "Vista previa flotante y detalles de la obra",
       "communityPage.advanced.preview.body":
-        "Tocar la tarjeta de una obra no te lleva de inmediato a otra pantalla. Aparece una pequeña ventana de vista previa en una esquina, dejando que el vídeo siga reproduciéndose mientras navegas por otras pantallas. Puedes arrastrarla o cambiar su tamaño libremente. Toca «Detalles» para ver la pantalla de detalles de la obra, con la fecha de publicación, el autor, las etiquetas y el número de marcadores. Las tarjetas de la lista muestran la fecha y hora de publicación. En un teléfono en vertical, el orden de los detalles es: información del creador y de la obra con las etiquetas, la descripción, los tres botones (Marcador, Recomendar y «Ver en YouTube»), luego los comentarios, y los elementos de aviso, como denunciar, debajo de los comentarios, al final del todo.",
+        "Tocar la tarjeta de una obra no te lleva de inmediato a otra pantalla. Aparece una pequeña ventana de vista previa en una esquina, dejando que el vídeo siga reproduciéndose mientras navegas por otras pantallas. Puedes arrastrarla o cambiar su tamaño libremente. Toca «Detalles» para ver la pantalla de detalles de la obra, con la fecha de publicación, el autor, las etiquetas y el número de marcadores. Las tarjetas de la lista muestran la fecha y hora de publicación. En un teléfono en vertical, el orden de los detalles es: información del creador y de la obra con las etiquetas, la descripción, los tres botones (Marcador, Recomendar y «Ver en YouTube»), luego los comentarios, y los elementos de aviso, como denunciar, debajo de los comentarios, al final del todo. En los vídeos dirigidos a niños, la vista previa flotante no se abre y los comentarios están desactivados.",
       "communityPage.advanced.shorts.title": "Horizontal y vertical",
       "communityPage.advanced.shorts.body":
         "La Plaza de Obras se divide en obras horizontales y verticales: elige qué lado mostrar con el selector bajo las pestañas. Las clasificaciones cuentan por separado las obras horizontales y verticales, y las obras con el mismo número de marcadores comparten puesto. En la app, elige «Vertical» y toca una obra para verla en «modo vertical»: desliza hacia arriba para ver la obra anterior y hacia abajo para ver la siguiente.",
@@ -3074,7 +3074,7 @@ export const PAGE_TRANSLATIONS = {
       "communityPage.cta.link": "Descargar la app",
       "narrative.community.7.heading": "Publica tu propia obra.",
       "narrative.community.7.body":
-        "Solo los vídeos exportados desde NIARIM se pueden publicar en la Plaza de Obras: elige uno en «Obras» de Inicio (tus obras exportadas). Deja que alguien más vea lo que creaste. Alguien podría amarla tanto que la guarde en sus marcadores, e incluso podría llegar a las clasificaciones. Los miembros gratuitos pueden publicar hasta 1 obra al día; los miembros Premium hasta 3. Una vez que has creado algo, es hora de compartirlo con alguien.",
+        "Solo los vídeos exportados desde NIARIM se pueden publicar en la Plaza de Obras: elige uno en «Obras» de Inicio (tus obras exportadas). Deja que alguien más vea lo que creaste. Alguien podría amarla tanto que la guarde en sus marcadores. Los miembros gratuitos pueden publicar hasta 1 obra al día; los miembros Premium hasta 3. Una vez que has creado algo, es hora de compartirlo con alguien.",
       "narrative.community.8.heading": "Iniciar sesión también es simple.",
       "narrative.community.8.body":
         "No hay una cuenta NIARIM separada que crear. Inicia sesión con una cuenta de Google para publicar obras y usar los marcadores. No necesitas iniciar sesión en absoluto solo para explorar.",
@@ -4144,7 +4144,7 @@ export const PAGE_TRANSLATIONS = {
         "Yes. You can export your work as video, at resolutions up to 1920×1920, with a freely configurable aspect ratio.",
       "faq.q5": "Can I share what I’ve made?",
       "faq.a5.html":
-        'You can freely share your exported video files through your device or other apps. Only videos exported from NIARIM can be posted. Choose one from “Works” on Home (your exported works) and post it to YouTube from within the NIARIM app to publish your work to the <a href="/community/">Work Plaza</a> by posting it to YouTube directly from within the NIARIM app.',
+        'You can freely share your exported video files through your device or other apps. Only videos exported from NIARIM can be posted. Choose one from “Works” on Home (your exported works) and post it to YouTube from within the NIARIM app to publish your work to the <a href="/community/">Work Plaza</a>.',
       "faq.q6": "Do I need to create an account?",
       "faq.a6":
         "You can draw and create without an account. Your works and projects are saved on your device. A Google account sign-in is required to post to the Work Plaza.",
@@ -4397,7 +4397,7 @@ export const PAGE_TRANSLATIONS = {
         "Oui. Vous pouvez exporter votre travail en vidéo, jusqu’à une résolution de 1920×1920, avec un rapport d’aspect librement configurable.",
       "faq.q5": "Puis-je partager ce que j’ai créé ?",
       "faq.a5.html":
-        'Vous pouvez partager librement vos fichiers vidéo exportés via votre appareil ou d’autres applications. Seules les vidéos exportées depuis NIARIM peuvent être publiées. Choisissez-en une dans « Œuvres » sur l’accueil (vos œuvres exportées) et postez-la sur YouTube depuis l’application NIARIM pour publier votre œuvre dans la <a href="/community/">« Place des œuvres »</a> en la postant directement sur YouTube depuis l’application NIARIM.',
+        'Vous pouvez partager librement vos fichiers vidéo exportés via votre appareil ou d’autres applications. Seules les vidéos exportées depuis NIARIM peuvent être publiées. Choisissez-en une dans « Œuvres » sur l’accueil (vos œuvres exportées) et postez-la sur YouTube depuis l’application NIARIM pour publier votre œuvre dans la <a href="/community/">« Place des œuvres »</a>.',
       "faq.q6": "Dois-je créer un compte ?",
       "faq.a6":
         "Aucun compte n’est nécessaire pour créer. Vos œuvres et projets sont enregistrés sur votre appareil. Une connexion avec un compte Google est requise pour publier dans la Place des œuvres.",
@@ -4463,7 +4463,7 @@ export const PAGE_TRANSLATIONS = {
         "Sí. Puedes exportar tu trabajo como vídeo, hasta una resolución de 1920×1920, con una relación de aspecto configurable libremente.",
       "faq.q5": "¿Puedo compartir lo que he creado?",
       "faq.a5.html":
-        'Puedes compartir libremente tus archivos de vídeo exportados a través de tu dispositivo u otras apps. Solo se pueden publicar vídeos exportados desde NIARIM. Elige uno en «Obras» de Inicio (tus obras exportadas) y súbelo a YouTube desde la app NIARIM para publicar tu obra en la <a href="/community/">«Plaza de Obras»</a> subiéndola directamente a YouTube desde la app NIARIM.',
+        'Puedes compartir libremente tus archivos de vídeo exportados a través de tu dispositivo u otras apps. Solo se pueden publicar vídeos exportados desde NIARIM. Elige uno en «Obras» de Inicio (tus obras exportadas) y súbelo a YouTube desde la app NIARIM para publicar tu obra en la <a href="/community/">«Plaza de Obras»</a>.',
       "faq.q6": "¿Necesito crear una cuenta?",
       "faq.a6":
         "Puedes crear sin registrarte. Tus obras y proyectos se guardan en el dispositivo. Para publicar en la Plaza de Obras, debes iniciar sesión con una cuenta de Google.",
@@ -7209,7 +7209,7 @@ export const PAGE_TRANSLATIONS = {
         "「プリセット」で「標準」「高画質」「カスタム」を選べます。「カスタム」ではFPSを調整できます。動画・画像の書き出し中は進捗状況が表示され、途中でキャンセルすることもできます。書き出しにかかる時間は端末の性能によって変わります。 書き出した作品はホームの「作品一覧」でプロジェクト名から探せます。写真アプリに保存したり、ほかのアプリで開いたりするには「共有」を選んでください。",
       "help.entry61.title": "作品広場",
       "help.entry61.desc":
-        "アニメ・イラスト作品をYouTube動画としてコミュニティに投稿し、他のユーザーの作品を閲覧できる機能です。投稿できるのはNIARIMで書き出した動画だけです。ホームの「作品一覧」（書き出し済み作品）から選んで投稿します。書き出しがまだの場合は、先にプロジェクトから書き出してください（共有プロジェクトは投稿画面の書き出しシートから書き出して投稿できます）。投稿などの操作は、作品広場画面のハンバーガーメニュー（三本線）から開きます。一覧の作品カードには投稿日時が表示されます。「新着」「ランキング」「フォロー中」「検索」「ブックマーク」の5つのタブで一覧を切り替えられます。「検索」タブでは作品タイトルまたは投稿者名で検索できるほか、タグ検索モードに切り替えるとタグから作品を絞り込めます。タグは投稿者以外のユーザーも自由に追加・削除できます（投稿者がロックしたタグは投稿者本人にしか外せません）。作品詳細画面でタグを押し、「このタグで探す」を選ぶと、同じタグの作品を探せます。\n作品カードをタップするとドラッグ・リサイズできるフローティングプレビューウィンドウが開き、他の画面を操作しながら視聴を続けられます。「詳細へ」ボタンで作品の詳細画面（投稿者・投稿日・タグ編集・ブックマーク・おすすめなど）を開けます。スマートフォンの縦画面では、作者・作品情報とタグ、説明文、ブックマーク・おすすめ・「YouTubeでみる」の3つのボタン、コメントの順に並び、通報などのフラグ項目はコメントの下、最下部にあります。作者名の横の「フォロー」ボタンでフォローすると、「フォロー中」タブでその作者の投稿だけを新着順にまとめて追いかけられます。フォロー中のユーザー、フォロワー、ブックマークした作品の一覧は、本人だけが閲覧できます。他のユーザーにはフォロー数とフォロワー数だけを表示します。フォロー、ブックマークまたはおすすめを行っても、相手にその操作を知らせる個別通知は送信されません。他者の作品（自分の投稿を除く）は「おすすめ」ボタンで紹介でき、フォロー中の作者が誰かの作品をおすすめすると、その作品も「投稿日時」と「おすすめした日時」のうちより新しい方を基準に「フォロー中」タブへ混ざって表示されます（カードに「○○さんがおすすめしました」と表示）。ブックマークした作品は作品広場の「ブックマーク」タブにまとめて表示されるほか、自分の作者ページの「ブックマーク」タブでも確認できます（どちらも本人だけが閲覧できます）。投稿や投稿者を通報できます。ミュートは自分の表示だけに、ブロックはログイン中の双方の表示に反映します。タブの下の切り替えで「縦画面」を選んで作品をタップすると、その作品から「縦画面モード」で再生し、上へスクロールすると前の作品、下へスクロールすると次の作品に移ります。\n投稿できる本数には1日あたりの上限があり、無料会員は1日1本、プレミアム会員は1日3本までです。一覧の上の「表示フィルター」では「AI画像・AI動画使用」の作品を非表示にできます。「非表示設定」（斜線の入った目のアイコン）では、作品タイトルだけを対象にする非表示ワードと、作品広場で作品に設定されたタグだけを対象にする非表示タグを「新規追加」から1件ずつ登録し、ペンで編集、ゴミ箱で削除できます。カンマや#は不要です。これらのフィルターは新着・ランキング・フォロー中（おすすめを含む）・縦画面モード・投稿者ページ・作品詳細・ブックマークに適用されます。「AI画像・AI動画使用」は投稿時に投稿者が申告するもので、投稿後に変更できるのも投稿者本人だけです（「自分の投稿」または作品詳細画面から変更できます）。YouTubeで動画を削除・非公開にした作品は、作品広場にも表示されなくなります（通常1日以内）。非公開にした動画をYouTubeで公開・限定公開に戻すと、作品広場にも再び表示されます。YouTubeで限定公開の作品もランキングの対象です。動画を削除した作品は数日のうちに作品広場からも削除され、元に戻せません。",
+        "アニメ・イラスト作品をYouTube動画としてコミュニティに投稿し、他のユーザーの作品を閲覧できる機能です。投稿できるのはNIARIMで書き出した動画だけです。ホームの「作品一覧」（書き出し済み作品）から選んで投稿します。書き出しがまだの場合は、先にプロジェクトから書き出してください（共有プロジェクトは投稿画面の書き出しシートから書き出して投稿できます）。投稿などの操作は、作品広場画面のハンバーガーメニュー（三本線）から開きます。一覧の作品カードには投稿日時が表示されます。「新着」「ランキング」「フォロー中」「検索」「ブックマーク」の5つのタブで一覧を切り替えられます。「検索」タブでは作品タイトルまたは投稿者名で検索できるほか、タグ検索モードに切り替えるとタグから作品を絞り込めます。タグは投稿者以外のユーザーも自由に追加・削除できます（投稿者がロックしたタグは投稿者本人にしか外せません）。作品詳細画面でタグを押し、「このタグで探す」を選ぶと、同じタグの作品を探せます。\n作品カードをタップするとドラッグ・リサイズできるフローティングプレビューウィンドウが開き、他の画面を操作しながら視聴を続けられます。キッズ向けの動画ではフローティングプレビューは開かず、コメントも無効になっています。「詳細へ」ボタンで作品の詳細画面（投稿者・投稿日・タグ編集・ブックマーク・おすすめなど）を開けます。スマートフォンの縦画面では、作者・作品情報とタグ、説明文、ブックマーク・おすすめ・「YouTubeでみる」の3つのボタン、コメントの順に並び、通報などのフラグ項目はコメントの下、最下部にあります。キッズ向けの動画ではフローティングプレビューは開かず、コメントも無効になっています。作者名の横の「フォロー」ボタンでフォローすると、「フォロー中」タブでその作者の投稿だけを新着順にまとめて追いかけられます。フォロー中のユーザー、フォロワー、ブックマークした作品の一覧は、本人だけが閲覧できます。他のユーザーにはフォロー数とフォロワー数だけを表示します。フォロー、ブックマークまたはおすすめを行っても、相手にその操作を知らせる個別通知は送信されません。他者の作品（自分の投稿を除く）は「おすすめ」ボタンで紹介でき、フォロー中の作者が誰かの作品をおすすめすると、その作品も「投稿日時」と「おすすめした日時」のうちより新しい方を基準に「フォロー中」タブへ混ざって表示されます（カードに「○○さんがおすすめしました」と表示）。ブックマークした作品は作品広場の「ブックマーク」タブにまとめて表示されるほか、自分の作者ページの「ブックマーク」タブでも確認できます（どちらも本人だけが閲覧できます）。投稿や投稿者を通報できます。ミュートは自分の表示だけに、ブロックはログイン中の双方の表示に反映します。タブの下の切り替えで「縦画面」を選んで作品をタップすると、その作品から「縦画面モード」で再生し、上へスクロールすると前の作品、下へスクロールすると次の作品に移ります。\n投稿できる本数には1日あたりの上限があり、無料会員は1日1本、プレミアム会員は1日3本までです。一覧の上の「表示フィルター」では「AI画像・AI動画使用」の作品を非表示にできます。「非表示設定」（斜線の入った目のアイコン）では、作品タイトルだけを対象にする非表示ワードと、作品広場で作品に設定されたタグだけを対象にする非表示タグを「新規追加」から1件ずつ登録し、ペンで編集、ゴミ箱で削除できます。カンマや#は不要です。これらのフィルターは新着・ランキング・フォロー中（おすすめを含む）・縦画面モード・投稿者ページ・作品詳細・ブックマークに適用されます。「AI画像・AI動画使用」は投稿時に投稿者が申告するもので、投稿後に変更できるのも投稿者本人だけです（「自分の投稿」または作品詳細画面から変更できます）。YouTubeで動画を削除・非公開にした作品は、作品広場にも表示されなくなります（通常1日以内）。非公開にした動画をYouTubeで公開・限定公開に戻すと、作品広場にも再び表示されます。YouTubeで限定公開の作品もランキングの対象です。動画を削除した作品は数日のうちに作品広場からも削除され、元に戻せません。",
       "help.entry84.title": "ランキングの集計期間",
       "help.entry84.desc":
         "ランキングは、その期間に新しく付いたブックマークの数で順位が決まります。デイリーは日本時間の0時から24時、週間は月曜0時から日曜24時、月間は1日0時から月末24時、年間は1月1日0時から12月31日24時までです。期間中はブックマークが付くたびに順位が入れ替わり、期間が終わった時点の順位で確定します。ミッションの判定も、この確定した順位で行います。累計は全期間のブックマーク数の合計で、おすすめの数は累計のみです。YouTubeで限定公開の作品もランキングの対象です。",
@@ -7669,7 +7669,7 @@ export const PAGE_TRANSLATIONS = {
         "Choose “Standard”, “High Quality”, or “Custom” under “Preset”. With “Custom”, you can adjust the FPS. Shows progress while exporting a video or image, and lets you cancel partway through. How long it takes depends on your device’s performance. Find your export by its project name in Works on the home screen. Choose Share to save it to a photo app or open it in another app.",
       "help.entry61.title": "Work Plaza",
       "help.entry61.desc":
-        "Post your animations and illustrations to the community as YouTube videos, and browse works by other users. Only videos exported from NIARIM can be posted: choose one from “Works” on Home (your exported works). If you have not exported yet, export from a project first (shared projects can be exported and posted from the export sheet on the posting screen). Posting and other actions open from the hamburger menu (three lines) on the Work Plaza screen. Work cards in the list show the posting date and time. Switch the list with five tabs: “New”, “Ranking”, “Following”, “Search” and “Bookmarked”. On the “Search” tab, search by work title or creator name, or switch to tag search mode to filter works by tag. Anyone (not just the creator) can add or remove tags, though a tag the creator has locked can only be removed by the creator. On a work’s detail screen, press a tag and choose “Search this tag” to find works with the same tag.\nTapping a work card opens a draggable, resizable floating preview window, so you can keep browsing other screens while it plays. The “Details” button opens the work’s detail screen (creator, post date, tag editing, bookmarking, recommending, and more). On a phone in portrait, the order is: creator and work information with tags, the description, the three buttons (Bookmark, Recommend, and “Watch on YouTube”), then comments, with the flag items such as reporting below the comments, at the very bottom. Tap the “Follow” button next to a creator’s name to follow them — the “Following” tab then gathers just that creator’s posts, newest first. Only you can view the lists of users you follow, your followers, and works you have bookmarked. Other users see only your following and follower counts. Following, bookmarking, or recommending does not send the other user an individual notification about that action. You can recommend anyone else’s work (except your own) with the “Recommend” button; when a creator you follow recommends someone else’s work, that work also appears in your “Following” tab, sorted by whichever is more recent — its original post date or its recommendation date (the card shows “Recommended by …”). Bookmarked works appear together under the “Bookmarked” tab of Work Plaza, and also under the “Bookmarks” tab on your own creator page. You can report posts and creators. Muting affects your view only. Blocking hides each person’s posts from the other while signed in. Choose “Portrait” in the switch under the tabs and tap a work to watch it in “Portrait mode”: scroll up for the previous work and down for the next.\nThere is a daily limit on how many works you can post: 1 per day for free members, 3 per day for Premium members. The “Display filters” button above the list lets you hide works marked “Contains generative-AI images or video”. With the “Visibility filters” button (the eye icon with a slash), you can add hidden-title keywords (matched against work titles only) and hidden tags (matched only against Work Plaza tags), one entry at a time using “Add new”. Edit with the pencil or delete with the trash icon; no commas or # needed. These filters apply to New, Ranking, Following (including recommendations), portrait mode, creator pages, work details, and bookmarks. “Contains generative-AI images or video” is declared by the poster when posting, and only the poster can change it afterwards (from “My Posts” or the work’s detail screen). Works whose video you delete or make private on YouTube also stop appearing in the Work Plaza (usually within a day). If you set a private video back to public or unlisted on YouTube, its work appears again. A work whose video you deleted is deleted from the Work Plaza within a few days and cannot be restored. Works that are unlisted on YouTube are also included in the rankings.",
+        "Post your animations and illustrations to the community as YouTube videos, and browse works by other users. Only videos exported from NIARIM can be posted: choose one from “Works” on Home (your exported works). If you have not exported yet, export from a project first (shared projects can be exported and posted from the export sheet on the posting screen). Posting and other actions open from the hamburger menu (three lines) on the Work Plaza screen. Work cards in the list show the posting date and time. Switch the list with five tabs: “New”, “Ranking”, “Following”, “Search” and “Bookmarked”. On the “Search” tab, search by work title or creator name, or switch to tag search mode to filter works by tag. Anyone (not just the creator) can add or remove tags, though a tag the creator has locked can only be removed by the creator. On a work’s detail screen, press a tag and choose “Search this tag” to find works with the same tag.\nTapping a work card opens a draggable, resizable floating preview window, so you can keep browsing other screens while it plays. For made-for-kids videos, the floating preview does not open and comments are disabled. The “Details” button opens the work’s detail screen (creator, post date, tag editing, bookmarking, recommending, and more). On a phone in portrait, the order is: creator and work information with tags, the description, the three buttons (Bookmark, Recommend, and “Watch on YouTube”), then comments, with the flag items such as reporting below the comments, at the very bottom. For made-for-kids videos, the floating preview does not open and comments are disabled. Tap the “Follow” button next to a creator’s name to follow them — the “Following” tab then gathers just that creator’s posts, newest first. Only you can view the lists of users you follow, your followers, and works you have bookmarked. Other users see only your following and follower counts. Following, bookmarking, or recommending does not send the other user an individual notification about that action. You can recommend anyone else’s work (except your own) with the “Recommend” button; when a creator you follow recommends someone else’s work, that work also appears in your “Following” tab, sorted by whichever is more recent — its original post date or its recommendation date (the card shows “Recommended by …”). Bookmarked works appear together under the “Bookmarked” tab of Work Plaza, and also under the “Bookmarks” tab on your own creator page. You can report posts and creators. Muting affects your view only. Blocking hides each person’s posts from the other while signed in. Choose “Portrait” in the switch under the tabs and tap a work to watch it in “Portrait mode”: scroll up for the previous work and down for the next.\nThere is a daily limit on how many works you can post: 1 per day for free members, 3 per day for Premium members. The “Display filters” button above the list lets you hide works marked “Contains generative-AI images or video”. With the “Visibility filters” button (the eye icon with a slash), you can add hidden-title keywords (matched against work titles only) and hidden tags (matched only against Work Plaza tags), one entry at a time using “Add new”. Edit with the pencil or delete with the trash icon; no commas or # needed. These filters apply to New, Ranking, Following (including recommendations), portrait mode, creator pages, work details, and bookmarks. “Contains generative-AI images or video” is declared by the poster when posting, and only the poster can change it afterwards (from “My Posts” or the work’s detail screen). Works whose video you delete or make private on YouTube also stop appearing in the Work Plaza (usually within a day). If you set a private video back to public or unlisted on YouTube, its work appears again. A work whose video you deleted is deleted from the Work Plaza within a few days and cannot be restored. Works that are unlisted on YouTube are also included in the rankings.",
       "help.entry84.title": "How ranking periods work",
       "help.entry84.desc":
         "Rankings are based on the number of new bookmarks added during each period. Daily runs from 00:00 to 24:00 Japan time, weekly from Monday 00:00 to Sunday 24:00, monthly from 00:00 on the 1st to 24:00 on the last day of the month, and yearly from 00:00 on January 1 to 24:00 on December 31. Rankings update in real time as bookmarks are added, and are finalized at the end of each period. Missions are judged using these finalized rankings. All-time is the total number of bookmarks ever received, and recommendations are counted all-time only. Works that are unlisted on YouTube are also included in the rankings.",
@@ -8118,7 +8118,7 @@ export const PAGE_TRANSLATIONS = {
         "在“预设”中选择“标准”“高画质”或“自定义”。选择“自定义”后，可以调整帧率（FPS）。导出视频、图片期间会显示进度，也可以中途取消。所需时间会因设备性能而异。 在首页的“作品列表”中，可以按项目名称查找导出的文件。选择“分享”即可将文件保存到相册或用其他应用打开。",
       "help.entry61.title": "作品广场",
       "help.entry61.desc":
-        "可以将动画、插画作品以YouTube视频的形式发布到社区，并浏览其他用户的作品。可以发布的只有从 NIARIM 导出的视频：请从主页的“作品一览”（已导出的作品）中选择发布。如果尚未导出，请先从项目导出（共享项目可以从发布界面的导出面板导出并发布）。发布等操作从作品广场界面的汉堡菜单（三条横线）打开。列表中的作品卡片会显示发布日期和时间。可以切换“最新”“排行榜”“关注”“搜索”“已收藏”五个标签页。在“搜索”标签页中可以按作品标题或投稿者名称搜索，切换到标签搜索模式后可按标签筛选作品。标签不仅投稿者本人，其他用户也可以自由添加或删除（投稿者锁定的标签只能由投稿者本人解锁）。在作品详情页面点击标签并选择“搜索此标签”，即可找到相同标签的作品。\n点击作品卡片会打开可拖动、可调整大小的悬浮预览窗口，可以在继续操作其他界面的同时观看。点击“详情”按钮可打开作品详情页面（投稿者、发布日期、标签编辑、收藏、推荐等）。在手机竖屏上，顺序为：作者与作品信息及标签、说明文、收藏·推荐·“在 YouTube 观看”三个按钮、评论，举报等标记项目位于评论下方、页面最底部。点击投稿者名称旁的“关注”按钮即可将其加入关注列表，“关注”标签页会按从新到旧的顺序汇总显示该作者的作品。仅本人可查看关注的用户列表、粉丝列表和已收藏的作品列表。其他用户只能看到关注数和粉丝数。关注、收藏或推荐时，系统不会向对方发送有关该操作的单独通知。除自己发布的作品外，都可以用“推荐”按钮把作品推荐出去；当关注的作者推荐了他人的作品时，该作品也会以“发布日期”和“推荐日期”中较新的一方为基准，混入“关注”标签页中显示（卡片上会显示“○○推荐了”）。收藏的作品会汇总显示在作品广场的“已收藏”标签页中，也可以在自己的投稿者页面的“收藏”标签页中查看。你可以举报作品和用户。隐藏只影响自己的显示，屏蔽则会在登录作品广场期间，让双方都看不到对方的投稿。在标签页下方的切换中选择“竖屏”后点按作品，即可从该作品开始以“竖屏模式”播放，向上滚动切换到上一个作品，向下滚动切换到下一个作品。\n每日可发布的作品数量有上限，免费会员每天1个，Premium 会员每天3个。点击列表上方的“显示筛选”按钮，可以隐藏“包含生成式 AI 图像或视频”的作品。在“隐藏设置”按钮（带斜线的眼睛图标）中，可以通过“新增”逐条登记只匹配作品标题的隐藏标题关键词，以及只匹配作品广场标签的隐藏标签。可用编辑图标修改或垃圾桶图标删除，无需输入逗号或 #。这些筛选适用于“最新”“排行榜”“关注”（含推荐）、竖屏模式、投稿者页面、作品详情和收藏。“包含生成式 AI 图像或视频”由投稿者在发布时自行声明，发布后也只有投稿者本人可以更改（可在“我的投稿”或作品详情页面中更改）。在 YouTube 上删除视频或设为私享的作品，也会从作品广场中隐藏（通常在一天内）。设为私享的视频在 YouTube 上恢复为公开或不公开列出后，作品会重新显示。删除了视频的作品会在几天内从作品广场中删除，且无法恢复。 在 YouTube 上设为不公开列出的作品也属于排行榜的对象。",
+        "可以将动画、插画作品以YouTube视频的形式发布到社区，并浏览其他用户的作品。可以发布的只有从 NIARIM 导出的视频：请从主页的“作品一览”（已导出的作品）中选择发布。如果尚未导出，请先从项目导出（共享项目可以从发布界面的导出面板导出并发布）。发布等操作从作品广场界面的汉堡菜单（三条横线）打开。列表中的作品卡片会显示发布日期和时间。可以切换“最新”“排行榜”“关注”“搜索”“已收藏”五个标签页。在“搜索”标签页中可以按作品标题或投稿者名称搜索，切换到标签搜索模式后可按标签筛选作品。标签不仅投稿者本人，其他用户也可以自由添加或删除（投稿者锁定的标签只能由投稿者本人解锁）。在作品详情页面点击标签并选择“搜索此标签”，即可找到相同标签的作品。\n点击作品卡片会打开可拖动、可调整大小的悬浮预览窗口，可以在继续操作其他界面的同时观看。面向儿童的视频不会打开悬浮预览，评论也已关闭。点击“详情”按钮可打开作品详情页面（投稿者、发布日期、标签编辑、收藏、推荐等）。在手机竖屏上，顺序为：作者与作品信息及标签、说明文、收藏·推荐·“在 YouTube 观看”三个按钮、评论，举报等标记项目位于评论下方、页面最底部。面向儿童的视频不会打开悬浮预览，评论也已关闭。点击投稿者名称旁的“关注”按钮即可将其加入关注列表，“关注”标签页会按从新到旧的顺序汇总显示该作者的作品。仅本人可查看关注的用户列表、粉丝列表和已收藏的作品列表。其他用户只能看到关注数和粉丝数。关注、收藏或推荐时，系统不会向对方发送有关该操作的单独通知。除自己发布的作品外，都可以用“推荐”按钮把作品推荐出去；当关注的作者推荐了他人的作品时，该作品也会以“发布日期”和“推荐日期”中较新的一方为基准，混入“关注”标签页中显示（卡片上会显示“○○推荐了”）。收藏的作品会汇总显示在作品广场的“已收藏”标签页中，也可以在自己的投稿者页面的“收藏”标签页中查看。你可以举报作品和用户。隐藏只影响自己的显示，屏蔽则会在登录作品广场期间，让双方都看不到对方的投稿。在标签页下方的切换中选择“竖屏”后点按作品，即可从该作品开始以“竖屏模式”播放，向上滚动切换到上一个作品，向下滚动切换到下一个作品。\n每日可发布的作品数量有上限，免费会员每天1个，Premium 会员每天3个。点击列表上方的“显示筛选”按钮，可以隐藏“包含生成式 AI 图像或视频”的作品。在“隐藏设置”按钮（带斜线的眼睛图标）中，可以通过“新增”逐条登记只匹配作品标题的隐藏标题关键词，以及只匹配作品广场标签的隐藏标签。可用编辑图标修改或垃圾桶图标删除，无需输入逗号或 #。这些筛选适用于“最新”“排行榜”“关注”（含推荐）、竖屏模式、投稿者页面、作品详情和收藏。“包含生成式 AI 图像或视频”由投稿者在发布时自行声明，发布后也只有投稿者本人可以更改（可在“我的投稿”或作品详情页面中更改）。在 YouTube 上删除视频或设为私享的作品，也会从作品广场中隐藏（通常在一天内）。设为私享的视频在 YouTube 上恢复为公开或不公开列出后，作品会重新显示。删除了视频的作品会在几天内从作品广场中删除，且无法恢复。 在 YouTube 上设为不公开列出的作品也属于排行榜的对象。",
       "help.entry84.title": "排行榜统计期间",
       "help.entry84.desc":
         "排行榜按每个期间内新增的收藏数决定名次。每日为日本时间0时至24时，每周为周一0时至周日24时，每月为1日0时至月末24时，每年为1月1日0时至12月31日24时。期间内每新增一个收藏，名次都会实时变化，并在期间结束时确定最终名次。任务判定也以这一最终名次为准。累计为全部期间的收藏总数，推荐数只有累计。在 YouTube 上设为不公开列出的作品也属于排行榜的对象。",
@@ -8564,7 +8564,7 @@ export const PAGE_TRANSLATIONS = {
         "在「預設集」中選取「標準」「高畫質」或「自訂」。選取「自訂」後，可以調整影格率（FPS）。匯出影片、圖片期間會顯示進度，也可以中途取消。所需時間會依裝置效能而異。 在首頁的「作品列表」可用專案名稱搜尋匯出的檔案。選取「分享」即可存到相簿或用其他 App 開啟。",
       "help.entry61.title": "作品廣場",
       "help.entry61.desc":
-        "可以將動畫、插畫作品以YouTube影片的形式發佈到社群，並瀏覽其他使用者的作品。可以發佈的只有從 NIARIM 匯出的影片：請從首頁的「作品一覽」（已匯出的作品）中選擇發佈。如果尚未匯出，請先從專案匯出（共享專案可以從發佈畫面的匯出面板匯出並發佈）。發佈等操作從作品廣場畫面的漢堡選單（三條橫線）開啟。清單中的作品卡片會顯示發佈日期與時間。可以切換「最新」「排行榜」「追蹤」「搜尋」「已收藏」五個分頁。在「搜尋」分頁中可以依作品標題或投稿者名稱搜尋，切換到標籤搜尋模式後可依標籤篩選作品。標籤不僅投稿者本人，其他使用者也可以自由新增或刪除（投稿者鎖定的標籤只能由投稿者本人解鎖）。在作品詳情畫面點擊標籤並選擇「搜尋此標籤」，即可找到相同標籤的作品。\n點擊作品卡片會開啟可拖曳、可調整大小的浮動預覽視窗，可以在繼續操作其他畫面的同時觀看。點擊「詳情」按鈕可開啟作品詳情畫面（投稿者、發佈日期、標籤編輯、收藏、推薦等）。在手機直向畫面上，順序為：作者與作品資訊及標籤、說明文、收藏·推薦·「在 YouTube 觀看」三個按鈕、留言，檢舉等標記項目位於留言下方、頁面最底部。點擊投稿者名稱旁的「追蹤」按鈕即可將其加入追蹤清單，「追蹤」分頁會依從新到舊的順序彙整顯示該作者的作品。僅本人可查看追蹤的使用者清單、粉絲清單與已收藏的作品清單。其他使用者僅能看到追蹤數與粉絲數。追蹤、收藏或推薦時，系統不會向對方傳送有關該操作的個別通知。除自己發佈的作品外，都可以用「推薦」按鈕把作品推薦出去；當追蹤的作者推薦了他人的作品時，該作品也會以「發佈日期」和「推薦日期」中較新的一方為基準，混入「追蹤」分頁中顯示（卡片上會顯示「○○推薦了」）。收藏的作品會彙整顯示在作品廣場的「已收藏」分頁中，也可以在自己的投稿者頁面的「收藏」分頁中查看。你可以檢舉作品和使用者。靜音只影響自己的畫面，封鎖會在雙方登入後隱藏對方的投稿。在分頁下方的切換中選擇「直向」後點按作品，即可從該作品開始以「直向模式」播放，向上捲動切換到上一個作品，向下捲動切換到下一個作品。\n每日可發佈的作品數量有上限，免費會員每天1個，Premium 會員每天3個。點擊清單上方的「顯示篩選」按鈕，可以隱藏「包含生成式 AI 圖像或影片」的作品。在「隱藏設定」按鈕（帶斜線的眼睛圖示）中，可以透過「新增」逐條登錄只比對作品標題的隱藏標題關鍵字，以及只比對作品廣場標籤的隱藏標籤。可用編輯圖示修改或垃圾桶圖示刪除，無需輸入逗號或 #。這些篩選適用於「最新」「排行榜」「追蹤」（含推薦）、直向模式、投稿者頁面、作品詳情和收藏。「包含生成式 AI 圖像或影片」由投稿者在發佈時自行聲明，發佈後也只有投稿者本人可以變更（可在「我的投稿」或作品詳情畫面中變更）。在 YouTube 上刪除影片或設為私人的作品，也會從作品廣場中隱藏（通常在一天內）。設為私人的影片在 YouTube 上恢復為公開或不公開列出後，作品會重新顯示。刪除了影片的作品會在幾天內從作品廣場中刪除，且無法復原。 在 YouTube 上設為不公開列出的作品也屬於排行榜的對象。",
+        "可以將動畫、插畫作品以YouTube影片的形式發佈到社群，並瀏覽其他使用者的作品。可以發佈的只有從 NIARIM 匯出的影片：請從首頁的「作品一覽」（已匯出的作品）中選擇發佈。如果尚未匯出，請先從專案匯出（共享專案可以從發佈畫面的匯出面板匯出並發佈）。發佈等操作從作品廣場畫面的漢堡選單（三條橫線）開啟。清單中的作品卡片會顯示發佈日期與時間。可以切換「最新」「排行榜」「追蹤」「搜尋」「已收藏」五個分頁。在「搜尋」分頁中可以依作品標題或投稿者名稱搜尋，切換到標籤搜尋模式後可依標籤篩選作品。標籤不僅投稿者本人，其他使用者也可以自由新增或刪除（投稿者鎖定的標籤只能由投稿者本人解鎖）。在作品詳情畫面點擊標籤並選擇「搜尋此標籤」，即可找到相同標籤的作品。\n點擊作品卡片會開啟可拖曳、可調整大小的浮動預覽視窗，可以在繼續操作其他畫面的同時觀看。面向兒童的影片不會開啟浮動預覽，留言也已關閉。點擊「詳情」按鈕可開啟作品詳情畫面（投稿者、發佈日期、標籤編輯、收藏、推薦等）。在手機直向畫面上，順序為：作者與作品資訊及標籤、說明文、收藏·推薦·「在 YouTube 觀看」三個按鈕、留言，檢舉等標記項目位於留言下方、頁面最底部。面向兒童的影片不會開啟浮動預覽，留言也已關閉。點擊投稿者名稱旁的「追蹤」按鈕即可將其加入追蹤清單，「追蹤」分頁會依從新到舊的順序彙整顯示該作者的作品。僅本人可查看追蹤的使用者清單、粉絲清單與已收藏的作品清單。其他使用者僅能看到追蹤數與粉絲數。追蹤、收藏或推薦時，系統不會向對方傳送有關該操作的個別通知。除自己發佈的作品外，都可以用「推薦」按鈕把作品推薦出去；當追蹤的作者推薦了他人的作品時，該作品也會以「發佈日期」和「推薦日期」中較新的一方為基準，混入「追蹤」分頁中顯示（卡片上會顯示「○○推薦了」）。收藏的作品會彙整顯示在作品廣場的「已收藏」分頁中，也可以在自己的投稿者頁面的「收藏」分頁中查看。你可以檢舉作品和使用者。靜音只影響自己的畫面，封鎖會在雙方登入後隱藏對方的投稿。在分頁下方的切換中選擇「直向」後點按作品，即可從該作品開始以「直向模式」播放，向上捲動切換到上一個作品，向下捲動切換到下一個作品。\n每日可發佈的作品數量有上限，免費會員每天1個，Premium 會員每天3個。點擊清單上方的「顯示篩選」按鈕，可以隱藏「包含生成式 AI 圖像或影片」的作品。在「隱藏設定」按鈕（帶斜線的眼睛圖示）中，可以透過「新增」逐條登錄只比對作品標題的隱藏標題關鍵字，以及只比對作品廣場標籤的隱藏標籤。可用編輯圖示修改或垃圾桶圖示刪除，無需輸入逗號或 #。這些篩選適用於「最新」「排行榜」「追蹤」（含推薦）、直向模式、投稿者頁面、作品詳情和收藏。「包含生成式 AI 圖像或影片」由投稿者在發佈時自行聲明，發佈後也只有投稿者本人可以變更（可在「我的投稿」或作品詳情畫面中變更）。在 YouTube 上刪除影片或設為私人的作品，也會從作品廣場中隱藏（通常在一天內）。設為私人的影片在 YouTube 上恢復為公開或不公開列出後，作品會重新顯示。刪除了影片的作品會在幾天內從作品廣場中刪除，且無法復原。 在 YouTube 上設為不公開列出的作品也屬於排行榜的對象。",
       "help.entry84.title": "排行榜統計期間",
       "help.entry84.desc":
         "排行榜依每個期間內新增的書籤數決定名次。每日為日本時間0時至24時，每週為週一0時至週日24時，每月為1日0時至月末24時，每年為1月1日0時至12月31日24時。期間內每新增一個書籤，名次都會即時變化，並在期間結束時確定最終名次。任務判定也以這一最終名次為準。累計為全部期間的書籤總數，推薦數只有累計。在 YouTube 上設為不公開列出的作品也屬於排行榜的對象。",
@@ -9020,7 +9020,7 @@ export const PAGE_TRANSLATIONS = {
         "'프리셋'에서 '표준', '고화질', '커스텀'를 선택할 수 있습니다. '커스텀'에서는 FPS를 조정할 수 있습니다. 동영상·이미지를 내보내는 동안 진행 상황이 표시되며, 도중에 취소할 수도 있습니다. 내보내기에 걸리는 시간은 기기 성능에 따라 달라집니다. 홈 화면의 작품 목록에서 프로젝트 이름으로 내보낸 파일을 찾을 수 있습니다. 사진 앱에 저장하거나 다른 앱에서 열려면 공유를 선택하세요.",
       "help.entry61.title": "작품 광장",
       "help.entry61.desc":
-        "애니메이션·일러스트 작품을 YouTube 동영상으로 커뮤니티에 게시하고, 다른 사용자의 작품을 둘러볼 수 있는 기능입니다. 게시할 수 있는 것은 NIARIM에서 내보낸 동영상뿐입니다. 홈의 “작품 목록”(내보낸 작품)에서 골라 게시합니다. 아직 내보내지 않았다면 먼저 프로젝트에서 내보내세요(공유 프로젝트는 게시 화면의 내보내기 시트에서 내보내 게시할 수 있습니다). 게시 등의 조작은 작품 광장 화면의 햄버거 메뉴(줄 세 개)에서 엽니다. 목록의 작품 카드에는 게시 일시가 표시됩니다. “신작”·“랭킹”·“팔로잉”·“검색”·“북마크됨”의 5개 탭으로 목록을 전환할 수 있습니다. “검색” 탭에서는 작품 제목 또는 게시자 이름으로 검색할 수 있으며, 태그 검색 모드로 전환하면 태그로 작품을 좁혀볼 수 있습니다. 태그는 게시자 외의 사용자도 자유롭게 추가·삭제할 수 있습니다(게시자가 잠근 태그는 게시자 본인만 해제할 수 있습니다). 작품 상세 화면에서 태그를 누르고 “이 태그로 찾기”를 선택하면 같은 태그의 작품을 찾을 수 있습니다.\n작품 카드를 탭하면 드래그·크기 조절이 가능한 플로팅 미리보기 창이 열려 다른 화면을 조작하면서도 계속 시청할 수 있습니다. “상세보기” 버튼으로 작품의 상세 화면(게시자·게시일·태그 편집·북마크·추천 등)을 열 수 있습니다. 스마트폰 세로 화면에서는 작가·작품 정보와 태그, 설명문, 북마크·추천·“YouTube에서 보기”의 세 버튼, 댓글 순으로 나열되며, 신고 등의 플래그 항목은 댓글 아래 맨 아래에 있습니다. 게시자 이름 옆의 “팔로우” 버튼을 누르면 팔로우가 되어, “팔로잉” 탭에서 그 작가의 게시물만 최신순으로 모아 볼 수 있습니다. 팔로잉 목록, 팔로워 목록, 북마크한 작품 목록은 본인만 볼 수 있습니다. 다른 사용자에게는 팔로잉 수와 팔로워 수만 표시합니다. 팔로우, 북마크 또는 추천을 해도 상대방에게 해당 작업에 대한 개별 알림이 전송되지 않습니다. 다른 사람의 작품(자신의 게시물은 제외)은 “추천” 버튼으로 소개할 수 있으며, 팔로우 중인 작가가 누군가의 작품을 추천하면 그 작품도 “게시일”과 “추천한 날짜” 중 더 최근인 쪽을 기준으로 “팔로잉” 탭에 섞여 표시됩니다(카드에 “○○님이 추천했습니다”이라고 표시). 북마크한 작품은 작품 광장의 “북마크됨” 탭에 모아서 표시되며, 내 게시자 페이지의 “북마크” 탭에서도 확인할 수 있습니다. 작품과 사용자를 신고할 수 있습니다. 숨기기는 내 화면에만 적용되며, 차단은 로그인 상태에서 서로의 게시물을 숨깁니다. 탭 아래의 전환에서 “세로 화면”을 고른 뒤 작품을 탭하면 그 작품부터 “세로 화면 모드”로 재생하며, 위로 스크롤하면 이전 작품, 아래로 스크롤하면 다음 작품으로 넘어갑니다.\n하루에 게시할 수 있는 작품 수에는 상한이 있으며, 무료 회원은 하루 1개, 프리미엄 회원은 하루 3개까지입니다. 목록 위의 “표시 필터” 버튼으로 “생성형 AI 이미지·동영상 포함” 작품을 숨길 수 있습니다. “숨김 설정” 버튼(사선이 그어진 눈 아이콘)에서는 작품 제목만을 대상으로 하는 숨길 제목 키워드와 작품 광장에서 작품에 붙은 태그만을 대상으로 하는 숨길 태그를 “새로 추가”로 하나씩 등록하고 연필 아이콘으로 수정하거나 휴지통 아이콘으로 삭제할 수 있습니다. 쉼표나 #은 필요하지 않습니다. 이 필터는 신작·랭킹·팔로잉(추천 포함)·세로 화면 모드·게시자 페이지·작품 상세·북마크에 적용됩니다. “생성형 AI 이미지·동영상 포함”은 게시할 때 게시자가 직접 표시하는 항목이며, 게시한 후에도 게시자 본인만 변경할 수 있습니다(“내 게시물” 또는 작품 상세 화면에서 변경). YouTube에서 동영상을 삭제하거나 비공개로 한 작품은 작품 광장에도 표시되지 않습니다(보통 하루 이내). 비공개로 한 동영상을 YouTube에서 공개 또는 일부 공개로 되돌리면 다시 표시됩니다. 동영상을 삭제한 작품은 며칠 안에 작품 광장에서도 삭제되며 되돌릴 수 없습니다. YouTube에서 일부 공개인 작품도 랭킹 대상입니다.",
+        "애니메이션·일러스트 작품을 YouTube 동영상으로 커뮤니티에 게시하고, 다른 사용자의 작품을 둘러볼 수 있는 기능입니다. 게시할 수 있는 것은 NIARIM에서 내보낸 동영상뿐입니다. 홈의 “작품 목록”(내보낸 작품)에서 골라 게시합니다. 아직 내보내지 않았다면 먼저 프로젝트에서 내보내세요(공유 프로젝트는 게시 화면의 내보내기 시트에서 내보내 게시할 수 있습니다). 게시 등의 조작은 작품 광장 화면의 햄버거 메뉴(줄 세 개)에서 엽니다. 목록의 작품 카드에는 게시 일시가 표시됩니다. “신작”·“랭킹”·“팔로잉”·“검색”·“북마크됨”의 5개 탭으로 목록을 전환할 수 있습니다. “검색” 탭에서는 작품 제목 또는 게시자 이름으로 검색할 수 있으며, 태그 검색 모드로 전환하면 태그로 작품을 좁혀볼 수 있습니다. 태그는 게시자 외의 사용자도 자유롭게 추가·삭제할 수 있습니다(게시자가 잠근 태그는 게시자 본인만 해제할 수 있습니다). 작품 상세 화면에서 태그를 누르고 “이 태그로 찾기”를 선택하면 같은 태그의 작품을 찾을 수 있습니다.\n작품 카드를 탭하면 드래그·크기 조절이 가능한 플로팅 미리보기 창이 열려 다른 화면을 조작하면서도 계속 시청할 수 있습니다. 아동용 동영상에서는 플로팅 미리보기가 열리지 않으며 댓글도 비활성화되어 있습니다. “상세보기” 버튼으로 작품의 상세 화면(게시자·게시일·태그 편집·북마크·추천 등)을 열 수 있습니다. 스마트폰 세로 화면에서는 작가·작품 정보와 태그, 설명문, 북마크·추천·“YouTube에서 보기”의 세 버튼, 댓글 순으로 나열되며, 신고 등의 플래그 항목은 댓글 아래 맨 아래에 있습니다. 아동용 동영상에서는 플로팅 미리보기가 열리지 않으며 댓글도 비활성화되어 있습니다. 게시자 이름 옆의 “팔로우” 버튼을 누르면 팔로우가 되어, “팔로잉” 탭에서 그 작가의 게시물만 최신순으로 모아 볼 수 있습니다. 팔로잉 목록, 팔로워 목록, 북마크한 작품 목록은 본인만 볼 수 있습니다. 다른 사용자에게는 팔로잉 수와 팔로워 수만 표시합니다. 팔로우, 북마크 또는 추천을 해도 상대방에게 해당 작업에 대한 개별 알림이 전송되지 않습니다. 다른 사람의 작품(자신의 게시물은 제외)은 “추천” 버튼으로 소개할 수 있으며, 팔로우 중인 작가가 누군가의 작품을 추천하면 그 작품도 “게시일”과 “추천한 날짜” 중 더 최근인 쪽을 기준으로 “팔로잉” 탭에 섞여 표시됩니다(카드에 “○○님이 추천했습니다”이라고 표시). 북마크한 작품은 작품 광장의 “북마크됨” 탭에 모아서 표시되며, 내 게시자 페이지의 “북마크” 탭에서도 확인할 수 있습니다. 작품과 사용자를 신고할 수 있습니다. 숨기기는 내 화면에만 적용되며, 차단은 로그인 상태에서 서로의 게시물을 숨깁니다. 탭 아래의 전환에서 “세로 화면”을 고른 뒤 작품을 탭하면 그 작품부터 “세로 화면 모드”로 재생하며, 위로 스크롤하면 이전 작품, 아래로 스크롤하면 다음 작품으로 넘어갑니다.\n하루에 게시할 수 있는 작품 수에는 상한이 있으며, 무료 회원은 하루 1개, 프리미엄 회원은 하루 3개까지입니다. 목록 위의 “표시 필터” 버튼으로 “생성형 AI 이미지·동영상 포함” 작품을 숨길 수 있습니다. “숨김 설정” 버튼(사선이 그어진 눈 아이콘)에서는 작품 제목만을 대상으로 하는 숨길 제목 키워드와 작품 광장에서 작품에 붙은 태그만을 대상으로 하는 숨길 태그를 “새로 추가”로 하나씩 등록하고 연필 아이콘으로 수정하거나 휴지통 아이콘으로 삭제할 수 있습니다. 쉼표나 #은 필요하지 않습니다. 이 필터는 신작·랭킹·팔로잉(추천 포함)·세로 화면 모드·게시자 페이지·작품 상세·북마크에 적용됩니다. “생성형 AI 이미지·동영상 포함”은 게시할 때 게시자가 직접 표시하는 항목이며, 게시한 후에도 게시자 본인만 변경할 수 있습니다(“내 게시물” 또는 작품 상세 화면에서 변경). YouTube에서 동영상을 삭제하거나 비공개로 한 작품은 작품 광장에도 표시되지 않습니다(보통 하루 이내). 비공개로 한 동영상을 YouTube에서 공개 또는 일부 공개로 되돌리면 다시 표시됩니다. 동영상을 삭제한 작품은 며칠 안에 작품 광장에서도 삭제되며 되돌릴 수 없습니다. YouTube에서 일부 공개인 작품도 랭킹 대상입니다.",
       "help.entry84.title": "랭킹 집계 기간",
       "help.entry84.desc":
         "랭킹은 각 기간에 새로 받은 북마크 수로 순위가 정해집니다. 데일리는 일본 시간 0시부터 24시, 주간은 월요일 0시부터 일요일 24시, 월간은 1일 0시부터 말일 24시, 연간은 1월 1일 0시부터 12월 31일 24시까지입니다. 기간 중에는 북마크가 추가될 때마다 순위가 바뀌고, 기간이 끝나는 시점의 순위로 확정됩니다. 미션 판정도 이 확정된 순위로 합니다. 누적은 전체 기간의 북마크 수 합계이며, 추천 수는 누적만 있습니다. YouTube에서 일부 공개인 작품도 랭킹 대상입니다.",
@@ -9490,7 +9490,7 @@ export const PAGE_TRANSLATIONS = {
         "Dans « Préréglage », choisissez « Standard », « Haute qualité » ou « Personnalisé ». Le mode « Personnalisé » permet de régler les images par seconde (i/s). Affiche la progression pendant l’export d’une vidéo ou d’une image, et permet d’annuler en cours de route. Le temps nécessaire dépend des performances de l’appareil. Dans Œuvres, sur l’écran d’accueil, recherchez le fichier par le nom du projet. Choisissez Partager pour l’enregistrer dans une app photo ou l’ouvrir dans une autre application.",
       "help.entry61.title": "Place des œuvres",
       "help.entry61.desc":
-        "Publiez vos animations et illustrations dans la communauté sous forme de vidéos YouTube, et parcourez les œuvres des autres utilisateurs. Seules les vidéos exportées depuis NIARIM peuvent être publiées : choisissez-en une dans « Œuvres » sur l’accueil (vos œuvres exportées). Si vous ne l’avez pas encore exportée, exportez-la d’abord depuis un projet (les projets partagés peuvent être exportés et publiés depuis la feuille d’export de l’écran de publication). La publication et les autres actions s’ouvrent depuis le menu hamburger (trois traits) de l’écran de la Place des œuvres. Les cartes de la liste affichent la date et l’heure de publication. Basculez entre les onglets « Nouveautés », « Classement », « Abonnements », « Recherche » et « Favoris ». Dans l’onglet « Recherche », effectuez une recherche par titre d’œuvre ou nom du créateur, ou passez en mode recherche par tag pour filtrer les œuvres par tag. N’importe quel utilisateur (pas seulement le créateur) peut ajouter ou retirer des tags, mais un tag verrouillé par le créateur ne peut être retiré que par lui. Sur l’écran de détails d’une œuvre, touchez un tag puis « Rechercher ce tag » pour trouver les œuvres portant le même tag.\nToucher une carte d’œuvre ouvre une fenêtre d’aperçu flottante déplaçable et redimensionnable, pour continuer à naviguer sur d’autres écrans pendant la lecture. Le bouton « Détails » ouvre l’écran de détails de l’œuvre (créateur, date de publication, modification des tags, mise en favori, recommandation, etc.). Sur un téléphone en portrait, l’ordre est : les informations sur le créateur et l’œuvre avec les tags, la description, les trois boutons (Favori, Recommander et « Regarder sur YouTube »), puis les commentaires, et les éléments de signalement sous les commentaires, tout en bas. Toucher le bouton « Suivre » à côté du nom d’un créateur l’ajoute à vos abonnements : l’onglet « Abonnements » regroupe alors, des plus récentes aux plus anciennes, uniquement les publications des créateurs que vous suivez. Vous seul pouvez consulter les listes des personnes que vous suivez, de vos abonnés et des œuvres que vous avez mises en favori. Les autres utilisateurs ne voient que le nombre d’abonnements et d’abonnés. Suivre une personne, mettre une œuvre en favori ou la recommander ne déclenche aucune notification individuelle à l’autre utilisateur concernant cette action. Vous pouvez recommander l’œuvre de n’importe qui d’autre (sauf la vôtre) avec le bouton « Recommander » ; lorsqu’un créateur que vous suivez recommande l’œuvre de quelqu’un d’autre, cette œuvre apparaît aussi dans votre onglet « Abonnements », triée selon la date la plus récente — sa date de publication d’origine ou sa date de recommandation (la carte affiche « Recommandé par… »). Les œuvres mises en favori apparaissent regroupées dans l’onglet « Favoris » de la Place des œuvres, ainsi que dans l’onglet « Favoris » de votre propre page de créateur. Vous pouvez signaler des œuvres ou des comptes. Le masquage agit sur votre affichage seulement. Le blocage agit sur l’affichage des deux comptes lorsqu’ils sont connectés : chacun ne voit plus les publications de l’autre. Choisissez « Vertical » dans le sélecteur sous les onglets, puis touchez une œuvre pour la regarder en « mode vertical » : faites défiler vers le haut pour l’œuvre précédente et vers le bas pour la suivante.\nLe nombre de publications par jour est limité : 1 par jour pour les membres gratuits, 3 par jour pour les membres Premium. Le bouton « Filtres d’affichage », au-dessus de la liste, permet de masquer les œuvres marquées « Contient des images ou vidéos générées par IA ». Le bouton « Paramètres de masquage » (l’icône d’œil barré) permet d’ajouter des mots masqués (comparés uniquement au titre de l’œuvre) et des tags masqués (comparés uniquement aux tags de la Place des œuvres), un par un avec « Ajouter ». Modifiez avec le crayon ou supprimez avec la corbeille ; aucune virgule ni # nécessaire. Ces filtres s’appliquent aux onglets « Nouveautés », « Classement » et « Abonnements » (recommandations compris), au mode vertical, aux pages des créateurs, aux détails des œuvres et aux favoris. La mention « Contient des images ou vidéos générées par IA » est déclarée par l’auteur au moment de la publication, et lui seul peut la modifier ensuite (depuis « Mes publications » ou l’écran de détails de l’œuvre). Si vous supprimez la vidéo d’une œuvre ou la rendez privée sur YouTube, l’œuvre n’apparaît plus non plus sur la Place des œuvres (généralement en moins d’une journée). Si une vidéo privée redevient publique ou non répertoriée sur YouTube, l’œuvre réapparaît. Une œuvre dont vous avez supprimé la vidéo est supprimée de la Place des œuvres en quelques jours et ne peut pas être restaurée. Les œuvres non répertoriées sur YouTube sont aussi incluses dans les classements.",
+        "Publiez vos animations et illustrations dans la communauté sous forme de vidéos YouTube, et parcourez les œuvres des autres utilisateurs. Seules les vidéos exportées depuis NIARIM peuvent être publiées : choisissez-en une dans « Œuvres » sur l’accueil (vos œuvres exportées). Si vous ne l’avez pas encore exportée, exportez-la d’abord depuis un projet (les projets partagés peuvent être exportés et publiés depuis la feuille d’export de l’écran de publication). La publication et les autres actions s’ouvrent depuis le menu hamburger (trois traits) de l’écran de la Place des œuvres. Les cartes de la liste affichent la date et l’heure de publication. Basculez entre les onglets « Nouveautés », « Classement », « Abonnements », « Recherche » et « Favoris ». Dans l’onglet « Recherche », effectuez une recherche par titre d’œuvre ou nom du créateur, ou passez en mode recherche par tag pour filtrer les œuvres par tag. N’importe quel utilisateur (pas seulement le créateur) peut ajouter ou retirer des tags, mais un tag verrouillé par le créateur ne peut être retiré que par lui. Sur l’écran de détails d’une œuvre, touchez un tag puis « Rechercher ce tag » pour trouver les œuvres portant le même tag.\nToucher une carte d’œuvre ouvre une fenêtre d’aperçu flottante déplaçable et redimensionnable, pour continuer à naviguer sur d’autres écrans pendant la lecture. Pour les vidéos destinées aux enfants, l’aperçu flottant ne s’ouvre pas et les commentaires sont désactivés. Le bouton « Détails » ouvre l’écran de détails de l’œuvre (créateur, date de publication, modification des tags, mise en favori, recommandation, etc.). Sur un téléphone en portrait, l’ordre est : les informations sur le créateur et l’œuvre avec les tags, la description, les trois boutons (Favori, Recommander et « Regarder sur YouTube »), puis les commentaires, et les éléments de signalement sous les commentaires, tout en bas. Pour les vidéos destinées aux enfants, l’aperçu flottant ne s’ouvre pas et les commentaires sont désactivés. Toucher le bouton « Suivre » à côté du nom d’un créateur l’ajoute à vos abonnements : l’onglet « Abonnements » regroupe alors, des plus récentes aux plus anciennes, uniquement les publications des créateurs que vous suivez. Vous seul pouvez consulter les listes des personnes que vous suivez, de vos abonnés et des œuvres que vous avez mises en favori. Les autres utilisateurs ne voient que le nombre d’abonnements et d’abonnés. Suivre une personne, mettre une œuvre en favori ou la recommander ne déclenche aucune notification individuelle à l’autre utilisateur concernant cette action. Vous pouvez recommander l’œuvre de n’importe qui d’autre (sauf la vôtre) avec le bouton « Recommander » ; lorsqu’un créateur que vous suivez recommande l’œuvre de quelqu’un d’autre, cette œuvre apparaît aussi dans votre onglet « Abonnements », triée selon la date la plus récente — sa date de publication d’origine ou sa date de recommandation (la carte affiche « Recommandé par… »). Les œuvres mises en favori apparaissent regroupées dans l’onglet « Favoris » de la Place des œuvres, ainsi que dans l’onglet « Favoris » de votre propre page de créateur. Vous pouvez signaler des œuvres ou des comptes. Le masquage agit sur votre affichage seulement. Le blocage agit sur l’affichage des deux comptes lorsqu’ils sont connectés : chacun ne voit plus les publications de l’autre. Choisissez « Vertical » dans le sélecteur sous les onglets, puis touchez une œuvre pour la regarder en « mode vertical » : faites défiler vers le haut pour l’œuvre précédente et vers le bas pour la suivante.\nLe nombre de publications par jour est limité : 1 par jour pour les membres gratuits, 3 par jour pour les membres Premium. Le bouton « Filtres d’affichage », au-dessus de la liste, permet de masquer les œuvres marquées « Contient des images ou vidéos générées par IA ». Le bouton « Paramètres de masquage » (l’icône d’œil barré) permet d’ajouter des mots masqués (comparés uniquement au titre de l’œuvre) et des tags masqués (comparés uniquement aux tags de la Place des œuvres), un par un avec « Ajouter ». Modifiez avec le crayon ou supprimez avec la corbeille ; aucune virgule ni # nécessaire. Ces filtres s’appliquent aux onglets « Nouveautés », « Classement » et « Abonnements » (recommandations compris), au mode vertical, aux pages des créateurs, aux détails des œuvres et aux favoris. La mention « Contient des images ou vidéos générées par IA » est déclarée par l’auteur au moment de la publication, et lui seul peut la modifier ensuite (depuis « Mes publications » ou l’écran de détails de l’œuvre). Si vous supprimez la vidéo d’une œuvre ou la rendez privée sur YouTube, l’œuvre n’apparaît plus non plus sur la Place des œuvres (généralement en moins d’une journée). Si une vidéo privée redevient publique ou non répertoriée sur YouTube, l’œuvre réapparaît. Une œuvre dont vous avez supprimé la vidéo est supprimée de la Place des œuvres en quelques jours et ne peut pas être restaurée. Les œuvres non répertoriées sur YouTube sont aussi incluses dans les classements.",
       "help.entry84.title": "Périodes de classement",
       "help.entry84.desc":
         "Les classements sont basés sur le nombre de nouveaux favoris ajoutés pendant chaque période. Le classement quotidien va de 00 h 00 à 24 h 00 (heure du Japon), l'hebdomadaire du lundi 00 h 00 au dimanche 24 h 00, le mensuel du 1er à 00 h 00 au dernier jour du mois à 24 h 00, et l'annuel du 1er janvier à 00 h 00 au 31 décembre à 24 h 00. Les classements évoluent en temps réel à chaque nouveau favori et sont figés à la fin de chaque période. Les missions sont jugées sur ces classements finaux. Le total cumule tous les favoris reçus, et les recommandations ne sont comptés qu'en total. Les œuvres non répertoriées sur YouTube sont aussi incluses dans les classements.",
@@ -9958,7 +9958,7 @@ export const PAGE_TRANSLATIONS = {
         "En «Preajuste», elige «Estándar», «Alta calidad» o «Personalizado». Con «Personalizado» puedes ajustar los fotogramas por segundo (FPS). Muestra el progreso al exportar un vídeo o una imagen, y permite cancelar a mitad de camino. El tiempo que tarda depende del rendimiento del dispositivo. Busca el archivo por el nombre del proyecto en Obras, en la pantalla de inicio. Elige Compartir para guardarlo en Fotos o abrirlo en otra aplicación.",
       "help.entry61.title": "Plaza de Obras",
       "help.entry61.desc":
-        "Publica tus animaciones e ilustraciones en la comunidad como vídeos de YouTube y explora las obras de otros usuarios. Solo se pueden publicar vídeos exportados desde NIARIM: elige uno en «Obras» de Inicio (tus obras exportadas). Si aún no lo has exportado, expórtalo primero desde un proyecto (los proyectos compartidos se pueden exportar y publicar desde la hoja de exportación de la pantalla de publicación). La publicación y otras acciones se abren desde el menú hamburguesa (tres líneas) de la pantalla de la Plaza de Obras. Las tarjetas de la lista muestran la fecha y hora de publicación. Cambia entre las pestañas «Novedades», «Ranking», «Siguiendo», «Buscar» y «Marcadores». En la pestaña «Buscar», busca por título de la obra o nombre del creador, o cambia al modo de búsqueda por etiquetas para filtrar obras por etiqueta. Cualquier usuario (no solo el creador) puede añadir o quitar etiquetas, aunque las etiquetas que bloquea quien publica solo puede quitarlas esa misma persona. En la pantalla de detalles de una obra, toca una etiqueta y elige «Buscar esta etiqueta» para encontrar obras con la misma etiqueta.\nAl tocar una tarjeta de obra se abre una ventana de vista previa flotante que se puede arrastrar y redimensionar, para seguir explorando otras pantallas mientras se reproduce. El botón «Detalles» abre la pantalla de detalles de la obra (creador, fecha de publicación, edición de etiquetas, marcador, recomendación y más). En un teléfono en vertical, el orden es: información del creador y de la obra con las etiquetas, la descripción, los tres botones (Marcador, Recomendar y «Ver en YouTube»), luego los comentarios, y los elementos de aviso, como denunciar, debajo de los comentarios, al final del todo. Toca el botón «Seguir» junto al nombre de un creador para añadirlo a tus seguidos: la pestaña «Siguiendo» reúne solo las publicaciones de los creadores que sigues, de la más reciente a la más antigua. Solo tú puedes ver las listas de usuarios a los que sigues, de tus seguidores y de obras que has marcado. Los demás usuarios solo ven las cifras de seguidos y seguidores. Seguir, marcar o recomendar no envía al otro usuario una notificación individual sobre esa acción. Puedes recomendar la obra de cualquier otra persona (excepto la tuya propia) con el botón «Recomendar»; cuando un creador al que sigues recomienda la obra de otra persona, esa obra también aparece en tu pestaña «Siguiendo», ordenada según lo que sea más reciente —su fecha de publicación original o su fecha de recomendación— (la tarjeta muestra «Recomendado por…»). Las obras marcadas aparecen juntas en la pestaña «Marcadores» de la Plaza de Obras, y también en la pestaña «Marcadores» de tu propia página de creador. Puedes denunciar obras y cuentas. Ocultar a un creador solo cambia lo que ves. El bloqueo oculta a ambas cuentas las publicaciones de la otra al iniciar sesión. Si elige «Vertical» en el selector bajo las pestañas y toca una obra, se reproduce en «modo vertical»: desplácese hacia arriba para ver la obra anterior y hacia abajo para ver la siguiente.\nHay un límite diario de publicaciones: 1 al día para miembros gratuitos y 3 al día para miembros Premium. El botón «Filtros de visualización», encima de la lista, te permite ocultar las obras con la indicación «Contiene imágenes o vídeo de IA generativa». Con el botón «Opciones de ocultación» (el icono de un ojo tachado) puedes añadir palabras ocultas del título (solo se comparan con el título de la obra) y etiquetas ocultas (solo se comparan con las etiquetas de la Plaza de Obras) de una en una con «Añadir nuevo». Edita con el lápiz o elimina con la papelera; no hacen falta comas ni #. Estos filtros se aplican a «Novedades», «Ranking», «Siguiendo» (incluidas las recomendaciones), el modo vertical, las páginas de los creadores, los detalles de las obras y los marcadores. «Contiene imágenes o vídeo de IA generativa» lo declara quien publica en el momento de publicar, y después solo esa persona puede cambiarlo (desde «Mis publicaciones» o la pantalla de detalles de la obra). Las obras cuyo vídeo eliminas o haces privado en YouTube también dejan de aparecer en la Plaza de Obras (normalmente en un día). Si un vídeo privado vuelve a ser público o no listado en YouTube, su obra vuelve a aparecer. Las obras cuyo vídeo has eliminado se eliminan de la Plaza de Obras en unos días y no se pueden recuperar. Las obras no listadas en YouTube también entran en las clasificaciones.",
+        "Publica tus animaciones e ilustraciones en la comunidad como vídeos de YouTube y explora las obras de otros usuarios. Solo se pueden publicar vídeos exportados desde NIARIM: elige uno en «Obras» de Inicio (tus obras exportadas). Si aún no lo has exportado, expórtalo primero desde un proyecto (los proyectos compartidos se pueden exportar y publicar desde la hoja de exportación de la pantalla de publicación). La publicación y otras acciones se abren desde el menú hamburguesa (tres líneas) de la pantalla de la Plaza de Obras. Las tarjetas de la lista muestran la fecha y hora de publicación. Cambia entre las pestañas «Novedades», «Ranking», «Siguiendo», «Buscar» y «Marcadores». En la pestaña «Buscar», busca por título de la obra o nombre del creador, o cambia al modo de búsqueda por etiquetas para filtrar obras por etiqueta. Cualquier usuario (no solo el creador) puede añadir o quitar etiquetas, aunque las etiquetas que bloquea quien publica solo puede quitarlas esa misma persona. En la pantalla de detalles de una obra, toca una etiqueta y elige «Buscar esta etiqueta» para encontrar obras con la misma etiqueta.\nAl tocar una tarjeta de obra se abre una ventana de vista previa flotante que se puede arrastrar y redimensionar, para seguir explorando otras pantallas mientras se reproduce. En los vídeos dirigidos a niños, la vista previa flotante no se abre y los comentarios están desactivados. El botón «Detalles» abre la pantalla de detalles de la obra (creador, fecha de publicación, edición de etiquetas, marcador, recomendación y más). En un teléfono en vertical, el orden es: información del creador y de la obra con las etiquetas, la descripción, los tres botones (Marcador, Recomendar y «Ver en YouTube»), luego los comentarios, y los elementos de aviso, como denunciar, debajo de los comentarios, al final del todo. En los vídeos dirigidos a niños, la vista previa flotante no se abre y los comentarios están desactivados. Toca el botón «Seguir» junto al nombre de un creador para añadirlo a tus seguidos: la pestaña «Siguiendo» reúne solo las publicaciones de los creadores que sigues, de la más reciente a la más antigua. Solo tú puedes ver las listas de usuarios a los que sigues, de tus seguidores y de obras que has marcado. Los demás usuarios solo ven las cifras de seguidos y seguidores. Seguir, marcar o recomendar no envía al otro usuario una notificación individual sobre esa acción. Puedes recomendar la obra de cualquier otra persona (excepto la tuya propia) con el botón «Recomendar»; cuando un creador al que sigues recomienda la obra de otra persona, esa obra también aparece en tu pestaña «Siguiendo», ordenada según lo que sea más reciente —su fecha de publicación original o su fecha de recomendación— (la tarjeta muestra «Recomendado por…»). Las obras marcadas aparecen juntas en la pestaña «Marcadores» de la Plaza de Obras, y también en la pestaña «Marcadores» de tu propia página de creador. Puedes denunciar obras y cuentas. Ocultar a un creador solo cambia lo que ves. El bloqueo oculta a ambas cuentas las publicaciones de la otra al iniciar sesión. Si elige «Vertical» en el selector bajo las pestañas y toca una obra, se reproduce en «modo vertical»: desplácese hacia arriba para ver la obra anterior y hacia abajo para ver la siguiente.\nHay un límite diario de publicaciones: 1 al día para miembros gratuitos y 3 al día para miembros Premium. El botón «Filtros de visualización», encima de la lista, te permite ocultar las obras con la indicación «Contiene imágenes o vídeo de IA generativa». Con el botón «Opciones de ocultación» (el icono de un ojo tachado) puedes añadir palabras ocultas del título (solo se comparan con el título de la obra) y etiquetas ocultas (solo se comparan con las etiquetas de la Plaza de Obras) de una en una con «Añadir nuevo». Edita con el lápiz o elimina con la papelera; no hacen falta comas ni #. Estos filtros se aplican a «Novedades», «Ranking», «Siguiendo» (incluidas las recomendaciones), el modo vertical, las páginas de los creadores, los detalles de las obras y los marcadores. «Contiene imágenes o vídeo de IA generativa» lo declara quien publica en el momento de publicar, y después solo esa persona puede cambiarlo (desde «Mis publicaciones» o la pantalla de detalles de la obra). Las obras cuyo vídeo eliminas o haces privado en YouTube también dejan de aparecer en la Plaza de Obras (normalmente en un día). Si un vídeo privado vuelve a ser público o no listado en YouTube, su obra vuelve a aparecer. Las obras cuyo vídeo has eliminado se eliminan de la Plaza de Obras en unos días y no se pueden recuperar. Las obras no listadas en YouTube también entran en las clasificaciones.",
       "help.entry84.title": "Periodos de clasificación",
       "help.entry84.desc":
         "Las clasificaciones se basan en el número de marcadores nuevos añadidos en cada periodo. La diaria va de 00:00 a 24:00 (hora de Japón), la semanal del lunes 00:00 al domingo 24:00, la mensual del día 1 a las 00:00 al último día del mes a las 24:00, y la anual del 1 de enero a las 00:00 al 31 de diciembre a las 24:00. Las clasificaciones cambian en tiempo real con cada marcador nuevo y se fijan al final de cada periodo. Las misiones se juzgan con estas clasificaciones finales. El total suma todos los marcadores recibidos, y las recomendaciones solo se cuentan en el total. Las obras no listadas en YouTube también entran en las clasificaciones.",
@@ -10465,7 +10465,7 @@ export const PAGE_TRANSLATIONS = {
       "coins.compareSaving": "パックで節約できるオパール",
       "coins.compareTitle": "コンプリートパックと単品の違い",
       "coins.compareIntro":
-        "コンプリートパックは1か月55,000オパール、1年550,000オパールです。制作機能6つと全広告非表示を単品でそろえる場合の合計は、1か月110,000オパール、1年1,100,000オパールです。コンプリートパックは、同じ期間に単品でそろえる場合の半額です。",
+        "コンプリートパックは1か月55,000オパール、1年550,000オパールです。制作機能6つと全広告非表示を単品でそろえる場合の合計は、1か月110,000オパール、1年1,100,000オパールです。コンプリートパックは、同じ期間に単品でそろえる場合の半額です。各画面の広告非表示は全広告非表示に含まれます。",
       "coins.yearVsMonthlyLabel": "別の比較：1か月パックを12回交換した場合",
       "coins.yearNote":
         "1か月パック55,000オパール×12回＝660,000オパール。1年間パック550,000オパールなら110,000オパールお得で、約17% OFFです（月ごとに交換する場合との比較）。",
@@ -10625,7 +10625,7 @@ export const PAGE_TRANSLATIONS = {
       "coins.compareSaving": "Opals saved with the pack",
       "coins.compareTitle": "Complete Pack compared with single benefits",
       "coins.compareIntro":
-        "The Complete Pack costs 55,000 Opals for one month and 550,000 for one year. Six tools and Remove All Ads total 110,000 and 1,100,000 separately. The table compares the pack with those individual prices for the same period.",
+        "The Complete Pack costs 55,000 Opals for one month and 550,000 for one year. Six tools and Remove All Ads total 110,000 and 1,100,000 separately. The table compares the pack with those individual prices for the same period. Individual ad-free areas are included in Remove All Ads.",
       "coins.yearVsMonthlyLabel": "Separate comparison: 12 monthly packs",
       "coins.yearNote":
         "12 monthly packs cost 660,000 Opals (55,000 × 12). The annual pack costs 550,000 Opals: 110,000 fewer, around 17% off monthly packs.",
@@ -10774,7 +10774,7 @@ export const PAGE_TRANSLATIONS = {
       "coins.compareSaving": "组合包节省的欧泊",
       "coins.compareTitle": "全功能组合包与单项权益的比较",
       "coins.compareIntro":
-        "全功能组合包为每月55,000欧泊、每年550,000欧泊；六项工具和全部去广告的单项合计为110,000和1,100,000欧泊。表中的折扣按相同期间的单项合计计算。",
+        "全功能组合包为每月55,000欧泊、每年550,000欧泊；六项工具和全部去广告的单项合计为110,000和1,100,000欧泊。表中的折扣按相同期间的单项合计计算。各画面的去广告包含在全部去广告中。",
       "coins.yearVsMonthlyLabel": "另一种比较：连续兑换12次月度组合包",
       "coins.yearNote":
         "12次月度组合包需660,000欧泊；年度组合包需550,000欧泊，节省110,000欧泊（约17%，相对于月度组合包）。",
@@ -10926,7 +10926,7 @@ export const PAGE_TRANSLATIONS = {
       "coins.compareSaving": "組合包節省的歐泊",
       "coins.compareTitle": "全功能組合包與單項權益的比較",
       "coins.compareIntro":
-        "全功能組合包為每月55,000歐泊、每年550,000歐泊；六項工具和全部去廣告的單項總額為110,000和1,100,000歐泊。表中的折扣按相同期間的單項總額計算。",
+        "全功能組合包為每月55,000歐泊、每年550,000歐泊；六項工具和全部去廣告的單項總額為110,000和1,100,000歐泊。表中的折扣按相同期間的單項總額計算。各畫面的去廣告包含在全部去廣告中。",
       "coins.yearVsMonthlyLabel": "另一種比較：每月兌換共12次",
       "coins.yearNote":
         "12次月度組合包需660,000歐泊；年度組合包需550,000歐泊，節省110,000歐泊（約17%，相對於月度組合包）。",
@@ -11084,7 +11084,7 @@ export const PAGE_TRANSLATIONS = {
       "coins.compareSaving": "팩으로 절약하는 오팔",
       "coins.compareTitle": "컴플리트 팩과 개별 혜택 비교",
       "coins.compareIntro":
-        "컴플리트 팩은 한 달 55,000오팔, 1년 550,000오팔입니다. 제작 도구 6개와 전체 광고 제거의 단품 합계는 110,000오팔과 1,100,000오팔입니다. 할인율은 같은 기간의 단품 합계 기준입니다.",
+        "컴플리트 팩은 한 달 55,000오팔, 1년 550,000오팔입니다. 제작 도구 6개와 전체 광고 제거의 단품 합계는 110,000오팔과 1,100,000오팔입니다. 할인율은 같은 기간의 단품 합계 기준입니다. 각 화면의 광고 제거는 전체 광고 제거에 포함됩니다.",
       "coins.yearVsMonthlyLabel": "다른 비교: 월간 팩 12회 교환",
       "coins.yearNote":
         "월간 팩 12회는 660,000오팔, 연간 팩은 550,000오팔로 110,000오팔(약 17%) 절약됩니다.",
@@ -11245,7 +11245,7 @@ export const PAGE_TRANSLATIONS = {
       "coins.compareSaving": "Opales économisées avec le pack",
       "coins.compareTitle": "Pack complet et avantages à l’unité",
       "coins.compareIntro":
-        "Le Pack complet coûte 55 000 opales pour un mois et 550 000 pour un an. Les six outils et la suppression des pubs à l’unité totalisent 110 000 et 1 100 000 opales. La comparaison porte sur la même durée.",
+        "Le Pack complet coûte 55 000 opales pour un mois et 550 000 pour un an. Les six outils et la suppression des pubs à l’unité totalisent 110 000 et 1 100 000 opales. La comparaison porte sur la même durée. Les suppressions de pubs par écran sont incluses dans la suppression de toutes les pubs.",
       "coins.yearVsMonthlyLabel": "Autre comparaison : 12 packs mensuels",
       "coins.yearNote":
         "12 packs mensuels coûtent 660 000 opales contre 550 000 pour le pack annuel, soit 110 000 de moins (environ 17 %).",
@@ -11407,7 +11407,7 @@ export const PAGE_TRANSLATIONS = {
       "coins.compareSaving": "Ópalos que ahorras con el paquete",
       "coins.compareTitle": "Paquete completo frente a ventajas sueltas",
       "coins.compareIntro":
-        "El Paquete completo cuesta 55.000 ópalos al mes y 550.000 al año. Las seis herramientas y la eliminación de anuncios por separado suman 110.000 y 1.100.000 ópalos. El descuento compara el mismo periodo.",
+        "El Paquete completo cuesta 55.000 ópalos al mes y 550.000 al año. Las seis herramientas y la eliminación de anuncios por separado suman 110.000 y 1.100.000 ópalos. El descuento compara el mismo periodo. La eliminación de anuncios por pantalla está incluida en la eliminación de todos los anuncios.",
       "coins.yearVsMonthlyLabel": "Otra comparación: 12 paquetes mensuales",
       "coins.yearNote":
         "Doce paquetes mensuales cuestan 660.000 ópalos, frente a 550.000 por el anual: ahorras 110.000 ópalos (aprox. un 17 %).",

@@ -131,7 +131,7 @@
       "coins.compareSaving": "パックで節約できるオパール",
       "coins.compareTitle": "コンプリートパックと単品の違い",
       "coins.compareIntro":
-        "コンプリートパックは1か月55,000オパール、1年550,000オパールです。制作機能6つと全広告非表示を単品でそろえる場合の合計は、1か月110,000オパール、1年1,100,000オパールです。コンプリートパックは、同じ期間に単品でそろえる場合の半額です。",
+        "コンプリートパックは1か月55,000オパール、1年550,000オパールです。制作機能6つと全広告非表示を単品でそろえる場合の合計は、1か月110,000オパール、1年1,100,000オパールです。コンプリートパックは、同じ期間に単品でそろえる場合の半額です。各画面の広告非表示は全広告非表示に含まれます。",
       "coins.yearVsMonthlyLabel": "別の比較：1か月パックを12回交換した場合",
       "coins.yearNote":
         "1か月パック55,000オパール×12回＝660,000オパール。1年間パック550,000オパールなら110,000オパールお得で、約17% OFFです（月ごとに交換する場合との比較）。",
@@ -298,7 +298,7 @@
       "coins.compareSaving": "Opals saved with the pack",
       "coins.compareTitle": "Complete Pack compared with single benefits",
       "coins.compareIntro":
-        "The Complete Pack costs 55,000 Opals for one month and 550,000 for one year. Six tools and Remove All Ads total 110,000 and 1,100,000 separately. The table compares the pack with those individual prices for the same period.",
+        "The Complete Pack costs 55,000 Opals for one month and 550,000 for one year. Six tools and Remove All Ads total 110,000 and 1,100,000 separately. The table compares the pack with those individual prices for the same period. Individual ad-free areas are included in Remove All Ads.",
       "coins.yearVsMonthlyLabel": "Separate comparison: 12 monthly packs",
       "coins.yearNote":
         "12 monthly packs cost 660,000 Opals (55,000 × 12). The annual pack costs 550,000 Opals: 110,000 fewer, around 17% off monthly packs.",
@@ -454,7 +454,7 @@
       "coins.compareSaving": "组合包节省的欧泊",
       "coins.compareTitle": "全功能组合包与单项权益的比较",
       "coins.compareIntro":
-        "全功能组合包为每月55,000欧泊、每年550,000欧泊；六项工具和全部去广告的单项合计为110,000和1,100,000欧泊。表中的折扣按相同期间的单项合计计算。",
+        "全功能组合包为每月55,000欧泊、每年550,000欧泊；六项工具和全部去广告的单项合计为110,000和1,100,000欧泊。表中的折扣按相同期间的单项合计计算。各画面的去广告包含在全部去广告中。",
       "coins.yearVsMonthlyLabel": "另一种比较：连续兑换12次月度组合包",
       "coins.yearNote":
         "12次月度组合包需660,000欧泊；年度组合包需550,000欧泊，节省110,000欧泊（约17%，相对于月度组合包）。",
@@ -613,7 +613,7 @@
       "coins.compareSaving": "組合包節省的歐泊",
       "coins.compareTitle": "全功能組合包與單項權益的比較",
       "coins.compareIntro":
-        "全功能組合包為每月55,000歐泊、每年550,000歐泊；六項工具和全部去廣告的單項總額為110,000和1,100,000歐泊。表中的折扣按相同期間的單項總額計算。",
+        "全功能組合包為每月55,000歐泊、每年550,000歐泊；六項工具和全部去廣告的單項總額為110,000和1,100,000歐泊。表中的折扣按相同期間的單項總額計算。各畫面的去廣告包含在全部去廣告中。",
       "coins.yearVsMonthlyLabel": "另一種比較：每月兌換共12次",
       "coins.yearNote":
         "12次月度組合包需660,000歐泊；年度組合包需550,000歐泊，節省110,000歐泊（約17%，相對於月度組合包）。",
@@ -778,7 +778,7 @@
       "coins.compareSaving": "팩으로 절약하는 오팔",
       "coins.compareTitle": "컴플리트 팩과 개별 혜택 비교",
       "coins.compareIntro":
-        "컴플리트 팩은 한 달 55,000오팔, 1년 550,000오팔입니다. 제작 도구 6개와 전체 광고 제거의 단품 합계는 110,000오팔과 1,100,000오팔입니다. 할인율은 같은 기간의 단품 합계 기준입니다.",
+        "컴플리트 팩은 한 달 55,000오팔, 1년 550,000오팔입니다. 제작 도구 6개와 전체 광고 제거의 단품 합계는 110,000오팔과 1,100,000오팔입니다. 할인율은 같은 기간의 단품 합계 기준입니다. 각 화면의 광고 제거는 전체 광고 제거에 포함됩니다.",
       "coins.yearVsMonthlyLabel": "다른 비교: 월간 팩 12회 교환",
       "coins.yearNote":
         "월간 팩 12회는 660,000오팔, 연간 팩은 550,000오팔로 110,000오팔(약 17%) 절약됩니다.",
@@ -946,7 +946,7 @@
       "coins.compareSaving": "Opales économisées avec le pack",
       "coins.compareTitle": "Pack complet et avantages à l’unité",
       "coins.compareIntro":
-        "Le Pack complet coûte 55 000 opales pour un mois et 550 000 pour un an. Les six outils et la suppression des pubs à l’unité totalisent 110 000 et 1 100 000 opales. La comparaison porte sur la même durée.",
+        "Le Pack complet coûte 55 000 opales pour un mois et 550 000 pour un an. Les six outils et la suppression des pubs à l’unité totalisent 110 000 et 1 100 000 opales. La comparaison porte sur la même durée. Les suppressions de pubs par écran sont incluses dans la suppression de toutes les pubs.",
       "coins.yearVsMonthlyLabel": "Autre comparaison : 12 packs mensuels",
       "coins.yearNote":
         "12 packs mensuels coûtent 660 000 opales contre 550 000 pour le pack annuel, soit 110 000 de moins (environ 17 %).",
@@ -1115,7 +1115,7 @@
       "coins.compareSaving": "Ópalos que ahorras con el paquete",
       "coins.compareTitle": "Paquete completo frente a ventajas sueltas",
       "coins.compareIntro":
-        "El Paquete completo cuesta 55.000 ópalos al mes y 550.000 al año. Las seis herramientas y la eliminación de anuncios por separado suman 110.000 y 1.100.000 ópalos. El descuento compara el mismo periodo.",
+        "El Paquete completo cuesta 55.000 ópalos al mes y 550.000 al año. Las seis herramientas y la eliminación de anuncios por separado suman 110.000 y 1.100.000 ópalos. El descuento compara el mismo periodo. La eliminación de anuncios por pantalla está incluida en la eliminación de todos los anuncios.",
       "coins.yearVsMonthlyLabel": "Otra comparación: 12 paquetes mensuales",
       "coins.yearNote":
         "Doce paquetes mensuales cuestan 660.000 ópalos, frente a 550.000 por el anual: ahorras 110.000 ópalos (aprox. un 17 %).",

@@ -165,7 +165,7 @@
         "気になる作品を見つけたら、その作者が公開しているほかの作品もチェックできます。お気に入りの作者を見つけて、新しい作品を追いかけることもできます。",
       "narrative.community.7.heading": "あなたの作品を投稿しよう。",
       "narrative.community.7.body":
-        "NIARIMで書き出した動画だけを「作品広場」に投稿できます。ホームの「作品一覧」（書き出し済み作品）から選んで投稿します。自分の作品を誰かにみてもらう。誰かが気に入ってブックマークしてくれるかもしれませんし、ランキングに入るかもしれません。無料会員は1日1作品まで。プレミアムなら1日3作品まで投稿できます。作品をつくったら、次は誰かに届けてみましょう。",
+        "NIARIMで書き出した動画だけを「作品広場」に投稿できます。ホームの「作品一覧」（書き出し済み作品）から選んで投稿します。自分の作品を誰かにみてもらう。誰かが気に入ってブックマークしてくれるかもしれません。無料会員は1日1作品まで。プレミアムなら1日3作品まで投稿できます。作品をつくったら、次は誰かに届けてみましょう。",
       "narrative.community.8.heading": "ログインもシンプルに。",
       "narrative.community.8.body":
         "NIARIM独自の会員登録は必要ありません。作品の投稿とブックマークは、Googleアカウントでログインすると利用できます。作品をみるだけならログイン不要です。",
@@ -328,7 +328,7 @@
         "Find a piece you like, and you can check out the other work its creator has published, too. Find a favorite creator and follow along as they post new work.",
       "narrative.community.7.heading": "Post your own work.",
       "narrative.community.7.body":
-        "Only videos exported from NIARIM can be posted to the Work Plaza: choose one from “Works” on Home (your exported works). Let someone else see what you made. Someone might love it enough to bookmark it, and it might even land in the rankings. Free members can post up to 1 piece a day; Premium members up to 3. Once you’ve made something, it’s time to share it with someone.",
+        "Only videos exported from NIARIM can be posted to the Work Plaza: choose one from “Works” on Home (your exported works). Let someone else see what you made. Someone might love it enough to bookmark it. Free members can post up to 1 piece a day; Premium members up to 3. Once you’ve made something, it’s time to share it with someone.",
       "narrative.community.8.heading": "Logging in stays simple, too.",
       "narrative.community.8.body":
         "There’s no separate NIARIM account to register for. Sign in with a Google account to post and bookmark works. You don’t need to log in at all just to browse.",
@@ -475,7 +475,7 @@
         "发现喜欢的作品后，还可以查看该作者发布的其他作品。找到喜欢的作者，追更他们的新作品。",
       "narrative.community.7.heading": "发布你自己的作品吧。",
       "narrative.community.7.body":
-        "只有从 NIARIM 导出的视频才能发布到“作品广场”：请从主页的“作品一览”（已导出的作品）中选择。让别人看到你创作的作品。也许会有人喜欢并收藏它，甚至进入排行榜。免费会员每天最多可发布1部作品，Premium 会员每天最多可发布3部。创作完成后，不妨把它分享给某个人。",
+        "只有从 NIARIM 导出的视频才能发布到“作品广场”：请从主页的“作品一览”（已导出的作品）中选择。让别人看到你创作的作品。也许会有人喜欢并收藏它。免费会员每天最多可发布1部作品，Premium 会员每天最多可发布3部。创作完成后，不妨把它分享给某个人。",
       "narrative.community.8.heading": "登录也很简单。",
       "narrative.community.8.body":
         "无需注册NIARIM专属账号。使用 Google 账号登录后，即可发布和收藏作品。仅浏览作品则无需登录。",
@@ -621,7 +621,7 @@
         "發現喜歡的作品後，還可以查看該作者發布的其他作品。找到喜歡的作者，追蹤他們的新作品。",
       "narrative.community.7.heading": "發布你自己的作品吧。",
       "narrative.community.7.body":
-        "只有從 NIARIM 匯出的影片才能發布到「作品廣場」：請從首頁的「作品一覽」（已匯出的作品）中選擇。讓別人看到你創作的作品。也許會有人喜歡並收藏它，甚至進入排行榜。免費會員每天最多可發布1部作品，Premium 會員每天最多可發布3部。創作完成後，不妨把它分享給某個人。",
+        "只有從 NIARIM 匯出的影片才能發布到「作品廣場」：請從首頁的「作品一覽」（已匯出的作品）中選擇。讓別人看到你創作的作品。也許會有人喜歡並收藏它。免費會員每天最多可發布1部作品，Premium 會員每天最多可發布3部。創作完成後，不妨把它分享給某個人。",
       "narrative.community.8.heading": "登入也很簡單。",
       "narrative.community.8.body":
         "不需要註冊NIARIM專屬帳號。使用 Google 帳號登入後，即可發布及收藏作品。僅瀏覽作品則不需要登入。",
@@ -769,7 +769,7 @@
         "마음에 드는 작품을 발견하면, 그 작가가 공개한 다른 작품도 확인할 수 있습니다. 마음에 드는 작가를 찾아 새 작품을 계속 따라갈 수도 있습니다.",
       "narrative.community.7.heading": "당신의 작품을 게시해 보자.",
       "narrative.community.7.body":
-        "NIARIM에서 내보낸 동영상만 “NIARIM 작품 광장”에 게시할 수 있습니다. 홈의 “작품 목록”(내보낸 작품)에서 골라 게시합니다. 자신의 작품을 누군가에게 보여준다. 누군가가 마음에 들어 북마크해 줄지도 모르고, 랭킹에 들어갈지도 모릅니다. 무료 회원은 하루 1작품까지. 프리미엄이라면 하루 3작품까지 게시할 수 있습니다. 작품을 만들었다면, 다음은 누군가에게 전해 보세요.",
+        "NIARIM에서 내보낸 동영상만 “NIARIM 작품 광장”에 게시할 수 있습니다. 홈의 “작품 목록”(내보낸 작품)에서 골라 게시합니다. 자신의 작품을 누군가에게 보여준다. 누군가가 마음에 들어 북마크해 줄지도 모릅니다. 무료 회원은 하루 1작품까지. 프리미엄이라면 하루 3작품까지 게시할 수 있습니다. 작품을 만들었다면, 다음은 누군가에게 전해 보세요.",
       "narrative.community.8.heading": "로그인도 간단하게.",
       "narrative.community.8.body":
         "NIARIM 자체 회원 가입은 필요하지 않습니다. Google 계정으로 로그인하면 작품을 게시하고 북마크할 수 있습니다. 작품을 보기만 한다면 로그인이 필요 없습니다.",
@@ -932,7 +932,7 @@
         "Trouvez une œuvre que vous aimez, et vous pouvez découvrir aussi les autres œuvres publiées par son créateur. Trouvez un créateur favori et suivez-le à mesure qu’il publie de nouvelles œuvres.",
       "narrative.community.7.heading": "Publiez votre propre œuvre.",
       "narrative.community.7.body":
-        "Seules les vidéos exportées depuis NIARIM peuvent être publiées dans la Place des œuvres : choisissez-en une dans « Œuvres » sur l’accueil (vos œuvres exportées). Laissez quelqu’un d’autre voir ce que vous avez créé. Quelqu’un pourrait l’adorer au point de la mettre en favori, et elle pourrait même se retrouver dans les classements. Les membres gratuits peuvent publier jusqu’à 1 œuvre par jour ; les membres Premium jusqu’à 3. Une fois que vous avez créé quelque chose, il est temps de le partager avec quelqu’un.",
+        "Seules les vidéos exportées depuis NIARIM peuvent être publiées dans la Place des œuvres : choisissez-en une dans « Œuvres » sur l’accueil (vos œuvres exportées). Laissez quelqu’un d’autre voir ce que vous avez créé. Quelqu’un pourrait l’adorer au point de la mettre en favori. Les membres gratuits peuvent publier jusqu’à 1 œuvre par jour ; les membres Premium jusqu’à 3. Une fois que vous avez créé quelque chose, il est temps de le partager avec quelqu’un.",
       "narrative.community.8.heading": "La connexion reste simple, elle aussi.",
       "narrative.community.8.body":
         "Il n’y a pas de compte NIARIM séparé à créer. Connectez-vous avec un compte Google pour publier des œuvres et les ajouter à vos favoris. Vous n’avez pas besoin de vous connecter du tout pour simplement parcourir.",
@@ -1089,7 +1089,7 @@
         "Encuentra una obra que te guste, y podrás revisar también las demás obras que su creador ha publicado. Encuentra un creador favorito y síguelo a medida que publica nuevas obras.",
       "narrative.community.7.heading": "Publica tu propia obra.",
       "narrative.community.7.body":
-        "Solo los vídeos exportados desde NIARIM se pueden publicar en la Plaza de Obras: elige uno en «Obras» de Inicio (tus obras exportadas). Deja que alguien más vea lo que creaste. Alguien podría amarla tanto que la guarde en sus marcadores, e incluso podría llegar a las clasificaciones. Los miembros gratuitos pueden publicar hasta 1 obra al día; los miembros Premium hasta 3. Una vez que has creado algo, es hora de compartirlo con alguien.",
+        "Solo los vídeos exportados desde NIARIM se pueden publicar en la Plaza de Obras: elige uno en «Obras» de Inicio (tus obras exportadas). Deja que alguien más vea lo que creaste. Alguien podría amarla tanto que la guarde en sus marcadores. Los miembros gratuitos pueden publicar hasta 1 obra al día; los miembros Premium hasta 3. Una vez que has creado algo, es hora de compartirlo con alguien.",
       "narrative.community.8.heading": "Iniciar sesión también es simple.",
       "narrative.community.8.body":
         "No hay una cuenta NIARIM separada que crear. Inicia sesión con una cuenta de Google para publicar obras y usar los marcadores. No necesitas iniciar sesión en absoluto solo para explorar.",

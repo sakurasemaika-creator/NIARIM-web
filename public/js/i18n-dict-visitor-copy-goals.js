@@ -236,37 +236,37 @@
   var plaza = {
   "ja": {
     "refresh.plaza.title": "作品広場（コミュニティ）",
-    "refresh.plaza.body": "作品広場では、NIARIMで作った作品を投稿したり、ほかの人の作品を見たりできます。新着やランキング、タグ、作者名から気になる作品を探せます。",
+    "refresh.plaza.body": "作品広場では、NIARIMで書き出した動画だけを投稿したり、ほかの人の作品を見たりできます。新着やランキング、タグ、作者名から気になる作品を探せます。",
     "refresh.plaza.note": "投稿にはGoogleアカウントでのログインが必要です。作品を見るだけならログインは不要です。"
   },
   "en": {
     "refresh.plaza.title": "Work Plaza (Community)",
-    "refresh.plaza.body": "In the Work Plaza, you can post work made with NIARIM and explore creations by other users. Find something interesting through the latest posts, rankings, tags, and creator names.",
+    "refresh.plaza.body": "In the Work Plaza, you can post only videos exported from NIARIM and explore creations by other users. Find something interesting through the latest posts, rankings, tags, and creator names.",
     "refresh.plaza.note": "Sign in with a Google account to post. You do not need to sign in to browse."
   },
   "zh-Hans": {
     "refresh.plaza.title": "作品广场（社区）",
-    "refresh.plaza.body": "在作品广场，你可以发布用 NIARIM 制作的作品，也可以欣赏其他用户的创作。还可以通过最新发布、排行榜、标签和作者名寻找感兴趣的作品。",
+    "refresh.plaza.body": "在作品广场，你可以发布从 NIARIM 导出的视频（仅限导出的视频），也可以欣赏其他用户的创作。还可以通过最新发布、排行榜、标签和作者名寻找感兴趣的作品。",
     "refresh.plaza.note": "发布作品需要使用 Google 账号登录。仅浏览作品无需登录。"
   },
   "zh-Hant": {
     "refresh.plaza.title": "作品廣場（社群）",
-    "refresh.plaza.body": "在作品廣場，你可以發表使用 NIARIM 製作的作品，也能欣賞其他使用者的創作。還可以透過最新發表、排行榜、標籤和作者名稱尋找感興趣的作品。",
+    "refresh.plaza.body": "在作品廣場，你可以發表從 NIARIM 匯出的影片（僅限匯出的影片），也能欣賞其他使用者的創作。還可以透過最新發表、排行榜、標籤和作者名稱尋找感興趣的作品。",
     "refresh.plaza.note": "發表作品需要使用 Google 帳號登入。僅瀏覽作品則不需要登入。"
   },
   "ko": {
     "refresh.plaza.title": "작품 광장 (커뮤니티)",
-    "refresh.plaza.body": "작품 광장에서는 NIARIM으로 만든 작품을 게시하고 다른 사람의 작품도 볼 수 있습니다. 최신 작품, 랭킹, 태그, 작가 이름으로 마음에 드는 작품을 찾아보세요.",
+    "refresh.plaza.body": "작품 광장에서는 NIARIM에서 내보낸 동영상만 게시하고 다른 사람의 작품도 볼 수 있습니다. 최신 작품, 랭킹, 태그, 작가 이름으로 마음에 드는 작품을 찾아보세요.",
     "refresh.plaza.note": "작품을 게시하려면 Google 계정으로 로그인해야 합니다. 작품을 둘러보기만 할 때는 로그인할 필요가 없습니다."
   },
   "fr": {
     "refresh.plaza.title": "Place des œuvres (communauté)",
-    "refresh.plaza.body": "Dans la Place des œuvres, vous pouvez publier vos créations réalisées avec NIARIM et découvrir celles des autres. Parcourez les nouveautés, les classements, les tags ou les noms des créateurs.",
+    "refresh.plaza.body": "Dans la Place des œuvres, vous pouvez publier uniquement les vidéos exportées depuis NIARIM et découvrir celles des autres. Parcourez les nouveautés, les classements, les tags ou les noms des créateurs.",
     "refresh.plaza.note": "La connexion avec un compte Google est nécessaire pour publier. La consultation ne nécessite pas de connexion."
   },
   "es": {
     "refresh.plaza.title": "Plaza de Obras (comunidad)",
-    "refresh.plaza.body": "En la Plaza de Obras puedes publicar tus creaciones hechas con NIARIM y descubrir las de otras personas. Explora las novedades, las clasificaciones, las etiquetas y los nombres de quienes crean.",
+    "refresh.plaza.body": "En la Plaza de Obras puedes publicar solo los vídeos exportados desde NIARIM y descubrir las de otras personas. Explora las novedades, las clasificaciones, las etiquetas y los nombres de quienes crean.",
     "refresh.plaza.note": "Para publicar, debes iniciar sesión con una cuenta de Google. No necesitas iniciar sesión para explorar."
   }
 };

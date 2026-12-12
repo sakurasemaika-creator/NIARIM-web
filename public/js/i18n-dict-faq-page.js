@@ -31,7 +31,7 @@
       "meta.faq.description":
         "Frequently asked questions and answers about NIARIM.",
       "faq.a5.html":
-        'You can freely share your exported video files through your device or other apps. Only videos exported from NIARIM can be posted. Choose one from “Works” on Home (your exported works) and post it to YouTube from within the NIARIM app to publish your work to the <a href="/community/">Work Plaza</a> by posting it to YouTube directly from within the NIARIM app.',
+        'You can freely share your exported video files through your device or other apps. Only videos exported from NIARIM can be posted. Choose one from “Works” on Home (your exported works) and post it to YouTube from within the NIARIM app to publish your work to the <a href="/community/">Work Plaza</a>.',
       "faq.q8": "What can I do with the Premium plan?",
       "faq.a8.html":
         'Premium removes ads and adds the option to hide the official end mark, a custom watermark, a tone curve, and levels adjustment. See the <a href="/premium/">Premium plan page</a> for details.',
@@ -84,7 +84,7 @@
       "meta.faq.description":
         "Questions fréquentes et réponses à propos de NIARIM.",
       "faq.a5.html":
-        "Vous pouvez partager librement vos fichiers vidéo exportés via votre appareil ou d’autres applications. Seules les vidéos exportées depuis NIARIM peuvent être publiées. Choisissez-en une dans « Œuvres » sur l’accueil (vos œuvres exportées) et postez-la sur YouTube depuis l’application NIARIM pour publier votre œuvre dans la <a href=\"/community/\">« Place des œuvres »</a> en la postant directement sur YouTube depuis l’application NIARIM.",
+        "Vous pouvez partager librement vos fichiers vidéo exportés via votre appareil ou d’autres applications. Seules les vidéos exportées depuis NIARIM peuvent être publiées. Choisissez-en une dans « Œuvres » sur l’accueil (vos œuvres exportées) et postez-la sur YouTube depuis l’application NIARIM pour publier votre œuvre dans la <a href=\"/community/\">« Place des œuvres »</a>.",
       "faq.q8": "Que puis-je faire avec l’offre Premium ?",
       "faq.a8.html":
         'Premium supprime les publicités et ajoute la possibilité de masquer la marque de fin officielle, un filigrane personnalisé, une courbe de tons et le réglage des niveaux. Voir la <a href="/premium/">page Premium</a> pour plus de détails.',
@@ -97,7 +97,7 @@
       "meta.faq.title": "Preguntas frecuentes | NIARIM",
       "meta.faq.description": "Preguntas frecuentes y respuestas sobre NIARIM.",
       "faq.a5.html":
-        'Puedes compartir libremente tus archivos de vídeo exportados a través de tu dispositivo u otras apps. Solo se pueden publicar vídeos exportados desde NIARIM. Elige uno en «Obras» de Inicio (tus obras exportadas) y súbelo a YouTube desde la app NIARIM para publicar tu obra en la <a href="/community/">«Plaza de Obras»</a> subiéndola directamente a YouTube desde la app NIARIM.',
+        'Puedes compartir libremente tus archivos de vídeo exportados a través de tu dispositivo u otras apps. Solo se pueden publicar vídeos exportados desde NIARIM. Elige uno en «Obras» de Inicio (tus obras exportadas) y súbelo a YouTube desde la app NIARIM para publicar tu obra en la <a href="/community/">«Plaza de Obras»</a>.',
       "faq.q8": "¿Qué puedo hacer con el plan Premium?",
       "faq.a8.html":
         'Premium elimina los anuncios y añade la opción de ocultar la marca final oficial, marca de agua personalizada, curva de tonos y ajuste de niveles. Consulta la <a href="/premium/">página de Premium</a> para más detalles.',

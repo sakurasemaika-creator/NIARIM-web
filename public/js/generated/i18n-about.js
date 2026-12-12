@@ -125,7 +125,7 @@
       "about.philosophy.item2.title": "Working to keep the app lightweight",
       "about.philosophy.item2.body":
         "Animation work tends to get heavier as frame and layer counts grow. Alongside common layers, cache management, and storage-reduction tools, we’ve also added performance settings that let you choose a quality preset — or tune individual settings — to match your device, all as part of easing the load it carries. You don’t need any special equipment to start creating seriously.",
-      "about.philosophy.item3.title": "No compromise on creative freedom",
+      "about.philosophy.item3.title": "The editing tools your work needs",
       "about.philosophy.item3.body":
         "While keeping things approachable, we also provide the depth — layers, brushes, finishing filters — for those who want to dig in and craft their work in detail.",
       "about.device.title": "Supported Environment",
@@ -217,7 +217,7 @@
       "about.philosophy.item2.title": "致力于让应用更轻量",
       "about.philosophy.item2.body":
         "随着帧数和图层数量的增加，动画制作容易让数据变得沉重。除了公共图层、缓存管理、释放空间等功能外，NIARIM 还提供性能设置，可以选择画质预设，或按需单独调整各项设置以适配你的设备，努力减轻对设备的负担。不需要特殊设备，也能开始真正的创作。",
-      "about.philosophy.item3.title": "毫不妥协的创作自由度",
+      "about.philosophy.item3.title": "创作所需的编辑功能",
       "about.philosophy.item3.body":
         "在保持易用性的同时，也为想要深入打磨作品的用户准备了图层、画笔、后期滤镜等丰富的自由度。",
       "about.device.title": "支持的环境",
@@ -308,7 +308,7 @@
       "about.philosophy.item2.title": "致力於讓應用程式更輕量",
       "about.philosophy.item2.body":
         "隨著影格數和圖層數量的增加，動畫製作容易讓資料變得沉重。除了共用圖層、快取管理、釋放空間等功能外，NIARIM 還提供效能設定，可以選擇畫質預設集，或依需求單獨調整各項設定以配合你的裝置，努力減輕對裝置的負擔。不需要特殊設備，也能開始真正的創作。",
-      "about.philosophy.item3.title": "毫不妥協的創作自由度",
+      "about.philosophy.item3.title": "創作所需的編輯功能",
       "about.philosophy.item3.body":
         "在保持易用性的同時，也為想要深入琢磨作品的使用者準備了圖層、畫筆、後製濾鏡等豐富的自由度。",
       "about.device.title": "支援的環境",
@@ -400,7 +400,7 @@
       "about.philosophy.item2.title": "앱 경량화를 위한 노력",
       "about.philosophy.item2.body":
         "프레임 수와 레이어 수가 늘어날수록 애니메이션 제작은 데이터가 무거워지기 쉽습니다. NIARIM은 공통 레이어, 캐시 관리, 용량 확보 기능뿐 아니라, 성능 설정에서 화질 프리셋을 고르거나 각 항목을 기기에 맞게 개별 조정할 수 있도록 마련해 기기에 걸리는 부담을 줄이기 위해 노력하며 개발하고 있습니다. 특별한 장비가 없어도 본격적인 제작을 시작할 수 있습니다.",
-      "about.philosophy.item3.title": "타협하지 않는 제작 자유도",
+      "about.philosophy.item3.title": "작품 제작에 필요한 편집 기능",
       "about.philosophy.item3.body":
         "손쉬움을 소중히 하면서도, 레이어와 브러시, 마무리 필터까지 세밀하게 다듬고 싶은 사용자의 요구에도 응할 수 있는 자유도를 갖추고 있습니다.",
       "about.device.title": "지원 환경",
@@ -493,7 +493,7 @@
         "Des efforts pour garder l’application légère",
       "about.philosophy.item2.body":
         "La création d’animation a tendance à alourdir les données à mesure que le nombre d’images et de calques augmente. En plus des calques communs, de la gestion du cache et des outils de libération d’espace, nous avons aussi ajouté des réglages de performance qui permettent de choisir un préréglage de qualité — ou d’ajuster chaque paramètre individuellement — selon votre appareil, pour alléger la charge qu’il supporte. Pas besoin d’équipement particulier pour vous lancer sérieusement.",
-      "about.philosophy.item3.title": "Aucun compromis sur la liberté créative",
+      "about.philosophy.item3.title": "Les outils d’édition nécessaires pour créer",
       "about.philosophy.item3.body":
         "Tout en restant accessible, NIARIM offre aussi la profondeur — calques, pinceaux, filtres de finition — pour celles et ceux qui veulent peaufiner leur œuvre dans le détail.",
       "about.device.title": "Environnements pris en charge",
@@ -587,7 +587,7 @@
       "about.philosophy.item2.title": "Trabajando para mantener la app ligera",
       "about.philosophy.item2.body":
         "Crear animación tiende a generar más datos a medida que aumentan los fotogramas y las capas. Además de las capas comunes, la gestión de caché y las herramientas para liberar espacio, también hemos añadido ajustes de rendimiento que te permiten elegir un preajuste de calidad, o ajustar cada opción individualmente, según tu dispositivo, para aliviar la carga que soporta. No necesitas equipo especial para empezar a crear en serio.",
-      "about.philosophy.item3.title": "Sin concesiones en la libertad creativa",
+      "about.philosophy.item3.title": "Las herramientas de edición que tu obra necesita",
       "about.philosophy.item3.body":
         "Sin dejar de ser accesible, NIARIM también ofrece profundidad —capas, pinceles, filtros de acabado— para quienes quieran perfeccionar su obra al detalle.",
       "about.device.title": "Entornos compatibles",

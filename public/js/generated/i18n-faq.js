@@ -108,7 +108,7 @@
         "Yes. You can export your work as video, at resolutions up to 1920×1920, with a freely configurable aspect ratio.",
       "faq.q5": "Can I share what I’ve made?",
       "faq.a5.html":
-        'You can freely share your exported video files through your device or other apps. Only videos exported from NIARIM can be posted. Choose one from “Works” on Home (your exported works) and post it to YouTube from within the NIARIM app to publish your work to the <a href="/community/">Work Plaza</a> by posting it to YouTube directly from within the NIARIM app.',
+        'You can freely share your exported video files through your device or other apps. Only videos exported from NIARIM can be posted. Choose one from “Works” on Home (your exported works) and post it to YouTube from within the NIARIM app to publish your work to the <a href="/community/">Work Plaza</a>.',
       "faq.q6": "Do I need to create an account?",
       "faq.a6":
         "You can draw and create without an account. Your works and projects are saved on your device. A Google account sign-in is required to post to the Work Plaza.",
@@ -417,7 +417,7 @@
         "Oui. Vous pouvez exporter votre travail en vidéo, jusqu’à une résolution de 1920×1920, avec un rapport d’aspect librement configurable.",
       "faq.q5": "Puis-je partager ce que j’ai créé ?",
       "faq.a5.html":
-        'Vous pouvez partager librement vos fichiers vidéo exportés via votre appareil ou d’autres applications. Seules les vidéos exportées depuis NIARIM peuvent être publiées. Choisissez-en une dans « Œuvres » sur l’accueil (vos œuvres exportées) et postez-la sur YouTube depuis l’application NIARIM pour publier votre œuvre dans la <a href="/community/">« Place des œuvres »</a> en la postant directement sur YouTube depuis l’application NIARIM.',
+        'Vous pouvez partager librement vos fichiers vidéo exportés via votre appareil ou d’autres applications. Seules les vidéos exportées depuis NIARIM peuvent être publiées. Choisissez-en une dans « Œuvres » sur l’accueil (vos œuvres exportées) et postez-la sur YouTube depuis l’application NIARIM pour publier votre œuvre dans la <a href="/community/">« Place des œuvres »</a>.',
       "faq.q6": "Dois-je créer un compte ?",
       "faq.a6":
         "Aucun compte n’est nécessaire pour créer. Vos œuvres et projets sont enregistrés sur votre appareil. Une connexion avec un compte Google est requise pour publier dans la Place des œuvres.",
@@ -497,7 +497,7 @@
         "Sí. Puedes exportar tu trabajo como vídeo, hasta una resolución de 1920×1920, con una relación de aspecto configurable libremente.",
       "faq.q5": "¿Puedo compartir lo que he creado?",
       "faq.a5.html":
-        'Puedes compartir libremente tus archivos de vídeo exportados a través de tu dispositivo u otras apps. Solo se pueden publicar vídeos exportados desde NIARIM. Elige uno en «Obras» de Inicio (tus obras exportadas) y súbelo a YouTube desde la app NIARIM para publicar tu obra en la <a href="/community/">«Plaza de Obras»</a> subiéndola directamente a YouTube desde la app NIARIM.',
+        'Puedes compartir libremente tus archivos de vídeo exportados a través de tu dispositivo u otras apps. Solo se pueden publicar vídeos exportados desde NIARIM. Elige uno en «Obras» de Inicio (tus obras exportadas) y súbelo a YouTube desde la app NIARIM para publicar tu obra en la <a href="/community/">«Plaza de Obras»</a>.',
       "faq.q6": "¿Necesito crear una cuenta?",
       "faq.a6":
         "Puedes crear sin registrarte. Tus obras y proyectos se guardan en el dispositivo. Para publicar en la Plaza de Obras, debes iniciar sesión con una cuenta de Google.",

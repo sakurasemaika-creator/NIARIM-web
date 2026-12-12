@@ -47,7 +47,7 @@
       "refresh.move.link": "アニメーション機能を詳しく",
       "refresh.share.title": "音声と書き出し",
       "refresh.share.body":
-        "BGMや効果音を入れて、MP4やGIFなどの形式で書き出せます。完成した作品は作品広場に投稿できます。",
+        "BGMや効果音を入れて、MP4やGIFなどの形式で書き出せます。書き出した動画だけを作品広場に投稿できます。",
       "refresh.share.link": "書き出しについて詳しく",
       "top.unique.title": "NIARIMのおすすめ機能",
       "top.unique.brush.title": "ブラシカスタム",
@@ -61,7 +61,7 @@
       "refresh.workspace.link": "制作環境を詳しく見る",
       "refresh.plaza.title": "作品広場（コミュニティ）",
       "refresh.plaza.body":
-        "作品広場では、NIARIMで作った作品を投稿したり、ほかの人の作品を見たりできます。新着やランキング、タグ、作者名から気になる作品を探せます。",
+        "作品広場では、NIARIMで書き出した動画だけを投稿したり、ほかの人の作品を見たりできます。新着やランキング、タグ、作者名から気になる作品を探せます。",
       "refresh.plaza.note":
         "投稿にはGoogleアカウントでのログインが必要です。作品を見るだけならログインは不要です。",
       "refresh.plaza.link": "作品広場を見る",
@@ -183,7 +183,7 @@
       "refresh.move.link": "See the animation tools",
       "refresh.share.title": "Audio and export",
       "refresh.share.body":
-        "Add music and sound effects, then export to MP4, GIF and other formats. Finished work can be posted to the Work Plaza.",
+        "Add music and sound effects, then export to MP4, GIF and other formats. Only exported videos can be posted to the Work Plaza.",
       "refresh.share.link": "See the export options",
       "top.unique.title": "Featured tools in NIARIM",
       "top.unique.brush.title": "Brush customization",
@@ -197,7 +197,7 @@
       "refresh.workspace.link": "Explore workspace options",
       "refresh.plaza.title": "Work Plaza (Community)",
       "refresh.plaza.body":
-        "In the Work Plaza, you can post work made with NIARIM and explore creations by other users. Find something interesting through the latest posts, rankings, tags, and creator names.",
+        "In the Work Plaza, you can post only videos exported from NIARIM and explore creations by other users. Find something interesting through the latest posts, rankings, tags, and creator names.",
       "refresh.plaza.note":
         "Sign in with a Google account to post. You do not need to sign in to browse.",
       "refresh.plaza.link": "See the Work Plaza",
@@ -318,7 +318,7 @@
       "refresh.move.link": "动画功能",
       "refresh.share.title": "音频与导出",
       "refresh.share.body":
-        "加入背景音乐和音效后，可导出为 MP4、GIF 等格式。完成的作品可以发布到作品广场。",
+        "加入背景音乐和音效后，可导出为 MP4、GIF 等格式。只有导出的视频才能发布到作品广场。",
       "refresh.share.link": "导出功能",
       "top.unique.title": "NIARIM 的推荐功能",
       "top.unique.brush.title": "笔刷自定义",
@@ -332,7 +332,7 @@
       "refresh.workspace.link": "工作区详情",
       "refresh.plaza.title": "作品广场（社区）",
       "refresh.plaza.body":
-        "在作品广场，你可以发布用 NIARIM 制作的作品，也可以欣赏其他用户的创作。还可以通过最新发布、排行榜、标签和作者名寻找感兴趣的作品。",
+        "在作品广场，你可以发布从 NIARIM 导出的视频（仅限导出的视频），也可以欣赏其他用户的创作。还可以通过最新发布、排行榜、标签和作者名寻找感兴趣的作品。",
       "refresh.plaza.note":
         "发布作品需要使用 Google 账号登录。仅浏览作品无需登录。",
       "refresh.plaza.link": "查看作品广场",
@@ -450,7 +450,7 @@
       "refresh.move.link": "動畫功能",
       "refresh.share.title": "音訊與匯出",
       "refresh.share.body":
-        "加入背景音樂與音效後，可匯出為 MP4、GIF 等格式。完成的作品可以發布到作品廣場。",
+        "加入背景音樂與音效後，可匯出為 MP4、GIF 等格式。只有匯出的影片才能發布到作品廣場。",
       "refresh.share.link": "匯出功能",
       "top.unique.title": "NIARIM 的推薦功能",
       "top.unique.brush.title": "筆刷自訂",
@@ -464,7 +464,7 @@
       "refresh.workspace.link": "查看工作環境詳情",
       "refresh.plaza.title": "作品廣場（社群）",
       "refresh.plaza.body":
-        "在作品廣場，你可以發表使用 NIARIM 製作的作品，也能欣賞其他使用者的創作。還可以透過最新發表、排行榜、標籤和作者名稱尋找感興趣的作品。",
+        "在作品廣場，你可以發表從 NIARIM 匯出的影片（僅限匯出的影片），也能欣賞其他使用者的創作。還可以透過最新發表、排行榜、標籤和作者名稱尋找感興趣的作品。",
       "refresh.plaza.note":
         "發表作品需要使用 Google 帳號登入。僅瀏覽作品則不需要登入。",
       "refresh.plaza.link": "查看作品廣場",
@@ -584,7 +584,7 @@
       "refresh.move.link": "애니메이션 기능",
       "refresh.share.title": "오디오와 내보내기",
       "refresh.share.body":
-        "BGM과 효과음을 넣고 MP4, GIF 등의 형식으로 내보낼 수 있습니다. 완성한 작품은 작품 광장에 올릴 수 있습니다.",
+        "BGM과 효과음을 넣고 MP4, GIF 등의 형식으로 내보낼 수 있습니다. 내보낸 동영상만 작품 광장에 올릴 수 있습니다.",
       "refresh.share.link": "내보내기 기능",
       "top.unique.title": "NIARIM의 추천 기능",
       "top.unique.brush.title": "브러시 사용자 지정",
@@ -598,7 +598,7 @@
       "refresh.workspace.link": "작업 공간 자세히",
       "refresh.plaza.title": "작품 광장 (커뮤니티)",
       "refresh.plaza.body":
-        "작품 광장에서는 NIARIM으로 만든 작품을 게시하고 다른 사람의 작품도 볼 수 있습니다. 최신 작품, 랭킹, 태그, 작가 이름으로 마음에 드는 작품을 찾아보세요.",
+        "작품 광장에서는 NIARIM에서 내보낸 동영상만 게시하고 다른 사람의 작품도 볼 수 있습니다. 최신 작품, 랭킹, 태그, 작가 이름으로 마음에 드는 작품을 찾아보세요.",
       "refresh.plaza.note":
         "작품을 게시하려면 Google 계정으로 로그인해야 합니다. 작품을 둘러보기만 할 때는 로그인할 필요가 없습니다.",
       "refresh.plaza.link": "작품 광장 보기",
@@ -720,7 +720,7 @@
       "refresh.move.link": "Voir les outils d’animation",
       "refresh.share.title": "Audio et export",
       "refresh.share.body":
-        "Ajoutez musique et bruitages, puis exportez en MP4, GIF ou d’autres formats. L’œuvre terminée peut être publiée sur la Place des œuvres.",
+        "Ajoutez musique et bruitages, puis exportez en MP4, GIF ou d’autres formats. Seules les vidéos exportées peuvent être publiées sur la Place des œuvres.",
       "refresh.share.link": "Voir l’export",
       "top.unique.title": "Fonctions phares de NIARIM",
       "top.unique.brush.title": "Personnalisation des pinceaux",
@@ -735,7 +735,7 @@
       "refresh.workspace.link": "Voir l’espace de travail",
       "refresh.plaza.title": "Place des œuvres (communauté)",
       "refresh.plaza.body":
-        "Dans la Place des œuvres, vous pouvez publier vos créations réalisées avec NIARIM et découvrir celles des autres. Parcourez les nouveautés, les classements, les tags ou les noms des créateurs.",
+        "Dans la Place des œuvres, vous pouvez publier uniquement les vidéos exportées depuis NIARIM et découvrir celles des autres. Parcourez les nouveautés, les classements, les tags ou les noms des créateurs.",
       "refresh.plaza.note":
         "La connexion avec un compte Google est nécessaire pour publier. La consultation ne nécessite pas de connexion.",
       "refresh.plaza.link": "Voir la Place des œuvres",
@@ -862,7 +862,7 @@
       "refresh.move.link": "Ver funciones de animación",
       "refresh.share.title": "Audio y exportación",
       "refresh.share.body":
-        "Añade música y efectos de sonido y exporta en MP4, GIF y otros formatos. Puedes publicar la obra terminada en la Plaza de Obras.",
+        "Añade música y efectos de sonido y exporta en MP4, GIF y otros formatos. Solo los vídeos exportados se pueden publicar en la Plaza de Obras.",
       "refresh.share.link": "Ver exportación",
       "top.unique.title": "Funciones destacadas de NIARIM",
       "top.unique.brush.title": "Personalización de pinceles",
@@ -876,7 +876,7 @@
       "refresh.workspace.link": "Ver espacio de trabajo",
       "refresh.plaza.title": "Plaza de Obras (comunidad)",
       "refresh.plaza.body":
-        "En la Plaza de Obras puedes publicar tus creaciones hechas con NIARIM y descubrir las de otras personas. Explora las novedades, las clasificaciones, las etiquetas y los nombres de quienes crean.",
+        "En la Plaza de Obras puedes publicar solo los vídeos exportados desde NIARIM y descubrir las de otras personas. Explora las novedades, las clasificaciones, las etiquetas y los nombres de quienes crean.",
       "refresh.plaza.note":
         "Para publicar, debes iniciar sesión con una cuenta de Google. No necesitas iniciar sesión para explorar.",
       "refresh.plaza.link": "Ver la Plaza de Obras",
