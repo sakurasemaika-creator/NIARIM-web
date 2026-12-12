@@ -1,7 +1,7 @@
 source_repo=sakurasemaika-creator/NIARIM
 source_branch=dev_branch
-source_commit=292c1289
-captured_at=2026-12-06T02:33:00Z
+source_commit=4b6994f
+captured_at=2026-12-12T13:30:00Z
 premium=true
 ads=false
 variants_per_screen=4

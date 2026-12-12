@@ -1,7 +1,7 @@
 source_repo=sakurasemaika-creator/NIARIM
 source_branch=dev_branch
-source_commit=292c1289
-captured_at=2026-12-06T02:25:00Z
+source_commit=4b6994f
+captured_at=2026-12-12T13:30:00Z
 tool=tool/site_captures/plaza_capture_test.dart (run with flutter test; CAP_LANG picks the language, CAP_THUMBS the folder of the nine thumbnails 1.png … 9.png, CAP_OUT the folder of the PNG)
 screen=/community (作品広場), the landscape side of the latest tab, the app showing sample works through its real API client (a fake server answers /works/latest and the ranking requests with 9 sample works, with view, like, comment, bookmark and recommendation counts, so no "sample data" badge). The page shows the note 「画面の作品は見本です」 under the image.
 thumbnails=pictures that are also on this site, each drawn with the app's own brushes and filters: the four ribbon fold types, the Bangs strokes, the crescent curl, the auto-filled character, the dithered pixel-art sunset and the pixel heart on a paper tint per work; the app's real network image loader reads them from a fake host

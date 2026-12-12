@@ -1,0 +1,7 @@
+source_repo=sakurasemaika-creator/NIARIM
+source_branch=dev_branch
+source_commit=4b6994f
+captured_at=2026-12-12T13:30:00Z
+tool=tool/site_captures/screens_capture_test.dart (CAP_MODE=widgets/themes/saves, CAP_LANG, CAP_OUT; values in that folder's README)
+files=public/assets/images/engine/widget-*-v4-<lang>.webp, theme-*-v3-<lang>.webp, theme-settings-colors-v3-<lang>.webp, save-slots-v3-<lang>[-360w/-720w].webp, save-tree-branches-v3-<lang>[-360w/-720w].webp; webp quality 88, new names because engine/ is cached for 30 days
+languages=ja,en,es,fr,ko,zh-Hans,zh-Hant
