@@ -143,16 +143,14 @@ try {
           ),
         );
         const description = topic.locator("..").locator("p");
-        await page.waitForFunction(
-          (lang) =>
-            document.documentElement.lang === lang &&
-            !!window.NIARIM_I18N_DICT[lang]?.["help.entry60.desc"],
-          language,
-        );
-        const expectedText = await page.evaluate(
-          (lang) => window.NIARIM_I18N_DICT[lang]["help.entry60.desc"],
-          language,
-        );
+        // Help topics are server-rendered on first load and kept in
+        // /js/help-topics/<lang>.json; they only merge into the page
+        // dictionary after an in-page language switch.
+        const expectedText = await page.evaluate(async (lang) => {
+          const response = await fetch("/js/help-topics/" + lang + ".json");
+          const topics = await response.json();
+          return topics["help.entry60.desc"];
+        }, language);
         assert.equal(await description.innerText(), expectedText);
         assert.ok(
           await topic.evaluate(

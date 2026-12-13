@@ -277,7 +277,8 @@ try {
       downloadLabel.trim() !== expectedLabel ||
       downloadUrl.pathname !== "/" ||
       downloadUrl.hash !== "#download" ||
-      downloadUrl.searchParams.get("lang") !== lang
+      // English is the default language: its canonical URL has no lang.
+      downloadUrl.searchParams.get("lang") !== (lang === "en" ? null : lang)
     )
       log(
         "Download navigation",
