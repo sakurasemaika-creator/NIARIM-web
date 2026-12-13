@@ -47,6 +47,7 @@ const PAGES = [
   "/terms/",
   "/tokushoho/",
   "/account-deletion/",
+  "/child-safety/",
   "/404.html",
 ];
 const LANGS = ["ja", "en", "zh-Hans", "zh-Hant", "ko", "fr", "es"];

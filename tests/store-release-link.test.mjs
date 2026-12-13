@@ -261,8 +261,8 @@ test("every page's footer has the store link, its badge asked for near the viewp
   const footers = pages.filter((page) =>
     read(page).includes('class="site-footer"'),
   );
-  // 13 pages plus /tokushoho/ (the legal notice every footer links to).
-  assert.equal(footers.length, 14);
+  // 14 pages plus /tokushoho/ (the legal notice every footer links to).
+  assert.equal(footers.length, 15);
   for (const page of footers) {
     const footer = read(page).match(
       /<footer class="site-footer">[\s\S]*?<\/footer>/,

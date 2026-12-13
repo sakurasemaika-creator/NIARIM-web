@@ -620,7 +620,6 @@ html:lang(ja) #main .coins-table :is(thead, tbody) th:first-child {
     inset 0 -1px 0 var(--rule-strong);
 }
 
-
 #main .coins-table tbody tr:last-child :is(th, td) {
   border-bottom: 0;
 }

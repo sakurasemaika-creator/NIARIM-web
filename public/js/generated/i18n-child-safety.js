@@ -44,6 +44,7 @@
       "childSafety.contact.terms": "利用規約",
       "childSafety.contact.privacy": "プライバシーポリシー",
       "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "refresh.playBadge.alt": "Google Play で手に入れよう",
       "footer.support": "サポート",
       "nav.help": "使い方ガイド",
       "nav.faq": "よくある質問",
@@ -54,6 +55,8 @@
       "footer.terms": "利用規約",
       "footer.childSafety": "子どもの安全基準",
       "footer.rights": "All Rights Reserved.",
+      "refresh.playBadge.trademark":
+        "Google Play および Google Play ロゴは Google LLC の商標です。",
       "a11y.globalNav": "グローバルナビゲーション",
       "lang.switch": "言語を切り替える",
       "a11y.openMenu": "メニューを開く",
@@ -68,7 +71,7 @@
     en: {
       "meta.child-safety.title": "Child Safety Standards | NIARIM",
       "meta.child-safety.description":
-        "NIARIM's standards prohibiting child sexual abuse and exploitation (CSAE), in-app reporting process and contact information.",
+        "NIARIM’s standards prohibiting child sexual abuse and exploitation (CSAE), in-app reporting process and contact information.",
       "a11y.skipToMain": "Skip to main content",
       "nav.features": "Features",
       "nav.community": "Work Plaza",
@@ -106,6 +109,7 @@
       "childSafety.contact.terms": "Terms of Service",
       "childSafety.contact.privacy": "Privacy Policy",
       "footer.tagline": "Hand-drawn animation app for Android",
+      "refresh.playBadge.alt": "Get it on Google Play",
       "footer.support": "Support",
       "nav.help": "Guide",
       "nav.faq": "FAQ",
@@ -116,6 +120,8 @@
       "footer.terms": "Terms of Service",
       "footer.childSafety": "Child Safety Standards",
       "footer.rights": "All Rights Reserved.",
+      "refresh.playBadge.trademark":
+        "Google Play and the Google Play logo are trademarks of Google LLC.",
       "a11y.globalNav": "Global navigation",
       "lang.switch": "Change language",
       "a11y.openMenu": "Open menu",
@@ -168,6 +174,7 @@
       "childSafety.contact.terms": "使用条款",
       "childSafety.contact.privacy": "隐私政策",
       "footer.tagline": "Android 手绘动画制作应用",
+      "refresh.playBadge.alt": "下载应用，请到 Google Play",
       "footer.support": "支持",
       "nav.help": "使用指南",
       "nav.faq": "常见问题",
@@ -178,6 +185,8 @@
       "footer.terms": "使用条款",
       "footer.childSafety": "儿童安全标准",
       "footer.rights": "All Rights Reserved.",
+      "refresh.playBadge.trademark":
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
       "a11y.globalNav": "全局导航",
       "lang.switch": "切换语言",
       "a11y.openMenu": "打开菜单",
@@ -230,6 +239,7 @@
       "childSafety.contact.terms": "使用條款",
       "childSafety.contact.privacy": "隱私權政策",
       "footer.tagline": "Android 手繪動畫製作應用程式",
+      "refresh.playBadge.alt": "立即前往 Google Play 下載",
       "footer.support": "支援",
       "nav.help": "使用指南",
       "nav.faq": "常見問題",
@@ -240,6 +250,8 @@
       "footer.terms": "使用條款",
       "footer.childSafety": "兒童安全標準",
       "footer.rights": "All Rights Reserved.",
+      "refresh.playBadge.trademark":
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
       "a11y.globalNav": "全域導覽",
       "lang.switch": "切換語言",
       "a11y.openMenu": "開啟選單",
@@ -292,6 +304,7 @@
       "childSafety.contact.terms": "이용약관",
       "childSafety.contact.privacy": "개인정보처리방침",
       "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "refresh.playBadge.alt": "Google Play에서 다운로드",
       "footer.support": "지원",
       "nav.help": "이용 가이드",
       "nav.faq": "자주 묻는 질문",
@@ -302,6 +315,8 @@
       "footer.terms": "이용약관",
       "footer.childSafety": "아동 안전 기준",
       "footer.rights": "All Rights Reserved.",
+      "refresh.playBadge.trademark":
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
       "a11y.globalNav": "전체 내비게이션",
       "lang.switch": "언어 변경",
       "a11y.openMenu": "메뉴 열기",
@@ -357,6 +372,7 @@
       "childSafety.contact.privacy": "Politique de confidentialité",
       "footer.tagline":
         "Application d’animation dessinée à la main pour Android",
+      "refresh.playBadge.alt": "Disponible sur Google Play",
       "footer.support": "Aide",
       "nav.help": "Guide",
       "nav.faq": "FAQ",
@@ -367,6 +383,8 @@
       "footer.terms": "Conditions d’utilisation",
       "footer.childSafety": "Normes de sécurité des enfants",
       "footer.rights": "Tous droits réservés.",
+      "refresh.playBadge.trademark":
+        "Google Play et le logo Google Play sont des marques de Google LLC.",
       "a11y.globalNav": "Navigation principale",
       "lang.switch": "Changer de langue",
       "a11y.openMenu": "Ouvrir le menu",
@@ -421,6 +439,7 @@
       "childSafety.contact.terms": "Términos del servicio",
       "childSafety.contact.privacy": "Política de privacidad",
       "footer.tagline": "App de animación dibujada a mano para Android",
+      "refresh.playBadge.alt": "Disponible en Google Play",
       "footer.support": "Ayuda",
       "nav.help": "Guía",
       "nav.faq": "Preguntas frecuentes",
@@ -431,6 +450,8 @@
       "footer.terms": "Términos de Servicio",
       "footer.childSafety": "Normas de seguridad infantil",
       "footer.rights": "Todos los derechos reservados.",
+      "refresh.playBadge.trademark":
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
       "a11y.globalNav": "Navegación principal",
       "lang.switch": "Cambiar idioma",
       "a11y.openMenu": "Abrir el menú",

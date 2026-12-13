@@ -28,7 +28,7 @@
   },
   "en": {
     "meta.child-safety.title": "Child Safety Standards | NIARIM",
-    "meta.child-safety.description": "NIARIM's standards prohibiting child sexual abuse and exploitation (CSAE), in-app reporting process and contact information.",
+    "meta.child-safety.description": "NIARIM’s standards prohibiting child sexual abuse and exploitation (CSAE), in-app reporting process and contact information.",
     "childSafety.title": "Child Safety Standards",
     "childSafety.updated": "Last updated: December 8, 2026",
     "childSafety.intro": "NIARIM does not tolerate child sexual abuse or exploitation (CSAE). These standards apply to all users and all content published or shared through the Work Plaza. “Child” includes anyone under 18.",

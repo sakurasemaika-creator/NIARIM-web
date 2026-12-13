@@ -31,7 +31,6 @@ export function escapeXml(value) {
   return String(value).replace(XML_ESCAPE, (char) => XML_ENTITIES[char]);
 }
 
-
 // Representative images per page for the image sitemap extension, so
 // Google Images can discover the captures and feature artwork that
 // only appear as <img> in the page body. Paths must exist under

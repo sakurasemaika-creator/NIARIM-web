@@ -2,8 +2,8 @@
 
 Source repository: `sakurasemaika-creator/NIARIM`
 Source branch: `dev_branch`
-Source commit verified: `f90df4833bde1c2abfadb67723ba6db1c666241d`
-Source entries: `lib/screens/help/help_screen.dart` (81 entries)
+Source commit verified: `2757d08f7211579fd9c501b14ad8d5e3d53683fa`
+Source entries: `lib/screens/help/help_screen.dart` (86 entries)
 Source translations: `lib/l10n/app_{ja,en,zh,zh_Hant,ko,fr,es}.arb`
 
 Web files: `public/help/index.html`, `public/js/help-topics/*.json`.

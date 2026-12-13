@@ -505,9 +505,6 @@ test("toAddress follows CONTACT_TO_EMAIL", async () => {
   assert.equal(JSON.parse(ingest[1].body).toAddress, "contact");
 });
 
-
-
-
 test("provider error response bodies are not written to Worker logs", async () => {
   const logged = [];
   mock.method(console, "error", (...args) => logged.push(args));
