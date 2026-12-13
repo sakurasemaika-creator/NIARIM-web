@@ -35,6 +35,8 @@ try {
     await page
       .locator("[data-lang-switch=ja]")
       .evaluate((button) => button.click());
+    // The other language's bundle is fetched before it is applied.
+    await page.waitForFunction(() => document.documentElement.lang === "ja");
     assert.equal(new URL(page.url()).searchParams.get("lang"), "ja");
     assert.equal(
       await page
@@ -48,7 +50,9 @@ try {
     await page
       .locator("[data-lang-switch=en]")
       .evaluate((button) => button.click());
-    assert.equal(new URL(page.url()).searchParams.get("lang"), "en");
+    await page.waitForFunction(() => document.documentElement.lang === "en");
+    // English is the default language: its canonical URL has no lang parameter.
+    assert.equal(new URL(page.url()).searchParams.get("lang"), null);
     await page.goto(baseURL + "/opals/");
     assert.equal(await page.locator("html").getAttribute("lang"), "en");
     assert.equal(new URL(page.url()).searchParams.get("lang"), null);

@@ -117,6 +117,13 @@ async function measure(page, route, width, lang) {
       // the run (kept on purpose, 8171de6): a comparison, not a screen
       // that has a PC capture.
       if (img.closest(".autofill-captures")) return false;
+      // The community page shows each plaza screen as a PC/SP pair.
+      const plazaPair = img.closest(".plaza-screen-pair");
+      if (plazaPair)
+        return !(
+          plazaPair.querySelector(".plaza-screen-pc img") &&
+          plazaPair.querySelector(".plaza-screen-sp img")
+        );
       if (img.getAttribute("src")?.includes("/pc-")) return false;
       if (img.closest(".nr-hero-showcase"))
         return !img.closest(".nr-hero-phone");
