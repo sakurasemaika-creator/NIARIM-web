@@ -30,7 +30,7 @@
       "legal.privacy.art9.title": "第9条（開示等の請求・苦情・お問い合わせ）",
       "legal.privacy.site.title": "公式サイトでの情報の取扱い",
       "legal.privacy.art1.body":
-        "このプライバシーポリシー（以下「本ポリシー」といいます。）は、本アプリ「NIARIM」（以下「本アプリ」といいます。）における情報の取扱いについて定めるものです。本ポリシーにおいて「開発者」とは、本アプリの提供者をいいます。開発者はMizuki Nagura（名倉瑞月）です。開発者の住所は、第9条の窓口へご請求いただければ遅滞なくお知らせします。本アプリの利用条件全般については別途「利用規約・ライセンス」画面をご確認ください。",
+        "このプライバシーポリシー（以下「本ポリシー」といいます。）は、本アプリ「NIARIM」（以下「本アプリ」といいます。）における情報の取扱いについて定めるものです。本ポリシーにおいて「開発者」とは、本アプリの提供者をいいます。開発者はMizuki Nakura（名倉瑞月）です。開発者の住所は、第9条の窓口へご請求いただければ遅滞なくお知らせします。本アプリの利用条件全般については別途「利用規約・ライセンス」画面をご確認ください。",
       "legal.privacy.art2.body":
         "本アプリは、ユーザーが作成したイラスト・アニメーション等のコンテンツ（プロジェクトデータ・書き出し画像・動画等を含みます。以下同じです。）を、開発者のサーバーへ送信・収集・保存する機能を提供していません。これらのデータは、原則としてユーザーの端末内にのみ保存されます。（クラウド同期機能は搭載していません。）開発者はこれらのコンテンツを自ら保存する機能を持たないため、開発者側での保存期間という概念自体がありません。端末内に保存されたデータは、本アプリの削除機能により随時削除できるほか、アプリをアンインストールした場合はプロジェクト・設定・追加したフォント等のデータも併せて削除されます。（作品広場へ投稿する場合でも、動画ファイル本体はユーザーのGoogleアカウントを通じてYouTubeへ送信され、開発者のサーバーへは送信されません。開発者のサーバーで管理するのは、投稿作品の識別・表示に必要な情報（YouTube動画ID、タイトル、統計情報、投稿日時、タグ等）およびNIARIM User IDです。詳しくは第7条および利用規約第12条をご覧ください。）",
       "legal.privacy.art2.aiTraining":
@@ -115,7 +115,7 @@
       "legal.privacy.site.title":
         "Handling of Information on the Official Website",
       "legal.privacy.art1.body":
-        "This Privacy Policy (the “Policy”) sets out how information is handled in the app “NIARIM” (the “App”). In this Policy, the “developer” means the provider of the App. The developer is Mizuki Nagura. Upon request to the contact point in Article 9, the developer will promptly provide its address. For the general terms of use of the App, please refer separately to the “Terms & Licenses” screen.",
+        "This Privacy Policy (the “Policy”) sets out how information is handled in the app “NIARIM” (the “App”). In this Policy, the “developer” means the provider of the App. The developer is Mizuki Nakura. Upon request to the contact point in Article 9, the developer will promptly provide its address. For the general terms of use of the App, please refer separately to the “Terms & Licenses” screen.",
       "legal.privacy.art2.body":
         "The App does not provide any function to transmit, collect, or store on the developer’s servers the illustrations, animations, and other content created by users (including project data, exported images, videos, etc.; the same applies hereinafter). This data is, in principle, stored only on the user’s device (the App does not include a cloud sync feature). Because the developer has no function to store this content on its own, there is no concept of a retention period on the developer’s side. Data stored on your device can be deleted at any time using the App’s deletion features, and if you uninstall the App, data stored on your device — including projects, settings, and added fonts — will also be deleted (Even when posting to the Work Plaza, the video file itself is sent to YouTube via the user’s own Google account and is not sent to the developer’s servers. What is managed on the developer’s servers is the information needed to identify and display a posted work (YouTube video ID, title, statistics, posting date and time, tags, etc.) and the NIARIM User ID. For details, see Article 7 and Article 12 of the Terms of Service.)",
       "legal.privacy.art2.aiTraining":
@@ -195,7 +195,7 @@
       "legal.privacy.art9.title": "第9条（查阅等请求、投诉、咨询）",
       "legal.privacy.site.title": "官方网站中的信息处理",
       "legal.privacy.art1.body":
-        "本隐私政策（以下称“本政策”）规定了本应用“NIARIM”（以下称“本应用”）中信息的处理方式。本政策中的“开发者”是指本应用的提供者。开发者为 Mizuki Nagura（名倉瑞月）。如通过第9条所述窗口提出请求，开发者将及时告知其地址。有关本应用使用条件的整体内容，请另行参阅“使用条款、许可”页面。",
+        "本隐私政策（以下称“本政策”）规定了本应用“NIARIM”（以下称“本应用”）中信息的处理方式。本政策中的“开发者”是指本应用的提供者。开发者为 Mizuki Nakura（名倉瑞月）。如通过第9条所述窗口提出请求，开发者将及时告知其地址。有关本应用使用条件的整体内容，请另行参阅“使用条款、许可”页面。",
       "legal.privacy.art2.body":
         "本应用未提供将用户制作的插画、动画等内容（包括项目数据、导出的图片、视频等，以下同）发送、收集或保存至开发者服务器的功能。这些数据原则上仅保存在用户设备内（本应用未搭载云同步功能）。由于开发者自身不具备保存此类内容的功能，因此开发者一方不存在所谓的保存期限概念。设备内保存的数据可随时通过本应用的删除功能予以删除；卸载本应用后，保存在设备内的项目、设置、已添加字体等数据也将一并删除（即使向作品广场投稿，视频文件本身也是通过用户自己的Google账号发送至YouTube，不会发送至开发者的服务器。开发者服务器管理的，是用于识别和展示已发布作品的信息（YouTube 视频 ID、标题、统计信息、发布时间、标签等）以及 NIARIM User ID。详情请参见第7条及使用条款第12条。）",
       "legal.privacy.art2.aiTraining":
@@ -274,7 +274,7 @@
       "legal.privacy.art9.title": "第9條（查閱等請求、申訴、聯絡方式）",
       "legal.privacy.site.title": "官方網站中之資訊處理",
       "legal.privacy.art1.body":
-        "本隱私權政策（以下稱「本政策」）規定本應用程式「NIARIM」（以下稱「本應用程式」）就資訊之處理方式。本政策所稱「開發者」，係指本應用程式之提供者。開發者為 Mizuki Nagura（名倉瑞月）。如透過第9條所述窗口提出請求，開發者將及時告知其地址。關於本應用程式使用條件之整體內容，請另行參閱「使用條款、授權」畫面。",
+        "本隱私權政策（以下稱「本政策」）規定本應用程式「NIARIM」（以下稱「本應用程式」）就資訊之處理方式。本政策所稱「開發者」，係指本應用程式之提供者。開發者為 Mizuki Nakura（名倉瑞月）。如透過第9條所述窗口提出請求，開發者將及時告知其地址。關於本應用程式使用條件之整體內容，請另行參閱「使用條款、授權」畫面。",
       "legal.privacy.art2.body":
         "本應用程式未提供將使用者製作之插畫、動畫等內容（包括專案資料、匯出之圖片、影片等，以下同）傳送、蒐集或保存至開發者伺服器之功能。此等資料原則上僅保存於使用者裝置內（本應用程式未搭載雲端同步功能）。由於開發者本身不具備保存此類內容之功能，因此開發者端不存在所謂之保存期間概念。裝置內保存之資料，可隨時透過本應用程式之刪除功能予以刪除；解除安裝本應用程式後，保存於裝置內之專案、設定、已新增字型等資料亦將一併刪除（即使向作品廣場投稿，影片檔案本身亦是透過使用者自己的Google帳號傳送至YouTube，不會傳送至開發者之伺服器。開發者伺服器所管理者，是用以識別及顯示已發布作品之資訊（YouTube 影片 ID、標題、統計資訊、發布時間、標籤等）以及 NIARIM User ID。詳情請參見第7條及使用條款第12條。）",
       "legal.privacy.art2.aiTraining":
@@ -354,7 +354,7 @@
       "legal.privacy.art9.title": "제9조(열람 등의 청구·불만·문의)",
       "legal.privacy.site.title": "공식 사이트에서의 정보 취급",
       "legal.privacy.art1.body":
-        "본 개인정보처리방침(이하 “본 방침”이라 합니다)은 본 앱 “NIARIM”(이하 “본 앱”이라 합니다)에서의 정보 취급에 대해 정하는 것입니다. 본 방침에서 “개발자”란 본 앱의 제공자를 말합니다. 개발자는 Mizuki Nagura(名倉瑞月)입니다. 개발자의 주소는 제9조의 창구로 요청하시면 지체 없이 알려 드립니다. 본 앱의 전반적인 이용 조건에 대해서는 별도로 “이용약관·라이선스” 화면을 확인해 주십시오.",
+        "본 개인정보처리방침(이하 “본 방침”이라 합니다)은 본 앱 “NIARIM”(이하 “본 앱”이라 합니다)에서의 정보 취급에 대해 정하는 것입니다. 본 방침에서 “개발자”란 본 앱의 제공자를 말합니다. 개발자는 Mizuki Nakura(名倉瑞月)입니다. 개발자의 주소는 제9조의 창구로 요청하시면 지체 없이 알려 드립니다. 본 앱의 전반적인 이용 조건에 대해서는 별도로 “이용약관·라이선스” 화면을 확인해 주십시오.",
       "legal.privacy.art2.body":
         "본 앱은 사용자가 제작한 일러스트·애니메이션 등의 콘텐츠(프로젝트 데이터·내보낸 이미지·동영상 등을 포함합니다. 이하 동일합니다)를 개발자의 서버로 전송·수집·저장하는 기능을 제공하지 않습니다. 이들 데이터는 원칙적으로 사용자의 단말기 내에만 저장됩니다(클라우드 동기화 기능은 탑재되어 있지 않습니다). 개발자는 이러한 콘텐츠를 스스로 저장하는 기능을 가지고 있지 않으므로, 개발자 측에서의 보관 기간이라는 개념 자체가 존재하지 않습니다. 단말기 내에 저장된 데이터는 본 앱의 삭제 기능을 통해 언제든지 삭제할 수 있으며, 앱을 삭제(언인스톨)한 경우에는 프로젝트·설정·추가한 폰트 등의 데이터도 함께 삭제됩니다(작품 광장에 게시하는 경우에도 동영상 파일 자체는 사용자 본인의 Google 계정을 통해 YouTube로 전송되며, 개발자의 서버로는 전송되지 않습니다. 개발자의 서버에서 관리하는 것은 게시 작품을 식별·표시하기 위한 정보(YouTube 동영상 ID, 제목, 통계 정보, 게시 일시, 태그 등) 및 NIARIM User ID입니다. 자세한 내용은 제7조 및 이용약관 제12조를 참조하십시오.)",
       "legal.privacy.art2.aiTraining":
@@ -442,7 +442,7 @@
       "legal.privacy.site.title":
         "Traitement de l’information sur le site officiel",
       "legal.privacy.art1.body":
-        "La présente politique de confidentialité (la « Politique ») décrit la manière dont les informations sont traitées dans l’application « NIARIM » (l’« Application »). Dans la présente Politique, le « développeur » désigne le fournisseur de l’Application. Le développeur est Mizuki Nagura. Sur demande adressée au point de contact de l’article 9, le développeur communique sans délai son adresse. Pour les conditions générales d’utilisation de l’Application, veuillez vous référer séparément à l’écran « Conditions et licences ».",
+        "La présente politique de confidentialité (la « Politique ») décrit la manière dont les informations sont traitées dans l’application « NIARIM » (l’« Application »). Dans la présente Politique, le « développeur » désigne le fournisseur de l’Application. Le développeur est Mizuki Nakura. Sur demande adressée au point de contact de l’article 9, le développeur communique sans délai son adresse. Pour les conditions générales d’utilisation de l’Application, veuillez vous référer séparément à l’écran « Conditions et licences ».",
       "legal.privacy.art2.body":
         "L’Application ne fournit aucune fonction permettant de transmettre, collecter ou stocker sur les serveurs du développeur les illustrations, animations et autres contenus créés par l’utilisateur (y compris les données de projet, les images et vidéos exportées, etc. ; il en va de même ci-après). Ces données sont, en principe, stockées uniquement sur l’appareil de l’utilisateur (l’Application n’intègre pas de fonction de synchronisation en nuage). Le développeur ne disposant d’aucune fonction lui permettant de stocker ce contenu par lui-même, la notion de durée de conservation du côté du développeur n’existe pas. Les données stockées sur votre appareil peuvent être supprimées à tout moment via les fonctions de suppression de l’Application ; si vous désinstallez l’Application, les données stockées sur votre appareil — projets, paramètres, polices ajoutées, etc. — seront également supprimées (Même en cas de publication d’une œuvre sur la Place des œuvres, le fichier vidéo lui-même est envoyé sur YouTube via le propre compte Google de l’utilisateur et n’est pas envoyé sur les serveurs du développeur. Ce qui est géré sur les serveurs du développeur, ce sont les informations nécessaires pour identifier et afficher une œuvre publiée (identifiant de la vidéo YouTube, titre, statistiques, date et heure de publication, tags, etc.) ainsi que le NIARIM User ID. Pour en savoir plus, voir l’article 7 et l’article 12 des Conditions d’utilisation.)",
       "legal.privacy.art2.aiTraining":
@@ -532,7 +532,7 @@
       "legal.privacy.site.title":
         "Tratamiento de la información en el sitio web oficial",
       "legal.privacy.art1.body":
-        "Esta política de privacidad (la «Política») describe el tratamiento de la información en la aplicación «NIARIM» (la «Aplicación»). En esta Política, el «desarrollador» es el proveedor de la Aplicación. El desarrollador es Mizuki Nagura. Previa solicitud al punto de contacto del artículo 9, el desarrollador comunicará sin demora su dirección. Para conocer las condiciones generales de uso de la Aplicación, consulte por separado la pantalla «Términos y licencias».",
+        "Esta política de privacidad (la «Política») describe el tratamiento de la información en la aplicación «NIARIM» (la «Aplicación»). En esta Política, el «desarrollador» es el proveedor de la Aplicación. El desarrollador es Mizuki Nakura. Previa solicitud al punto de contacto del artículo 9, el desarrollador comunicará sin demora su dirección. Para conocer las condiciones generales de uso de la Aplicación, consulte por separado la pantalla «Términos y licencias».",
       "legal.privacy.art2.body":
         "La Aplicación no ofrece ninguna función para transmitir, recopilar o almacenar en los servidores del desarrollador las ilustraciones, animaciones y demás contenidos creados por el usuario (incluidos los datos de proyecto, las imágenes y vídeos exportados, etc.; en lo sucesivo, lo mismo). Estos datos se almacenan, en principio, únicamente en el dispositivo del usuario (la Aplicación no incorpora una función de sincronización en la nube). Dado que el desarrollador no dispone de ninguna función para almacenar estos contenidos por su cuenta, no existe el concepto de un plazo de conservación por parte del desarrollador. Los datos almacenados en su dispositivo pueden eliminarse en cualquier momento mediante las funciones de eliminación de la Aplicación y, si desinstala la Aplicación, también se eliminarán los datos almacenados en su dispositivo, incluidos proyectos, ajustes y fuentes añadidas (Incluso al publicar una obra en la Plaza de Obras, el archivo de vídeo en sí se envía a YouTube a través de la propia cuenta de Google del usuario y no se envía a los servidores del desarrollador. Lo que se gestiona en los servidores del desarrollador es la información necesaria para identificar y mostrar una obra publicada (ID del vídeo de YouTube, título, estadísticas, fecha y hora de publicación, etiquetas, etc.) y el NIARIM User ID. Para más información, véase el artículo 7 y el artículo 12 de los Términos de Servicio.)",
       "legal.privacy.art2.aiTraining":

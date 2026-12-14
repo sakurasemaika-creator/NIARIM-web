@@ -23,7 +23,7 @@
       "tokushoho.seller.value": "MIRANIMA（ミラニマ）",
       "tokushoho.representative.label": "代表者",
       "tokushoho.representative.value":
-        "Mizuki Nagura（名倉瑞月）",
+        "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "所在地",
       "tokushoho.address.value":
         "請求があった場合は、遅滞なく開示いたします。",
@@ -67,7 +67,7 @@
       "tokushoho.seller.value": "MIRANIMA",
       "tokushoho.representative.label": "Representative",
       "tokushoho.representative.value":
-        "Mizuki Nagura（名倉瑞月）",
+        "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "Address",
       "tokushoho.address.value": "Disclosed without delay upon request.",
       "tokushoho.phone.label": "Phone number",
@@ -108,7 +108,7 @@
       "tokushoho.seller.label": "销售者",
       "tokushoho.seller.value": "MIRANIMA",
       "tokushoho.representative.label": "代表人",
-      "tokushoho.representative.value": "Mizuki Nagura（名倉瑞月）",
+      "tokushoho.representative.value": "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "地址",
       "tokushoho.address.value": "如有请求，将及时告知。",
       "tokushoho.phone.label": "电话号码",
@@ -147,7 +147,7 @@
       "tokushoho.seller.label": "銷售者",
       "tokushoho.seller.value": "MIRANIMA",
       "tokushoho.representative.label": "代表人",
-      "tokushoho.representative.value": "Mizuki Nagura（名倉瑞月）",
+      "tokushoho.representative.value": "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "地址",
       "tokushoho.address.value": "如有請求，將及時告知。",
       "tokushoho.phone.label": "電話號碼",
@@ -186,7 +186,7 @@
       "tokushoho.seller.label": "판매 사업자",
       "tokushoho.seller.value": "MIRANIMA",
       "tokushoho.representative.label": "대표자",
-      "tokushoho.representative.value": "Mizuki Nagura（名倉瑞月）",
+      "tokushoho.representative.value": "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "소재지",
       "tokushoho.address.value": "요청이 있으면 지체 없이 공개합니다.",
       "tokushoho.phone.label": "전화번호",
@@ -229,7 +229,7 @@
       "tokushoho.seller.value": "MIRANIMA",
       "tokushoho.representative.label": "Représentant",
       "tokushoho.representative.value":
-        "Mizuki Nagura（名倉瑞月）",
+        "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "Adresse",
       "tokushoho.address.value":
         "Information communiquée sans délai sur demande.",
@@ -274,7 +274,7 @@
       "tokushoho.seller.value": "MIRANIMA",
       "tokushoho.representative.label": "Representante",
       "tokushoho.representative.value":
-        "Mizuki Nagura（名倉瑞月）",
+        "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "Dirección",
       "tokushoho.address.value": "Se comunicará sin demora si se solicita.",
       "tokushoho.phone.label": "Teléfono",
