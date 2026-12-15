@@ -3704,51 +3704,133 @@ body:has(.capture-viewer[open]) {
 /* ---- 2026-12-15 cinematic polish (reference techniques, original expression) ----
    Larger hero visual, quiet particle paper, curved light/dark boundaries,
    hover zoom on captures. Transform/opacity only; reduced-motion stops all. */
-#main .nr-hero { overflow: clip; isolation: isolate; }
+#main .nr-hero {
+  overflow: clip;
+  isolation: isolate;
+}
 #main .nr-hero::before {
-  content: ""; position: absolute; inset: -12% -6%; z-index: -1; pointer-events: none;
+  content: "";
+  position: absolute;
+  inset: -12% -6%;
+  z-index: -1;
+  pointer-events: none;
   background:
-    radial-gradient(circle, rgba(255,92,122,.20) 0 2px, transparent 2.5px) 0 0 / 118px 118px,
-    radial-gradient(circle, rgba(40,36,44,.13) 0 1.5px, transparent 2px) 59px 71px / 164px 164px,
-    radial-gradient(58% 52% at 82% 34%, rgba(255,92,122,.13), transparent 70%),
-    radial-gradient(44% 40% at 8% 12%, rgba(255,216,63,.12), transparent 70%);
+    radial-gradient(circle, rgba(255, 92, 122, 0.2) 0 2px, transparent 2.5px) 0
+      0 / 118px 118px,
+    radial-gradient(circle, rgba(40, 36, 44, 0.13) 0 1.5px, transparent 2px)
+      59px 71px / 164px 164px,
+    radial-gradient(
+      58% 52% at 82% 34%,
+      rgba(255, 92, 122, 0.13),
+      transparent 70%
+    ),
+    radial-gradient(
+      44% 40% at 8% 12%,
+      rgba(255, 216, 63, 0.12),
+      transparent 70%
+    );
   animation: nr-particle-drift 26s ease-in-out infinite alternate;
 }
-@keyframes nr-particle-drift { from { transform: translate3d(0,0,0); } to { transform: translate3d(-22px,16px,0); } }
+@keyframes nr-particle-drift {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-22px, 16px, 0);
+  }
+}
 @media (min-width: 901px) {
-  #main .nr-hero { padding-top: clamp(40px, 5vw, 72px); }
-  #main .nr-hero-brand-logo { width: clamp(280px, 27vw, 400px); }
-  #main .nr-hero-strap { font-size: clamp(1.9rem, 1.15rem + 1.9vw, 2.9rem); }
-  #main .nr-shot.nr-hero-phone { width: clamp(220px, calc(19vw - 16px), 272px); }
-  #main .nr-hero-phones { --nr-side-shift: clamp(140px, calc(11.5vw - 6px), 178px); }
+  #main .nr-hero {
+    padding-top: clamp(40px, 5vw, 72px);
+  }
+  #main .nr-hero-brand-logo {
+    width: clamp(280px, 27vw, 400px);
+  }
+  #main .nr-hero-strap {
+    font-size: clamp(1.9rem, 1.15rem + 1.9vw, 2.9rem);
+  }
+  #main .nr-shot.nr-hero-phone {
+    width: clamp(220px, calc(19vw - 16px), 272px);
+  }
+  #main .nr-hero-phones {
+    --nr-side-shift: clamp(140px, calc(11.5vw - 6px), 178px);
+  }
 }
 /* Hero entrance: copy then phones, soft 700ms stagger. */
-@keyframes nr-hero-rise { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
-#main .nr-hero-copy > * { animation: nr-hero-rise .7s cubic-bezier(.2,.7,.2,1) both; }
-#main .nr-hero-copy > *:nth-child(2) { animation-delay: .07s; }
-#main .nr-hero-copy > *:nth-child(3) { animation-delay: .14s; }
-#main .nr-hero-copy > *:nth-child(4) { animation-delay: .21s; }
-#main .nr-hero-copy > *:nth-child(5) { animation-delay: .28s; }
-#main .nr-hero-copy > *:nth-child(n+6) { animation-delay: .35s; }
-#main .nr-hero-showcase { animation: nr-hero-rise .9s cubic-bezier(.2,.7,.2,1) .18s both; }
-/* Curved boundaries where light and dark sections meet. */
-#main .nr-workspace, #main .nr-plaza, #main .nr-pricing {
-  border-top-left-radius: 50% 30px; border-top-right-radius: 50% 30px;
+@keyframes nr-hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
-#main .nr-workspace { border-bottom-left-radius: 50% 30px; border-bottom-right-radius: 50% 30px; }
+#main .nr-hero-copy > * {
+  animation: nr-hero-rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+#main .nr-hero-copy > *:nth-child(2) {
+  animation-delay: 0.07s;
+}
+#main .nr-hero-copy > *:nth-child(3) {
+  animation-delay: 0.14s;
+}
+#main .nr-hero-copy > *:nth-child(4) {
+  animation-delay: 0.21s;
+}
+#main .nr-hero-copy > *:nth-child(5) {
+  animation-delay: 0.28s;
+}
+#main .nr-hero-copy > *:nth-child(n + 6) {
+  animation-delay: 0.35s;
+}
+#main .nr-hero-showcase {
+  animation: nr-hero-rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.18s both;
+}
+/* Curved boundaries where light and dark sections meet. */
+#main .nr-workspace,
+#main .nr-plaza,
+#main .nr-pricing {
+  border-top-left-radius: 50% 30px;
+  border-top-right-radius: 50% 30px;
+}
+#main .nr-workspace {
+  border-bottom-left-radius: 50% 30px;
+  border-bottom-right-radius: 50% 30px;
+}
 /* Capture hover zoom (the lightbox itself already offers counter/arrows/ESC
    and a second native-size zoom stage). */
 @media (hover: hover) and (pointer: fine) {
   #main .nr-gallery-visual .nr-shot img,
-  #main .nr-story-media .nr-shot img { transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+  #main .nr-story-media .nr-shot img {
+    transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
   #main .nr-gallery-item:hover .nr-gallery-visual .nr-shot img,
-  #main .nr-story-card:hover .nr-story-media .nr-shot img { transform: scale(1.045); }
-  #main .nr-hero-phone { transition: transform .6s cubic-bezier(.2,.7,.2,1); }
-  #main .nr-hero-phones:hover .nr-hero-phone--left { transform: translateX(calc(-1 * var(--nr-side-shift, 140px))) translateY(10px) rotate(-9deg) scale(.88); }
-  #main .nr-hero-phones:hover .nr-hero-phone--right { transform: translateX(var(--nr-side-shift, 140px)) translateY(10px) rotate(9deg) scale(.88); }
+  #main .nr-story-card:hover .nr-story-media .nr-shot img {
+    transform: scale(1.045);
+  }
+  #main .nr-hero-phone {
+    transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  #main .nr-hero-phones:hover .nr-hero-phone--left {
+    transform: translateX(calc(-1 * var(--nr-side-shift, 140px)))
+      translateY(10px) rotate(-9deg) scale(0.88);
+  }
+  #main .nr-hero-phones:hover .nr-hero-phone--right {
+    transform: translateX(var(--nr-side-shift, 140px)) translateY(10px)
+      rotate(9deg) scale(0.88);
+  }
 }
 @media (prefers-reduced-motion: reduce) {
-  #main .nr-hero::before, #main .nr-hero-copy > *, #main .nr-hero-showcase { animation: none; }
-  #main .nr-gallery-visual .nr-shot img, #main .nr-story-media .nr-shot img,
-  #main .nr-hero-phone { transition: none; }
+  #main .nr-hero::before,
+  #main .nr-hero-copy > *,
+  #main .nr-hero-showcase {
+    animation: none;
+  }
+  #main .nr-gallery-visual .nr-shot img,
+  #main .nr-story-media .nr-shot img,
+  #main .nr-hero-phone {
+    transition: none;
+  }
 }
