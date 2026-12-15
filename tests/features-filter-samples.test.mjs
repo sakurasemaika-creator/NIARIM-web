@@ -132,7 +132,7 @@ test("pixel-mode tone samples are image files, not CSS approximations", () => {
     assert.match(
       html,
       new RegExp(
-        `src="/assets/images/engine/pixel-tones/${pattern}-48-v1\\.webp"`,
+        `src="/assets/images/engine/pixel-tones/${pattern}-48-v2\\.webp"`,
       ),
     );
   }
@@ -146,7 +146,7 @@ test("pixel-mode tone samples are image files, not CSS approximations", () => {
   }
   assert.match(generator, /Expected 48x48 ToneEngine sample/);
   assert.match(generator, /Expected 48x48 FilterEngine output/);
-  assert.match(css, /grid-template-columns: repeat\(5, minmax\(0, 1fr\)\)/);
+  assert.match(css, /grid-template-columns: repeat\(5, var\(--tp-pixel\)\)/);
   assert.doesNotMatch(html, /tp-tone-pixel-sample/);
   assert.doesNotMatch(css, /tp-tone-pixel-sample/);
 });

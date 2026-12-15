@@ -1478,19 +1478,14 @@ body:has(.capture-viewer[open]) {
 
 #main .nr-hero-feature-link {
   display: inline-flex;
-  /* Same box as the visible part of the official badge beside it
-     (186px wide, ~55px tall at its 72px render height). */
-  width: 186px;
-  box-sizing: border-box;
-  min-height: 56px;
+  min-height: 52px;
   align-items: center;
   justify-content: center;
-  padding: 0 16px;
-  text-align: center;
+  padding: 0 30px;
   border-radius: var(--radius-control);
   background: var(--pencil);
   color: var(--color-white);
-  font: 400 1.0625rem / 1.2 var(--font-serif);
+  font: 400 1rem / 1.2 var(--font-serif);
   letter-spacing: 0.04em;
   text-decoration: none;
   transition: background-color 0.15s ease;
@@ -1853,21 +1848,14 @@ body:has(.capture-viewer[open]) {
     padding-bottom: 32px;
   }
 
-  /* Product-first mobile order: show the real app screen before the copy,
-     so the page communicates what NIARIM is without scrolling. */
   #main .nr-hero-showcase {
-    order: -1;
-    margin-bottom: 22px;
-    justify-self: center;
-    justify-items: center;
-  }
-
-  #main .nr-hero-copy {
-    order: 0;
-  }
-
-  #main .nr-frames {
     order: 2;
+    margin-bottom: clamp(40px, 8vw, 64px);
+  }
+
+  #main .nr-hero-showcase {
+    justify-self: start;
+    justify-items: start;
   }
 
   #main .nr-hero-caption {
@@ -1898,62 +1886,8 @@ body:has(.capture-viewer[open]) {
   }
 }
 @media (max-width: 480px) {
-  /* The two primary actions are a matched pair: same width, same visible
-     height, stacked. The badge image scales to the pair width (official
-     ratio kept); the feature button takes the badge's visible aspect
-     (646x192 of its 646x250 canvas, the rest is clear space) so the two
-     boxes line up exactly. */
-  #main .nr-hero .nr-store-row {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    width: min(100%, 264px);
-    margin-inline: 0;
-    gap: 4px;
-    align-items: stretch;
-  }
-
-  #main .nr-hero .nr-store-row::after {
-    display: none;
-  }
-
-  #main .nr-hero :is(.nr-play-badge-link, .nr-hero-feature-link) {
-    display: flex;
+  #main :is(.nr-hero-feature-link, .nr-hero .nr-play-badge-link) {
     width: 100%;
-    box-sizing: border-box;
-    align-items: center;
-    justify-content: center;
-  }
-
-  #main .nr-hero .nr-play-badge {
-    width: 100%;
-    height: auto;
-  }
-
-  #main .nr-hero .nr-play-badge-text {
-    display: flex;
-    width: 100%;
-    min-height: 56px;
-    aspect-ratio: 646 / 192;
-    box-sizing: border-box;
-    align-items: center;
-    justify-content: center;
-    padding: 12px 18px;
-    text-align: center;
-  }
-
-  #main .nr-hero .nr-hero-feature-link {
-    min-width: 0;
-    min-height: 56px;
-    aspect-ratio: 646 / 192;
-    padding: 12px 18px;
-    font-size: 1.1875rem;
-    text-align: center;
-  }
-
-  #main .nr-hero .nr-hero-screens-link {
-    justify-self: center;
-    order: 2;
-    margin-top: 8px;
   }
 
   #main .nr-frame {
@@ -2103,7 +2037,11 @@ body:has(.capture-viewer[open]) {
    title. The descriptions keep the full width of the column (the owner,
    2026-12-01). */
 #main .tp-unique {
-  --tp-tile: 200px;
+  --tp-tile: 192px;
+  /* Every square pixel-art sample (dot counts, explicit palette, pixel
+     tones, pixel-mode hearts) is shown at this one size: 48 dots x 4,
+     a whole multiple so each dot stays square. */
+  --tp-pixel: 192px;
   --tp-gap: 16px;
   --tp-screen: 256px;
   --tp-cols: 4;
@@ -2317,7 +2255,7 @@ body:has(.capture-viewer[open]) {
 }
 
 #main .tp-brush-group--fold figure {
-  --brush-box: calc(var(--tp-tile) * 1.2);
+  --brush-box: var(--tp-tile);
 }
 
 #main .tp-brush-items img {
@@ -2350,9 +2288,9 @@ body:has(.capture-viewer[open]) {
 /* The hearts are 32 px canvases shown at a whole multiple of their size,
    nearest neighbour, so every pixel stays square. */
 #main .tp-brush-group--pixel img {
-  width: 160px;
+  width: var(--tp-pixel);
   max-width: none;
-  height: 160px;
+  height: var(--tp-pixel);
   image-rendering: pixelated;
 }
 /* Colour mixing: the three mixing modes side by side, drawn with the same
@@ -2392,6 +2330,11 @@ body:has(.capture-viewer[open]) {
   image-rendering: crisp-edges;
   image-rendering: pixelated;
 }
+#main .tp-filter-grid:not(.tp-dots-grid):not(.tp-dither-grid) img.is-pixel {
+  width: var(--tp-pixel);
+  height: var(--tp-pixel);
+  margin-inline: auto;
+}
 /* Where the dots are the point (dot counts, dithering), each picture is
    enlarged by a whole number so every dot is the same size: the column is
    a container and the picture takes the largest step that fits. */
@@ -2402,20 +2345,9 @@ body:has(.capture-viewer[open]) {
 #main .tp-pixel-grid figure {
   justify-items: center;
 }
-@container (min-width: 96px) {
-  #main .tp-filter-grid.tp-dots-grid img {
-    width: 96px;
-  }
-}
-@container (min-width: 144px) {
-  #main .tp-filter-grid.tp-dots-grid img {
-    width: 144px;
-  }
-}
-@container (min-width: 192px) {
-  #main .tp-filter-grid.tp-dots-grid img {
-    width: 192px;
-  }
+#main .tp-filter-grid.tp-dots-grid img {
+  width: var(--tp-pixel);
+  height: var(--tp-pixel);
 }
 @container (min-width: 160px) {
   #main .tp-filter-grid.tp-dither-grid img {
@@ -2531,7 +2463,7 @@ body:has(.capture-viewer[open]) {
   --tp-cols: 5;
 }
 /* Home screen widgets: the pictures the app makes, at their own size
-   (150 px flat tiles with a 10 px transparent margin), grouped by how the colour is
+   (150 px tiles with a 10 px shadow margin), grouped by how the colour is
    chosen. The sheet is as wide as the pictures. */
 #main .tp-widget-sheet {
   display: flex;
@@ -3465,8 +3397,7 @@ body:has(.capture-viewer[open]) {
 /* Ten 48x48 pixel-tone samples fill the available row: five columns
    on desktop, four on tablets and two on phones. */
 #main .tp-pixel-tone-grid {
-  width: 100%;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(5, var(--tp-pixel));
   align-items: start;
 }
 #main .tp-pixel-tone-grid > li,
@@ -3488,14 +3419,22 @@ body:has(.capture-viewer[open]) {
   border-radius: var(--radius-sheet);
   background: var(--sheet);
 }
+@media (max-width: 1100px) {
+  #main .tp-unique {
+    --tp-pixel: 144px;
+  }
+  #main .tp-pixel-tone-grid {
+    grid-template-columns: repeat(5, var(--tp-pixel));
+  }
+}
 @media (max-width: 880px) {
   #main .tp-pixel-tone-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(4, var(--tp-pixel));
   }
 }
 @media (max-width: 599px) {
   #main .tp-pixel-tone-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(2, var(--tp-pixel));
   }
 }
 #main .tp-effect-demo-grid {
@@ -3598,7 +3537,7 @@ body:has(.capture-viewer[open]) {
    group. Keep them side by side on wider screens, and stack on phones. */
 #main .tp-dot-options {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   align-items: start;
   gap: clamp(24px, 3vw, 40px);
   margin-top: clamp(24px, 3vw, 36px);
@@ -3610,19 +3549,24 @@ body:has(.capture-viewer[open]) {
   margin-top: 0;
 }
 #main .tp-dot-option .tp-dots-grid {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(3, var(--tp-pixel));
+}
+@media (max-width: 599px) {
+  #main .tp-dot-option .tp-dots-grid {
+    grid-template-columns: repeat(2, var(--tp-pixel));
+  }
 }
 #main .tp-palette-demo--pixel {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: var(--tp-pixel) minmax(0, 320px);
   align-items: start;
   gap: clamp(12px, 2vw, 22px);
   max-width: none;
 }
 #main .tp-palette-demo--pixel .tp-palette-preview img {
   aspect-ratio: 1;
-  width: 100%;
-  max-width: 192px;
-  margin-inline: auto;
+  width: var(--tp-pixel);
+  height: var(--tp-pixel);
+  max-width: none;
   object-fit: contain;
   image-rendering: pixelated;
 }
@@ -3635,7 +3579,7 @@ body:has(.capture-viewer[open]) {
     gap: 32px;
   }
   #main .tp-palette-demo--pixel {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-columns: var(--tp-pixel) minmax(0, 1fr);
     max-width: 480px;
   }
   #main .tp-palette-demo--pixel .tp-color-swatches {
@@ -3647,441 +3591,9 @@ body:has(.capture-viewer[open]) {
     grid-template-columns: minmax(0, 1fr);
   }
   #main .tp-palette-demo--pixel .tp-palette-preview img {
-    max-width: 180px;
+    max-width: none;
   }
   #main .tp-palette-demo--pixel .tp-color-swatches {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-/* ---- 2026-12-13 design audit: app-screen gallery ---- */
-/* The gallery card held the two device labels in the same nowrap flex row
-   as the captures. The labels cannot shrink, so the captures did: at
-   1440px the phone shot rendered 29x52px and the PC shot 70x44px inside
-   a ~380px card, leaving the card mostly empty. A two-column grid puts
-   each label under its own capture, so the captures take the full card
-   width at the intended 26:62 ratio. */
-#main #nr-gallery .nr-gallery-visual .nr-duo {
-  display: grid !important;
-  grid-template-columns: minmax(0, 26fr) minmax(0, 62fr);
-  grid-template-rows: auto auto;
-  column-gap: 14px !important;
-  row-gap: 8px !important;
-  align-items: end !important;
-}
-#main #nr-gallery .nr-gallery-visual .nr-duo > .nr-shot:not(.nr-shot--pc) {
-  grid-column: 1;
-  grid-row: 1;
-  width: 100% !important;
-  max-width: 110px;
-  justify-self: center;
-}
-#main #nr-gallery .nr-gallery-visual .nr-duo > .nr-shot--pc {
-  grid-column: 2;
-  grid-row: 1;
-  width: 100% !important;
-  max-width: 260px;
-  justify-self: center;
-}
-#main #nr-gallery .nr-gallery-visual .nr-duo > .nr-device-label {
-  grid-row: 2;
-  text-align: center;
-  font-size: 0.72rem;
-}
-#main #nr-gallery .nr-gallery-visual .nr-duo > .nr-device-label--sp {
-  grid-column: 1;
-}
-#main #nr-gallery .nr-gallery-visual .nr-duo > .nr-device-label--pc {
-  grid-column: 2;
-}
-
-/* 2026-12-13 design audit: the dot-picture palette hex codes were the
-   smallest text on the site (11.5px). 12.5px keeps them quiet but legible. */
-#main .tp-color-swatches code {
-  font-size: 0.78rem;
-}
-
-/* ---- 2026-12-15 cinematic polish (reference techniques, original expression) ----
-   Larger hero visual, quiet particle paper, curved light/dark boundaries,
-   hover zoom on captures. Transform/opacity only; reduced-motion stops all. */
-#main .nr-hero {
-  overflow: clip;
-  isolation: isolate;
-}
-#main .nr-hero::before {
-  content: "";
-  position: absolute;
-  inset: -12% -6%;
-  z-index: -1;
-  pointer-events: none;
-  background:
-    radial-gradient(circle, rgba(255, 92, 122, 0.2) 0 2px, transparent 2.5px) 0
-      0 / 118px 118px,
-    radial-gradient(circle, rgba(40, 36, 44, 0.13) 0 1.5px, transparent 2px)
-      59px 71px / 164px 164px,
-    radial-gradient(
-      58% 52% at 82% 34%,
-      rgba(255, 92, 122, 0.13),
-      transparent 70%
-    ),
-    radial-gradient(
-      44% 40% at 8% 12%,
-      rgba(255, 216, 63, 0.12),
-      transparent 70%
-    );
-  animation: nr-particle-drift 26s ease-in-out infinite alternate;
-}
-@keyframes nr-particle-drift {
-  from {
-    transform: translate3d(0, 0, 0);
-  }
-  to {
-    transform: translate3d(-22px, 16px, 0);
-  }
-}
-@media (min-width: 901px) {
-  #main .nr-hero {
-    padding-top: clamp(40px, 5vw, 72px);
-  }
-  #main .nr-hero-brand-logo {
-    width: clamp(280px, 27vw, 400px);
-  }
-  #main .nr-hero-strap {
-    font-size: clamp(1.9rem, 1.15rem + 1.9vw, 2.9rem);
-  }
-  #main .nr-shot.nr-hero-phone {
-    width: clamp(220px, calc(19vw - 16px), 272px);
-  }
-  #main .nr-hero-phones {
-    --nr-side-shift: clamp(140px, calc(11.5vw - 6px), 178px);
-  }
-}
-/* Hero entrance: copy then phones, soft 700ms stagger. */
-@keyframes nr-hero-rise {
-  from {
-    opacity: 0;
-    transform: translateY(26px);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
-}
-#main .nr-hero-copy > * {
-  animation: nr-hero-rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
-}
-#main .nr-hero-copy > *:nth-child(2) {
-  animation-delay: 0.07s;
-}
-#main .nr-hero-copy > *:nth-child(3) {
-  animation-delay: 0.14s;
-}
-#main .nr-hero-copy > *:nth-child(4) {
-  animation-delay: 0.21s;
-}
-#main .nr-hero-copy > *:nth-child(5) {
-  animation-delay: 0.28s;
-}
-#main .nr-hero-copy > *:nth-child(n + 6) {
-  animation-delay: 0.35s;
-}
-#main .nr-hero-showcase {
-  animation: nr-hero-rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.18s both;
-}
-/* Curved boundaries where light and dark sections meet. */
-#main .nr-workspace,
-#main .nr-plaza,
-#main .nr-pricing {
-  border-top-left-radius: 50% 30px;
-  border-top-right-radius: 50% 30px;
-}
-#main .nr-workspace {
-  border-bottom-left-radius: 50% 30px;
-  border-bottom-right-radius: 50% 30px;
-}
-/* Capture hover zoom (the lightbox itself already offers counter/arrows/ESC
-   and a second native-size zoom stage). */
-@media (hover: hover) and (pointer: fine) {
-  #main .nr-gallery-visual .nr-shot img,
-  #main .nr-story-media .nr-shot img {
-    transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
-  }
-  #main .nr-gallery-item:hover .nr-gallery-visual .nr-shot img,
-  #main .nr-story-card:hover .nr-story-media .nr-shot img {
-    transform: scale(1.045);
-  }
-  #main .nr-hero-phone {
-    transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
-  }
-  #main .nr-hero-phones:hover .nr-hero-phone--left {
-    transform: translateX(calc(-1 * var(--nr-side-shift, 140px)))
-      translateY(10px) rotate(-9deg) scale(0.88);
-  }
-  #main .nr-hero-phones:hover .nr-hero-phone--right {
-    transform: translateX(var(--nr-side-shift, 140px)) translateY(10px)
-      rotate(9deg) scale(0.88);
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  #main .nr-hero::before,
-  #main .nr-hero-copy > *,
-  #main .nr-hero-showcase {
-    animation: none;
-  }
-  #main .nr-gallery-visual .nr-shot img,
-  #main .nr-story-media .nr-shot img,
-  #main .nr-hero-phone {
-    transition: none;
-  }
-}
-
-/* ---- 2026-12-15 SP finish: compact hero, 2-column captures, centre PLAY ----
-   The phone hero leads at 7-8 tenths of the first screen with the three
-   main routes under it; captures become a 2-column grid with a zoom badge;
-   effect videos get a large centre PLAY that hides while playing. */
-@media (max-width: 760px) {
-  #main .nr-hero {
-    min-height: calc(86svh - var(--header-height, 72px));
-    padding: 16px 0 26px;
-  }
-  #main .nr-hero-copy {
-    display: contents;
-  }
-  #main .nr-hero-copy > *,
-  #main .nr-hero-showcase {
-    width: calc(100% - 36px);
-    margin-inline: auto;
-  }
-  #main .nr-hero-wordmark {
-    order: 1;
-  }
-  #main .nr-hero-brand-logo {
-    width: min(58vw, 224px);
-  }
-  #main .nr-hero-concept {
-    order: 2;
-    margin-top: 6px;
-    font-size: 0.9375rem;
-  }
-  #main .nr-hero-strap {
-    order: 3;
-    margin-top: 8px;
-    font-size: clamp(1.4rem, 6.2vw, 1.75rem);
-    line-height: 1.42;
-  }
-  #main .nr-hero-showcase {
-    order: 4;
-    margin-top: 16px;
-    margin-bottom: 0;
-  }
-  #main .nr-shot.nr-hero-phone {
-    width: min(44vw, 172px);
-  }
-  /* Side screens peek out tilted, so the visual fills the width. */
-  #main .nr-hero-phone--side {
-    display: block;
-    box-shadow: 0 0 0 9px var(--ink);
-  }
-  #main .nr-hero-phone--left {
-    transform: translateX(-92px) translateY(16px) rotate(-8deg) scale(0.82);
-  }
-  #main .nr-hero-phone--right {
-    transform: translateX(92px) translateY(16px) rotate(8deg) scale(0.82);
-  }
-  #main .nr-hero-phones > .nr-hero-phone:not(.nr-hero-phone--side) {
-    position: relative;
-    z-index: 1;
-  }
-  #main .nr-hero-caption {
-    display: none;
-  }
-  #main .nr-hero-name,
-  #main .nr-hero-lead,
-  #main .nr-hero .nr-store-notice,
-  #main .nr-hero .nr-play-trademark {
-    display: none;
-  }
-  /* The three main routes: Play badge across the top, features and screens
-     as a matched pair under it. Nothing else competes in the first screen. */
-  #main .nr-hero .nr-store-row {
-    order: 5;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-    margin-top: 18px;
-  }
-  #main .nr-hero .nr-store-row::after {
-    display: none;
-  }
-  #main .nr-hero .nr-play-badge-link {
-    grid-column: 1 / -1;
-    justify-self: center;
-  }
-  #main .nr-hero .nr-play-badge-text {
-    display: flex;
-    width: 100%;
-    min-height: 54px;
-    aspect-ratio: auto;
-    align-items: center;
-    justify-content: center;
-    padding: 10px 16px;
-    text-align: center;
-  }
-  #main .nr-hero .nr-play-badge {
-    width: auto;
-    height: 54px;
-  }
-  #main .nr-hero-feature-link {
-    width: auto;
-    min-height: 52px;
-    aspect-ratio: auto;
-    padding: 8px 10px;
-    border-radius: 14px;
-    font-size: 1rem;
-  }
-  #main .nr-hero-screens-link {
-    justify-content: center;
-    min-height: 52px;
-    padding: 8px 10px;
-    border: 1.5px solid var(--pencil);
-    border-radius: 14px;
-    font-size: 1rem;
-    text-decoration: none;
-    text-align: center;
-  }
-  /* Short entrance only: the first screen is usable at once, no long loading. */
-  #main .nr-hero-copy > *,
-  #main .nr-hero-showcase {
-    animation-duration: 0.55s;
-  }
-  #main .nr-hero-copy > *:nth-child(n + 2) {
-    animation-delay: 0.05s;
-  }
-  #main .nr-hero-showcase {
-    animation-delay: 0.1s;
-  }
-
-  /* Captures: 2 columns, phone screen large, zoom badge bottom-right. */
-  #main #nr-gallery .nr-gallery-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    grid-auto-flow: row;
-    grid-auto-columns: auto;
-    gap: 12px !important;
-    overflow: visible;
-    scroll-snap-type: none;
-    padding-bottom: 0;
-  }
-  #main #nr-gallery .nr-gallery-visual {
-    padding: 12px 10px !important;
-  }
-  #main #nr-gallery .nr-gallery-visual .nr-duo {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr);
-    justify-items: center;
-  }
-  #main #nr-gallery .nr-gallery-visual .nr-duo > .nr-shot:not(.nr-shot--pc) {
-    grid-column: 1;
-    grid-row: 1;
-    width: 100% !important;
-    max-width: 118px;
-  }
-  #main #nr-gallery .nr-gallery-visual .nr-duo > .nr-shot--pc,
-  #main #nr-gallery .nr-gallery-visual .nr-duo > .nr-device-label {
-    display: none !important;
-  }
-  #main #nr-gallery .nr-gallery-meta {
-    padding: 10px 12px !important;
-  }
-  #main #nr-gallery .nr-gallery-meta h3 {
-    font-size: 0.9375rem;
-  }
-  #main .nr-gallery-visual::after {
-    content: "";
-    position: absolute;
-    right: 10px;
-    bottom: 10px;
-    z-index: 2;
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
-    pointer-events: none;
-    background:
-      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b8264a' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6'/%3E%3C/svg%3E")
-        center / 19px 19px no-repeat,
-      #fff;
-    box-shadow: 0 4px 14px rgba(40, 36, 44, 0.22);
-  }
-
-  /* Effect videos: one large thumbnail per row, centre PLAY overlay. */
-  #main .tp-effect-demo-grid {
-    gap: 22px;
-  }
-  #main .tp-effect-demo-grid figure {
-    position: relative;
-  }
-  #main .tp-effect-demo-grid figure::before {
-    content: "";
-    grid-row: 1;
-    grid-column: 1;
-    z-index: 2;
-    justify-self: center;
-    align-self: center;
-    width: 68px;
-    height: 68px;
-    border-radius: 50%;
-    pointer-events: none;
-    background: rgba(255, 92, 122, 0.94);
-    box-shadow: 0 10px 26px rgba(40, 36, 44, 0.35);
-    transition:
-      opacity 0.25s ease-out,
-      transform 0.25s ease-out;
-  }
-  #main .tp-effect-demo-grid figure::after {
-    content: "";
-    grid-row: 1;
-    grid-column: 1;
-    z-index: 3;
-    justify-self: center;
-    align-self: center;
-    pointer-events: none;
-    width: 20px;
-    height: 24px;
-    margin-left: 5px;
-    background: #fff;
-    clip-path: polygon(0 0, 100% 50%, 0 100%);
-    transition: opacity 0.25s ease-out;
-  }
-  #main .tp-effect-demo-grid figure.is-playing::before,
-  #main .tp-effect-demo-grid figure.is-playing::after {
-    opacity: 0;
-    transform: scale(0.85);
-  }
-}
-
-/* Soft fade-in as each section enters, where scroll-driven animation is
-   supported; elsewhere sections simply appear (never left blank). */
-@supports (animation-timeline: view()) {
-  @media (max-width: 760px) and (prefers-reduced-motion: no-preference) {
-    #main > section:not(.nr-hero) {
-      animation: nr-sp-fade linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 45%;
-    }
-  }
-}
-@keyframes nr-sp-fade {
-  from {
-    opacity: 0.25;
-    transform: translateY(26px);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  #main .tp-effect-demo-grid figure::before,
-  #main .tp-effect-demo-grid figure::after {
-    transition: none;
   }
 }

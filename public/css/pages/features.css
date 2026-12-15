@@ -1695,7 +1695,7 @@ html
    were about half a tile). */
 .tp-monitor-controls {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, max-content));
+  grid-template-columns: minmax(0, max-content);
   gap: 30px clamp(24px, 3vw, 40px);
   margin-top: 22px;
 }
