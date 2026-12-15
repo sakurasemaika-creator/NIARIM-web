@@ -1336,3 +1336,11 @@ html:lang(ja)
     width: 100%;
   }
 }
+
+@media (max-width: 599px) {
+  /* Same shrink as the phone/PC pairs, so the auto-fill before/after
+     captures do not stay at the desktop height on phones. */
+  #main .help-feature-intro {
+    --help-shot-h: 158px;
+  }
+}

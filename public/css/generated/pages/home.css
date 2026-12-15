@@ -1020,7 +1020,7 @@ rgba(245, 225, 229, 0.32)
 }
 html body.nr-site .nr-plaza-capture {
 margin: 0;
-width: min(100%, 304px);
+width: min(100%, 270px);
 text-align: center;
 }
 html body.nr-site .nr-plaza-capture-device {
@@ -2008,10 +2008,10 @@ justify-items: center;
 .tp-tones
 > .tp-tone-grid:not(.tp-pixel-tone-grid):not(.tp-dither-grid)
 img {
-width: auto;
-max-width: 100%;
-height: auto;
-max-height: calc(var(--tp-tile) * 464 / 346 + 2px);
+box-sizing: border-box;
+width: 100%;
+height: calc(var(--tp-tile) * 464 / 346 + 2px);
+object-fit: contain;
 align-self: center;
 }
 #main .tp-brush-items figure {
