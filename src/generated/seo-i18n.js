@@ -22,7 +22,7 @@ export const SEO_I18N = {
       "NIARIMに関するよくある質問と回答をまとめています。",
     "meta.features.title": "NIARIMのおすすめ機能 | NIARIM",
     "meta.features.description":
-      "カスタムブラシ、自動線画、墨溜まり、混色、自動塗りなど、NIARIMのおすすめ機能を実際の画面と描画結果で紹介します。",
+      "カスタムブラシ、自動線画、墨溜まり、混色、自動塗りなど、NIARIMのおすすめ機能を実際の画面と描いた絵で紹介します。",
     "meta.font-licenses.title": "フォントライセンス | NIARIM",
     "meta.font-licenses.description":
       "NIARIM公式サイトで配信するフォントの権利表示とSIL Open Font License 1.1の全文。",
@@ -68,7 +68,7 @@ export const SEO_I18N = {
       "Frequently asked questions and answers about NIARIM.",
     "meta.features.title": "NIARIM Featured Tools | NIARIM",
     "meta.features.description":
-      "Explore NIARIM’s featured tools with real app screens and drawing results, including custom brushes, automatic line art, ink pooling, color mixing and auto fill.",
+      "Explore NIARIM’s featured tools with real app screens and pictures drawn in the app, including custom brushes, automatic line art, ink pooling, color mixing and auto fill.",
     "meta.font-licenses.title": "Font licenses | NIARIM",
     "meta.font-licenses.description":
       "Copyright notices for the fonts distributed on the NIARIM website and the full SIL Open Font License 1.1.",
@@ -1514,7 +1514,7 @@ export const PAGE_TRANSLATIONS = {
         "専門的な知識や特別な道具は必要ありません。スマートフォン一つあれば、描くことから書き出しまで、ひととおりの作業ができます。",
       "about.philosophy.item2.title": "アプリの軽量化への取り組み",
       "about.philosophy.item2.body":
-        "アニメーション制作はフレーム数やレイヤー数が増えるほどデータが重くなりがちです。NIARIMでは、共通レイヤーやキャッシュ管理、容量削減機能に加え、パフォーマンス設定で画質プリセットや各項目を端末に合わせて調整できるようにするなど、端末への負荷を抑えるための工夫を重ねて開発しています。特別な機材がなくても、本格的な制作を始められます。",
+        "アニメーション制作はフレーム数やレイヤー数が増えるほどデータが重くなりがちです。NIARIMでは、共通レイヤーや、作品の容量を抑える工夫に加え、パフォーマンス設定で画質プリセットや各項目を端末に合わせて調整できるようにするなど、端末への負荷を抑えるための工夫を重ねて開発しています。特別な機材がなくても、本格的な制作を始められます。",
       "about.philosophy.item3.title": "作品づくりに必要な編集機能",
       "about.philosophy.item3.body":
         "手軽さを大切にしながらも、レイヤーやブラシ、仕上げのフィルターまで、こだわって作り込みたい人の要望にも応えられる自由度を用意しています。",
@@ -1529,7 +1529,7 @@ export const PAGE_TRANSLATIONS = {
         "Galaxy端末のDeXモードでのデスクトップ的な操作や、Sペンでの筆圧・傾き検知に対応しています。",
       "about.unique.title": "NIARIMでできること",
       "about.unique.pointer":
-        "主な機能は、機能ページで実際の画面と描いた結果を見せながら紹介しています。使い方は使い方ガイドで確認できます。",
+        "主な機能は、機能ページで実際の画面と描いた絵を見せながら紹介しています。使い方は使い方ガイドで確認できます。",
       "about.unique.linkHome": "おすすめ機能を見る",
       "about.cta.link": "使い方ガイドを見る",
       "about.aiStance.title": "生成AIについて",
@@ -1593,7 +1593,7 @@ export const PAGE_TRANSLATIONS = {
         "No specialized knowledge or special tools required. With just a smartphone you can go from drawing to export.",
       "about.philosophy.item2.title": "Working to keep the app lightweight",
       "about.philosophy.item2.body":
-        "Animation work tends to get heavier as frame and layer counts grow. Alongside common layers, cache management, and storage-reduction tools, we’ve also added performance settings that let you choose a quality preset — or tune individual settings — to match your device, all as part of easing the load it carries. You don’t need any special equipment to start creating seriously.",
+        "Animation work tends to get heavier as frame and layer counts grow. Alongside common layers and ways to keep projects smaller, we’ve also added performance settings that let you choose a quality preset — or tune individual settings — to match your device, all as part of easing the load it carries. You don’t need any special equipment to start creating seriously.",
       "about.philosophy.item3.title": "The editing tools your work needs",
       "about.philosophy.item3.body":
         "While keeping things approachable, we also provide the depth — layers, brushes, finishing filters — for those who want to dig in and craft their work in detail.",
@@ -1608,7 +1608,7 @@ export const PAGE_TRANSLATIONS = {
         "Supports desktop-like operation via Galaxy DeX mode, plus pressure and tilt detection with the S Pen.",
       "about.unique.title": "What you can do in NIARIM",
       "about.unique.pointer":
-        "The Features page highlights NIARIM’s recommended tools with real app screens and drawing results. For instructions, see the Help Guide.",
+        "The Features page highlights NIARIM’s recommended tools with real app screens and pictures drawn in the app. For instructions, see the Help Guide.",
       "about.unique.linkHome": "See the featured tools",
       "about.cta.link": "View the guide",
       "about.aiStance.title": "About generative AI",
@@ -1673,7 +1673,7 @@ export const PAGE_TRANSLATIONS = {
         "不需要专业知识或特殊工具。只要一部智能手机，从画画到导出，每一步都能完成。",
       "about.philosophy.item2.title": "致力于让应用更轻量",
       "about.philosophy.item2.body":
-        "随着帧数和图层数量的增加，动画制作容易让数据变得沉重。除了公共图层、缓存管理、释放空间等功能外，NIARIM 还提供性能设置，可以选择画质预设，或按需单独调整各项设置以适配你的设备，努力减轻对设备的负担。不需要特殊设备，也能开始真正的创作。",
+        "随着帧数和图层数量的增加，动画制作容易让数据变得沉重。除了公共图层和减小作品体积的办法外，NIARIM 还提供性能设置，可以选择画质预设，或按需单独调整各项设置以适配你的设备，努力减轻对设备的负担。不需要特殊设备，也能开始真正的创作。",
       "about.philosophy.item3.title": "创作所需的编辑功能",
       "about.philosophy.item3.body":
         "在保持易用性的同时，也为想要深入打磨作品的用户准备了图层、画笔、后期滤镜等丰富的自由度。",
@@ -1752,7 +1752,7 @@ export const PAGE_TRANSLATIONS = {
         "不需要專業知識或特殊工具。只要一支智慧型手機，從畫畫到匯出，每一步都能完成。",
       "about.philosophy.item2.title": "致力於讓應用程式更輕量",
       "about.philosophy.item2.body":
-        "隨著影格數和圖層數量的增加，動畫製作容易讓資料變得沉重。除了共用圖層、快取管理、釋放空間等功能外，NIARIM 還提供效能設定，可以選擇畫質預設集，或依需求單獨調整各項設定以配合你的裝置，努力減輕對裝置的負擔。不需要特殊設備，也能開始真正的創作。",
+        "隨著影格數和圖層數量的增加，動畫製作容易讓資料變得沉重。除了共用圖層和減小作品體積的辦法外，NIARIM 還提供效能設定，可以選擇畫質預設集，或依需求單獨調整各項設定以配合你的裝置，努力減輕對裝置的負擔。不需要特殊設備，也能開始真正的創作。",
       "about.philosophy.item3.title": "創作所需的編輯功能",
       "about.philosophy.item3.body":
         "在保持易用性的同時，也為想要深入琢磨作品的使用者準備了圖層、畫筆、後製濾鏡等豐富的自由度。",
@@ -1832,7 +1832,7 @@ export const PAGE_TRANSLATIONS = {
         "전문적인 지식이나 특별한 도구는 필요 없습니다. 스마트폰 하나면 그리기부터 내보내기까지 모두 할 수 있습니다.",
       "about.philosophy.item2.title": "앱 경량화를 위한 노력",
       "about.philosophy.item2.body":
-        "프레임 수와 레이어 수가 늘어날수록 애니메이션 제작은 데이터가 무거워지기 쉽습니다. NIARIM은 공통 레이어, 캐시 관리, 용량 확보 기능뿐 아니라, 성능 설정에서 화질 프리셋을 고르거나 각 항목을 기기에 맞게 개별 조정할 수 있도록 마련해 기기에 걸리는 부담을 줄이기 위해 노력하며 개발하고 있습니다. 특별한 장비가 없어도 본격적인 제작을 시작할 수 있습니다.",
+        "프레임 수와 레이어 수가 늘어날수록 애니메이션 제작은 데이터가 무거워지기 쉽습니다. NIARIM은 공통 레이어와 작품 용량을 줄이는 방법뿐 아니라, 성능 설정에서 화질 프리셋을 고르거나 각 항목을 기기에 맞게 개별 조정할 수 있도록 마련해 기기에 걸리는 부담을 줄이기 위해 노력하며 개발하고 있습니다. 특별한 장비가 없어도 본격적인 제작을 시작할 수 있습니다.",
       "about.philosophy.item3.title": "작품 제작에 필요한 편집 기능",
       "about.philosophy.item3.body":
         "손쉬움을 소중히 하면서도, 레이어와 브러시, 마무리 필터까지 세밀하게 다듬고 싶은 사용자의 요구에도 응할 수 있는 자유도를 갖추고 있습니다.",
@@ -1913,7 +1913,7 @@ export const PAGE_TRANSLATIONS = {
       "about.philosophy.item2.title":
         "Des efforts pour garder l’application légère",
       "about.philosophy.item2.body":
-        "La création d’animation a tendance à alourdir les données à mesure que le nombre d’images et de calques augmente. En plus des calques communs, de la gestion du cache et des outils de libération d’espace, nous avons aussi ajouté des réglages de performance qui permettent de choisir un préréglage de qualité — ou d’ajuster chaque paramètre individuellement — selon votre appareil, pour alléger la charge qu’il supporte. Pas besoin d’équipement particulier pour vous lancer sérieusement.",
+        "La création d’animation a tendance à alourdir les données à mesure que le nombre d’images et de calques augmente. En plus des calques communs et des moyens de garder les projets légers, nous avons aussi ajouté des réglages de performance qui permettent de choisir un préréglage de qualité — ou d’ajuster chaque paramètre individuellement — selon votre appareil, pour alléger la charge qu’il supporte. Pas besoin d’équipement particulier pour vous lancer sérieusement.",
       "about.philosophy.item3.title":
         "Les outils d’édition nécessaires pour créer",
       "about.philosophy.item3.body":
@@ -1996,7 +1996,7 @@ export const PAGE_TRANSLATIONS = {
         "No hace falta conocimiento ni herramientas especializadas. Con solo un smartphone puedes ir del dibujo a la exportación.",
       "about.philosophy.item2.title": "Trabajando para mantener la app ligera",
       "about.philosophy.item2.body":
-        "Crear animación tiende a generar más datos a medida que aumentan los fotogramas y las capas. Además de las capas comunes, la gestión de caché y las herramientas para liberar espacio, también hemos añadido ajustes de rendimiento que te permiten elegir un preajuste de calidad, o ajustar cada opción individualmente, según tu dispositivo, para aliviar la carga que soporta. No necesitas equipo especial para empezar a crear en serio.",
+        "Crear animación tiende a generar más datos a medida que aumentan los fotogramas y las capas. Además de las capas comunes y las formas de mantener los proyectos ligeros, también hemos añadido ajustes de rendimiento que te permiten elegir un preajuste de calidad, o ajustar cada opción individualmente, según tu dispositivo, para aliviar la carga que soporta. No necesitas equipo especial para empezar a crear en serio.",
       "about.philosophy.item3.title":
         "Las herramientas de edición que tu obra necesita",
       "about.philosophy.item3.body":
@@ -4554,7 +4554,7 @@ export const PAGE_TRANSLATIONS = {
     ja: {
       "meta.features.title": "NIARIMのおすすめ機能 | NIARIM",
       "meta.features.description":
-        "カスタムブラシ、自動線画、墨溜まり、混色、自動塗りなど、NIARIMのおすすめ機能を実際の画面と描画結果で紹介します。",
+        "カスタムブラシ、自動線画、墨溜まり、混色、自動塗りなど、NIARIMのおすすめ機能を実際の画面と描いた絵で紹介します。",
       "a11y.skipToMain": "本文へスキップ",
       "nav.features": "機能紹介",
       "nav.community": "作品広場",
@@ -4563,8 +4563,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "サポート",
       "nav.download": "ダウンロード",
       "top.unique.title": "NIARIMのおすすめ機能",
-      "top.unique.lead":
-        "下の例では、アプリの実際の画面・描画結果を紹介します。",
+      "top.unique.lead": "NIARIMで実際に描いた絵と、アプリの画面を紹介します。",
       "top.unique.brush.title": "ブラシカスタム",
       "top.unique.lineart.title": "自動線画",
       "top.unique.ink.title": "墨溜まり",
@@ -4693,10 +4692,11 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.bgblend.before": "重ねただけ",
       "top.unique.bgblend.after": "背景馴染ませ",
       "top.unique.effectFilters.body":
-        "動画はNIARIM本体のFilterEngineで元の風景画像に演出フィルターを適用し、生成した連続フレームをつないだものです。自動再生はせず、各動画の再生ボタンから確認できます。",
+        "下の動画は、風景の絵に演出フィルターをかけた例です。再生ボタンを押すと、雨や雪、花びらなどの動きを確認できます。動画は自動では再生されません。",
       "top.unique.effectFilters.colorAdjustmentBody":
         "演出フィルターには「色調調整」（彩度・明度・コントラスト）、「トーンカーブ」、「レベル補正」もあります。画面全体の色や明暗を、フレーム範囲を指定して調整できます。",
-      "top.unique.effectFilters.customScatterBody": "「カスタム散らし」では、好きな画像を選んで、雪や花びらのように画面へ散らせます。密度・速さ・向き・大きさ・回転・明滅・ゆらぎ・重力・風・色の変化などを細かく決められ、各項目はオン・オフしても値が残ります。移動をオフにすれば、その場でゆらぎや明滅だけもできます。名前を付けて保存すると演出フィルターの一覧に並び、共有カードで渡すこともできます。",
+      "top.unique.effectFilters.customScatterBody":
+        "「カスタム散らし」では、好きな画像を選んで、雪や花びらのように画面へ散らせます。密度・速さ・向き・大きさ・回転・明滅・ゆらぎ・重力・風・色の変化などを細かく決められ、各項目はオン・オフしても値が残ります。移動をオフにすれば、その場でゆらぎや明滅だけもできます。名前を付けて保存すると演出フィルターの一覧に並び、共有カードで渡すこともできます。",
       "top.unique.effectFilters.fade": "フェードイン・フェードアウト",
       "top.unique.effectFilters.fadeBody":
         "開始・終了フレームを指定し、指定色から画面へ、または画面から指定色へ徐々に切り替えます。フェードインとフェードアウトを別々に選べます。",
@@ -4860,7 +4860,7 @@ export const PAGE_TRANSLATIONS = {
     en: {
       "meta.features.title": "NIARIM Featured Tools | NIARIM",
       "meta.features.description":
-        "Explore NIARIM’s featured tools with real app screens and drawing results, including custom brushes, automatic line art, ink pooling, color mixing and auto fill.",
+        "Explore NIARIM’s featured tools with real app screens and pictures drawn in the app, including custom brushes, automatic line art, ink pooling, color mixing and auto fill.",
       "a11y.skipToMain": "Skip to main content",
       "nav.features": "Features",
       "nav.community": "Work Plaza",
@@ -4870,7 +4870,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.download": "Download",
       "top.unique.title": "Featured tools in NIARIM",
       "top.unique.lead":
-        "The examples below show actual app screens and drawing results.",
+        "See pictures actually drawn in NIARIM, along with the app screens.",
       "top.unique.brush.title": "Brush customization",
       "top.unique.lineart.title": "Auto line art",
       "top.unique.ink.title": "Ink Pooling",
@@ -4999,10 +4999,11 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.bgblend.before": "Simply placed on top",
       "top.unique.bgblend.after": "Background Blend",
       "top.unique.effectFilters.body":
-        "Each video was generated by applying NIARIM’s FilterEngine to the original landscape artwork and joining the consecutive frames. Videos do not autoplay; use the playback controls to view them.",
+        "The videos below show effect filters applied to a landscape picture. Press play to see movements such as rain, snow and falling petals. Videos do not play automatically.",
       "top.unique.effectFilters.colorAdjustmentBody":
         "Effect filters also include Color adjustment (saturation, brightness and contrast), Tone curve, and Levels. They adjust the overall colour and tonal range of the composited frames within the selected frame range.",
-      "top.unique.effectFilters.customScatterBody": "With Custom scatter, pick any image and scatter it across the screen like snow or petals. Fine-tune density, speed, direction, size, rotation, flicker, sway, gravity, wind and colour change; each setting can be switched on or off without losing its value. Turn movement off to keep only the sway and flicker in place. Save it with a name to add it to the effect filter list, or pass it on with a share card.",
+      "top.unique.effectFilters.customScatterBody":
+        "With Custom scatter, pick any image and scatter it across the screen like snow or petals. Fine-tune density, speed, direction, size, rotation, flicker, sway, gravity, wind and colour change; each setting can be switched on or off without losing its value. Turn movement off to keep only the sway and flicker in place. Save it with a name to add it to the effect filter list, or pass it on with a share card.",
       "top.unique.effectFilters.fade": "Fade in / Fade out",
       "top.unique.effectFilters.fadeBody":
         "Set a frame range and gradually blend from the selected colour into the image, or from the image into the selected colour. Fade in and fade out are separate effects.",
@@ -5181,7 +5182,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "支持",
       "nav.download": "下载",
       "top.unique.title": "NIARIM 的推荐功能",
-      "top.unique.lead": "以下示例展示应用的实际界面和绘制结果。",
+      "top.unique.lead": "以下示例展示在 NIARIM 中实际绘制的图画和应用界面。",
       "top.unique.brush.title": "笔刷自定义",
       "top.unique.lineart.title": "自动线稿",
       "top.unique.ink.title": "积墨",
@@ -5306,10 +5307,11 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.bgblend.before": "仅叠加",
       "top.unique.bgblend.after": "背景融入",
       "top.unique.effectFilters.body":
-        "下方视频是使用NIARIM应用的FilterEngine为原始风景插画应用演出滤镜后，将连续帧合成而成。视频不会自动播放，请使用播放控件查看。",
+        "下方视频是将演出滤镜应用于风景图画的示例。按播放按钮可以查看雨、雪、花瓣等动态效果。视频不会自动播放。",
       "top.unique.effectFilters.colorAdjustmentBody":
         "演出滤镜还包括色调调整（饱和度、亮度、对比度）、曲线和色阶，可在指定帧范围内调整合成画面的整体色彩和明暗。",
-      "top.unique.effectFilters.customScatterBody": "使用“自定义散布”，可以选择任意图片，像雪花或花瓣一样散布到画面中。可以细致调整密度、速度、方向、大小、旋转、闪烁、摇摆、重力、风和颜色变化；每一项都可以开关，关闭后数值也会保留。关闭移动后，可以只让它在原地摇摆和闪烁。命名保存后会出现在演出滤镜列表中，也可以通过分享卡传递给别人。",
+      "top.unique.effectFilters.customScatterBody":
+        "使用“自定义散布”，可以选择任意图片，像雪花或花瓣一样散布到画面中。可以细致调整密度、速度、方向、大小、旋转、闪烁、摇摆、重力、风和颜色变化；每一项都可以开关，关闭后数值也会保留。关闭移动后，可以只让它在原地摇摆和闪烁。命名保存后会出现在演出滤镜列表中，也可以通过分享卡传递给别人。",
       "top.unique.effectFilters.fade": "淡入 / 淡出",
       "top.unique.effectFilters.fadeBody":
         "指定帧范围，让画面从指定颜色逐渐显现，或逐渐过渡到指定颜色。淡入和淡出是两个独立的效果。",
@@ -5478,7 +5480,8 @@ export const PAGE_TRANSLATIONS = {
       "nav.support": "支援",
       "nav.download": "下載",
       "top.unique.title": "NIARIM 的推薦功能",
-      "top.unique.lead": "以下範例展示應用程式的實際畫面與繪製結果。",
+      "top.unique.lead":
+        "以下範例展示在 NIARIM 中實際繪製的圖畫與應用程式畫面。",
       "top.unique.brush.title": "筆刷自訂",
       "top.unique.lineart.title": "自動線稿",
       "top.unique.ink.title": "積墨",
@@ -5603,10 +5606,11 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.bgblend.before": "僅疊加",
       "top.unique.bgblend.after": "背景融入",
       "top.unique.effectFilters.body":
-        "下方影片是使用NIARIM應用程式的FilterEngine為原始風景插畫套用演出濾鏡後，將連續影格合成而成。影片不會自動播放，請使用播放控制項觀看。",
+        "下方影片是將演出濾鏡套用到風景圖畫的範例。按播放按鈕可以查看雨、雪、花瓣等動態效果。影片不會自動播放。",
       "top.unique.effectFilters.colorAdjustmentBody":
         "演出濾鏡也包含色調調整（飽和度、亮度、對比）、曲線和色階，可在指定影格範圍內調整合成畫面的整體色彩與明暗。",
-      "top.unique.effectFilters.customScatterBody": "使用「自訂散布」，可以選擇任意圖片，像雪花或花瓣一樣散布到畫面中。可以細緻調整密度、速度、方向、大小、旋轉、閃爍、搖擺、重力、風和顏色變化；每一項都可以開關，關閉後數值也會保留。關閉移動後，可以只讓它在原地搖擺和閃爍。命名儲存後會出現在演出濾鏡清單中，也可以透過分享卡傳給別人。",
+      "top.unique.effectFilters.customScatterBody":
+        "使用「自訂散布」，可以選擇任意圖片，像雪花或花瓣一樣散布到畫面中。可以細緻調整密度、速度、方向、大小、旋轉、閃爍、搖擺、重力、風和顏色變化；每一項都可以開關，關閉後數值也會保留。關閉移動後，可以只讓它在原地搖擺和閃爍。命名儲存後會出現在演出濾鏡清單中，也可以透過分享卡傳給別人。",
       "top.unique.effectFilters.fade": "淡入 / 淡出",
       "top.unique.effectFilters.fadeBody":
         "指定影格範圍，讓畫面從指定顏色逐漸顯現，或逐漸過渡到指定顏色。淡入和淡出是兩個獨立的效果。",
@@ -5776,7 +5780,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.download": "다운로드",
       "top.unique.title": "NIARIM의 추천 기능",
       "top.unique.lead":
-        "아래 예시에서는 앱의 실제 화면과 그리기 결과를 소개합니다.",
+        "아래 예시에서는 NIARIM으로 실제로 그린 그림과 앱 화면을 소개합니다.",
       "top.unique.brush.title": "브러시 사용자 지정",
       "top.unique.lineart.title": "자동 선화",
       "top.unique.ink.title": "먹물 고임",
@@ -5904,10 +5908,11 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.bgblend.before": "겹치기만 한 것",
       "top.unique.bgblend.after": "배경 어우러짐",
       "top.unique.effectFilters.body":
-        "아래 영상은 NIARIM 앱의 FilterEngine으로 원본 풍경 그림에 연출 필터를 적용해 연속 프레임을 만든 뒤 합친 것입니다. 자동 재생되지 않으며 재생 컨트롤로 확인할 수 있습니다.",
+        "아래 영상은 풍경 그림에 연출 필터를 적용한 예시입니다. 재생 버튼을 누르면 비와 눈, 꽃잎 등의 움직임을 확인할 수 있습니다. 영상은 자동으로 재생되지 않습니다.",
       "top.unique.effectFilters.colorAdjustmentBody":
         "연출 필터에는 채도·밝기·대비를 조정하는 색조 조정, 톤 커브, 레벨도 있습니다. 지정한 프레임 범위의 합성 화면 전체 색상과 명암을 조절합니다.",
-      "top.unique.effectFilters.customScatterBody": "'커스텀 흩뿌리기'에서는 원하는 이미지를 골라 눈이나 꽃잎처럼 화면에 흩뿌릴 수 있습니다. 밀도·속도·방향·크기·회전·깜빡임·흔들림·중력·바람·색 변화 등을 세밀하게 정할 수 있고, 각 항목은 켜고 꺼도 값이 남습니다. 이동을 끄면 그 자리에서 흔들림과 깜빡임만 줄 수도 있습니다. 이름을 붙여 저장하면 연출 필터 목록에 나타나고, 공유 카드로 건넬 수도 있습니다.",
+      "top.unique.effectFilters.customScatterBody":
+        "'커스텀 흩뿌리기'에서는 원하는 이미지를 골라 눈이나 꽃잎처럼 화면에 흩뿌릴 수 있습니다. 밀도·속도·방향·크기·회전·깜빡임·흔들림·중력·바람·색 변화 등을 세밀하게 정할 수 있고, 각 항목은 켜고 꺼도 값이 남습니다. 이동을 끄면 그 자리에서 흔들림과 깜빡임만 줄 수도 있습니다. 이름을 붙여 저장하면 연출 필터 목록에 나타나고, 공유 카드로 건넬 수도 있습니다.",
       "top.unique.effectFilters.fade": "페이드 인 / 페이드 아웃",
       "top.unique.effectFilters.fadeBody":
         "적용할 프레임 범위를 지정하고 선택한 색에서 화면으로, 또는 화면에서 선택한 색으로 서서히 전환합니다. 페이드 인과 페이드 아웃은 별도의 효과입니다.",
@@ -6080,7 +6085,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.download": "Télécharger",
       "top.unique.title": "Fonctions phares de NIARIM",
       "top.unique.lead":
-        "Les exemples ci-dessous montrent les écrans réels de l’application et les résultats du dessin.",
+        "Les exemples ci-dessous montrent des dessins réalisés dans NIARIM et les écrans de l’application.",
       "top.unique.brush.title": "Personnalisation des pinceaux",
       "top.unique.lineart.title": "Encrage automatique",
       "top.unique.ink.title": "Accumulation d’encre",
@@ -6211,10 +6216,11 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.bgblend.before": "Simplement superposé",
       "top.unique.bgblend.after": "Fondu d’arrière-plan",
       "top.unique.effectFilters.body":
-        "Chaque vidéo est créée en appliquant les filtres d’effet du FilterEngine de NIARIM à l’illustration d’origine, puis en assemblant les images consécutives. La lecture n’est pas automatique : utilisez les commandes vidéo.",
+        "Les vidéos ci-dessous montrent des filtres d’effet appliqués à un paysage. Appuyez sur lecture pour voir des mouvements comme la pluie, la neige et les pétales qui tombent. Les vidéos ne se lancent pas automatiquement.",
       "top.unique.effectFilters.colorAdjustmentBody":
         "Les filtres d’effet comprennent aussi le réglage des couleurs (saturation, luminosité et contraste), la courbe des tonalités et les niveaux. Ils ajustent les couleurs et les tons de l’image composée sur la plage d’images choisie.",
-      "top.unique.effectFilters.customScatterBody": "Avec la dispersion personnalisée, choisissez n’importe quelle image et dispersez-la à l’écran comme de la neige ou des pétales. Réglez finement la densité, la vitesse, la direction, la taille, la rotation, le scintillement, le balancement, la gravité, le vent et le changement de couleur ; chaque réglage peut être activé ou désactivé sans perdre sa valeur. Désactivez le déplacement pour ne garder que le balancement et le scintillement sur place. Enregistrez-la avec un nom pour l’ajouter à la liste des filtres d’effet, ou transmettez-la avec une carte de partage.",
+      "top.unique.effectFilters.customScatterBody":
+        "Avec la dispersion personnalisée, choisissez n’importe quelle image et dispersez-la à l’écran comme de la neige ou des pétales. Réglez finement la densité, la vitesse, la direction, la taille, la rotation, le scintillement, le balancement, la gravité, le vent et le changement de couleur ; chaque réglage peut être activé ou désactivé sans perdre sa valeur. Désactivez le déplacement pour ne garder que le balancement et le scintillement sur place. Enregistrez-la avec un nom pour l’ajouter à la liste des filtres d’effet, ou transmettez-la avec une carte de partage.",
       "top.unique.effectFilters.fade": "Fondu entrant / sortant",
       "top.unique.effectFilters.fadeBody":
         "Définissez une plage d’images et passez progressivement de la couleur choisie à l’image, ou de l’image à la couleur choisie. Le fondu entrant et le fondu sortant sont deux effets distincts.",
@@ -6397,7 +6403,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.download": "Descargar",
       "top.unique.title": "Funciones destacadas de NIARIM",
       "top.unique.lead":
-        "Los ejemplos siguientes muestran pantallas reales de la aplicación y resultados de dibujo.",
+        "Los ejemplos siguientes muestran dibujos hechos en NIARIM y las pantallas de la aplicación.",
       "top.unique.brush.title": "Personalización de pinceles",
       "top.unique.lineart.title": "Entintado automático",
       "top.unique.ink.title": "Acumulación de tinta",
@@ -6528,10 +6534,11 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.bgblend.before": "Solo superpuesto",
       "top.unique.bgblend.after": "Mimetismo de fondo",
       "top.unique.effectFilters.body":
-        "Cada vídeo se genera aplicando los filtros de efecto del FilterEngine de NIARIM a la ilustración original y uniendo los fotogramas consecutivos. No se reproduce automáticamente; usa los controles del vídeo.",
+        "Los vídeos siguientes muestran filtros de efecto aplicados a un paisaje. Pulsa reproducir para ver movimientos como la lluvia, la nieve y los pétalos que caen. Los vídeos no se reproducen automáticamente.",
       "top.unique.effectFilters.colorAdjustmentBody":
         "Los filtros de efecto también incluyen Ajuste de color (saturación, brillo y contraste), Curva de tonos y Niveles. Ajustan el color y la gama tonal de la imagen compuesta dentro del intervalo de fotogramas elegido.",
-      "top.unique.effectFilters.customScatterBody": "Con la dispersión personalizada, elige cualquier imagen y espárcela por la pantalla como nieve o pétalos. Ajusta con detalle la densidad, la velocidad, la dirección, el tamaño, la rotación, el parpadeo, el balanceo, la gravedad, el viento y el cambio de color; cada ajuste se puede activar o desactivar sin perder su valor. Desactiva el movimiento para dejar solo el balanceo y el parpadeo en el sitio. Guárdala con un nombre para añadirla a la lista de filtros de efecto, o pásala con una tarjeta para compartir.",
+      "top.unique.effectFilters.customScatterBody":
+        "Con la dispersión personalizada, elige cualquier imagen y espárcela por la pantalla como nieve o pétalos. Ajusta con detalle la densidad, la velocidad, la dirección, el tamaño, la rotación, el parpadeo, el balanceo, la gravedad, el viento y el cambio de color; cada ajuste se puede activar o desactivar sin perder su valor. Desactiva el movimiento para dejar solo el balanceo y el parpadeo en el sitio. Guárdala con un nombre para añadirla a la lista de filtros de efecto, o pásala con una tarjeta para compartir.",
       "top.unique.effectFilters.fade": "Fundido de entrada / salida",
       "top.unique.effectFilters.fadeBody":
         "Define un intervalo de fotogramas y pasa gradualmente del color elegido a la imagen, o de la imagen al color elegido. El fundido de entrada y el de salida son efectos independientes.",
@@ -7182,7 +7189,7 @@ export const PAGE_TRANSLATIONS = {
         "タイムライン上の特定の位置にカメラの位置・拡大率・回転を記録しておく機能です。キーフレーム間は自動で滑らかに補間されるため、パン（横移動）やズームイン・ズームアウトのようなカメラワークを簡単に付けられます。",
       "help.entry46.title": "演出フィルター",
       "help.entry46.desc":
-        "シーンやフレームに適用できる映像効果（ぼかし・色調補正・グロー・ドット絵等）です。手描きの絵そのものを変えずに、演出として画面全体の見た目を調整したい時に使います。描画フィルターのうち、トーンカーブ（プリセットと強さ）・レベル補正・シャープ・アンシャープマスク・周辺減光（色・範囲・濃さ）・水彩境界・モニター風も、複数のフレームへ同じ効果を一度にかけられるよう演出フィルターに入っています。モニター風の「ちらつき」では、明るい帯が画面をゆっくり流れ、明るさがわずかに揺れます（同じフレームはいつも同じ見え方です）。ドット絵は配色方式（色を指定しない・色を指定する・色数を指定する・パレットから選ぶ）も選べます。色を限るときは、1色では元の色から遠い所を、使える色のうち2〜3色を規則正しく並べて（ディザリング）元の色に近づけます。輪郭の所は混ぜずにくっきり保ちます。色数を指定すると、絵の多くを占める色から選ばれます。ディザリングはスイッチでオン・オフでき、オフにすると最も近い1色で塗ります。 演出フィルターは複数重ねて適用でき、その適用順はタイムライン上での並び順に従います。フィルター一覧をドラッグで並び替えると、実際に画面へ反映される順序も変わります。 フィルムの粒状感のようなノイズをフレームごとに変化させながら適用する演出フィルターです。強度・量（ノイズが乗る密度）・粒の大きさをスライダーで調整できます。同じフレームに戻ると同じ粒状になるため、スクラブ中にちらつかず、再生すると粒が動いて見えます。 画面に降る雨を表現する演出フィルターです。降り方（本数）・速さ・粒の大きさ・風向きの角度をスライダーで調整できます。各雨粒はフレームが進むごとに一定の速度で降り続けるため、自然な雨の動きになります。 動くノイズは種類（フィルムの粒・砂嵐・カラーノイズ・古いフィルム・グリッチ）を選べます。ほかに、形を変えながら流れる霧、奥行きを持って舞い落ちる雪・花びら・紙吹雪、浮かび上がってまたたく光の粒、絵をゆらゆら揺らす陽炎もあります。どれもフレームの番号で動きが決まるので、同じフレームはいつも同じ見え方です。",
+        "シーンやフレームに適用できる映像効果（ぼかし・色調補正・グロー・ドット絵等）です。手描きの絵そのものを変えずに、演出として画面全体の見た目を調整したい時に使います。描画フィルターのうち、トーンカーブ（プリセットと強さ）・レベル補正・シャープ・アンシャープマスク・周辺減光（色・範囲・濃さ）・水彩境界・モニター風も、複数のフレームへ同じ効果を一度にかけられるよう演出フィルターに入っています。モニター風の「ちらつき」では、明るい帯が画面をゆっくり流れ、明るさがわずかに揺れます（同じフレームはいつも同じ見え方です）。ドット絵は配色方式（色を指定しない・色を指定する・色数を指定する・パレットから選ぶ）も選べます。色を限るときは、1色では元の色から遠い所を、使える色のうち2〜3色を規則正しく並べて（ディザリング）元の色に近づけます。輪郭の所は混ぜずにくっきり保ちます。色数を指定すると、絵の多くを占める色から選ばれます。ディザリングはスイッチでオン・オフでき、オフにすると最も近い1色で塗ります。 演出フィルターは複数重ねて適用でき、その適用順はタイムライン上での並び順に従います。フィルター一覧をドラッグで並び替えると、実際に画面へ反映される順序も変わります。 フィルムの粒状感のようなノイズをフレームごとに変化させながら適用する演出フィルターです。強度・量（ノイズが乗る密度）・粒の大きさをスライダーで調整できます。同じフレームに戻ると同じ粒状になるため、スクラブ中にちらつかず、再生すると粒が動いて見えます。 画面に降る雨を表現する演出フィルターです。降り方（本数）・速さ・粒の大きさ・風向きの角度をスライダーで調整できます。各雨粒はフレームが進むごとに一定の速度で降り続けるため、自然な雨の動きになります。 動くノイズは種類（フィルムの粒・砂嵐・カラーノイズ・古いフィルム・グリッチ）を選べます。ほかに、形を変えながら流れる霧、奥行きを持って舞い落ちる雪・花びら・紙吹雪、浮かび上がってまたたく光の粒、絵をゆらゆら揺らす陽炎もあります。どれもフレームの番号で動きが決まるので、同じフレームはいつも同じ見え方です。 カスタム散らしでは、好きな画像を選んで、密度・速さ・向き・ランダム度・明滅・ゆらぎ・大きさ・回転・出現範囲・寿命・重力・風・色の変化などを決めて散らせます。設定は名前を付けて保存したり、共有カードで渡したりできます。 移動をオフにするとその場でゆらぎや明滅だけが働きます。適用するときに名前を付けて保存すると、演出フィルターの一覧に並んで次から選べます。 各項目はオン・オフでき、オフでも値は残ります。保存したカスタム散らしは一覧のメニューから複製・編集・名前の変更・削除ができます。",
       "help.entry49.title": "レイヤーキーフレーム（パーツ単位アニメーション）",
       "help.entry49.desc":
         "各レイヤーの位置・拡大縮小・回転をフレームごとに指定し、キーフレーム間を自動で補間する機能です。カメラキーフレームが画面全体を動かすのに対し、こちらは個々のレイヤーだけを動かします。自動塗りの各パーツはそれぞれ独立したレイヤーとして生成されるため、パーツ単位でのアニメーション（腕だけ動かす、口だけ開閉させる等）にそのまま使えます。各キーフレームには「等速」「ゆっくり始まる」「ゆっくり終わる」「ゆっくり始まって終わる」「弾む」というイージング（次のキーフレームへのつなぎ方）を個別に設定でき、単調な等速移動だけでなく弾むような動きも表現できます。レイヤーパネルの三点メニュー「アニメーション（キーフレーム）」から設定します。レイヤーの絵自体は変わらず、表示位置だけが変わる非破壊な変形です。この機能はタイムラインの表示（プレビュー・書き出し）にのみ影響し、キャンバスモードでの実際の作画には影響しません。",
@@ -7644,7 +7651,7 @@ export const PAGE_TRANSLATIONS = {
         "Records the camera’s position, zoom level, and rotation at a specific point on the timeline. Since the values are automatically interpolated smoothly between keyframes, you can easily add camera work such as panning or zooming in/out.",
       "help.entry46.title": "Effect Filter",
       "help.entry46.desc":
-        "A visual effect (blur, color correction, glow, pixel art, etc.) you can apply to a scene or frame. Use it when you want to adjust the overall look of the screen as a directorial touch, without changing the hand-drawn artwork itself. Of the draw filters, Tone Curve (a preset and its strength), Levels, Sharpen, Unsharp Mask, Vignette (color, range and density), Watercolor Edge and Monitor Screen are effect filters too, so the same effect can be applied to many frames at once. With Monitor Screen’s “Flicker”, a bright band rolls slowly down the screen and the brightness flickers slightly (the same frame always looks the same). Pixel art also lets you choose a color mode (no limit, specify colors, specify color count, or choose from a palette). When colors are limited, areas no single allowed color comes close to are made of two or three allowed colors laid out in a regular pattern (dithering) that looks closer to the original; edges stay crisp. With a color count, the colors are taken from what most of the picture is made of. Dithering can be switched off, to fill each dot with the nearest single color. Multiple effect filters can be stacked, and they’re applied in the order they appear on the timeline. Dragging to reorder the filter list also changes the order they’re actually applied on screen. An effect filter that applies film-grain-like noise, changing it frame by frame. Strength, amount (how dense the noise is), and grain size can all be adjusted with sliders. Returning to the same frame reproduces the same grain (no flicker while scrubbing), while playback makes the grain appear to move. An effect filter that renders rain falling across the screen. Intensity (drop count), speed, drop size, and wind angle can all be adjusted with sliders. Each drop keeps falling at a steady speed as the frame advances, giving natural-looking rain motion. Animated Noise comes in several kinds (film grain, TV static, color noise, old film and glitch). There are also fog that drifts and changes shape, snow, petals or confetti falling with depth, sparkles that float up and twinkle, and heat haze that makes the picture waver. Their movement is set by the frame number, so the same frame always looks the same.",
+        "A visual effect (blur, color correction, glow, pixel art, etc.) you can apply to a scene or frame. Use it when you want to adjust the overall look of the screen as a directorial touch, without changing the hand-drawn artwork itself. Of the draw filters, Tone Curve (a preset and its strength), Levels, Sharpen, Unsharp Mask, Vignette (color, range and density), Watercolor Edge and Monitor Screen are effect filters too, so the same effect can be applied to many frames at once. With Monitor Screen’s “Flicker”, a bright band rolls slowly down the screen and the brightness flickers slightly (the same frame always looks the same). Pixel art also lets you choose a color mode (no limit, specify colors, specify color count, or choose from a palette). When colors are limited, areas no single allowed color comes close to are made of two or three allowed colors laid out in a regular pattern (dithering) that looks closer to the original; edges stay crisp. With a color count, the colors are taken from what most of the picture is made of. Dithering can be switched off, to fill each dot with the nearest single color. Multiple effect filters can be stacked, and they’re applied in the order they appear on the timeline. Dragging to reorder the filter list also changes the order they’re actually applied on screen. An effect filter that applies film-grain-like noise, changing it frame by frame. Strength, amount (how dense the noise is), and grain size can all be adjusted with sliders. Returning to the same frame reproduces the same grain (no flicker while scrubbing), while playback makes the grain appear to move. An effect filter that renders rain falling across the screen. Intensity (drop count), speed, drop size, and wind angle can all be adjusted with sliders. Each drop keeps falling at a steady speed as the frame advances, giving natural-looking rain motion. Animated Noise comes in several kinds (film grain, TV static, color noise, old film and glitch). There are also fog that drifts and changes shape, snow, petals or confetti falling with depth, sparkles that float up and twinkle, and heat haze that makes the picture waver. Their movement is set by the frame number, so the same frame always looks the same. With Custom scatter you pick any picture and scatter it, setting density, speed, direction, randomness, twinkle, sway, size, spin, spawn area, lifetime, gravity, wind and colour change. Settings can be saved by name and passed on as share cards. Turn Move off to keep copies in place with only sway and twinkle. Saving under a name when you apply adds it to the effect filter list for next time. Each setting can be switched on or off, and its value is kept while off. Saved custom scatter entries can be duplicated, edited, renamed or deleted from their menu in the list.",
       "help.entry49.title": "Layer keyframes (per-part animation)",
       "help.entry49.desc":
         "Set each layer’s position, scale, and rotation per frame, with the keyframes interpolated automatically. Where camera keyframes move the whole screen, this moves an individual layer only. Since each autofill part is generated as its own separate layer, this works directly for per-part animation — moving just an arm, opening and closing just a mouth, and so on. Each keyframe can also be given its own easing — Linear, Ease in, Ease out, Ease in and out, or Bounce — controlling how it transitions into the next keyframe, so motion doesn’t have to stay at a flat, constant speed. Set it up from the “Animation (keyframes)” entry in each layer’s three-dot menu in the layer panel. The layer’s artwork itself doesn’t change — it’s a non-destructive transform of where it’s displayed. This only affects the timeline’s display (preview / export) and has no effect on actual drawing in canvas mode.",
@@ -8099,7 +8106,7 @@ export const PAGE_TRANSLATIONS = {
         "在时间轴上的特定位置记录摄像机的位置、缩放比例、旋转角度的功能。关键帧之间会自动平滑插值，因此可以轻松添加平移（横向移动）或拉近拉远等镜头运动。",
       "help.entry46.title": "演出滤镜",
       "help.entry46.desc":
-        "可应用于场景或帧的画面效果（模糊、色调校正、辉光、像素画等）。在不改变手绘画面本身的前提下，作为演出手段调整整个画面观感时使用。绘图滤镜中的色调曲线（预设与强度）、色阶、锐化、USM锐化、暗角（颜色、范围、浓度）、水彩边界、显示器风格也收录在演出滤镜中，可以一次对多个帧施加相同的效果。显示器风格的“闪烁”会让明亮的光带缓缓流过画面，亮度轻微闪动（同一帧的画面始终相同）。像素画也可以选择配色方式（不指定颜色、指定颜色、指定颜色数、从调色板选择）。限制颜色时，单用一种颜色与原色相差较远的地方，会用可用颜色中的两到三种按规则排列（抖动）来接近原色；轮廓处不混色，保持清晰。指定颜色数时，会从占画面大部分的颜色中选取。抖动可以用开关打开或关闭，关闭后用最接近的一种颜色填充。 演出滤镜可以叠加应用多个，其应用顺序依照时间轴上的排列顺序。拖动滤镜列表重新排序后，实际反映到画面上的顺序也会随之改变。 一种演出滤镜，会逐帧改变类似胶片颗粒感的噪点。可以用滑块调整强度、数量（噪点出现的密度）和颗粒大小。回到同一帧时噪点形态相同（拖动时不会闪烁），播放时颗粒则会呈现出跳动的效果。 用来表现画面中降雨的演出滤镜。可以用滑块调整降雨强度（雨滴数量）、速度、雨滴大小和风向角度。每滴雨都会随着帧数推进以恒定速度持续下落，呈现自然的降雨效果。 动态噪点可以选择种类（胶片颗粒、电视雪花、彩色噪点、老电影、故障风）。此外还有一边变化形状一边流动的雾、带着纵深感飘落的雪·花瓣·彩纸、缓缓上升并闪烁的光点，以及让画面摇曳的热浪。它们的动作由帧编号决定，因此同一帧的画面始终相同。",
+        "可应用于场景或帧的画面效果（模糊、色调校正、辉光、像素画等）。在不改变手绘画面本身的前提下，作为演出手段调整整个画面观感时使用。绘图滤镜中的色调曲线（预设与强度）、色阶、锐化、USM锐化、暗角（颜色、范围、浓度）、水彩边界、显示器风格也收录在演出滤镜中，可以一次对多个帧施加相同的效果。显示器风格的“闪烁”会让明亮的光带缓缓流过画面，亮度轻微闪动（同一帧的画面始终相同）。像素画也可以选择配色方式（不指定颜色、指定颜色、指定颜色数、从调色板选择）。限制颜色时，单用一种颜色与原色相差较远的地方，会用可用颜色中的两到三种按规则排列（抖动）来接近原色；轮廓处不混色，保持清晰。指定颜色数时，会从占画面大部分的颜色中选取。抖动可以用开关打开或关闭，关闭后用最接近的一种颜色填充。 演出滤镜可以叠加应用多个，其应用顺序依照时间轴上的排列顺序。拖动滤镜列表重新排序后，实际反映到画面上的顺序也会随之改变。 一种演出滤镜，会逐帧改变类似胶片颗粒感的噪点。可以用滑块调整强度、数量（噪点出现的密度）和颗粒大小。回到同一帧时噪点形态相同（拖动时不会闪烁），播放时颗粒则会呈现出跳动的效果。 用来表现画面中降雨的演出滤镜。可以用滑块调整降雨强度（雨滴数量）、速度、雨滴大小和风向角度。每滴雨都会随着帧数推进以恒定速度持续下落，呈现自然的降雨效果。 动态噪点可以选择种类（胶片颗粒、电视雪花、彩色噪点、老电影、故障风）。此外还有一边变化形状一边流动的雾、带着纵深感飘落的雪·花瓣·彩纸、缓缓上升并闪烁的光点，以及让画面摇曳的热浪。它们的动作由帧编号决定，因此同一帧的画面始终相同。 使用自定义散布，可以选择喜欢的图片，并设置密度、速度、方向、随机度、明灭、摇摆、大小、旋转、出现范围、寿命、重力、风和颜色变化。设置可以命名保存，也可以通过分享卡传递。 关闭移动后只会在原地摇摆和明灭。应用时命名保存后，会加入演出滤镜列表，下次可以直接选用。 每项设置都可以开启或关闭，关闭时数值会保留。已保存的自定义散布可以在列表菜单中复制、编辑、重命名或删除。",
       "help.entry49.title": "图层关键帧（分部件动画）",
       "help.entry49.desc":
         "按帧设置每个图层的位置、缩放、旋转，关键帧之间会自动插值。摄像机关键帧移动的是整个画面，而这个功能只移动单个图层。由于自动上色的每个部件都会生成为独立的图层，因此可以直接用它来做分部件动画（只动一只手臂、只让嘴巴开合等）。每个关键帧还可以单独设置“匀速”“缓入”“缓出”“缓入缓出”“弹跳”这类缓动（与下一个关键帧的衔接方式），不仅限于单调的匀速移动，还能表现出弹跳般的动作。在图层面板的三点菜单“动画（关键帧）”中设置。图层本身的画面内容不会改变，只是显示位置发生变化的非破坏性变形。此功能只影响时间轴的显示（预览、导出），不会影响画布模式下的实际作画。",
@@ -8547,7 +8554,7 @@ export const PAGE_TRANSLATIONS = {
         "在時間軸上的特定位置記錄攝影機的位置、縮放比例、旋轉角度的功能。關鍵影格之間會自動平滑內插，因此可以輕鬆加入平移（橫向移動）或拉近拉遠等鏡頭運動。",
       "help.entry46.title": "特效濾鏡",
       "help.entry46.desc":
-        "可套用於場景或影格的畫面效果（模糊、色調校正、光暈、像素畫等）。在不改變手繪畫面本身的前提下，想以特效調整整個畫面的觀感時使用。繪圖濾鏡中的色調曲線（預設集與強度）、色階、銳化、USM銳化、暗角（顏色、範圍、濃度）、水彩邊界、螢幕風格也收錄在特效濾鏡中，可以一次對多個影格套用相同的效果。螢幕風格的「閃爍」會讓明亮的光帶緩緩流過畫面，亮度輕微閃動（同一影格的畫面始終相同）。像素畫也可以選擇配色方式（不指定顏色、指定顏色、指定顏色數、從調色盤選擇）。限制顏色時，單用一種顏色與原色相差較遠的地方，會用可用顏色中的兩到三種按規則排列（混色抖動）來接近原色；輪廓處不混色，保持清晰。指定顏色數時，會從佔畫面大部分的顏色中選取。混色抖動可以用開關開啟或關閉，關閉後用最接近的一種顏色填色。 特效濾鏡可以疊加套用多個，其套用順序依照時間軸上的排列順序。拖曳濾鏡清單重新排序後，實際反映到畫面上的順序也會隨之改變。 一種特效濾鏡，會逐影格改變類似膠片顆粒感的雜訊。可以用滑桿調整強度、數量（雜訊出現的密度）和顆粒大小。回到同一影格時雜訊形態相同（拖曳時不會閃爍），播放時顆粒則會呈現出跳動的效果。 用來表現畫面中降雨的特效濾鏡。可以用滑桿調整降雨強度（雨滴數量）、速度、雨滴大小和風向角度。每滴雨都會隨著影格數推進以固定速度持續落下，呈現自然的降雨效果。 動態雜訊可以選擇種類（膠片顆粒、電視雪花、彩色雜訊、老電影、故障風）。此外還有一邊變化形狀一邊流動的霧、帶著縱深感飄落的雪·花瓣·彩紙、緩緩上升並閃爍的光點，以及讓畫面搖曳的熱浪。它們的動作由影格編號決定，因此同一影格的畫面始終相同。",
+        "可套用於場景或影格的畫面效果（模糊、色調校正、光暈、像素畫等）。在不改變手繪畫面本身的前提下，想以特效調整整個畫面的觀感時使用。繪圖濾鏡中的色調曲線（預設集與強度）、色階、銳化、USM銳化、暗角（顏色、範圍、濃度）、水彩邊界、螢幕風格也收錄在特效濾鏡中，可以一次對多個影格套用相同的效果。螢幕風格的「閃爍」會讓明亮的光帶緩緩流過畫面，亮度輕微閃動（同一影格的畫面始終相同）。像素畫也可以選擇配色方式（不指定顏色、指定顏色、指定顏色數、從調色盤選擇）。限制顏色時，單用一種顏色與原色相差較遠的地方，會用可用顏色中的兩到三種按規則排列（混色抖動）來接近原色；輪廓處不混色，保持清晰。指定顏色數時，會從佔畫面大部分的顏色中選取。混色抖動可以用開關開啟或關閉，關閉後用最接近的一種顏色填色。 特效濾鏡可以疊加套用多個，其套用順序依照時間軸上的排列順序。拖曳濾鏡清單重新排序後，實際反映到畫面上的順序也會隨之改變。 一種特效濾鏡，會逐影格改變類似膠片顆粒感的雜訊。可以用滑桿調整強度、數量（雜訊出現的密度）和顆粒大小。回到同一影格時雜訊形態相同（拖曳時不會閃爍），播放時顆粒則會呈現出跳動的效果。 用來表現畫面中降雨的特效濾鏡。可以用滑桿調整降雨強度（雨滴數量）、速度、雨滴大小和風向角度。每滴雨都會隨著影格數推進以固定速度持續落下，呈現自然的降雨效果。 動態雜訊可以選擇種類（膠片顆粒、電視雪花、彩色雜訊、老電影、故障風）。此外還有一邊變化形狀一邊流動的霧、帶著縱深感飄落的雪·花瓣·彩紙、緩緩上升並閃爍的光點，以及讓畫面搖曳的熱浪。它們的動作由影格編號決定，因此同一影格的畫面始終相同。 使用自訂散布，可以選擇喜歡的圖片，並設定密度、速度、方向、隨機度、明滅、搖擺、大小、旋轉、出現範圍、壽命、重力、風和顏色變化。設定可以命名保存，也可以透過分享卡傳遞。 關閉移動後只會在原地搖擺和明滅。套用時命名儲存後，會加入演出濾鏡列表，下次可以直接選用。 每項設定都可以開啟或關閉，關閉時數值會保留。已儲存的自訂散布可以在列表選單中複製、編輯、重新命名或刪除。",
       "help.entry49.title": "圖層關鍵影格（分部件動畫）",
       "help.entry49.desc":
         "依影格設定每個圖層的位置、縮放、旋轉，關鍵影格之間會自動內插。攝影機關鍵影格移動的是整個畫面，而這個功能只移動單一圖層。由於自動上色的每個部件都會生成為獨立的圖層，因此可以直接用它來做分部件動畫（只動一隻手臂、只讓嘴巴開合等）。每個關鍵影格還可以單獨設定「等速」「緩入」「緩出」「緩入緩出」「彈跳」這類緩動（與下一個關鍵影格的銜接方式），不僅限於單調的等速移動，還能表現出彈跳般的動作。在圖層面板的三點選單「動畫（關鍵影格）」中設定。圖層本身的畫面內容不會改變，只是顯示位置改變的非破壞性變形。這個功能只影響時間軸的顯示（預覽、匯出），不會影響畫布模式下的實際作畫。",
@@ -9004,7 +9011,7 @@ export const PAGE_TRANSLATIONS = {
         "타임라인 상의 특정 위치에 카메라의 위치·확대율·회전을 기록해 두는 기능입니다. 키프레임 사이는 자동으로 부드럽게 보간되므로, 팬(좌우 이동)이나 줌인·줌아웃 같은 카메라 워크를 쉽게 넣을 수 있습니다.",
       "help.entry46.title": "연출 필터",
       "help.entry46.desc":
-        "씬이나 프레임에 적용할 수 있는 영상 효과(흐림·색조 보정·글로우·픽셀 아트 등)입니다. 손그림 자체는 바꾸지 않고, 연출로서 화면 전체의 느낌을 조정하고 싶을 때 사용합니다. 그리기 필터 중 톤 커브(프리셋과 강도)·레벨 보정·선명하게·언샤프 마스크·비네트(색·범위·농도)·수채 경계·모니터 화면도 여러 프레임에 같은 효과를 한 번에 줄 수 있도록 연출 필터에 들어 있습니다. 모니터 화면의 “깜빡임”을 올리면 밝은 띠가 화면을 천천히 흘러가고 밝기가 살짝 흔들립니다(같은 프레임은 항상 같은 모습입니다). 픽셀 아트는 배색 방식(색을 지정하지 않음·색을 지정함·색 수를 지정함·팔레트에서 선택)도 고를 수 있습니다. 색을 제한하면, 한 가지 색으로는 원래 색과 먼 곳을 사용할 수 있는 색 중 두세 가지를 규칙적으로 배치해(디더링) 원래 색에 가깝게 하며, 이 배치는 프레임이 바뀌어도 움직이지 않습니다. 윤곽 부분은 또렷하게 유지합니다. 디더링은 스위치로 켜고 끌 수 있으며, 끄면 가장 가까운 한 가지 색으로 칠합니다. 연출 필터는 여러 개를 겹쳐서 적용할 수 있으며, 그 적용 순서는 타임라인상의 배열 순서를 따릅니다. 필터 목록을 드래그로 재배열하면 실제로 화면에 반영되는 순서도 바뀝니다. 필름의 입자감 같은 노이즈를 프레임마다 변화시키며 적용하는 연출 필터입니다. 강도·양(노이즈가 올라가는 밀도)·입자 크기를 슬라이더로 조정할 수 있습니다. 같은 프레임으로 돌아오면 같은 입자 모양이 되므로 스크러빙 중에는 깜빡이지 않고, 재생하면 입자가 움직이는 것처럼 보입니다. 화면에 내리는 비를 표현하는 연출 필터입니다. 내리는 정도(빗방울 수)·속도·빗방울 크기·바람 방향 각도를 슬라이더로 조정할 수 있습니다. 각 빗방울은 프레임이 진행될수록 일정한 속도로 계속 내리므로 자연스러운 비의 움직임이 됩니다. 움직이는 노이즈는 종류(필름 입자·TV 잡음·컬러 노이즈·오래된 필름·글리치)를 고를 수 있습니다. 그 밖에도 모양을 바꾸며 흐르는 안개, 깊이감 있게 흩날리는 눈·꽃잎·색종이, 떠오르며 반짝이는 빛 입자, 그림을 일렁이게 하는 아지랑이가 있습니다. 움직임은 프레임 번호로 정해지므로 같은 프레임은 항상 같은 모습입니다.",
+        "씬이나 프레임에 적용할 수 있는 영상 효과(흐림·색조 보정·글로우·픽셀 아트 등)입니다. 손그림 자체는 바꾸지 않고, 연출로서 화면 전체의 느낌을 조정하고 싶을 때 사용합니다. 그리기 필터 중 톤 커브(프리셋과 강도)·레벨 보정·선명하게·언샤프 마스크·비네트(색·범위·농도)·수채 경계·모니터 화면도 여러 프레임에 같은 효과를 한 번에 줄 수 있도록 연출 필터에 들어 있습니다. 모니터 화면의 “깜빡임”을 올리면 밝은 띠가 화면을 천천히 흘러가고 밝기가 살짝 흔들립니다(같은 프레임은 항상 같은 모습입니다). 픽셀 아트는 배색 방식(색을 지정하지 않음·색을 지정함·색 수를 지정함·팔레트에서 선택)도 고를 수 있습니다. 색을 제한하면, 한 가지 색으로는 원래 색과 먼 곳을 사용할 수 있는 색 중 두세 가지를 규칙적으로 배치해(디더링) 원래 색에 가깝게 하며, 이 배치는 프레임이 바뀌어도 움직이지 않습니다. 윤곽 부분은 또렷하게 유지합니다. 디더링은 스위치로 켜고 끌 수 있으며, 끄면 가장 가까운 한 가지 색으로 칠합니다. 연출 필터는 여러 개를 겹쳐서 적용할 수 있으며, 그 적용 순서는 타임라인상의 배열 순서를 따릅니다. 필터 목록을 드래그로 재배열하면 실제로 화면에 반영되는 순서도 바뀝니다. 필름의 입자감 같은 노이즈를 프레임마다 변화시키며 적용하는 연출 필터입니다. 강도·양(노이즈가 올라가는 밀도)·입자 크기를 슬라이더로 조정할 수 있습니다. 같은 프레임으로 돌아오면 같은 입자 모양이 되므로 스크러빙 중에는 깜빡이지 않고, 재생하면 입자가 움직이는 것처럼 보입니다. 화면에 내리는 비를 표현하는 연출 필터입니다. 내리는 정도(빗방울 수)·속도·빗방울 크기·바람 방향 각도를 슬라이더로 조정할 수 있습니다. 각 빗방울은 프레임이 진행될수록 일정한 속도로 계속 내리므로 자연스러운 비의 움직임이 됩니다. 움직이는 노이즈는 종류(필름 입자·TV 잡음·컬러 노이즈·오래된 필름·글리치)를 고를 수 있습니다. 그 밖에도 모양을 바꾸며 흐르는 안개, 깊이감 있게 흩날리는 눈·꽃잎·색종이, 떠오르며 반짝이는 빛 입자, 그림을 일렁이게 하는 아지랑이가 있습니다. 움직임은 프레임 번호로 정해지므로 같은 프레임은 항상 같은 모습입니다. 커스텀 흩뿌리기에서는 좋아하는 이미지를 골라 밀도·속도·방향·무작위도·명멸·흔들림·크기·회전·출현 범위·수명·중력·바람·색 변화를 정해 흩뿌릴 수 있습니다. 설정은 이름을 붙여 저장하거나 공유 카드로 전달할 수 있습니다. 이동을 끄면 제자리에서 흔들림과 명멸만 작동합니다. 적용할 때 이름을 붙여 저장하면 연출 필터 목록에 추가되어 다음부터 고를 수 있습니다. 각 항목은 켜고 끌 수 있으며, 꺼도 값은 남습니다. 저장한 커스텀 흩뿌리기는 목록의 메뉴에서 복제·편집·이름 변경·삭제할 수 있습니다.",
       "help.entry49.title": "레이어 키프레임(파츠 단위 애니메이션)",
       "help.entry49.desc":
         "각 레이어의 위치·확대축소·회전을 프레임마다 지정하면 키프레임 사이가 자동으로 보간되는 기능입니다. 카메라 키프레임이 화면 전체를 움직이는 것과 달리, 이것은 개별 레이어만 움직입니다. 자동 채색의 각 파츠는 각각 독립된 레이어로 생성되므로, 파츠 단위 애니메이션(팔만 움직이기, 입만 여닫기 등)에 그대로 사용할 수 있습니다. 각 키프레임에는 “등속”, “천천히 시작”, “천천히 종료”, “천천히 시작하고 종료”, “튕김”이라는 이징(다음 키프레임으로의 연결 방식)을 개별적으로 설정할 수 있어, 단조로운 등속 이동뿐 아니라 튕기는 듯한 움직임도 표현할 수 있습니다. 레이어 패널의 점 3개 메뉴 “애니메이션(키프레임)”에서 설정합니다. 레이어의 그림 자체는 바뀌지 않고 표시 위치만 바뀌는 비파괴적인 변형입니다. 이 기능은 타임라인의 표시(미리보기·내보내기)에만 영향을 주며, 캔버스 모드에서의 실제 작화에는 영향을 주지 않습니다.",
@@ -9473,7 +9480,7 @@ export const PAGE_TRANSLATIONS = {
         "Enregistre la position, le niveau de zoom et la rotation de la caméra à un point précis de la timeline. Comme les valeurs sont automatiquement interpolées en douceur entre les images clés, vous pouvez facilement ajouter des mouvements de caméra tels que des panoramiques ou des zooms avant/arrière.",
       "help.entry46.title": "Filtre d’effet",
       "help.entry46.desc":
-        "Un effet visuel (flou, correction des couleurs, lueur, pixellisation, etc.) que vous pouvez appliquer à une scène ou une image. Utilisez-le lorsque vous voulez ajuster l’apparence globale de l’écran comme une touche de mise en scène, sans changer le dessin fait main lui-même. Parmi les filtres de dessin, Courbe de tons (un préréglage et son intensité), Niveaux, Netteté, Masque flou, Vignettage (couleur, étendue et densité), Bord aquarelle et Écran de moniteur existent aussi en filtres d’effet, pour appliquer le même effet à plusieurs images d’un coup. Avec le « Scintillement » d’Écran de moniteur, une bande lumineuse descend lentement sur l’écran et la luminosité vacille légèrement (une même image a toujours le même aspect). Le filtre pixel art permet aussi de choisir un mode de couleur (sans limite, couleurs spécifiées, nombre de couleurs spécifié, ou choix depuis une palette). Quand les couleurs sont limitées, les zones dont aucune couleur permise n’est proche sont faites de deux ou trois couleurs permises selon un motif régulier (tramage) qui reste en place d’une image à l’autre ; les contours restent nets. Le tramage peut être désactivé pour remplir chaque point de la couleur la plus proche. Plusieurs filtres d’effet peuvent être superposés, et ils s’appliquent dans l’ordre où ils apparaissent sur la timeline. Glisser pour réorganiser la liste des filtres change aussi l’ordre réellement appliqué à l’écran. Un filtre d’effet qui applique un bruit façon grain de pellicule, en le faisant changer image par image. Intensité, quantité (densité du bruit) et taille du grain se règlent avec des curseurs. Revenir à la même image reproduit le même grain (pas de scintillement en scrubbing), tandis que la lecture donne l’impression que le grain bouge. Un filtre d’effet qui fait tomber de la pluie à l’écran. Intensité (nombre de gouttes), vitesse, taille des gouttes et angle du vent se règlent avec des curseurs. Chaque goutte continue de tomber à une vitesse constante à mesure que l’image avance, pour un mouvement de pluie naturel. Le bruit animé existe en plusieurs types (grain de pellicule, neige télé, bruit coloré, vieux film et glitch numérique). Il y a aussi un brouillard qui dérive en changeant de forme, de la neige, des pétales ou des confettis qui tombent avec de la profondeur, des scintillements qui montent en clignotant et une brume de chaleur qui fait onduler l’image. Leur mouvement dépend du numéro de l’image, donc une même image a toujours le même aspect.",
+        "Un effet visuel (flou, correction des couleurs, lueur, pixellisation, etc.) que vous pouvez appliquer à une scène ou une image. Utilisez-le lorsque vous voulez ajuster l’apparence globale de l’écran comme une touche de mise en scène, sans changer le dessin fait main lui-même. Parmi les filtres de dessin, Courbe de tons (un préréglage et son intensité), Niveaux, Netteté, Masque flou, Vignettage (couleur, étendue et densité), Bord aquarelle et Écran de moniteur existent aussi en filtres d’effet, pour appliquer le même effet à plusieurs images d’un coup. Avec le « Scintillement » d’Écran de moniteur, une bande lumineuse descend lentement sur l’écran et la luminosité vacille légèrement (une même image a toujours le même aspect). Le filtre pixel art permet aussi de choisir un mode de couleur (sans limite, couleurs spécifiées, nombre de couleurs spécifié, ou choix depuis une palette). Quand les couleurs sont limitées, les zones dont aucune couleur permise n’est proche sont faites de deux ou trois couleurs permises selon un motif régulier (tramage) qui reste en place d’une image à l’autre ; les contours restent nets. Le tramage peut être désactivé pour remplir chaque point de la couleur la plus proche. Plusieurs filtres d’effet peuvent être superposés, et ils s’appliquent dans l’ordre où ils apparaissent sur la timeline. Glisser pour réorganiser la liste des filtres change aussi l’ordre réellement appliqué à l’écran. Un filtre d’effet qui applique un bruit façon grain de pellicule, en le faisant changer image par image. Intensité, quantité (densité du bruit) et taille du grain se règlent avec des curseurs. Revenir à la même image reproduit le même grain (pas de scintillement en scrubbing), tandis que la lecture donne l’impression que le grain bouge. Un filtre d’effet qui fait tomber de la pluie à l’écran. Intensité (nombre de gouttes), vitesse, taille des gouttes et angle du vent se règlent avec des curseurs. Chaque goutte continue de tomber à une vitesse constante à mesure que l’image avance, pour un mouvement de pluie naturel. Le bruit animé existe en plusieurs types (grain de pellicule, neige télé, bruit coloré, vieux film et glitch numérique). Il y a aussi un brouillard qui dérive en changeant de forme, de la neige, des pétales ou des confettis qui tombent avec de la profondeur, des scintillements qui montent en clignotant et une brume de chaleur qui fait onduler l’image. Leur mouvement dépend du numéro de l’image, donc une même image a toujours le même aspect. Avec la Dispersion personnalisée, choisissez une image et réglez densité, vitesse, direction, aléatoire, scintillement, balancement, taille, rotation, zone, durée de vie, gravité, vent et couleur. Les réglages se sauvegardent par nom et se partagent par carte. Coupez le déplacement pour garder les exemplaires sur place, avec seulement balancement et scintillement. Enregistré sous un nom à l’application, il rejoint la liste des filtres d’effet. Chaque réglage peut être activé ou désactivé, et sa valeur est conservée quand il est désactivé. Les éléments enregistrés peuvent être dupliqués, modifiés, renommés ou supprimés depuis leur menu dans la liste.",
       "help.entry49.title": "Images clés de calque (animation par partie)",
       "help.entry49.desc":
         "Définissez la position, l’échelle et la rotation de chaque calque par image ; les images clés sont interpolées automatiquement. Là où les images clés de caméra déplacent tout l’écran, celles-ci ne déplacent qu’un seul calque. Comme chaque partie du remplissage automatique est générée comme un calque distinct, cela fonctionne directement pour l’animation par partie — bouger seulement un bras, ouvrir et fermer seulement une bouche, etc. Chaque image clé peut aussi avoir son propre easing (uniforme, entrée douce, sortie douce, entrée et sortie douces, ou rebond) qui détermine comment elle se raccorde à l’image clé suivante, pour que le mouvement ne soit pas toujours à vitesse constante. Se configure depuis « Animation (images clés) » dans le menu à trois points de chaque calque, dans le panneau des calques. Le dessin du calque lui-même ne change pas : c’est une transformation non destructive de son emplacement d’affichage. Cela n’affecte que l’affichage de la timeline (aperçu / export) et n’a aucun effet sur le dessin réel en mode canevas.",
@@ -9946,7 +9953,7 @@ export const PAGE_TRANSLATIONS = {
         "Registra la posición, el nivel de zoom y la rotación de la cámara en un punto específico de la línea de tiempo. Como los valores se interpolan automáticamente de forma suave entre fotogramas clave, puedes añadir fácilmente movimientos de cámara como paneos o zoom in/out.",
       "help.entry46.title": "Filtro de efecto",
       "help.entry46.desc":
-        "Un efecto visual (desenfoque, corrección de color, resplandor, pixelado, etc.) que puedes aplicar a una escena o fotograma. Úsalo cuando quieras ajustar el aspecto general de la pantalla como un toque de dirección, sin cambiar el dibujo hecho a mano en sí. De los filtros de dibujo, Curva de tonos (un ajuste predefinido y su fuerza), Niveles, Enfoque, Máscara de enfoque, Viñeta (color, alcance y densidad), Borde de acuarela y Pantalla de monitor también son filtros de efecto, para aplicar el mismo efecto a muchos fotogramas a la vez. Con el «Parpadeo» de Pantalla de monitor, una franja brillante baja lentamente por la pantalla y el brillo vacila un poco (el mismo fotograma siempre se ve igual). El filtro de pixel art también permite elegir un modo de color (sin límite, especificar colores, especificar el número de colores o elegir desde una paleta). Cuando los colores están limitados, las zonas a las que ningún color permitido se acerca se forman con dos o tres colores permitidos en un patrón regular (tramado) que no se mueve de un fotograma a otro; los bordes se mantienen nítidos. El tramado se puede desactivar para rellenar cada punto con el color más cercano. Se pueden apilar varios filtros de efecto, y se aplican en el orden en que aparecen en la línea de tiempo. Arrastrar para reordenar la lista de filtros también cambia el orden en que se aplican realmente en pantalla. Un filtro de efecto que aplica un ruido tipo grano de película, cambiándolo fotograma a fotograma. La intensidad, la cantidad (densidad del ruido) y el tamaño del grano se pueden ajustar con controles deslizantes. Volver al mismo fotograma reproduce el mismo grano (sin parpadeo al desplazarte), mientras que al reproducir el grano parece moverse. Un filtro de efecto que muestra lluvia cayendo por la pantalla. La intensidad (número de gotas), la velocidad, el tamaño de gota y el ángulo del viento se pueden ajustar con controles deslizantes. Cada gota sigue cayendo a velocidad constante conforme avanza el fotograma, dando un movimiento de lluvia natural. El ruido animado tiene varios tipos (grano de película, estática de TV, ruido de color, película antigua y fallo digital). También hay niebla que avanza cambiando de forma, nieve, pétalos o confeti que caen con profundidad, destellos que suben y parpadean, y ondas de calor que hacen temblar la imagen. Su movimiento depende del número de fotograma, así que el mismo fotograma siempre se ve igual.",
+        "Un efecto visual (desenfoque, corrección de color, resplandor, pixelado, etc.) que puedes aplicar a una escena o fotograma. Úsalo cuando quieras ajustar el aspecto general de la pantalla como un toque de dirección, sin cambiar el dibujo hecho a mano en sí. De los filtros de dibujo, Curva de tonos (un ajuste predefinido y su fuerza), Niveles, Enfoque, Máscara de enfoque, Viñeta (color, alcance y densidad), Borde de acuarela y Pantalla de monitor también son filtros de efecto, para aplicar el mismo efecto a muchos fotogramas a la vez. Con el «Parpadeo» de Pantalla de monitor, una franja brillante baja lentamente por la pantalla y el brillo vacila un poco (el mismo fotograma siempre se ve igual). El filtro de pixel art también permite elegir un modo de color (sin límite, especificar colores, especificar el número de colores o elegir desde una paleta). Cuando los colores están limitados, las zonas a las que ningún color permitido se acerca se forman con dos o tres colores permitidos en un patrón regular (tramado) que no se mueve de un fotograma a otro; los bordes se mantienen nítidos. El tramado se puede desactivar para rellenar cada punto con el color más cercano. Se pueden apilar varios filtros de efecto, y se aplican en el orden en que aparecen en la línea de tiempo. Arrastrar para reordenar la lista de filtros también cambia el orden en que se aplican realmente en pantalla. Un filtro de efecto que aplica un ruido tipo grano de película, cambiándolo fotograma a fotograma. La intensidad, la cantidad (densidad del ruido) y el tamaño del grano se pueden ajustar con controles deslizantes. Volver al mismo fotograma reproduce el mismo grano (sin parpadeo al desplazarte), mientras que al reproducir el grano parece moverse. Un filtro de efecto que muestra lluvia cayendo por la pantalla. La intensidad (número de gotas), la velocidad, el tamaño de gota y el ángulo del viento se pueden ajustar con controles deslizantes. Cada gota sigue cayendo a velocidad constante conforme avanza el fotograma, dando un movimiento de lluvia natural. El ruido animado tiene varios tipos (grano de película, estática de TV, ruido de color, película antigua y fallo digital). También hay niebla que avanza cambiando de forma, nieve, pétalos o confeti que caen con profundidad, destellos que suben y parpadean, y ondas de calor que hacen temblar la imagen. Su movimiento depende del número de fotograma, así que el mismo fotograma siempre se ve igual. Con Dispersión personalizada eliges una imagen y ajustas densidad, velocidad, dirección, aleatoriedad, parpadeo, balanceo, tamaño, giro, área, vida, gravedad, viento y color. Los ajustes se guardan con nombre y se comparten con tarjetas. Desactiva el movimiento para que se queden en su sitio, solo con balanceo y parpadeo. Al aplicar y guardar con nombre, se añade a la lista de filtros de efecto. Cada ajuste se puede activar o desactivar y conserva su valor al desactivarlo. Los elementos guardados se pueden duplicar, editar, renombrar o eliminar desde su menú en la lista.",
       "help.entry49.title": "Fotogramas clave de capa (animación por partes)",
       "help.entry49.desc":
         "Define la posición, escala y rotación de cada capa por fotograma; los fotogramas clave se interpolan automáticamente. Mientras los fotogramas clave de cámara mueven toda la pantalla, esto mueve una sola capa. Como cada parte del relleno automático se genera como una capa independiente, esto funciona directamente para animar por partes: mover solo un brazo, abrir y cerrar solo una boca, etc. Cada fotograma clave también puede tener su propia interpolación (uniforme, entrada suave, salida suave, entrada y salida suaves, o rebote) que controla cómo se conecta con el siguiente fotograma clave, de modo que el movimiento no tiene por qué ser siempre a velocidad constante. Se configura desde «Animación (fotogramas clave)» en el menú de tres puntos de cada capa, en el panel de capas. El dibujo de la capa en sí no cambia: es una transformación no destructiva de dónde se muestra. Esto solo afecta a la visualización de la línea de tiempo (vista previa / exportación) y no afecta al dibujo real en el modo lienzo.",
@@ -13944,7 +13951,7 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.profile":
         "プロフィール、作品広場の投稿・フォロー・ブックマーク・おすすめ・ブロック・通報",
       "accountDeletion.rewards":
-        "オパールの残高・履歴・交換した特典、ミッションや通知の履歴、端末トークン、ログインセッション",
+        "オパールの残高・履歴・交換した特典、ミッションや通知の履歴、通知とログインの情報",
       "accountDeletion.retained":
         "削除後も、次のものだけを保持します：古いログインを受け付けないためのGoogleアカウントの識別子のハッシュ値（2時間）、手続きの完了を確認するための個人を識別しない記号（24時間）、広告報酬の二重付与を防ぐための、個人を識別する情報を取り除いた受付記録（既存の有効期限まで）、削除した作品が再び表示されないようにするための作品IDのみの記録。障害時に一時的に保存したデータは7日以内、サーバーの記録（ログ）は1か月以内に自動で削除されます。",
       "accountDeletion.elsewhere":
@@ -13971,7 +13978,7 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.profile":
         "Your profile and your Work Plaza posts, follows, bookmarks, recommendations, blocks, and reports",
       "accountDeletion.rewards":
-        "Your Opal balance and history, redeemed benefits, mission and notification history, device token, and login sessions",
+        "Your Opal balance and history, redeemed benefits, mission and notification history, notification and sign-in information",
       "accountDeletion.retained":
         "After deletion, we keep only the following: a hash of your Google account identifier to reject stale sign-ins (2 hours), a non-identifying symbol to confirm that the procedure completed (24 hours), ad-reward receipt records with identifying information removed, to prevent duplicate rewards (until their existing expiry), and work-ID-only records so deleted works are not shown again. Data temporarily stored during an outage is deleted automatically within 7 days, and server logs within one month.",
       "accountDeletion.elsewhere":
@@ -13998,7 +14005,7 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.profile":
         "个人资料，以及作品广场的投稿、关注、收藏、推荐、屏蔽和举报",
       "accountDeletion.rewards":
-        "欧泊余额及记录、已兑换的权益、任务及通知记录、设备令牌和登录会话",
+        "欧泊余额及记录、已兑换的权益、任务及通知记录、通知和登录信息",
       "accountDeletion.retained":
         "删除后，我们仅保留以下内容：用于拒绝旧登录的 Google 账号标识符哈希值（2 小时）、用于确认手续完成的非识别性符号（24 小时）、为防止广告奖励重复发放而保留的已去除识别信息的接收记录（保留至其原有期限）、以及为防止已删除作品再次显示而保留的仅含作品 ID 的记录。故障时临时保存的数据将在 7 天内自动删除，服务器日志将在 1 个月内自动删除。",
       "accountDeletion.elsewhere":
@@ -14023,7 +14030,7 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.profile":
         "個人檔案，以及作品廣場的投稿、追蹤、收藏、推薦、封鎖和檢舉",
       "accountDeletion.rewards":
-        "歐泊餘額及記錄、已兌換的權益、任務及通知記錄、裝置權杖和登入工作階段",
+        "歐泊餘額及記錄、已兌換的權益、任務及通知記錄、通知和登入資訊",
       "accountDeletion.retained":
         "刪除後，我們僅保留下列內容：用於拒絕舊登入的 Google 帳號識別碼雜湊值（2 小時）、用於確認手續完成的非識別性符號（24 小時）、為防止廣告獎勵重複發放而保留的已去除識別資訊的接收記錄（保留至其原有期限），以及為防止已刪除作品再次顯示而保留的僅含作品 ID 的記錄。故障時暫時儲存的資料將於 7 天內自動刪除，伺服器記錄（日誌）將於 1 個月內自動刪除。",
       "accountDeletion.elsewhere":
@@ -14049,7 +14056,7 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.profile":
         "프로필과 작품 광장의 게시물, 팔로우, 북마크, 추천, 차단 및 신고",
       "accountDeletion.rewards":
-        "오팔 잔액과 내역, 교환한 혜택, 미션 및 알림 기록, 기기 토큰, 로그인 세션",
+        "오팔 잔액과 내역, 교환한 혜택, 미션 및 알림 기록, 알림과 로그인 정보",
       "accountDeletion.retained":
         "삭제 후에도 다음 항목만 보관합니다: 오래된 로그인을 받지 않기 위한 Google 계정 식별자의 해시값(2시간), 절차 완료를 확인하기 위한 개인을 식별하지 않는 기호(24시간), 광고 보상 중복 지급을 막기 위한, 개인을 식별하는 정보를 제거한 접수 기록(기존 유효 기간까지), 삭제한 작품이 다시 표시되지 않도록 하기 위한 작품 ID만으로 된 기록. 장애 시 일시적으로 저장한 데이터는 7일 이내에, 서버 기록(로그)은 1개월 이내에 자동으로 삭제됩니다.",
       "accountDeletion.elsewhere":
@@ -14076,7 +14083,7 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.profile":
         "Votre profil et vos publications, abonnements, favoris, recommandations, blocages et signalements dans la Place des œuvres",
       "accountDeletion.rewards":
-        "Votre solde d’opales et son historique, les avantages obtenus en échange, l’historique des missions et des notifications, le jeton de l’appareil et les sessions de connexion",
+        "Votre solde d’opales et son historique, les avantages obtenus en échange, l’historique des missions et des notifications, les informations de notification et de connexion",
       "accountDeletion.retained":
         "Après la suppression, nous ne conservons que les éléments suivants : une empreinte de hachage de l’identifiant de votre compte Google pour refuser les anciennes connexions (2 heures), un symbole non identifiant pour confirmer l’achèvement de la procédure (24 heures), des enregistrements de réception de récompenses publicitaires dont les informations identifiantes ont été retirées, afin d’éviter les récompenses en double (jusqu’à leur expiration existante), et des enregistrements ne contenant que l’identifiant de l’œuvre pour que les œuvres supprimées ne réapparaissent pas. Les données stockées temporairement lors d’une panne sont supprimées automatiquement sous 7 jours, et les journaux du serveur sous un mois.",
       "accountDeletion.elsewhere":
@@ -14104,7 +14111,7 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.profile":
         "Tu perfil y tus publicaciones, cuentas que sigues, marcadores, recomendaciones, bloqueos y denuncias en la Plaza de Obras",
       "accountDeletion.rewards":
-        "Tu saldo de ópalos y su historial, las ventajas canjeadas, el historial de misiones y notificaciones, el token del dispositivo y las sesiones de inicio de sesión",
+        "Tu saldo de ópalos y su historial, las ventajas canjeadas, el historial de misiones y notificaciones, la información de notificaciones e inicio de sesión",
       "accountDeletion.retained":
         "Tras la eliminación, solo conservamos lo siguiente: un hash del identificador de tu cuenta de Google para rechazar inicios de sesión antiguos (2 horas), un símbolo que no te identifica para confirmar que el procedimiento se completó (24 horas), registros de recepción de recompensas publicitarias sin información identificativa, para evitar recompensas duplicadas (hasta su vencimiento existente), y registros que contienen solo el ID de la obra para que las obras eliminadas no vuelvan a mostrarse. Los datos guardados temporalmente durante una avería se eliminan automáticamente en un plazo de 7 días, y los registros del servidor en el plazo de un mes.",
       "accountDeletion.elsewhere":
