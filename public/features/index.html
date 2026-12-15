@@ -1335,6 +1335,62 @@
               </figure>
             </li>
           </ul>
+          <h3 class="tp-subhead" data-i18n="top.unique.colorAdjustValue.title">
+            色調調整：バリュー
+          </h3>
+          <p class="tp-subnote" data-i18n="top.unique.colorAdjustValue.body">
+            バリューは、色の明るさに倍率を掛ける調整です（-100〜+100、0で変化なし）。明度を上げると黒い線まで灰色に浮きますが、バリューでは黒は黒のまま、線画の黒を保って色だけを明るくできます。逆に暗くするときも、影の階調を潰さずに全体を落とせます。下は同じ絵に明度+40とバリュー+40をかけた比較です。
+          </p>
+          <ul class="tp-filter-grid tp-value-grid">
+            <li>
+              <figure>
+                <img
+                  src="/assets/images/engine/filter-value-original.webp"
+                  width="400"
+                  height="400"
+                  alt=""
+                  data-i18n-attr="alt:top.unique.colorAdjustValue.original"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption data-i18n="top.unique.colorAdjustValue.original">
+                  元の絵
+                </figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img
+                  src="/assets/images/engine/filter-value-brightness-plus40.webp"
+                  width="400"
+                  height="400"
+                  alt=""
+                  data-i18n-attr="alt:top.unique.colorAdjustValue.brightness"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption data-i18n="top.unique.colorAdjustValue.brightness">
+                  明度 +40
+                </figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img
+                  src="/assets/images/engine/filter-value-plus40.webp"
+                  width="400"
+                  height="400"
+                  alt=""
+                  data-i18n-attr="alt:top.unique.colorAdjustValue.value"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption data-i18n="top.unique.colorAdjustValue.value">
+                  バリュー +40
+                </figcaption>
+              </figure>
+            </li>
+          </ul>
         </div>
 
         <div class="tp-filters tp-effect-filters" id="tool-effect-filters">
@@ -1347,7 +1403,7 @@
               class="tp-effect-color-adjustment"
               data-i18n="top.unique.effectFilters.colorAdjustmentBody"
             >
-              色調調整（彩度・明度・コントラスト）、トーンカーブ、レベル補正など、画面全体の色や明暗を調整する演出フィルターもあります。フレーム範囲を指定して適用できます。
+              演出フィルターには「色調調整」（彩度・明度・コントラスト・バリュー）、「トーンカーブ」、「レベル補正」もあります。画面全体の色や明暗を、フレーム範囲を指定して調整できます。バリューは色の明るさに倍率を掛ける調整で、黒は黒のまま明るくしたり暗くしたりできます。
             </p>
             <p
               class="tp-effect-custom-scatter"

@@ -168,6 +168,11 @@ test("all seven languages describe the app-rendered effect samples", () => {
     "top.unique.effectFilters.body",
     "top.unique.effectFilters.fade",
     "top.unique.effectFilters.colorAdjustmentBody",
+    "top.unique.colorAdjustValue.title",
+    "top.unique.colorAdjustValue.body",
+    "top.unique.colorAdjustValue.original",
+    "top.unique.colorAdjustValue.brightness",
+    "top.unique.colorAdjustValue.value",
     "top.unique.effectFilters.fog",
     "top.unique.effectFilters.noiseStaticSnow",
     "top.unique.effectFilters.noiseOldFilm",
@@ -184,4 +189,41 @@ test("all seven languages describe the app-rendered effect samples", () => {
   ]) {
     assert.match(dictionary, new RegExp(`"${key}"\\s*:`));
   }
+});
+
+test("value sample compares original, brightness and value in one row", () => {
+  for (const name of [
+    "filter-value-original",
+    "filter-value-brightness-plus40",
+    "filter-value-plus40",
+  ]) {
+    assert.match(
+      html,
+      new RegExp(`src="/assets/images/engine/${name}\\.webp"`),
+    );
+  }
+  assert.match(html, /class="tp-filter-grid tp-value-grid"/);
+  for (const key of [
+    "top.unique.colorAdjustValue.title",
+    "top.unique.colorAdjustValue.body",
+    "top.unique.colorAdjustValue.original",
+    "top.unique.colorAdjustValue.brightness",
+    "top.unique.colorAdjustValue.value",
+  ]) {
+    assert.equal(
+      (
+        dictionary.match(
+          new RegExp(`"${key.replaceAll(".", "\.")}"\s*:`, "g"),
+        ) || []
+      ).length,
+      7,
+      key,
+    );
+  }
+  assert.match(css, /\.tp-filter-grid\.tp-value-grid/);
+  // The value block sits in the drawing-filter section, before the
+  // effect-filter section, so it is not read as an effect-only feature.
+  const valueBlock = html.indexOf("top.unique.colorAdjustValue.title");
+  const effectSection = html.indexOf('id="tool-effect-filters"');
+  assert.ok(valueBlock >= 0 && effectSection > valueBlock);
 });
