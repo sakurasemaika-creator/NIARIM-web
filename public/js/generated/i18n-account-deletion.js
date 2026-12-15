@@ -12,7 +12,7 @@
       "accountDeletion.profile":
         "プロフィール、作品広場の投稿・フォロー・ブックマーク・おすすめ・ブロック・通報",
       "accountDeletion.rewards":
-        "オパールの残高・履歴・交換した特典、ミッションや通知の履歴、端末トークン、ログインセッション",
+        "オパールの残高・履歴・交換した特典、ミッションや通知の履歴、通知とログインの情報",
       "accountDeletion.retained":
         "削除後も、次のものだけを保持します：古いログインを受け付けないためのGoogleアカウントの識別子のハッシュ値（2時間）、手続きの完了を確認するための個人を識別しない記号（24時間）、広告報酬の二重付与を防ぐための、個人を識別する情報を取り除いた受付記録（既存の有効期限まで）、削除した作品が再び表示されないようにするための作品IDのみの記録。障害時に一時的に保存したデータは7日以内、サーバーの記録（ログ）は1か月以内に自動で削除されます。",
       "accountDeletion.elsewhere":
@@ -49,7 +49,7 @@
       "accountDeletion.profile":
         "Your profile and your Work Plaza posts, follows, bookmarks, recommendations, blocks, and reports",
       "accountDeletion.rewards":
-        "Your Opal balance and history, redeemed benefits, mission and notification history, device token, and login sessions",
+        "Your Opal balance and history, redeemed benefits, mission and notification history, notification and sign-in information",
       "accountDeletion.retained":
         "After deletion, we keep only the following: a hash of your Google account identifier to reject stale sign-ins (2 hours), a non-identifying symbol to confirm that the procedure completed (24 hours), ad-reward receipt records with identifying information removed, to prevent duplicate rewards (until their existing expiry), and work-ID-only records so deleted works are not shown again. Data temporarily stored during an outage is deleted automatically within 7 days, and server logs within one month.",
       "accountDeletion.elsewhere":
@@ -86,7 +86,7 @@
       "accountDeletion.profile":
         "个人资料，以及作品广场的投稿、关注、收藏、推荐、屏蔽和举报",
       "accountDeletion.rewards":
-        "欧泊余额及记录、已兑换的权益、任务及通知记录、设备令牌和登录会话",
+        "欧泊余额及记录、已兑换的权益、任务及通知记录、通知和登录信息",
       "accountDeletion.retained":
         "删除后，我们仅保留以下内容：用于拒绝旧登录的 Google 账号标识符哈希值（2 小时）、用于确认手续完成的非识别性符号（24 小时）、为防止广告奖励重复发放而保留的已去除识别信息的接收记录（保留至其原有期限）、以及为防止已删除作品再次显示而保留的仅含作品 ID 的记录。故障时临时保存的数据将在 7 天内自动删除，服务器日志将在 1 个月内自动删除。",
       "accountDeletion.elsewhere":
@@ -117,7 +117,7 @@
       "accountDeletion.profile":
         "個人檔案，以及作品廣場的投稿、追蹤、收藏、推薦、封鎖和檢舉",
       "accountDeletion.rewards":
-        "歐泊餘額及記錄、已兌換的權益、任務及通知記錄、裝置權杖和登入工作階段",
+        "歐泊餘額及記錄、已兌換的權益、任務及通知記錄、通知和登入資訊",
       "accountDeletion.retained":
         "刪除後，我們僅保留下列內容：用於拒絕舊登入的 Google 帳號識別碼雜湊值（2 小時）、用於確認手續完成的非識別性符號（24 小時）、為防止廣告獎勵重複發放而保留的已去除識別資訊的接收記錄（保留至其原有期限），以及為防止已刪除作品再次顯示而保留的僅含作品 ID 的記錄。故障時暫時儲存的資料將於 7 天內自動刪除，伺服器記錄（日誌）將於 1 個月內自動刪除。",
       "accountDeletion.elsewhere":
@@ -150,7 +150,7 @@
       "accountDeletion.profile":
         "프로필과 작품 광장의 게시물, 팔로우, 북마크, 추천, 차단 및 신고",
       "accountDeletion.rewards":
-        "오팔 잔액과 내역, 교환한 혜택, 미션 및 알림 기록, 기기 토큰, 로그인 세션",
+        "오팔 잔액과 내역, 교환한 혜택, 미션 및 알림 기록, 알림과 로그인 정보",
       "accountDeletion.retained":
         "삭제 후에도 다음 항목만 보관합니다: 오래된 로그인을 받지 않기 위한 Google 계정 식별자의 해시값(2시간), 절차 완료를 확인하기 위한 개인을 식별하지 않는 기호(24시간), 광고 보상 중복 지급을 막기 위한, 개인을 식별하는 정보를 제거한 접수 기록(기존 유효 기간까지), 삭제한 작품이 다시 표시되지 않도록 하기 위한 작품 ID만으로 된 기록. 장애 시 일시적으로 저장한 데이터는 7일 이내에, 서버 기록(로그)은 1개월 이내에 자동으로 삭제됩니다.",
       "accountDeletion.elsewhere":
@@ -187,7 +187,7 @@
       "accountDeletion.profile":
         "Votre profil et vos publications, abonnements, favoris, recommandations, blocages et signalements dans la Place des œuvres",
       "accountDeletion.rewards":
-        "Votre solde d’opales et son historique, les avantages obtenus en échange, l’historique des missions et des notifications, le jeton de l’appareil et les sessions de connexion",
+        "Votre solde d’opales et son historique, les avantages obtenus en échange, l’historique des missions et des notifications, les informations de notification et de connexion",
       "accountDeletion.retained":
         "Après la suppression, nous ne conservons que les éléments suivants : une empreinte de hachage de l’identifiant de votre compte Google pour refuser les anciennes connexions (2 heures), un symbole non identifiant pour confirmer l’achèvement de la procédure (24 heures), des enregistrements de réception de récompenses publicitaires dont les informations identifiantes ont été retirées, afin d’éviter les récompenses en double (jusqu’à leur expiration existante), et des enregistrements ne contenant que l’identifiant de l’œuvre pour que les œuvres supprimées ne réapparaissent pas. Les données stockées temporairement lors d’une panne sont supprimées automatiquement sous 7 jours, et les journaux du serveur sous un mois.",
       "accountDeletion.elsewhere":
@@ -225,7 +225,7 @@
       "accountDeletion.profile":
         "Tu perfil y tus publicaciones, cuentas que sigues, marcadores, recomendaciones, bloqueos y denuncias en la Plaza de Obras",
       "accountDeletion.rewards":
-        "Tu saldo de ópalos y su historial, las ventajas canjeadas, el historial de misiones y notificaciones, el token del dispositivo y las sesiones de inicio de sesión",
+        "Tu saldo de ópalos y su historial, las ventajas canjeadas, el historial de misiones y notificaciones, la información de notificaciones e inicio de sesión",
       "accountDeletion.retained":
         "Tras la eliminación, solo conservamos lo siguiente: un hash del identificador de tu cuenta de Google para rechazar inicios de sesión antiguos (2 horas), un símbolo que no te identifica para confirmar que el procedimiento se completó (24 horas), registros de recepción de recompensas publicitarias sin información identificativa, para evitar recompensas duplicadas (hasta su vencimiento existente), y registros que contienen solo el ID de la obra para que las obras eliminadas no vuelvan a mostrarse. Los datos guardados temporalmente durante una avería se eliminan automáticamente en un plazo de 7 días, y los registros del servidor en el plazo de un mes.",
       "accountDeletion.elsewhere":
