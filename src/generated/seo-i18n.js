@@ -4587,8 +4587,8 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRight": "右巻き",
       "top.unique.brush.curlLeft": "左巻き",
       "top.unique.brush.hairGroup": "髪の毛のプリセット",
-      "top.unique.brush.bangs": "前髪",
-      "top.unique.brush.crescent": "三日月カールヘア",
+      "top.unique.brush.bangs": "前髪（草の束）",
+      "top.unique.brush.crescent": "三日月カールヘア（波）",
       "top.unique.brush.pixelGroup": "ドット絵モード",
       "top.unique.brush.pixelOff": "オフ",
       "top.unique.brush.pixelOn": "オン",
@@ -4619,13 +4619,13 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.bucket.case.cshape": "C字の輪郭",
       "top.unique.bucket.before": "補完前",
       "top.unique.bucket.after": "補完後",
-      "top.unique.bucket.case.face": "顔の輪郭",
+      "top.unique.bucket.case.face": "山の輪郭",
       "top.unique.bucket.case.corner": "直角の角",
       "top.unique.bucket.case.edge": "キャンバス端で切れた輪郭",
       "top.unique.bucket.scope":
         "同じ補完処理は投げ縄塗りの「囲って塗る」と自動塗りにも対応します。選択ツールの「線に吸着」は別の機能です。",
       "top.unique.fill.body":
-        "自動塗り設定で、肌・髪・服やその影など、パーツごとの色を先に決めておきます。描く人はパーツごとに専用の自動塗り用線画レイヤーを作り、塗ってほしい範囲をすき間なく線で囲むだけです。パーツの「とぎれた線をつないで塗る」をオンにすると、少し途切れた線も、その向きと曲がりのまま延ばしてつないでから塗ります。色を塗るのはアプリです。タイムラインのメニューから「自動塗り実行」を選ぶと、指定したフレーム範囲や1つのシーン、プロジェクト全体のフレームが決めた色でまとめて塗られます。",
+        "自動塗り設定で、空・山・海やその影など、パーツごとの色を先に決めておきます。描く人はパーツごとに専用の自動塗り用線画レイヤーを作り、塗ってほしい範囲をすき間なく線で囲むだけです。パーツの「とぎれた線をつないで塗る」をオンにすると、少し途切れた線も、その向きと曲がりのまま延ばしてつないでから塗ります。色を塗るのはアプリです。タイムラインのメニューから「自動塗り実行」を選ぶと、指定したフレーム範囲や1つのシーン、プロジェクト全体のフレームが決めた色でまとめて塗られます。",
       "top.unique.fill.body2":
         "設定でパーツの色を変えてから自動塗りし直すと、すべてのフレームが新しい色で一度に塗り直されます。プロジェクトを共有するときは自動塗り設定も一緒に渡せるので、原画にパーツごとの範囲の線を描く人と塗り色を決める人で、作業を分けて何度でもやり取りできます。色を変えて送り返しても、パーツを割り当て直す必要はありません。",
       "top.unique.fill.note":
@@ -4663,7 +4663,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.filters.monitor": "モニター風",
       "top.unique.monitor.title": "モニター風：各スライダーの違い",
       "top.unique.monitor.body":
-        "絵の全体を縮めて見せると細かい画面の画素は見えなくなるため、上の「元の絵」を1080×1080のキャンバスに広げてからかけ、目と前髪のあたりを2倍に拡大して並べています。各組では「画素の大きさ」または「見る距離」の一方だけを0・初期値・100に変更しています。もう一方とその他の設定は初期値のままです。",
+        "絵の全体を縮めて見せると細かい画面の画素は見えなくなるため、上の「元の絵」を1080×1080のキャンバスに広げてからかけ、家のまわりを2倍に拡大して並べています。各組では「画素の大きさ」または「見る距離」の一方だけを0・初期値・100に変更しています。もう一方とその他の設定は初期値のままです。",
       "top.unique.monitor.size": "画素の大きさ",
       "top.unique.monitor.sizeDesc":
         "小さい値ではPCやテレビの細かな画素、大きい値では大型LEDビジョンの丸い粒になります。",
@@ -4688,13 +4688,19 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.dither.on": "ディザリング：オン",
       "top.unique.bgblend.title": "背景馴染ませ",
       "top.unique.bgblend.body":
-        "人物などのレイヤーを背景の色と光になじませます。左は月夜の背景に人物を重ねただけ、右は背景馴染ませを初期値のままかけた結果です。肌と服の色が夜の色みに寄り、輪郭の線は暗いまま残ります。",
+        "灯台などのレイヤーを背景の色と光になじませます。左は月夜の背景に昼の灯台を重ねただけ、右は背景馴染ませを初期値のままかけた結果です。白い塔と岩の色が夜の色みに寄り、輪郭の線は暗いまま残ります。",
       "top.unique.bgblend.before": "重ねただけ",
       "top.unique.bgblend.after": "背景馴染ませ",
+      "top.unique.colorAdjustValue.title": "色調調整：バリュー",
+      "top.unique.colorAdjustValue.body":
+        "バリューは、色の明るさに倍率を掛ける調整です（-100〜+100、0で変化なし）。明度を上げると黒い線まで灰色に浮きますが、バリューでは黒は黒のまま、線画の黒を保って色だけを明るくできます。逆に暗くするときも、影の階調を潰さずに全体を落とせます。下は同じ絵に明度+40とバリュー+40をかけた比較です。",
+      "top.unique.colorAdjustValue.original": "元の絵",
+      "top.unique.colorAdjustValue.brightness": "明度 +40",
+      "top.unique.colorAdjustValue.value": "バリュー +40",
       "top.unique.effectFilters.body":
         "下の動画は、風景の絵に演出フィルターをかけた例です。再生ボタンを押すと、雨や雪、花びらなどの動きを確認できます。動画は自動では再生されません。",
       "top.unique.effectFilters.colorAdjustmentBody":
-        "演出フィルターには「色調調整」（彩度・明度・コントラスト）、「トーンカーブ」、「レベル補正」もあります。画面全体の色や明暗を、フレーム範囲を指定して調整できます。",
+        "演出フィルターには「色調調整」（彩度・明度・コントラスト・バリュー）、「トーンカーブ」、「レベル補正」もあります。画面全体の色や明暗を、フレーム範囲を指定して調整できます。バリューは色の明るさに倍率を掛ける調整で、黒は黒のまま明るくしたり暗くしたりできます。",
       "top.unique.effectFilters.customScatterBody":
         "「カスタム散らし」では、好きな画像を選んで、雪や花びらのように画面へ散らせます。密度・速さ・向き・大きさ・回転・明滅・ゆらぎ・重力・風・色の変化などを細かく決められ、各項目はオン・オフしても値が残ります。移動をオフにすれば、その場でゆらぎや明滅だけもできます。名前を付けて保存すると演出フィルターの一覧に並び、共有カードで渡すこともできます。",
       "top.unique.effectFilters.fade": "フェードイン・フェードアウト",
@@ -4723,7 +4729,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.effectFilters.heatHazeBody":
         "画面下部に熱による景色のゆらぎを加えます。",
       "top.unique.tone.body":
-        "線画に網点・クロスハッチ・ストッキングやタイツなどのトーンを貼れます。ペンで描くほか、自動塗りのパーツに設定して線画の中を一度に埋めることもできます。30デニール未満がストッキング、30デニール以上がタイツです。デニールが上がるほど糸が太くなり、色が濃く、肌が透けにくくなります。",
+        "線画に網点・クロスハッチ・ストッキングやタイツなどのトーンを貼れます。ペンで描くほか、自動塗りのパーツに設定して線画の中を一度に埋めることもできます。30デニール未満がストッキング、30デニール以上がタイツです。デニールが上がるほど糸が太くなり、色が濃く、肌が透けにくくなります。見本は夕日の丘の面に貼った例で、デニールが上がるほど夕色が透けにくくなります。",
       "top.unique.tone.halftone": "網点",
       "top.unique.tone.hatch": "クロスハッチ",
       "top.unique.tone.tights":
@@ -4789,9 +4795,9 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRightAlt": "「リボン（右巻き）」で描いた線",
       "top.unique.brush.curlLeftAlt": "「リボン（左巻き）」で描いた線",
       "top.unique.brush.bangsAlt":
-        "「前髪」で同じ長さの短い線を3本引き、毛先のぎざぎざが見えるよう拡大した絵",
+        "「前髪」で同じ長さの短い線を3本引き、草の束のように毛先のぎざぎざが見えるよう拡大した絵",
       "top.unique.brush.crescentAlt":
-        "「三日月カールヘア」で上から下へ「し」の字のようにカールさせた1本の線",
+        "「三日月カールヘア」で上から下へ「し」の字のようにカールさせた波の1本の線",
       "top.unique.brush.pixelOffAlt":
         "ドット絵モード：オフで描いたハート（32ピクセル四方を拡大）",
       "top.unique.brush.pixelOnAlt":
@@ -4800,9 +4806,9 @@ export const PAGE_TRANSLATIONS = {
         "/assets/images/engine/autofill-settings-parts-v3-ja.webp",
       "top.unique.fill.s1.alt": "パーツごとに色を決めた自動塗り設定の画面",
       "top.unique.fill.s2.alt":
-        "肌・髪・服と、その影やハイライトの範囲を、パーツごとの専用レイヤーに線だけで囲んだ絵",
+        "空・雲・山・海・丘と、山の影や太陽・波の光の範囲を、パーツごとの専用レイヤーに線だけで囲んだ絵",
       "top.unique.fill.s3.alt":
-        "影は水色の塗りと青い線、ハイライトは黄色の塗りと赤い線、二号影はピンクの塗りと赤紫の線、肌・髪・服は白にして、アプリが自動塗りした絵",
+        "影は水色の塗りと青い線、ハイライトは黄色の塗りと赤い線、二号影はピンクの塗りと赤紫の線、空・雲・山・海・丘は白にして、アプリが自動塗りした絵",
       "top.unique.fill.s4.alt":
         "同じ絵を、パーツの色を1の設定の色に変えて、アプリが自動塗りし直した絵",
       "img.share-project-detail":
@@ -4894,8 +4900,8 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRight": "Right curl",
       "top.unique.brush.curlLeft": "Left curl",
       "top.unique.brush.hairGroup": "Hair presets",
-      "top.unique.brush.bangs": "Bangs",
-      "top.unique.brush.crescent": "Crescent hair curl",
+      "top.unique.brush.bangs": "Bangs (tufts of grass)",
+      "top.unique.brush.crescent": "Crescent hair curl (wave)",
       "top.unique.brush.pixelGroup": "Pixel mode",
       "top.unique.brush.pixelOff": "Off",
       "top.unique.brush.pixelOn": "On",
@@ -4925,13 +4931,13 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.bucket.case.cshape": "C-shaped contour",
       "top.unique.bucket.before": "Before",
       "top.unique.bucket.after": "After",
-      "top.unique.bucket.case.face": "Face contour",
+      "top.unique.bucket.case.face": "Mountain contour",
       "top.unique.bucket.case.corner": "Sharp right-angle corners",
       "top.unique.bucket.case.edge": "Contour cut by the canvas edge",
       "top.unique.bucket.scope":
         "The same joining is available in Lasso Fill’s “Fill enclosed area” mode and AutoFill. Selection’s “Snap to lines” is a separate feature.",
       "top.unique.fill.body":
-        "In Autofill Settings, choose each part’s color first: skin, hair, clothes, their shadows and so on. When drawing, you make a dedicated autofill line art layer for each part and simply outline, with no gaps, the area it should fill. With the part’s “Join open lines and fill” turned on, a small break in a line is closed by extending the line along its own direction and curve before filling. The app does the coloring: choose “Run autofill” from the timeline menu, and a frame range, a scene or the whole project is filled with those colors in one go.",
+        "In Autofill Settings, choose each part’s color first: sky, mountains, sea, their shadows and so on. When drawing, you make a dedicated autofill line art layer for each part and simply outline, with no gaps, the area it should fill. With the part’s “Join open lines and fill” turned on, a small break in a line is closed by extending the line along its own direction and curve before filling. The app does the coloring: choose “Run autofill” from the timeline menu, and a frame range, a scene or the whole project is filled with those colors in one go.",
       "top.unique.fill.body2":
         "Change a part’s color in the settings and run autofill again, and every frame is refilled with the new color at once. When you share a project, its autofill settings can go with it, so the person who draws the part outlines on the key drawings and the person who chooses the colors can pass the work back and forth as often as needed. Sending it back with new colors never means reassigning the parts.",
       "top.unique.fill.note":
@@ -4969,7 +4975,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.filters.monitor": "Monitor-style",
       "top.unique.monitor.title": "Monitor-style: slider comparisons",
       "top.unique.monitor.body":
-        "The fine pixels of the screen disappear when the whole picture is shrunk, so each set applies the filter to the original artwork above spread over a 1080×1080 canvas and shows the eye and bangs at 2× magnification. Only one control—pixel size or viewing distance—changes to 0, its default, or 100; the other control and all remaining settings stay at their defaults.",
+        "The fine pixels of the screen disappear when the whole picture is shrunk, so each set applies the filter to the original artwork above spread over a 1080×1080 canvas and shows the area around the house at 2× magnification. Only one control—pixel size or viewing distance—changes to 0, its default, or 100; the other control and all remaining settings stay at their defaults.",
       "top.unique.monitor.size": "Pixel size",
       "top.unique.monitor.sizeDesc":
         "Lower values create fine PC/TV-like pixels; higher values create coarse, round LED-wall dots.",
@@ -4995,13 +5001,19 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.dither.on": "Dithering: on",
       "top.unique.bgblend.title": "Background Blend",
       "top.unique.bgblend.body":
-        "Blends a layer, such as a character, into the colors and light of the background. On the left, the character is simply placed over a moonlit background; on the right, Background Blend is applied with its default settings. The skin and clothes take on the colors of the night, while the outlines stay dark.",
+        "Blends a layer, such as a lighthouse, into the colors and light of the background. On the left, a daytime lighthouse is simply placed over a moonlit background; on the right, Background Blend is applied with its default settings. The white tower and rocks take on the colors of the night, while the outlines stay dark.",
       "top.unique.bgblend.before": "Simply placed on top",
       "top.unique.bgblend.after": "Background Blend",
+      "top.unique.colorAdjustValue.title": "Color adjustment: Value",
+      "top.unique.colorAdjustValue.body":
+        "Value scales how bright the colours are (from -100 to +100; 0 means no change). Raising brightness lifts even black lines to grey, but with value, black stays black, so you can brighten the colours while keeping your line art solid black. Darkening works the same way: the whole picture comes down without crushing the shading. Below, the same picture is shown with brightness +40 and with value +40.",
+      "top.unique.colorAdjustValue.original": "Original",
+      "top.unique.colorAdjustValue.brightness": "Brightness +40",
+      "top.unique.colorAdjustValue.value": "Value +40",
       "top.unique.effectFilters.body":
         "The videos below show effect filters applied to a landscape picture. Press play to see movements such as rain, snow and falling petals. Videos do not play automatically.",
       "top.unique.effectFilters.colorAdjustmentBody":
-        "Effect filters also include Color adjustment (saturation, brightness and contrast), Tone curve, and Levels. They adjust the overall colour and tonal range of the composited frames within the selected frame range.",
+        "Effect filters also include Color adjustment (saturation, brightness, contrast and value), Tone curve, and Levels. They adjust the overall colour and tonal range of the composited frames within the selected frame range. Value scales how bright the colours are, so you can brighten or darken the picture while black stays black.",
       "top.unique.effectFilters.customScatterBody":
         "With Custom scatter, pick any image and scatter it across the screen like snow or petals. Fine-tune density, speed, direction, size, rotation, flicker, sway, gravity, wind and colour change; each setting can be switched on or off without losing its value. Turn movement off to keep only the sway and flicker in place. Save it with a name to add it to the effect filter list, or pass it on with a share card.",
       "top.unique.effectFilters.fade": "Fade in / Fade out",
@@ -5030,7 +5042,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.effectFilters.heatHazeBody":
         "Distort the lower part of the image to create the wavering look of hot air.",
       "top.unique.tone.body":
-        "Add screentones such as halftone dots, crosshatching, pantyhose and tights to your line art. Draw them with a pen, or set them on an autofill part to fill the line art in one go. Styles under 40 denier are called pantyhose and those of 40 denier or more are called tights; the higher the denier, the thicker the yarn, so the tone looks darker and shows less skin.",
+        "Add screentones such as halftone dots, crosshatching, pantyhose and tights to your line art. Draw them with a pen, or set them on an autofill part to fill the line art in one go. Styles under 40 denier are called pantyhose and those of 40 denier or more are called tights; the higher the denier, the thicker the yarn, so the tone looks darker and shows less skin. In the sample, the tones are applied to the faces of a hill at sunset; the higher the denier, the less the sunset colors show through.",
       "top.unique.tone.halftone": "Halftone dots",
       "top.unique.tone.hatch": "Crosshatch",
       "top.unique.tone.tights": "Pantyhose 20D, Tights 40D and 80D",
@@ -5100,9 +5112,9 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlLeftAlt":
         "A stroke drawn with “Ribbon curl (left)”",
       "top.unique.brush.bangsAlt":
-        "Three short strokes of the same length drawn with “Bangs”, zoomed in on the jagged tips",
+        "Three short strokes of the same length drawn with “Bangs” like tufts of grass, zoomed in on the jagged tips",
       "top.unique.brush.crescentAlt":
-        "One stroke drawn top to bottom with “Crescent hair curl”, curling up at the end",
+        "One wave stroke drawn top to bottom with “Crescent hair curl”, curling up at the end",
       "top.unique.brush.pixelOffAlt":
         "A heart drawn with pixel mode off (a 32-pixel square canvas, enlarged)",
       "top.unique.brush.pixelOnAlt":
@@ -5112,9 +5124,9 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.fill.s1.alt":
         "The Autofill Settings screen, with a color set for each part",
       "top.unique.fill.s2.alt":
-        "Skin, hair, clothes and the areas of their shadows and highlight, each drawn as an outline alone on its own dedicated layer",
+        "Sky, clouds, mountains, sea and hill and the areas of the mountain shadow and the light on the sun and waves, each drawn as an outline alone on its own dedicated layer",
       "top.unique.fill.s3.alt":
-        "The drawing autofilled by the app with light blue fill and blue lines for the shadows, yellow fill and a red line for the highlight, pink fill and a magenta line for the second shadow, and white for the skin, hair and clothes",
+        "The drawing autofilled by the app with light blue fill and blue lines for the shadows, yellow fill and a red line for the highlight, pink fill and a magenta line for the second shadow, and white for the sky, clouds, mountains, sea and hill",
       "top.unique.fill.s4.alt":
         "The same drawing autofilled again by the app after changing the parts’ colors to those set in step 1",
       "img.share-project-detail":
@@ -5206,8 +5218,8 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRight": "右卷",
       "top.unique.brush.curlLeft": "左卷",
       "top.unique.brush.hairGroup": "头发预设",
-      "top.unique.brush.bangs": "刘海",
-      "top.unique.brush.crescent": "月牙卷发",
+      "top.unique.brush.bangs": "刘海（草丛）",
+      "top.unique.brush.crescent": "月牙卷发（波浪）",
       "top.unique.brush.pixelGroup": "像素模式",
       "top.unique.brush.pixelOff": "关",
       "top.unique.brush.pixelOn": "开",
@@ -5235,13 +5247,13 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.bucket.case.cshape": "C形轮廓",
       "top.unique.bucket.before": "补全前",
       "top.unique.bucket.after": "补全后",
-      "top.unique.bucket.case.face": "脸部轮廓",
+      "top.unique.bucket.case.face": "山的轮廓",
       "top.unique.bucket.case.corner": "直角边角",
       "top.unique.bucket.case.edge": "被画布边缘截断的轮廓",
       "top.unique.bucket.scope":
         "同样的补全处理也适用于套索填充的「填充封闭区域」和自动填充。「线条吸附」是选择工具的另一项功能。",
       "top.unique.fill.body":
-        "先在自动上色设置中，为皮肤、头发、衣服及其阴影等各部分定好颜色。绘画的人只需为每个部分建立专用的自动上色用线稿图层，用不留缺口的线圈出要上色的范围。打开该部分的“连接断开的线条后填充”后，即使线条有小的断开，也会顺着线条的方向和弯曲延长连接后再上色。上色由应用完成：在时间轴菜单中选择“执行自动上色”，指定的帧范围、一个场景或整个项目的帧就会一次性涂上设定好的颜色。",
+        "先在自动上色设置中，为天空、山、海及其阴影等各部分定好颜色。绘画的人只需为每个部分建立专用的自动上色用线稿图层，用不留缺口的线圈出要上色的范围。打开该部分的“连接断开的线条后填充”后，即使线条有小的断开，也会顺着线条的方向和弯曲延长连接后再上色。上色由应用完成：在时间轴菜单中选择“执行自动上色”，指定的帧范围、一个场景或整个项目的帧就会一次性涂上设定好的颜色。",
       "top.unique.fill.body2":
         "在设置中修改部分的颜色后重新执行自动上色，所有帧都会一次性以新颜色重新上色。共享项目时可以连同自动上色设置一起传递，因此在原画上画出各部分范围的线的人和决定填充颜色的人可以分工，并反复来回传递。改了颜色再传回去，也不需要重新分配部分。",
       "top.unique.fill.note":
@@ -5278,7 +5290,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.filters.monitor": "显示器效果",
       "top.unique.monitor.title": "显示器效果：滑块对比",
       "top.unique.monitor.body":
-        "整幅图缩小后，屏幕的细小像素就看不见了，因此每组都先将上方的原图放大到1080×1080的画布再应用效果，并把眼睛和刘海附近放大2倍展示。每组只将“像素大小”或“观看距离”其中一项改为0、默认值或100，另一项及其他设置均保持默认值。",
+        "整幅图缩小后，屏幕的细小像素就看不见了，因此每组都先将上方的原图放大到1080×1080的画布再应用效果，并把房子周围放大2倍展示。每组只将“像素大小”或“观看距离”其中一项改为0、默认值或100，另一项及其他设置均保持默认值。",
       "top.unique.monitor.size": "像素大小",
       "top.unique.monitor.sizeDesc":
         "数值较小时呈现电脑或电视般的细小像素，数值较大时则变成大型LED屏幕般的圆点。",
@@ -5303,13 +5315,19 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.dither.on": "抖动：开",
       "top.unique.bgblend.title": "背景融入",
       "top.unique.bgblend.body":
-        "让人物等图层融入背景的颜色与光线。左图只是把人物叠在月夜背景上，右图是以默认设置应用“背景融入”的结果。皮肤和衣服的颜色偏向夜晚的色调，轮廓线仍保持深色。",
+        "让灯塔等图层融入背景的颜色与光线。左图只是把白天的灯塔叠在月夜背景上，右图是以默认设置应用“背景融入”的结果。白色塔身和岩石的颜色偏向夜晚的色调，轮廓线仍保持深色。",
       "top.unique.bgblend.before": "仅叠加",
       "top.unique.bgblend.after": "背景融入",
+      "top.unique.colorAdjustValue.title": "色调调整：明度值",
+      "top.unique.colorAdjustValue.body":
+        "明度值按倍率缩放颜色的明亮程度（-100～+100，0为无变化）。提高亮度会连黑色线条一起变成灰色，但使用明度值时黑色仍保持黑色，可以在保留线稿纯黑的同时只调亮颜色。调暗时也一样，不会压扁阴影的层次就能让整体变暗。下方是同一幅画分别应用亮度+40与明度值+40的比较。",
+      "top.unique.colorAdjustValue.original": "原图",
+      "top.unique.colorAdjustValue.brightness": "亮度 +40",
+      "top.unique.colorAdjustValue.value": "明度值 +40",
       "top.unique.effectFilters.body":
         "下方视频是将演出滤镜应用于风景图画的示例。按播放按钮可以查看雨、雪、花瓣等动态效果。视频不会自动播放。",
       "top.unique.effectFilters.colorAdjustmentBody":
-        "演出滤镜还包括色调调整（饱和度、亮度、对比度）、曲线和色阶，可在指定帧范围内调整合成画面的整体色彩和明暗。",
+        "演出滤镜还包括色调调整（饱和度、亮度、对比度、明度值）、曲线和色阶，可在指定帧范围内调整合成画面的整体色彩和明暗。明度值按倍率缩放颜色的明亮程度，调亮或调暗时黑色仍保持黑色。",
       "top.unique.effectFilters.customScatterBody":
         "使用“自定义散布”，可以选择任意图片，像雪花或花瓣一样散布到画面中。可以细致调整密度、速度、方向、大小、旋转、闪烁、摇摆、重力、风和颜色变化；每一项都可以开关，关闭后数值也会保留。关闭移动后，可以只让它在原地摇摆和闪烁。命名保存后会出现在演出滤镜列表中，也可以通过分享卡传递给别人。",
       "top.unique.effectFilters.fade": "淡入 / 淡出",
@@ -5337,7 +5355,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.effectFilters.heatHazeBody":
         "让画面下方产生热空气造成的景物波动效果。",
       "top.unique.tone.body":
-        "可以在线稿上贴网点、排线、丝袜、打底袜等网点纸。既可以用笔画，也可以设到自动上色的部分里，一次填满线稿内部。不到 50D 的称为丝袜，50D 及以上的称为打底袜；D 数越高，纱线越粗，看起来颜色越深、越不透肤。",
+        "可以在线稿上贴网点、排线、丝袜、打底袜等网点纸。既可以用笔画，也可以设到自动上色的部分里，一次填满线稿内部。不到 50D 的称为丝袜，50D 及以上的称为打底袜；D 数越高，纱线越粗，看起来颜色越深、越不透肤。样例是贴在夕阳下丘陵的面上，D数越高，夕阳的颜色越不透。",
       "top.unique.tone.halftone": "网点",
       "top.unique.tone.hatch": "排线",
       "top.unique.tone.tights": "丝袜 20D 和 40D、打底袜 80D",
@@ -5402,8 +5420,9 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRightAlt": "用“丝带（右卷）”画的线",
       "top.unique.brush.curlLeftAlt": "用“丝带（左卷）”画的线",
       "top.unique.brush.bangsAlt":
-        "用“刘海”画的3条同样长的短线，放大后可见发梢的锯齿",
-      "top.unique.brush.crescentAlt": "用“月牙卷发”从上往下画出末端卷起的1条线",
+        "用“刘海”画的3条同样长的短线，如草丛一般，放大后可见锯齿状的尖端",
+      "top.unique.brush.crescentAlt":
+        "用“月牙卷发”从上往下画出末端卷起的1条波浪线",
       "top.unique.brush.pixelOffAlt":
         "关闭像素模式画的爱心（32像素见方的画布，已放大）",
       "top.unique.brush.pixelOnAlt":
@@ -5412,9 +5431,9 @@ export const PAGE_TRANSLATIONS = {
         "/assets/images/engine/autofill-settings-parts-v3-zh-Hans.webp",
       "top.unique.fill.s1.alt": "为各部分设定颜色的自动上色设置界面",
       "top.unique.fill.s2.alt":
-        "皮肤、头发、衣服及其阴影和高光的范围，只用线分别圈在各自专用图层上的画",
+        "天空、云、山、海、丘陵以及山的阴影和太阳与波浪的光的范围，只用线分别圈在各自专用图层上的画",
       "top.unique.fill.s3.alt":
-        "应用自动上色的画：阴影为浅蓝色填充和蓝线，高光为黄色填充和红线，二层阴影为粉色填充和紫红色线，皮肤、头发、衣服为白色",
+        "应用自动上色的画：阴影为浅蓝色填充和蓝线，高光为黄色填充和红线，二层阴影为粉色填充和紫红色线，天空、云、山、海、丘陵为白色",
       "top.unique.fill.s4.alt":
         "把各部分的颜色改成第 1 步设定的颜色后，应用重新自动上色的同一幅画",
       "img.share-project-detail":
@@ -5505,8 +5524,8 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRight": "右捲",
       "top.unique.brush.curlLeft": "左捲",
       "top.unique.brush.hairGroup": "頭髮預設集",
-      "top.unique.brush.bangs": "瀏海",
-      "top.unique.brush.crescent": "月牙捲髮",
+      "top.unique.brush.bangs": "瀏海（草叢）",
+      "top.unique.brush.crescent": "月牙捲髮（波浪）",
       "top.unique.brush.pixelGroup": "像素模式",
       "top.unique.brush.pixelOff": "關",
       "top.unique.brush.pixelOn": "開",
@@ -5534,13 +5553,13 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.bucket.case.cshape": "C形輪廓",
       "top.unique.bucket.before": "補全前",
       "top.unique.bucket.after": "補全後",
-      "top.unique.bucket.case.face": "臉部輪廓",
+      "top.unique.bucket.case.face": "山的輪廓",
       "top.unique.bucket.case.corner": "直角邊角",
       "top.unique.bucket.case.edge": "被畫布邊緣截斷的輪廓",
       "top.unique.bucket.scope":
         "相同的補全處理也適用於套索填色的「填滿封閉區域」和自動填色。「線條吸附」則是選取工具的另一項功能。",
       "top.unique.fill.body":
-        "先在自動上色設定中，為皮膚、頭髮、衣服及其陰影等各部分定好顏色。繪畫的人只需為每個部分建立專用的自動上色用線稿圖層，用不留缺口的線圈出要上色的範圍。開啟該部分的「連接斷開的線條後填色」後，即使線條有小的斷開，也會順著線條的方向和彎曲延長連接後再上色。上色由應用程式完成：在時間軸選單中選擇「執行自動上色」，指定的影格範圍、一個場景或整個專案的影格就會一次塗上設定好的顏色。",
+        "先在自動上色設定中，為天空、山、海及其陰影等各部分定好顏色。繪畫的人只需為每個部分建立專用的自動上色用線稿圖層，用不留缺口的線圈出要上色的範圍。開啟該部分的「連接斷開的線條後填色」後，即使線條有小的斷開，也會順著線條的方向和彎曲延長連接後再上色。上色由應用程式完成：在時間軸選單中選擇「執行自動上色」，指定的影格範圍、一個場景或整個專案的影格就會一次塗上設定好的顏色。",
       "top.unique.fill.body2":
         "在設定中修改部分的顏色後重新執行自動上色，所有影格都會一次以新顏色重新上色。共享專案時可以連同自動上色設定一起傳遞，因此在原畫上畫出各部分範圍的線的人和決定填色的人可以分工，並反覆來回傳遞。改了顏色再傳回去，也不需要重新分配部分。",
       "top.unique.fill.note":
@@ -5577,7 +5596,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.filters.monitor": "螢幕效果",
       "top.unique.monitor.title": "螢幕效果：滑桿比較",
       "top.unique.monitor.body":
-        "整張圖縮小後，螢幕的細小像素就看不見了，因此每組都先將上方的原圖放大到1080×1080的畫布再套用效果，並把眼睛和瀏海附近放大2倍顯示。每組只將「像素大小」或「觀看距離」其中一項改為0、預設值或100，另一項及其他設定均維持預設值。",
+        "整張圖縮小後，螢幕的細小像素就看不見了，因此每組都先將上方的原圖放大到1080×1080的畫布再套用效果，並把房子周圍放大2倍顯示。每組只將「像素大小」或「觀看距離」其中一項改為0、預設值或100，另一項及其他設定均維持預設值。",
       "top.unique.monitor.size": "像素大小",
       "top.unique.monitor.sizeDesc":
         "數值較小時呈現電腦或電視般的細小像素，數值較大時則變成大型LED螢幕般的圓點。",
@@ -5602,13 +5621,19 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.dither.on": "混色抖動：開",
       "top.unique.bgblend.title": "背景融入",
       "top.unique.bgblend.body":
-        "讓人物等圖層融入背景的顏色與光線。左圖只是把人物疊在月夜背景上，右圖是以預設設定套用「背景融入」的結果。皮膚和衣服的顏色偏向夜晚的色調，輪廓線仍保持深色。",
+        "讓燈塔等圖層融入背景的顏色與光線。左圖只是把白天的燈塔疊在月夜背景上，右圖是以預設設定套用「背景融入」的結果。白色塔身與岩石的顏色偏向夜晚的色調，輪廓線仍保持深色。",
       "top.unique.bgblend.before": "僅疊加",
       "top.unique.bgblend.after": "背景融入",
+      "top.unique.colorAdjustValue.title": "色調調整：明度值",
+      "top.unique.colorAdjustValue.body":
+        "明度值以倍率縮放顏色的明亮程度（-100～+100，0為無變化）。提高亮度會連黑色線條一起變成灰色，但使用明度值時黑色仍保持黑色，可以在保留線稿純黑的同時只調亮顏色。調暗時也一樣，不會壓扁陰影的層次就能讓整體變暗。下方是同一幅畫分別套用亮度+40與明度值+40的比較。",
+      "top.unique.colorAdjustValue.original": "原圖",
+      "top.unique.colorAdjustValue.brightness": "亮度 +40",
+      "top.unique.colorAdjustValue.value": "明度值 +40",
       "top.unique.effectFilters.body":
         "下方影片是將演出濾鏡套用到風景圖畫的範例。按播放按鈕可以查看雨、雪、花瓣等動態效果。影片不會自動播放。",
       "top.unique.effectFilters.colorAdjustmentBody":
-        "演出濾鏡也包含色調調整（飽和度、亮度、對比）、曲線和色階，可在指定影格範圍內調整合成畫面的整體色彩與明暗。",
+        "演出濾鏡也包含色調調整（飽和度、亮度、對比、明度值）、曲線和色階，可在指定影格範圍內調整合成畫面的整體色彩與明暗。明度值以倍率縮放顏色的明亮程度，調亮或調暗時黑色仍保持黑色。",
       "top.unique.effectFilters.customScatterBody":
         "使用「自訂散布」，可以選擇任意圖片，像雪花或花瓣一樣散布到畫面中。可以細緻調整密度、速度、方向、大小、旋轉、閃爍、搖擺、重力、風和顏色變化；每一項都可以開關，關閉後數值也會保留。關閉移動後，可以只讓它在原地搖擺和閃爍。命名儲存後會出現在演出濾鏡清單中，也可以透過分享卡傳給別人。",
       "top.unique.effectFilters.fade": "淡入 / 淡出",
@@ -5635,7 +5660,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.effectFilters.heatHazeBody":
         "讓畫面下方出現熱氣造成的景物變形效果。",
       "top.unique.tone.body":
-        "可以在線稿上貼網點、排線、絲襪、褲襪等網點紙。既可以用筆畫，也可以設到自動上色的部分裡，一次填滿線稿內部。未滿 30D 的稱為絲襪，30D 以上的稱為褲襪；D 數越高，紗線越粗，看起來顏色越深、越不透膚。",
+        "可以在線稿上貼網點、排線、絲襪、褲襪等網點紙。既可以用筆畫，也可以設到自動上色的部分裡，一次填滿線稿內部。未滿 30D 的稱為絲襪，30D 以上的稱為褲襪；D 數越高，紗線越粗，看起來顏色越深、越不透膚。樣例是貼在夕陽下丘陵的面上，D數越高，夕陽的顏色越不透。",
       "top.unique.tone.halftone": "網點",
       "top.unique.tone.hatch": "排線",
       "top.unique.tone.tights": "絲襪 20D、褲襪 40D 和 80D",
@@ -5700,9 +5725,9 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRightAlt": "用「緞帶（右捲）」畫的線",
       "top.unique.brush.curlLeftAlt": "用「緞帶（左捲）」畫的線",
       "top.unique.brush.bangsAlt":
-        "用「瀏海」畫的3條同樣長的短線，放大後可見髮梢的鋸齒",
+        "用「瀏海」畫的3條同樣長的短線，如草叢一般，放大後可見鋸齒狀的尖端",
       "top.unique.brush.crescentAlt":
-        "用「月牙捲髮」從上往下畫出末端捲起的1條線",
+        "用「月牙捲髮」從上往下畫出末端捲起的1條波浪線",
       "top.unique.brush.pixelOffAlt":
         "關閉像素模式畫的愛心（32像素見方的畫布，已放大）",
       "top.unique.brush.pixelOnAlt":
@@ -5711,9 +5736,9 @@ export const PAGE_TRANSLATIONS = {
         "/assets/images/engine/autofill-settings-parts-v3-zh-Hant.webp",
       "top.unique.fill.s1.alt": "為各部分設定顏色的自動上色設定畫面",
       "top.unique.fill.s2.alt":
-        "皮膚、頭髮、衣服及其陰影與高光的範圍，只用線分別圈在各自專用圖層上的畫",
+        "天空、雲、山、海、丘陵以及山的陰影與太陽和波浪的光的範圍，只用線分別圈在各自專用圖層上的畫",
       "top.unique.fill.s3.alt":
-        "應用程式自動上色的畫：陰影為淺藍色填色和藍線，高光為黃色填色和紅線，二層陰影為粉色填色和紫紅色線，皮膚、頭髮、衣服為白色",
+        "應用程式自動上色的畫：陰影為淺藍色填色和藍線，高光為黃色填色和紅線，二層陰影為粉色填色和紫紅色線，天空、雲、山、海、丘陵為白色",
       "top.unique.fill.s4.alt":
         "把各部分的顏色改成第 1 步設定的顏色後，應用程式重新自動上色的同一幅畫",
       "img.share-project-detail":
@@ -5804,8 +5829,8 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRight": "오른쪽 컬",
       "top.unique.brush.curlLeft": "왼쪽 컬",
       "top.unique.brush.hairGroup": "머리카락 프리셋",
-      "top.unique.brush.bangs": "앞머리",
-      "top.unique.brush.crescent": "초승달 컬",
+      "top.unique.brush.bangs": "앞머리(풀 다발)",
+      "top.unique.brush.crescent": "초승달 컬(파도)",
       "top.unique.brush.pixelGroup": "픽셀 모드",
       "top.unique.brush.pixelOff": "사용 안 함",
       "top.unique.brush.pixelOn": "사용",
@@ -5835,13 +5860,13 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.bucket.case.cshape": "C자 윤곽",
       "top.unique.bucket.before": "보완 전",
       "top.unique.bucket.after": "보완 후",
-      "top.unique.bucket.case.face": "안면 윤곽",
+      "top.unique.bucket.case.face": "산의 윤곽",
       "top.unique.bucket.case.corner": "직각 모서리",
       "top.unique.bucket.case.edge": "캔버스 가장자리에서 잘린 윤곽",
       "top.unique.bucket.scope":
         "같은 보완 처리는 올가미 채우기의 '닫힌 영역 채우기'와 자동 채우기에서도 사용할 수 있습니다. 선택 도구의 '선에 맞추기'와는 별개의 기능입니다.",
       "top.unique.fill.body":
-        '자동 채색 설정에서 피부·머리카락·옷과 그 그림자 등 파츠별 색을 먼저 정해 둡니다. 그리는 사람은 파츠마다 전용 자동 채색용 선화 레이어를 만들고, 칠할 범위를 빈틈없이 선으로 두르기만 하면 됩니다. 파츠의 "끊긴 선을 이어서 채우기"를 켜 두면 선이 조금 끊겨 있어도 선의 방향과 휘어짐 그대로 늘려 이은 뒤 칠합니다. 색은 앱이 칠합니다. 타임라인 메뉴에서 "자동 채색 실행"을 고르면 지정한 프레임 범위나 한 씬, 프로젝트 전체의 프레임이 정한 색으로 한꺼번에 칠해집니다.',
+        '자동 채색 설정에서 하늘·산·바다와 그 그림자 등 파츠별 색을 먼저 정해 둡니다. 그리는 사람은 파츠마다 전용 자동 채색용 선화 레이어를 만들고, 칠할 범위를 빈틈없이 선으로 두르기만 하면 됩니다. 파츠의 "끊긴 선을 이어서 채우기"를 켜 두면 선이 조금 끊겨 있어도 선의 방향과 휘어짐 그대로 늘려 이은 뒤 칠합니다. 색은 앱이 칠합니다. 타임라인 메뉴에서 "자동 채색 실행"을 고르면 지정한 프레임 범위나 한 씬, 프로젝트 전체의 프레임이 정한 색으로 한꺼번에 칠해집니다.',
       "top.unique.fill.body2":
         "설정에서 파츠의 색을 바꾼 뒤 자동 채색을 다시 실행하면 모든 프레임이 새 색으로 한 번에 다시 칠해집니다. 프로젝트를 공유할 때 자동 채색 설정도 함께 보낼 수 있어서, 원화에 파츠별 범위의 선을 그리는 사람과 채색할 색을 정하는 사람이 작업을 나눠 몇 번이든 주고받을 수 있습니다. 색을 바꿔 돌려보내도 파츠를 다시 지정할 필요가 없습니다.",
       "top.unique.fill.note":
@@ -5878,7 +5903,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.filters.monitor": "모니터 효과",
       "top.unique.monitor.title": "모니터 효과: 슬라이더 비교",
       "top.unique.monitor.body":
-        "그림 전체를 축소하면 화면의 세밀한 픽셀이 보이지 않으므로, 위의 원본 그림을 1080×1080 캔버스로 키운 뒤 효과를 적용하고 눈과 앞머리 부분을 2배로 확대해 보여 줍니다. 각 그룹에서는 픽셀 크기 또는 보는 거리 중 하나만 0, 기본값, 100으로 바꾸고 나머지 설정은 기본값으로 유지합니다.",
+        "그림 전체를 축소하면 화면의 세밀한 픽셀이 보이지 않으므로, 위의 원본 그림을 1080×1080 캔버스로 키운 뒤 효과를 적용하고 집 주변을 2배로 확대해 보여 줍니다. 각 그룹에서는 픽셀 크기 또는 보는 거리 중 하나만 0, 기본값, 100으로 바꾸고 나머지 설정은 기본값으로 유지합니다.",
       "top.unique.monitor.size": "픽셀 크기",
       "top.unique.monitor.sizeDesc":
         "값이 작으면 PC·TV처럼 세밀한 픽셀로, 크면 대형 LED 화면처럼 둥근 점으로 표시됩니다.",
@@ -5904,13 +5929,19 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.dither.on": "디더링: 사용",
       "top.unique.bgblend.title": "배경 어우러짐",
       "top.unique.bgblend.body":
-        "인물 등의 레이어를 배경의 색과 빛에 어우러지게 합니다. 왼쪽은 달밤 배경에 인물을 겹치기만 한 것, 오른쪽은 배경 어우러짐을 기본값 그대로 적용한 결과입니다. 피부와 옷의 색이 밤의 색조에 가까워지고, 윤곽선은 어두운 그대로 남습니다.",
+        "등대 등의 레이어를 배경의 색과 빛에 어우러지게 합니다. 왼쪽은 달밤 배경에 낮의 등대를 겹치기만 한 것, 오른쪽은 배경 어우러짐을 기본값 그대로 적용한 결과입니다. 흰 탑과 바위의 색이 밤의 색조에 가까워지고, 윤곽선은 어두운 그대로 남습니다.",
       "top.unique.bgblend.before": "겹치기만 한 것",
       "top.unique.bgblend.after": "배경 어우러짐",
+      "top.unique.colorAdjustValue.title": "색조 조정: 밸류",
+      "top.unique.colorAdjustValue.body":
+        "밸류는 색의 밝기에 배율을 곱하는 조정입니다(-100~+100, 0이면 변화 없음). 밝기를 올리면 검은 선도 회색으로 뜨지만, 밸류에서는 검정이 검정 그대로 남아 선화의 검정을 지키면서 색만 밝게 할 수 있습니다. 어둡게 할 때도 그림자의 단계가 뭉개지지 않고 전체를 내릴 수 있습니다. 아래는 같은 그림에 밝기 +40과 밸류 +40을 적용한 비교입니다.",
+      "top.unique.colorAdjustValue.original": "원본",
+      "top.unique.colorAdjustValue.brightness": "밝기 +40",
+      "top.unique.colorAdjustValue.value": "밸류 +40",
       "top.unique.effectFilters.body":
         "아래 영상은 풍경 그림에 연출 필터를 적용한 예시입니다. 재생 버튼을 누르면 비와 눈, 꽃잎 등의 움직임을 확인할 수 있습니다. 영상은 자동으로 재생되지 않습니다.",
       "top.unique.effectFilters.colorAdjustmentBody":
-        "연출 필터에는 채도·밝기·대비를 조정하는 색조 조정, 톤 커브, 레벨도 있습니다. 지정한 프레임 범위의 합성 화면 전체 색상과 명암을 조절합니다.",
+        "연출 필터에는 채도·밝기·대비·밸류를 조정하는 색조 조정, 톤 커브, 레벨도 있습니다. 지정한 프레임 범위의 합성 화면 전체 색상과 명암을 조절합니다. 밸류는 색의 밝기에 배율을 곱하는 조정으로, 검정은 검정 그대로 밝게 하거나 어둡게 할 수 있습니다.",
       "top.unique.effectFilters.customScatterBody":
         "'커스텀 흩뿌리기'에서는 원하는 이미지를 골라 눈이나 꽃잎처럼 화면에 흩뿌릴 수 있습니다. 밀도·속도·방향·크기·회전·깜빡임·흔들림·중력·바람·색 변화 등을 세밀하게 정할 수 있고, 각 항목은 켜고 꺼도 값이 남습니다. 이동을 끄면 그 자리에서 흔들림과 깜빡임만 줄 수도 있습니다. 이름을 붙여 저장하면 연출 필터 목록에 나타나고, 공유 카드로 건넬 수도 있습니다.",
       "top.unique.effectFilters.fade": "페이드 인 / 페이드 아웃",
@@ -5939,7 +5970,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.effectFilters.heatHazeBody":
         "화면 아래쪽에 뜨거운 공기로 풍경이 흔들리는 듯한 효과를 더합니다.",
       "top.unique.tone.body":
-        "선화에 망점, 격자, 스타킹이나 타이츠 같은 스크린톤을 붙일 수 있습니다. 펜으로 그리거나, 자동 채색 파츠에 설정해 선화 안을 한 번에 채울 수도 있습니다. 50데니어 미만은 스타킹, 50데니어 이상은 타이츠라고 부르며, 데니어가 높을수록 실이 굵어져 더 진하고 피부가 덜 비칩니다.",
+        "선화에 망점, 격자, 스타킹이나 타이츠 같은 스크린톤을 붙일 수 있습니다. 펜으로 그리거나, 자동 채색 파츠에 설정해 선화 안을 한 번에 채울 수도 있습니다. 50데니어 미만은 스타킹, 50데니어 이상은 타이츠라고 부르며, 데니어가 높을수록 실이 굵어져 더 진하고 피부가 덜 비칩니다.견본은 노을 진 언덕의 면에 붙인 예로, 데니어가 높을수록 노을빛이 덜 비칩니다.",
       "top.unique.tone.halftone": "망점",
       "top.unique.tone.hatch": "격자",
       "top.unique.tone.tights": "스타킹 20D·40D, 타이츠 80D",
@@ -6004,9 +6035,9 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRightAlt": "‘리본 (오른쪽 컬)’로 그린 선",
       "top.unique.brush.curlLeftAlt": "‘리본 (왼쪽 컬)’로 그린 선",
       "top.unique.brush.bangsAlt":
-        "‘앞머리’로 같은 길이의 짧은 선 3개를 긋고 머리끝의 톱니 모양이 보이게 확대한 그림",
+        "‘앞머리’로 풀 다발처럼 같은 길이의 짧은 선 3개를 긋고 톱니 모양의 끝이 보이게 확대한 그림",
       "top.unique.brush.crescentAlt":
-        "‘초승달 컬’로 위에서 아래로 끝을 말아 올린 선 1개",
+        "‘초승달 컬’로 위에서 아래로 끝을 말아 올린 파도 선 1개",
       "top.unique.brush.pixelOffAlt":
         "픽셀 모드를 끄고 그린 하트 (32픽셀 정사각형 캔버스, 확대)",
       "top.unique.brush.pixelOnAlt":
@@ -6015,9 +6046,9 @@ export const PAGE_TRANSLATIONS = {
         "/assets/images/engine/autofill-settings-parts-v3-ko.webp",
       "top.unique.fill.s1.alt": "파츠별로 색을 정한 자동 채색 설정 화면",
       "top.unique.fill.s2.alt":
-        "피부·머리카락·옷과 그 그림자, 하이라이트의 범위를 파츠별 전용 레이어에 선으로만 둘러 그린 그림",
+        "하늘·구름·산·바다·언덕과 산의 그림자, 태양과 파도의 빛의 범위를 파츠별 전용 레이어에 선으로만 둘러 그린 그림",
       "top.unique.fill.s3.alt":
-        "그림자는 하늘색 채우기와 파란 선, 하이라이트는 노란색 채우기와 빨간 선, 2차 그림자는 분홍색 채우기와 자주색 선, 피부·머리카락·옷은 흰색으로 설정해 앱이 자동 채색한 그림",
+        "그림자는 하늘색 채우기와 파란 선, 하이라이트는 노란색 채우기와 빨간 선, 2차 그림자는 분홍색 채우기와 자주색 선, 하늘·구름·산·바다·언덕은 흰색으로 설정해 앱이 자동 채색한 그림",
       "top.unique.fill.s4.alt":
         "파츠의 색을 1에서 정한 색으로 바꿔 앱이 다시 자동 채색한 같은 그림",
       "img.share-project-detail":
@@ -6109,8 +6140,8 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRight": "Boucle à droite",
       "top.unique.brush.curlLeft": "Boucle à gauche",
       "top.unique.brush.hairGroup": "Préréglages pour cheveux",
-      "top.unique.brush.bangs": "Frange",
-      "top.unique.brush.crescent": "Boucle en croissant",
+      "top.unique.brush.bangs": "Frange (touffes d’herbe)",
+      "top.unique.brush.crescent": "Boucle en croissant (vague)",
       "top.unique.brush.pixelGroup": "Mode pixel",
       "top.unique.brush.pixelOff": "Désactivé",
       "top.unique.brush.pixelOn": "Activé",
@@ -6141,13 +6172,13 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.bucket.case.cshape": "Contour en C",
       "top.unique.bucket.before": "Avant",
       "top.unique.bucket.after": "Après",
-      "top.unique.bucket.case.face": "Contour du visage",
+      "top.unique.bucket.case.face": "Contour de la montagne",
       "top.unique.bucket.case.corner": "Angles droits",
       "top.unique.bucket.case.edge": "Contour coupé par le bord du canevas",
       "top.unique.bucket.scope":
         "La même liaison est disponible dans le mode « Remplir la zone fermée » du remplissage au lasso et dans le remplissage automatique. L’option « Accrocher aux traits » de la sélection est différente.",
       "top.unique.fill.body":
-        "Dans les réglages de remplissage auto, choisissez d’abord la couleur de chaque partie : peau, cheveux, vêtements, leurs ombres, etc. Pour dessiner, il suffit de créer pour chaque partie un calque de trait pour remplissage auto qui lui est réservé, et d’y entourer d’un trait fermé la zone à remplir. Avec l’option « Relier les traits ouverts et remplir » de la partie, une petite coupure est refermée en prolongeant le trait selon sa direction et sa courbe avant le remplissage. C’est l’application qui met la couleur : choisissez « Exécuter le remplissage automatique » dans le menu de la timeline, et une plage d’images, une scène ou tout le projet se remplit d’un coup avec ces couleurs.",
+        "Dans les réglages de remplissage auto, choisissez d’abord la couleur de chaque partie : ciel, montagnes, mer, leurs ombres, etc. Pour dessiner, il suffit de créer pour chaque partie un calque de trait pour remplissage auto qui lui est réservé, et d’y entourer d’un trait fermé la zone à remplir. Avec l’option « Relier les traits ouverts et remplir » de la partie, une petite coupure est refermée en prolongeant le trait selon sa direction et sa courbe avant le remplissage. C’est l’application qui met la couleur : choisissez « Exécuter le remplissage automatique » dans le menu de la timeline, et une plage d’images, une scène ou tout le projet se remplit d’un coup avec ces couleurs.",
       "top.unique.fill.body2":
         "Changez la couleur d’une partie dans les réglages, relancez le remplissage auto, et toutes les images sont remplies d’un coup avec la nouvelle couleur. Le projet partagé peut emporter ses réglages de remplissage auto : la personne qui trace les contours des parties sur les dessins clés et celle qui choisit les couleurs peuvent ainsi se renvoyer le travail autant de fois que nécessaire, sans jamais réattribuer les parties.",
       "top.unique.fill.note":
@@ -6185,7 +6216,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.filters.monitor": "Effet moniteur",
       "top.unique.monitor.title": "Effet moniteur : comparaison des curseurs",
       "top.unique.monitor.body":
-        "Les pixels fins de l’écran disparaissent quand on réduit l’image entière : chaque série applique donc le filtre à l’image d’origine ci-dessus, agrandie sur une toile de 1080×1080, et montre la zone de l’œil et de la frange agrandie deux fois. Seul l’un des deux réglages — taille des pixels ou distance de vision — passe à 0, à sa valeur par défaut ou à 100 ; tous les autres réglages restent à leur valeur initiale.",
+        "Les pixels fins de l’écran disparaissent quand on réduit l’image entière : chaque série applique donc le filtre à l’image d’origine ci-dessus, agrandie sur une toile de 1080×1080, et montre la zone autour de la maison agrandie deux fois. Seul l’un des deux réglages — taille des pixels ou distance de vision — passe à 0, à sa valeur par défaut ou à 100 ; tous les autres réglages restent à leur valeur initiale.",
       "top.unique.monitor.size": "Taille des pixels",
       "top.unique.monitor.sizeDesc":
         "Une valeur faible produit des pixels fins, comme sur un PC ou un téléviseur ; une valeur élevée crée de gros points ronds de mur LED.",
@@ -6212,13 +6243,19 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.dither.on": "Tramage : activé",
       "top.unique.bgblend.title": "Fondu d’arrière-plan",
       "top.unique.bgblend.body":
-        "Fond un calque, comme un personnage, dans les couleurs et la lumière de l’arrière-plan. À gauche, le personnage est simplement posé sur un fond de nuit au clair de lune ; à droite, le Fondu d’arrière-plan est appliqué avec ses réglages par défaut. La peau et les vêtements prennent les teintes de la nuit, tandis que les contours restent sombres.",
+        "Fond un calque, comme un phare, dans les couleurs et la lumière de l’arrière-plan. À gauche, un phare de jour est simplement posé sur un fond de nuit au clair de lune ; à droite, le Fondu d’arrière-plan est appliqué avec ses réglages par défaut. La tour blanche et les rochers prennent les teintes de la nuit, tandis que les contours restent sombres.",
       "top.unique.bgblend.before": "Simplement superposé",
       "top.unique.bgblend.after": "Fondu d’arrière-plan",
+      "top.unique.colorAdjustValue.title": "Réglage des couleurs : valeur",
+      "top.unique.colorAdjustValue.body":
+        "La valeur multiplie la clarté des couleurs (de -100 à +100 ; 0 ne change rien). Augmenter la luminosité fait virer même les traits noirs au gris, mais avec la valeur, le noir reste noir : on éclaircit les couleurs en gardant un encrage bien noir. Dans l’autre sens, on assombrit l’ensemble sans écraser les nuances des ombres. Ci-dessous, la même image avec luminosité +40 et avec valeur +40.",
+      "top.unique.colorAdjustValue.original": "Original",
+      "top.unique.colorAdjustValue.brightness": "Luminosité +40",
+      "top.unique.colorAdjustValue.value": "Valeur +40",
       "top.unique.effectFilters.body":
         "Les vidéos ci-dessous montrent des filtres d’effet appliqués à un paysage. Appuyez sur lecture pour voir des mouvements comme la pluie, la neige et les pétales qui tombent. Les vidéos ne se lancent pas automatiquement.",
       "top.unique.effectFilters.colorAdjustmentBody":
-        "Les filtres d’effet comprennent aussi le réglage des couleurs (saturation, luminosité et contraste), la courbe des tonalités et les niveaux. Ils ajustent les couleurs et les tons de l’image composée sur la plage d’images choisie.",
+        "Les filtres d’effet comprennent aussi le réglage des couleurs (saturation, luminosité, contraste et valeur), la courbe des tonalités et les niveaux. Ils ajustent les couleurs et les tons de l’image composée sur la plage d’images choisie. La valeur multiplie la clarté des couleurs : on peut éclaircir ou assombrir l’image pendant que le noir reste noir.",
       "top.unique.effectFilters.customScatterBody":
         "Avec la dispersion personnalisée, choisissez n’importe quelle image et dispersez-la à l’écran comme de la neige ou des pétales. Réglez finement la densité, la vitesse, la direction, la taille, la rotation, le scintillement, le balancement, la gravité, le vent et le changement de couleur ; chaque réglage peut être activé ou désactivé sans perdre sa valeur. Désactivez le déplacement pour ne garder que le balancement et le scintillement sur place. Enregistrez-la avec un nom pour l’ajouter à la liste des filtres d’effet, ou transmettez-la avec une carte de partage.",
       "top.unique.effectFilters.fade": "Fondu entrant / sortant",
@@ -6247,7 +6284,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.effectFilters.heatHazeBody":
         "Déforme le bas de l’image pour créer le tremblement visuel de l’air chaud.",
       "top.unique.tone.body":
-        "Posez des trames comme des points de demi-teinte, des hachures ou des collants sur votre trait. Tracez-les à la plume, ou attribuez-les à une partie du remplissage auto pour remplir le trait d’un coup. Les collants sont nommés selon l’usage : voile sous 25 deniers, semi-opaque de 25 à 49 deniers, opaque dès 50 deniers ; plus le denier est élevé, plus le fil est épais, et plus la trame paraît foncée et laisse peu voir la peau.",
+        "Posez des trames comme des points de demi-teinte, des hachures ou des collants sur votre trait. Tracez-les à la plume, ou attribuez-les à une partie du remplissage auto pour remplir le trait d’un coup. Les collants sont nommés selon l’usage : voile sous 25 deniers, semi-opaque de 25 à 49 deniers, opaque dès 50 deniers ; plus le denier est élevé, plus le fil est épais, et plus la trame paraît foncée et laisse peu voir la peau. Dans l’exemple, les trames sont posées sur les faces d’une colline au coucher du soleil ; plus le denier est élevé, moins les couleurs du couchant transparaissent.",
       "top.unique.tone.halftone": "Points de demi-teinte",
       "top.unique.tone.hatch": "Hachures croisées",
       "top.unique.tone.tights":
@@ -6319,9 +6356,9 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlLeftAlt":
         "Trait tracé avec « Ruban bouclé à gauche »",
       "top.unique.brush.bangsAlt":
-        "Trois traits courts de même longueur tracés avec « Frange », agrandis sur les pointes dentelées",
+        "Trois traits courts de même longueur tracés avec « Frange » comme des touffes d’herbe, agrandis sur les pointes dentelées",
       "top.unique.brush.crescentAlt":
-        "Un trait tracé de haut en bas avec « Boucle en croissant », dont la fin s’enroule",
+        "Un trait de vague tracé de haut en bas avec « Boucle en croissant », dont la fin s’enroule",
       "top.unique.brush.pixelOffAlt":
         "Cœur dessiné avec le mode pixel désactivé (canevas de 32 pixels de côté, agrandi)",
       "top.unique.brush.pixelOnAlt":
@@ -6331,9 +6368,9 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.fill.s1.alt":
         "L’écran des réglages de remplissage auto, avec une couleur par partie",
       "top.unique.fill.s2.alt":
-        "La peau, les cheveux, les vêtements et les zones de leurs ombres et du reflet, seulement entourés d’un trait, chacun sur son propre calque",
+        "Le ciel, les nuages, les montagnes, la mer et la colline et les zones de l’ombre de la montagne et de la lumière du soleil et des vagues, seulement entourés d’un trait, chacun sur son propre calque",
       "top.unique.fill.s3.alt":
-        "Le dessin rempli par l’application avec du bleu clair et des lignes bleues pour les ombres, du jaune et une ligne rouge pour le reflet, du rose et une ligne magenta pour l’ombre secondaire, et du blanc pour la peau, les cheveux et les vêtements",
+        "Le dessin rempli par l’application avec du bleu clair et des lignes bleues pour les ombres, du jaune et une ligne rouge pour le reflet, du rose et une ligne magenta pour l’ombre secondaire, et du blanc pour le ciel, les nuages, les montagnes, la mer et la colline",
       "top.unique.fill.s4.alt":
         "Le même dessin rempli à nouveau par l’application après avoir donné aux parties les couleurs de l’étape 1",
       "img.share-project-detail":
@@ -6427,8 +6464,8 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRight": "Rizo a la derecha",
       "top.unique.brush.curlLeft": "Rizo a la izquierda",
       "top.unique.brush.hairGroup": "Preajustes de pelo",
-      "top.unique.brush.bangs": "Flequillo",
-      "top.unique.brush.crescent": "Rizo de media luna",
+      "top.unique.brush.bangs": "Flequillo (matas de hierba)",
+      "top.unique.brush.crescent": "Rizo de media luna (ola)",
       "top.unique.brush.pixelGroup": "Modo píxel",
       "top.unique.brush.pixelOff": "Desactivado",
       "top.unique.brush.pixelOn": "Activado",
@@ -6459,13 +6496,13 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.bucket.case.cshape": "Contorno en C",
       "top.unique.bucket.before": "Antes",
       "top.unique.bucket.after": "Después",
-      "top.unique.bucket.case.face": "Contorno de la cara",
+      "top.unique.bucket.case.face": "Contorno de la montaña",
       "top.unique.bucket.case.corner": "Esquinas rectas",
       "top.unique.bucket.case.edge": "Contorno cortado por el borde del lienzo",
       "top.unique.bucket.scope":
         "La misma unión está disponible en el modo «Rellenar área cerrada» del relleno con lazo y en el relleno automático. «Ajustar a líneas» de la selección es una función distinta.",
       "top.unique.fill.body":
-        "En los ajustes de relleno automático, primero eliges el color de cada parte: piel, pelo, ropa, sus sombras, etc. Para dibujar, basta con crear para cada parte su propia capa de líneas para relleno automático y rodear en ella, con una línea cerrada, la zona que debe rellenarse. Con la opción «Unir líneas abiertas y rellenar» de la parte activada, un pequeño corte se cierra prolongando la línea según su dirección y su curva antes de rellenar. El color lo pone la aplicación: elige «Ejecutar relleno automático» en el menú de la línea de tiempo y un intervalo de fotogramas, una escena o todo el proyecto se rellena a la vez con esos colores.",
+        "En los ajustes de relleno automático, primero eliges el color de cada parte: cielo, montañas, mar, sus sombras, etc. Para dibujar, basta con crear para cada parte su propia capa de líneas para relleno automático y rodear en ella, con una línea cerrada, la zona que debe rellenarse. Con la opción «Unir líneas abiertas y rellenar» de la parte activada, un pequeño corte se cierra prolongando la línea según su dirección y su curva antes de rellenar. El color lo pone la aplicación: elige «Ejecutar relleno automático» en el menú de la línea de tiempo y un intervalo de fotogramas, una escena o todo el proyecto se rellena a la vez con esos colores.",
       "top.unique.fill.body2":
         "Si cambias el color de una parte en los ajustes y vuelves a ejecutar el relleno automático, todos los fotogramas se rellenan a la vez con el nuevo color. Al compartir un proyecto, sus ajustes de relleno automático pueden ir con él, así que quien traza los contornos de las partes en los dibujos clave y quien elige los colores pueden pasarse el trabajo tantas veces como haga falta, sin volver a asignar las partes.",
       "top.unique.fill.note":
@@ -6503,7 +6540,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.filters.monitor": "Efecto de monitor",
       "top.unique.monitor.title": "Efecto de monitor: comparación de controles",
       "top.unique.monitor.body":
-        "Al reducir la ilustración completa, los píxeles finos de la pantalla dejan de verse; por eso, cada grupo aplica el filtro a la ilustración original de arriba ampliada a un lienzo de 1080×1080 y muestra la zona del ojo y el flequillo ampliada al doble. Solo cambia uno de los dos controles —tamaño de píxel o distancia de visión— a 0, su valor predeterminado o 100; los demás ajustes permanecen en sus valores iniciales.",
+        "Al reducir la ilustración completa, los píxeles finos de la pantalla dejan de verse; por eso, cada grupo aplica el filtro a la ilustración original de arriba ampliada a un lienzo de 1080×1080 y muestra la zona alrededor de la casa ampliada al doble. Solo cambia uno de los dos controles —tamaño de píxel o distancia de visión— a 0, su valor predeterminado o 100; los demás ajustes permanecen en sus valores iniciales.",
       "top.unique.monitor.size": "Tamaño de píxel",
       "top.unique.monitor.sizeDesc":
         "Los valores bajos crean píxeles finos como los de un PC o televisor; los altos crean puntos redondos como los de una gran pantalla LED.",
@@ -6530,13 +6567,19 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.dither.on": "Tramado: activado",
       "top.unique.bgblend.title": "Mimetismo de fondo",
       "top.unique.bgblend.body":
-        "Integra una capa, como un personaje, en los colores y la luz del fondo. A la izquierda, el personaje solo está colocado sobre un fondo de noche de luna; a la derecha, se aplica Mimetismo de fondo con sus ajustes predeterminados. La piel y la ropa toman los tonos de la noche, y los contornos siguen oscuros.",
+        "Integra una capa, como un faro, en los colores y la luz del fondo. A la izquierda, un faro diurno solo está colocado sobre un fondo de noche de luna; a la derecha, se aplica Mimetismo de fondo con sus ajustes predeterminados. La torre blanca y las rocas toman los tonos de la noche, y los contornos siguen oscuros.",
       "top.unique.bgblend.before": "Solo superpuesto",
       "top.unique.bgblend.after": "Mimetismo de fondo",
+      "top.unique.colorAdjustValue.title": "Ajuste de color: valor",
+      "top.unique.colorAdjustValue.body":
+        "El valor multiplica el brillo de los colores (de -100 a +100; 0 no cambia nada). Subir el brillo aclara hasta las líneas negras hasta volverlas grises, pero con el valor el negro sigue siendo negro: puedes aclarar los colores manteniendo el trazo bien negro. Al oscurecer ocurre lo mismo: bajas toda la imagen sin aplastar los matices de las sombras. Abajo, la misma imagen con brillo +40 y con valor +40.",
+      "top.unique.colorAdjustValue.original": "Original",
+      "top.unique.colorAdjustValue.brightness": "Brillo +40",
+      "top.unique.colorAdjustValue.value": "Valor +40",
       "top.unique.effectFilters.body":
         "Los vídeos siguientes muestran filtros de efecto aplicados a un paisaje. Pulsa reproducir para ver movimientos como la lluvia, la nieve y los pétalos que caen. Los vídeos no se reproducen automáticamente.",
       "top.unique.effectFilters.colorAdjustmentBody":
-        "Los filtros de efecto también incluyen Ajuste de color (saturación, brillo y contraste), Curva de tonos y Niveles. Ajustan el color y la gama tonal de la imagen compuesta dentro del intervalo de fotogramas elegido.",
+        "Los filtros de efecto también incluyen Ajuste de color (saturación, brillo, contraste y valor), Curva de tonos y Niveles. Ajustan el color y la gama tonal de la imagen compuesta dentro del intervalo de fotogramas elegido. El valor multiplica el brillo de los colores, así que puedes aclarar u oscurecer la imagen manteniendo el negro negro.",
       "top.unique.effectFilters.customScatterBody":
         "Con la dispersión personalizada, elige cualquier imagen y espárcela por la pantalla como nieve o pétalos. Ajusta con detalle la densidad, la velocidad, la dirección, el tamaño, la rotación, el parpadeo, el balanceo, la gravedad, el viento y el cambio de color; cada ajuste se puede activar o desactivar sin perder su valor. Desactiva el movimiento para dejar solo el balanceo y el parpadeo en el sitio. Guárdala con un nombre para añadirla a la lista de filtros de efecto, o pásala con una tarjeta para compartir.",
       "top.unique.effectFilters.fade": "Fundido de entrada / salida",
@@ -6567,7 +6610,7 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.effectFilters.heatHazeBody":
         "Deforma la parte inferior de la imagen para crear el temblor visual del aire caliente.",
       "top.unique.tone.body":
-        "Añade tramas como puntos de semitono, tramados y medias a tu dibujo lineal. Dibújalas con una pluma o asígnalas a una parte del relleno automático para rellenar el dibujo de una vez. Las de menos de 40 deniers se llaman medias y las de 40 deniers o más, medias opacas; cuanto más alto es el denier, más grueso es el hilo, así que la trama se ve más oscura y deja ver menos la piel.",
+        "Añade tramas como puntos de semitono, tramados y medias a tu dibujo lineal. Dibújalas con una pluma o asígnalas a una parte del relleno automático para rellenar el dibujo de una vez. Las de menos de 40 deniers se llaman medias y las de 40 deniers o más, medias opacas; cuanto más alto es el denier, más grueso es el hilo, así que la trama se ve más oscura y deja ver menos la piel. En el ejemplo, las tramas están aplicadas a las caras de una colina al atardecer; cuanto mayor es el denier, menos se transparentan los colores del atardecer.",
       "top.unique.tone.halftone": "Puntos de semitono",
       "top.unique.tone.hatch": "Tramado",
       "top.unique.tone.tights": "Medias 20D, medias opacas 40D y 80D",
@@ -6637,9 +6680,9 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlLeftAlt":
         "Trazo dibujado con «Cinta rizada a la izquierda»",
       "top.unique.brush.bangsAlt":
-        "Tres trazos cortos de la misma longitud con «Flequillo», ampliados en las puntas dentadas",
+        "Tres trazos cortos de la misma longitud con «Flequillo» como matas de hierba, ampliados en las puntas dentadas",
       "top.unique.brush.crescentAlt":
-        "Un trazo de arriba abajo con «Rizo de media luna», con el final enroscado",
+        "Un trazo de ola de arriba abajo con «Rizo de media luna», con el final enroscado",
       "top.unique.brush.pixelOffAlt":
         "Corazón dibujado con el modo píxel desactivado (lienzo de 32 píxeles de lado, ampliado)",
       "top.unique.brush.pixelOnAlt":
@@ -6649,9 +6692,9 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.fill.s1.alt":
         "La pantalla de ajustes de relleno automático, con un color para cada parte",
       "top.unique.fill.s2.alt":
-        "Piel, pelo, ropa y las zonas de sus sombras y su brillo, solo rodeadas con una línea, cada una en su propia capa",
+        "Cielo, nubes, montañas, mar y colina y las zonas de la sombra de la montaña y la luz del sol y las olas, solo rodeadas con una línea, cada una en su propia capa",
       "top.unique.fill.s3.alt":
-        "El dibujo rellenado por la aplicación con celeste y líneas azules para las sombras, amarillo y línea roja para el brillo, rosa y línea magenta para la segunda sombra, y blanco para la piel, el pelo y la ropa",
+        "El dibujo rellenado por la aplicación con celeste y líneas azules para las sombras, amarillo y línea roja para el brillo, rosa y línea magenta para la segunda sombra, y blanco para el cielo, las nubes, las montañas, el mar y la colina",
       "top.unique.fill.s4.alt":
         "El mismo dibujo rellenado de nuevo por la aplicación tras cambiar los colores de las partes por los del paso 1",
       "img.share-project-detail":
