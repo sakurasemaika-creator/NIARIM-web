@@ -2531,7 +2531,7 @@ body:has(.capture-viewer[open]) {
   --tp-cols: 5;
 }
 /* Home screen widgets: the pictures the app makes, at their own size
-   (150 px tiles with a 10 px shadow margin), grouped by how the colour is
+   (150 px flat tiles with a 10 px transparent margin), grouped by how the colour is
    chosen. The sheet is as wide as the pictures. */
 #main .tp-widget-sheet {
   display: flex;

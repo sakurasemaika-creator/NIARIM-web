@@ -4844,17 +4844,17 @@ export const PAGE_TRANSLATIONS = {
         "/assets/images/engine/theme-settings-colors-v3-ja.webp",
       "top.unique.theme.customAlt": "テーマ・外観の設定のカラーカスタマイズ",
       "img.widget-create-theme":
-        "/assets/images/engine/widget-create-theme-v4-ja.webp",
+        "/assets/images/engine/widget-create-theme-v5-ja.webp",
       "top.unique.widget.createAlt": "「作品をつくる」ウィジェット",
       "img.widget-plaza-theme":
-        "/assets/images/engine/widget-plaza-theme-v4-ja.webp",
+        "/assets/images/engine/widget-plaza-theme-v5-ja.webp",
       "top.unique.widget.plazaAlt": "「作品広場」ウィジェット",
       "img.widget-create-blue":
-        "/assets/images/engine/widget-create-blue-v4-ja.webp",
+        "/assets/images/engine/widget-create-blue-v5-ja.webp",
       "img.widget-plaza-green":
-        "/assets/images/engine/widget-plaza-green-v4-ja.webp",
+        "/assets/images/engine/widget-plaza-green-v5-ja.webp",
       "img.widget-plaza-wide-navy":
-        "/assets/images/engine/widget-plaza-wide-navy-v4-ja.webp",
+        "/assets/images/engine/widget-plaza-wide-navy-v5-ja.webp",
       "top.unique.widget.wideAlt": "横長に置いた「作品広場」ウィジェット",
     },
     en: {
@@ -5156,17 +5156,17 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.theme.customAlt":
         "Color Customization in the Theme & Appearance settings",
       "img.widget-create-theme":
-        "/assets/images/engine/widget-create-theme-v4-en.webp",
+        "/assets/images/engine/widget-create-theme-v5-en.webp",
       "top.unique.widget.createAlt": "The Create an Animation widget",
       "img.widget-plaza-theme":
-        "/assets/images/engine/widget-plaza-theme-v4-en.webp",
+        "/assets/images/engine/widget-plaza-theme-v5-en.webp",
       "top.unique.widget.plazaAlt": "The Work Plaza widget",
       "img.widget-create-blue":
-        "/assets/images/engine/widget-create-blue-v4-en.webp",
+        "/assets/images/engine/widget-create-blue-v5-en.webp",
       "img.widget-plaza-green":
-        "/assets/images/engine/widget-plaza-green-v4-en.webp",
+        "/assets/images/engine/widget-plaza-green-v5-en.webp",
       "img.widget-plaza-wide-navy":
-        "/assets/images/engine/widget-plaza-wide-navy-v4-en.webp",
+        "/assets/images/engine/widget-plaza-wide-navy-v5-en.webp",
       "top.unique.widget.wideAlt": "The Work Plaza widget placed wide",
     },
     "zh-Hans": {
@@ -5453,17 +5453,17 @@ export const PAGE_TRANSLATIONS = {
         "/assets/images/engine/theme-settings-colors-v3-zh-Hans.webp",
       "top.unique.theme.customAlt": "主题、外观设置中的颜色自定义",
       "img.widget-create-theme":
-        "/assets/images/engine/widget-create-theme-v4-zh-Hans.webp",
+        "/assets/images/engine/widget-create-theme-v5-zh-Hans.webp",
       "top.unique.widget.createAlt": "“制作动画”小组件",
       "img.widget-plaza-theme":
-        "/assets/images/engine/widget-plaza-theme-v4-zh-Hans.webp",
+        "/assets/images/engine/widget-plaza-theme-v5-zh-Hans.webp",
       "top.unique.widget.plazaAlt": "“作品广场”小组件",
       "img.widget-create-blue":
-        "/assets/images/engine/widget-create-blue-v4-zh-Hans.webp",
+        "/assets/images/engine/widget-create-blue-v5-zh-Hans.webp",
       "img.widget-plaza-green":
-        "/assets/images/engine/widget-plaza-green-v4-zh-Hans.webp",
+        "/assets/images/engine/widget-plaza-green-v5-zh-Hans.webp",
       "img.widget-plaza-wide-navy":
-        "/assets/images/engine/widget-plaza-wide-navy-v4-zh-Hans.webp",
+        "/assets/images/engine/widget-plaza-wide-navy-v5-zh-Hans.webp",
       "top.unique.widget.wideAlt": "横长放置的“作品广场”小组件",
     },
     "zh-Hant": {
@@ -5750,17 +5750,17 @@ export const PAGE_TRANSLATIONS = {
         "/assets/images/engine/theme-settings-colors-v3-zh-Hant.webp",
       "top.unique.theme.customAlt": "主題、外觀設定中的顏色自訂",
       "img.widget-create-theme":
-        "/assets/images/engine/widget-create-theme-v4-zh-Hant.webp",
+        "/assets/images/engine/widget-create-theme-v5-zh-Hant.webp",
       "top.unique.widget.createAlt": "「製作動畫」小工具",
       "img.widget-plaza-theme":
-        "/assets/images/engine/widget-plaza-theme-v4-zh-Hant.webp",
+        "/assets/images/engine/widget-plaza-theme-v5-zh-Hant.webp",
       "top.unique.widget.plazaAlt": "「作品廣場」小工具",
       "img.widget-create-blue":
-        "/assets/images/engine/widget-create-blue-v4-zh-Hant.webp",
+        "/assets/images/engine/widget-create-blue-v5-zh-Hant.webp",
       "img.widget-plaza-green":
-        "/assets/images/engine/widget-plaza-green-v4-zh-Hant.webp",
+        "/assets/images/engine/widget-plaza-green-v5-zh-Hant.webp",
       "img.widget-plaza-wide-navy":
-        "/assets/images/engine/widget-plaza-wide-navy-v4-zh-Hant.webp",
+        "/assets/images/engine/widget-plaza-wide-navy-v5-zh-Hant.webp",
       "top.unique.widget.wideAlt": "橫向放置的「作品廣場」小工具",
     },
     ko: {
@@ -6054,17 +6054,17 @@ export const PAGE_TRANSLATIONS = {
         "/assets/images/engine/theme-settings-colors-v3-ko.webp",
       "top.unique.theme.customAlt": "테마·외관 설정의 색상 커스터마이즈",
       "img.widget-create-theme":
-        "/assets/images/engine/widget-create-theme-v4-ko.webp",
+        "/assets/images/engine/widget-create-theme-v5-ko.webp",
       "top.unique.widget.createAlt": "‘애니메이션 만들기’ 위젯",
       "img.widget-plaza-theme":
-        "/assets/images/engine/widget-plaza-theme-v4-ko.webp",
+        "/assets/images/engine/widget-plaza-theme-v5-ko.webp",
       "top.unique.widget.plazaAlt": "‘작품 광장’ 위젯",
       "img.widget-create-blue":
-        "/assets/images/engine/widget-create-blue-v4-ko.webp",
+        "/assets/images/engine/widget-create-blue-v5-ko.webp",
       "img.widget-plaza-green":
-        "/assets/images/engine/widget-plaza-green-v4-ko.webp",
+        "/assets/images/engine/widget-plaza-green-v5-ko.webp",
       "img.widget-plaza-wide-navy":
-        "/assets/images/engine/widget-plaza-wide-navy-v4-ko.webp",
+        "/assets/images/engine/widget-plaza-wide-navy-v5-ko.webp",
       "top.unique.widget.wideAlt": "가로로 길게 놓은 ‘작품 광장’ 위젯",
     },
     fr: {
@@ -6370,17 +6370,17 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.theme.customAlt":
         "Personnalisation des couleurs dans les réglages Thème et apparence",
       "img.widget-create-theme":
-        "/assets/images/engine/widget-create-theme-v4-fr.webp",
+        "/assets/images/engine/widget-create-theme-v5-fr.webp",
       "top.unique.widget.createAlt": "Le widget Créer une animation",
       "img.widget-plaza-theme":
-        "/assets/images/engine/widget-plaza-theme-v4-fr.webp",
+        "/assets/images/engine/widget-plaza-theme-v5-fr.webp",
       "top.unique.widget.plazaAlt": "Le widget Place des œuvres",
       "img.widget-create-blue":
-        "/assets/images/engine/widget-create-blue-v4-fr.webp",
+        "/assets/images/engine/widget-create-blue-v5-fr.webp",
       "img.widget-plaza-green":
-        "/assets/images/engine/widget-plaza-green-v4-fr.webp",
+        "/assets/images/engine/widget-plaza-green-v5-fr.webp",
       "img.widget-plaza-wide-navy":
-        "/assets/images/engine/widget-plaza-wide-navy-v4-fr.webp",
+        "/assets/images/engine/widget-plaza-wide-navy-v5-fr.webp",
       "top.unique.widget.wideAlt":
         "Le widget Place des œuvres placé en largeur",
     },
@@ -6687,17 +6687,17 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.theme.customAlt":
         "Personalización de colores en los ajustes de Tema y apariencia",
       "img.widget-create-theme":
-        "/assets/images/engine/widget-create-theme-v4-es.webp",
+        "/assets/images/engine/widget-create-theme-v5-es.webp",
       "top.unique.widget.createAlt": "El widget Crear una animación",
       "img.widget-plaza-theme":
-        "/assets/images/engine/widget-plaza-theme-v4-es.webp",
+        "/assets/images/engine/widget-plaza-theme-v5-es.webp",
       "top.unique.widget.plazaAlt": "El widget Plaza de Obras",
       "img.widget-create-blue":
-        "/assets/images/engine/widget-create-blue-v4-es.webp",
+        "/assets/images/engine/widget-create-blue-v5-es.webp",
       "img.widget-plaza-green":
-        "/assets/images/engine/widget-plaza-green-v4-es.webp",
+        "/assets/images/engine/widget-plaza-green-v5-es.webp",
       "img.widget-plaza-wide-navy":
-        "/assets/images/engine/widget-plaza-wide-navy-v4-es.webp",
+        "/assets/images/engine/widget-plaza-wide-navy-v5-es.webp",
       "top.unique.widget.wideAlt": "El widget Plaza de Obras colocado en ancho",
     },
   },
