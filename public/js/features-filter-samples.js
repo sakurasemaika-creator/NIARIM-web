@@ -37,11 +37,19 @@
     // Do not start media automatically. Native video controls are the only
     // playback entry point; pause the other samples when one is started.
     videos.forEach((video) => {
+      // The centre PLAY overlay (home.css, phones) hides while playing.
+      const figure = video.closest("figure");
       video.addEventListener("play", () => {
+        if (figure) figure.classList.add("is-playing");
         videos.forEach((other) => {
           if (other !== video && !other.paused) other.pause();
         });
       });
+      ["pause", "ended"].forEach((name) =>
+        video.addEventListener(name, () => {
+          if (figure) figure.classList.remove("is-playing");
+        }),
+      );
     });
 
     // Stop playback when the visitor changes tab or leaves the page.

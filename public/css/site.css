@@ -5875,3 +5875,37 @@ html body .site-footer::before {
   .main-nav > a.nav-release { order: 3; }
   .main-nav > ul > li > a:not(.btn) { display: flex; align-items: center; width: 100%; }
 }
+
+/* ---- 2026-12-15 SP finish: logo + hamburger only, full-screen menu ---- */
+@media (max-width: 900px) {
+  .site-header .brand img.brand-title { height: 27px; }
+  .site-header .nav-toggle {
+    width: 48px; height: 48px; flex: none;
+    border-radius: 14px; background: #ff5c7a;
+    box-shadow: 0 6px 16px rgba(255, 92, 122, 0.35);
+  }
+  .site-header .nav-toggle .bar,
+  .site-header .nav-toggle .bar::before,
+  .site-header .nav-toggle .bar::after {
+    width: 22px; height: 2.5px; border-radius: 2px; background: #fff;
+  }
+  .site-header .nav-toggle[aria-expanded="true"] .bar { background: transparent; }
+  .main-nav {
+    padding-top: 20px;
+    padding-bottom: max(24px, env(safe-area-inset-bottom));
+    background:
+      radial-gradient(circle, rgba(255, 92, 122, 0.14) 0 2px, transparent 2.5px) 0 0 / 116px 116px,
+      linear-gradient(180deg, #fffaf8, #fff3f0);
+  }
+  .main-nav > ul > li > a:not(.btn) {
+    min-height: 64px; font-size: 1.4rem; letter-spacing: 0.02em;
+  }
+  .main-nav > ul > li > a[aria-current] {
+    color: #b8264a; background: rgba(255, 92, 122, 0.12);
+    box-shadow: inset 4px 0 0 #ff5c7a;
+  }
+  .main-nav > a.nav-release {
+    margin-top: auto; min-height: 60px; font-size: 1.15rem;
+    border-radius: 16px;
+  }
+}
