@@ -4108,15 +4108,21 @@ body:has(.capture-viewer[open]) {
   width: min(1040px, calc(100% - 48px));
   margin-inline: auto;
 }
-#main .tp-head { max-width: 880px; }
+#main .tp-head {
+  max-width: 880px;
+}
 #main .tp-unique-list > *,
 #main :is(.tp-fill, .tp-filters, .tp-filter-overview) {
   margin-top: var(--tp-section-space);
   padding-top: var(--tp-section-pad);
   border-top: 1px solid var(--rule);
 }
-#main .tp-unique-list > :first-child { margin-top: 0; }
-#main .tp-unique :is(h2) { text-wrap: balance; }
+#main .tp-unique-list > :first-child {
+  margin-top: 0;
+}
+#main .tp-unique :is(h2) {
+  text-wrap: balance;
+}
 #main .tp-unique :is(.tp-feature, .tp-fill-text) > p,
 #main .tp-unique .tp-subnote,
 #main .tp-unique .tp-filter-overview > p {
@@ -4132,13 +4138,27 @@ body:has(.capture-viewer[open]) {
   font: 400 clamp(1.0625rem, 0.95rem + 0.45vw, 1.25rem) / 1.4 var(--font-serif);
   text-wrap: balance;
 }
-#main .tp-unique .tp-monitor-control > .tp-subnote { margin-top: 8px; }
+#main .tp-unique .tp-monitor-control > .tp-subnote {
+  margin-top: 8px;
+}
 /* Media blocks share one top gap and sit centred in the column, so the
    right edge no longer jumps between left-packed tile grids and
    full-width blocks. */
-#main .tp-unique :is(.tp-brush-sheet, .tp-widget-sheet, .tp-filter-grid,
-  .tp-steps, .tp-mix-sheet, .tp-bucket-comparison-grid, .tp-monitor-values,
-  .tp-effect-demo-grid, .tp-tone-grid, .tp-theme-grid, .tp-dots-grid) {
+#main
+  .tp-unique
+  :is(
+    .tp-brush-sheet,
+    .tp-widget-sheet,
+    .tp-filter-grid,
+    .tp-steps,
+    .tp-mix-sheet,
+    .tp-bucket-comparison-grid,
+    .tp-monitor-values,
+    .tp-effect-demo-grid,
+    .tp-tone-grid,
+    .tp-theme-grid,
+    .tp-dots-grid
+  ) {
   margin-top: var(--tp-media-space);
   margin-inline: auto;
   justify-content: center;
@@ -4151,7 +4171,9 @@ body:has(.capture-viewer[open]) {
   background: var(--sheet);
   box-sizing: border-box;
 }
-#main .tp-unique figure { margin: 0; }
+#main .tp-unique figure {
+  margin: 0;
+}
 #main .tp-unique figcaption {
   margin-top: 8px;
   color: var(--ink-2);
@@ -4160,7 +4182,9 @@ body:has(.capture-viewer[open]) {
   text-wrap: balance;
   overflow-wrap: break-word;
 }
-#main .tp-unique :is(img, video) { border-radius: var(--radius-sheet); }
+#main .tp-unique :is(img, video) {
+  border-radius: var(--radius-sheet);
+}
 #main .tp-unique .tp-effect-demo-grid figcaption {
   color: var(--ink);
   font-weight: 600;
@@ -4181,8 +4205,22 @@ body:has(.capture-viewer[open]) {
   }
 }
 @media (max-width: 740px) {
-  #main .tp-unique { width: min(calc(100% - 32px), 600px); }
+  #main .tp-unique {
+    width: min(calc(100% - 32px), 600px);
+  }
 }
-#main .tp-unique :is(.tp-filter-grid, .tp-steps, .tp-mix-sheet,
-  .tp-bucket-comparison-grid, .tp-monitor-values, .tp-tone-grid,
-  .tp-theme-grid, .tp-dots-grid) { width: fit-content; max-width: 100%; }
+#main
+  .tp-unique
+  :is(
+    .tp-filter-grid,
+    .tp-steps,
+    .tp-mix-sheet,
+    .tp-bucket-comparison-grid,
+    .tp-monitor-values,
+    .tp-tone-grid,
+    .tp-theme-grid,
+    .tp-dots-grid
+  ) {
+  width: fit-content;
+  max-width: 100%;
+}
