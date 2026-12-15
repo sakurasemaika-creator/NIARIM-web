@@ -3611,3 +3611,53 @@ align-items: start;
 #main .tp-unique :is(.tp-filter-grid, .tp-steps, .tp-mix-sheet,
 .tp-bucket-comparison-grid, .tp-monitor-values, .tp-tone-grid,
 .tp-theme-grid, .tp-dots-grid) { width: fit-content; max-width: 100%; }
+
+/* ---- Features page alignment rule (2026-12-15) ----
+   One alignment for the whole page, no exceptions by section:
+   headings, subheadings and body copy are left-aligned on the same
+   left edge; every figure group is centred as a group in its column;
+   captions are centred under their figure. The share/save split
+   (text column + screen column) and the full-width brush/widget
+   sheets keep their shape, with the groups inside them centred. */
+#main .tp-unique :is(h2, h3, h4, p, .tp-subnote, .tp-subhead) {
+  text-align: start;
+}
+#main .tp-unique :is(.tp-pair, .tp-brush-items, .tp-widget-items) {
+  justify-content: center;
+}
+/* Monitor sliders: the control spans the column so its heading and
+   note stay on the left edge, while the three tiles centre. */
+#main .tp-unique .tp-monitor-controls {
+  grid-template-columns: minmax(0, 1fr);
+}
+#main .tp-unique .tp-monitor-values {
+  margin-inline: auto;
+}
+/* Explicit-palette demo: picture + swatches centre as one group. */
+#main .tp-unique .tp-palette-demo {
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+}
+/* A two-tile filter grid (background blend) takes two tracks, not
+   the four-track measure, so the pair centres instead of packing
+   to the left of a wider box. */
+#main
+  .tp-unique
+  .tp-filter-grid:not(.tp-screen-grid):has(> li:nth-child(2):last-child) {
+  grid-template-columns: repeat(2, minmax(0, var(--tp-tile)));
+}
+@media (min-width: 741px) {
+  /* Screen grids keep only the tracks they use, centred, at widths
+     where share/save stack instead of splitting. */
+  #main .tp-unique .tp-filter-grid.tp-screen-grid {
+    grid-template-columns: repeat(auto-fit, minmax(0, 256px));
+    justify-content: center;
+  }
+}
+@media (max-width: 599px) {
+  #main .tp-unique .tp-filter-grid.tp-screen-grid:has(> li:only-child) {
+    grid-template-columns: minmax(0, var(--tp-screen));
+    justify-content: center;
+  }
+}
