@@ -224,6 +224,12 @@ test("value filter sample shows scattered luminance aligned after", () => {
     );
   }
   assert.match(css, /\.tp-filter-grid\.tp-value-grid/);
+  // The four value pictures share the full recommended-features width,
+  // not the 192px tile cap the other sample grids use.
+  assert.match(
+    css,
+    /\.tp-unique \.tp-filter-grid\.tp-value-grid \{[^}]*width: 100%;[^}]*grid-template-columns: repeat\(4, minmax\(0, 1fr\)\);/,
+  );
   // The value-filter block sits in the drawing-filter section, before the
   // effect-filter section, so it is not read as an effect-only feature.
   const valueBlock = html.indexOf("top.unique.valueFilter.title");

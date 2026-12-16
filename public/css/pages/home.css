@@ -2446,10 +2446,14 @@ body:has(.capture-viewer[open]) {
   --tp-cols: 3;
 }
 /* The value-filter comparison is one row of four on PC (original, after,
-   then both in black and white) so the set stays compact; phones keep
-   two columns (see the max-width: 599px block). */
-#main .tp-filter-grid.tp-value-grid {
+   then both in black and white). Unlike the other sample grids it is not
+   capped at the tile width: the four pictures share the full width of
+   the recommended-features column (owner, 2026-12-16); phones keep two
+   columns across the same full width (see the max-width: 599px block). */
+#main .tp-unique .tp-filter-grid.tp-value-grid {
   --tp-cols: 4;
+  width: 100%;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 /* The dithering samples are landscape (4:3): like the colour-mixing ones,
    a tile and a half wide, so they take the next whole enlargement. */
@@ -2690,8 +2694,9 @@ body:has(.capture-viewer[open]) {
     --tp-cols: 2;
   }
 
-  #main .tp-filter-grid.tp-value-grid {
+  #main .tp-unique .tp-filter-grid.tp-value-grid {
     --tp-cols: 2;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   #main .tp-filter-grid.tp-dither-grid {
