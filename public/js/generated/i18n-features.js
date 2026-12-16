@@ -145,14 +145,14 @@
       "top.unique.bgblend.after": "背景馴染ませ",
       "top.unique.colorAdjustValue.title": "色調調整：バリュー",
       "top.unique.colorAdjustValue.body":
-        "バリューは、色の明るさに倍率を掛ける調整です（-100〜+100、0で変化なし）。明度を上げると黒い線まで灰色に浮きますが、バリューでは黒は黒のまま、線画の黒を保って色だけを明るくできます。逆に暗くするときも、影の階調を潰さずに全体を落とせます。下は同じ絵に明度+40とバリュー+40をかけた比較です。",
+        "バリューは、白黒にしたときの明るさ（輝度）を調整します（-100〜+100、0で変化なし）。鮮やかな色も白へ寄せながら輝度を上げるので、頭打ちにならずに明るくなります。明度を上げると黒い線まで灰色に浮きますが、バリューでは黒は黒のまま、線画の黒を保って色だけを明るくできます。逆に暗くするときも、影の階調を潰さずに全体を落とせます。下は同じ絵に明度+40とバリュー+40をかけた比較です。",
       "top.unique.colorAdjustValue.original": "元の絵",
       "top.unique.colorAdjustValue.brightness": "明度 +40",
       "top.unique.colorAdjustValue.value": "バリュー +40",
       "top.unique.effectFilters.body":
         "下の動画は、風景の絵に演出フィルターをかけた例です。再生ボタンを押すと、雨や雪、花びらなどの動きを確認できます。動画は自動では再生されません。",
       "top.unique.effectFilters.colorAdjustmentBody":
-        "演出フィルターには「色調調整」（彩度・明度・コントラスト・バリュー）、「トーンカーブ」、「レベル補正」もあります。画面全体の色や明暗を、フレーム範囲を指定して調整できます。バリューは色の明るさに倍率を掛ける調整で、黒は黒のまま明るくしたり暗くしたりできます。",
+        "演出フィルターには「色調調整」（彩度・明度・コントラスト・バリュー）、「トーンカーブ」、「レベル補正」もあります。画面全体の色や明暗を、フレーム範囲を指定して調整できます。バリューは白黒にしたときの明るさ（輝度）を調整するもので、黒は黒のまま明るくしたり暗くしたりできます。",
       "top.unique.effectFilters.customScatterBody":
         "「カスタム散らし」では、好きな画像を選んで、雪や花びらのように画面へ散らせます。密度・速さ・向き・大きさ・回転・明滅・ゆらぎ・重力・風・色の変化などを細かく決められ、各項目はオン・オフしても値が残ります。移動をオフにすれば、その場でゆらぎや明滅だけもできます。名前を付けて保存すると演出フィルターの一覧に並び、共有カードで渡すこともできます。",
       "top.unique.effectFilters.fade": "フェードイン・フェードアウト",
@@ -551,14 +551,14 @@
       "top.unique.bgblend.after": "Background Blend",
       "top.unique.colorAdjustValue.title": "Color adjustment: Value",
       "top.unique.colorAdjustValue.body":
-        "Value scales how bright the colours are (from -100 to +100; 0 means no change). Raising brightness lifts even black lines to grey, but with value, black stays black, so you can brighten the colours while keeping your line art solid black. Darkening works the same way: the whole picture comes down without crushing the shading. Below, the same picture is shown with brightness +40 and with value +40.",
+        "Value adjusts how bright the picture is in black and white — its luminance (from -100 to +100; 0 means no change). Even vivid colours keep getting brighter, moving toward white as their luminance rises, instead of stopping at their strongest channel. Raising brightness lifts even black lines to grey, but with value, black stays black, so you can brighten the colours while keeping your line art solid black. Darkening works the same way: the whole picture comes down without crushing the shading. Below, the same picture is shown with brightness +40 and with value +40.",
       "top.unique.colorAdjustValue.original": "Original",
       "top.unique.colorAdjustValue.brightness": "Brightness +40",
       "top.unique.colorAdjustValue.value": "Value +40",
       "top.unique.effectFilters.body":
         "The videos below show effect filters applied to a landscape picture. Press play to see movements such as rain, snow and falling petals. Videos do not play automatically.",
       "top.unique.effectFilters.colorAdjustmentBody":
-        "Effect filters also include Color adjustment (saturation, brightness, contrast and value), Tone curve, and Levels. They adjust the overall colour and tonal range of the composited frames within the selected frame range. Value scales how bright the colours are, so you can brighten or darken the picture while black stays black.",
+        "Effect filters also include Color adjustment (saturation, brightness, contrast and value), Tone curve, and Levels. They adjust the overall colour and tonal range of the composited frames within the selected frame range. Value adjusts how bright the picture is in black and white (its luminance), so you can brighten or darken it while black stays black.",
       "top.unique.effectFilters.customScatterBody":
         "With Custom scatter, pick any image and scatter it across the screen like snow or petals. Fine-tune density, speed, direction, size, rotation, flicker, sway, gravity, wind and colour change; each setting can be switched on or off without losing its value. Turn movement off to keep only the sway and flicker in place. Save it with a name to add it to the effect filter list, or pass it on with a share card.",
       "top.unique.effectFilters.fade": "Fade in / Fade out",
@@ -959,14 +959,14 @@
       "top.unique.bgblend.after": "背景融入",
       "top.unique.colorAdjustValue.title": "色调调整：明度值",
       "top.unique.colorAdjustValue.body":
-        "明度值按倍率缩放颜色的明亮程度（-100～+100，0为无变化）。提高亮度会连黑色线条一起变成灰色，但使用明度值时黑色仍保持黑色，可以在保留线稿纯黑的同时只调亮颜色。调暗时也一样，不会压扁阴影的层次就能让整体变暗。下方是同一幅画分别应用亮度+40与明度值+40的比较。",
+        "明度值调整的是画面转为黑白时的明亮程度（辉度）（-100～+100，0为无变化）。鲜艳的颜色也会一边向白色靠近一边提高辉度，不会停在某个颜色通道的上限。提高亮度会连黑色线条一起变成灰色，但使用明度值时黑色仍保持黑色，可以在保留线稿纯黑的同时只调亮颜色。调暗时也一样，不会压扁阴影的层次就能让整体变暗。下方是同一幅画分别应用亮度+40与明度值+40的比较。",
       "top.unique.colorAdjustValue.original": "原图",
       "top.unique.colorAdjustValue.brightness": "亮度 +40",
       "top.unique.colorAdjustValue.value": "明度值 +40",
       "top.unique.effectFilters.body":
         "下方视频是将演出滤镜应用于风景图画的示例。按播放按钮可以查看雨、雪、花瓣等动态效果。视频不会自动播放。",
       "top.unique.effectFilters.colorAdjustmentBody":
-        "演出滤镜还包括色调调整（饱和度、亮度、对比度、明度值）、曲线和色阶，可在指定帧范围内调整合成画面的整体色彩和明暗。明度值按倍率缩放颜色的明亮程度，调亮或调暗时黑色仍保持黑色。",
+        "演出滤镜还包括色调调整（饱和度、亮度、对比度、明度值）、曲线和色阶，可在指定帧范围内调整合成画面的整体色彩和明暗。明度值调整的是画面转为黑白时的明亮程度（辉度），调亮或调暗时黑色仍保持黑色。",
       "top.unique.effectFilters.customScatterBody":
         "使用“自定义散布”，可以选择任意图片，像雪花或花瓣一样散布到画面中。可以细致调整密度、速度、方向、大小、旋转、闪烁、摇摆、重力、风和颜色变化；每一项都可以开关，关闭后数值也会保留。关闭移动后，可以只让它在原地摇摆和闪烁。命名保存后会出现在演出滤镜列表中，也可以通过分享卡传递给别人。",
       "top.unique.effectFilters.fade": "淡入 / 淡出",
@@ -1354,14 +1354,14 @@
       "top.unique.bgblend.after": "背景融入",
       "top.unique.colorAdjustValue.title": "色調調整：明度值",
       "top.unique.colorAdjustValue.body":
-        "明度值以倍率縮放顏色的明亮程度（-100～+100，0為無變化）。提高亮度會連黑色線條一起變成灰色，但使用明度值時黑色仍保持黑色，可以在保留線稿純黑的同時只調亮顏色。調暗時也一樣，不會壓扁陰影的層次就能讓整體變暗。下方是同一幅畫分別套用亮度+40與明度值+40的比較。",
+        "明度值調整的是畫面轉為黑白時的明亮程度（輝度）（-100～+100，0為無變化）。鮮豔的顏色也會一邊向白色靠近一邊提高輝度，不會停在某個顏色通道的上限。提高亮度會連黑色線條一起變成灰色，但使用明度值時黑色仍保持黑色，可以在保留線稿純黑的同時只調亮顏色。調暗時也一樣，不會壓扁陰影的層次就能讓整體變暗。下方是同一幅畫分別套用亮度+40與明度值+40的比較。",
       "top.unique.colorAdjustValue.original": "原圖",
       "top.unique.colorAdjustValue.brightness": "亮度 +40",
       "top.unique.colorAdjustValue.value": "明度值 +40",
       "top.unique.effectFilters.body":
         "下方影片是將演出濾鏡套用到風景圖畫的範例。按播放按鈕可以查看雨、雪、花瓣等動態效果。影片不會自動播放。",
       "top.unique.effectFilters.colorAdjustmentBody":
-        "演出濾鏡也包含色調調整（飽和度、亮度、對比、明度值）、曲線和色階，可在指定影格範圍內調整合成畫面的整體色彩與明暗。明度值以倍率縮放顏色的明亮程度，調亮或調暗時黑色仍保持黑色。",
+        "演出濾鏡也包含色調調整（飽和度、亮度、對比、明度值）、曲線和色階，可在指定影格範圍內調整合成畫面的整體色彩與明暗。明度值調整的是畫面轉為黑白時的明亮程度（輝度），調亮或調暗時黑色仍保持黑色。",
       "top.unique.effectFilters.customScatterBody":
         "使用「自訂散布」，可以選擇任意圖片，像雪花或花瓣一樣散布到畫面中。可以細緻調整密度、速度、方向、大小、旋轉、閃爍、搖擺、重力、風和顏色變化；每一項都可以開關，關閉後數值也會保留。關閉移動後，可以只讓它在原地搖擺和閃爍。命名儲存後會出現在演出濾鏡清單中，也可以透過分享卡傳給別人。",
       "top.unique.effectFilters.fade": "淡入 / 淡出",
@@ -1753,14 +1753,14 @@
       "top.unique.bgblend.after": "배경 어우러짐",
       "top.unique.colorAdjustValue.title": "색조 조정: 밸류",
       "top.unique.colorAdjustValue.body":
-        "밸류는 색의 밝기에 배율을 곱하는 조정입니다(-100~+100, 0이면 변화 없음). 밝기를 올리면 검은 선도 회색으로 뜨지만, 밸류에서는 검정이 검정 그대로 남아 선화의 검정을 지키면서 색만 밝게 할 수 있습니다. 어둡게 할 때도 그림자의 단계가 뭉개지지 않고 전체를 내릴 수 있습니다. 아래는 같은 그림에 밝기 +40과 밸류 +40을 적용한 비교입니다.",
+        "밸류는 흑백으로 바꿨을 때의 밝기(휘도)를 조정합니다(-100~+100, 0이면 변화 없음). 선명한 색도 흰색 쪽으로 가까워지면서 휘도가 올라가, 한 채널의 상한에서 멈추지 않고 밝아집니다. 밝기를 올리면 검은 선도 회색으로 뜨지만, 밸류에서는 검정이 검정 그대로 남아 선화의 검정을 지키면서 색만 밝게 할 수 있습니다. 어둡게 할 때도 그림자의 단계가 뭉개지지 않고 전체를 내릴 수 있습니다. 아래는 같은 그림에 밝기 +40과 밸류 +40을 적용한 비교입니다.",
       "top.unique.colorAdjustValue.original": "원본",
       "top.unique.colorAdjustValue.brightness": "밝기 +40",
       "top.unique.colorAdjustValue.value": "밸류 +40",
       "top.unique.effectFilters.body":
         "아래 영상은 풍경 그림에 연출 필터를 적용한 예시입니다. 재생 버튼을 누르면 비와 눈, 꽃잎 등의 움직임을 확인할 수 있습니다. 영상은 자동으로 재생되지 않습니다.",
       "top.unique.effectFilters.colorAdjustmentBody":
-        "연출 필터에는 채도·밝기·대비·밸류를 조정하는 색조 조정, 톤 커브, 레벨도 있습니다. 지정한 프레임 범위의 합성 화면 전체 색상과 명암을 조절합니다. 밸류는 색의 밝기에 배율을 곱하는 조정으로, 검정은 검정 그대로 밝게 하거나 어둡게 할 수 있습니다.",
+        "연출 필터에는 채도·밝기·대비·밸류를 조정하는 색조 조정, 톤 커브, 레벨도 있습니다. 지정한 프레임 범위의 합성 화면 전체 색상과 명암을 조절합니다. 밸류는 흑백으로 바꿨을 때의 밝기(휘도)를 조정하므로, 검정은 검정 그대로 밝게 하거나 어둡게 할 수 있습니다.",
       "top.unique.effectFilters.customScatterBody":
         "'커스텀 흩뿌리기'에서는 원하는 이미지를 골라 눈이나 꽃잎처럼 화면에 흩뿌릴 수 있습니다. 밀도·속도·방향·크기·회전·깜빡임·흔들림·중력·바람·색 변화 등을 세밀하게 정할 수 있고, 각 항목은 켜고 꺼도 값이 남습니다. 이동을 끄면 그 자리에서 흔들림과 깜빡임만 줄 수도 있습니다. 이름을 붙여 저장하면 연출 필터 목록에 나타나고, 공유 카드로 건넬 수도 있습니다.",
       "top.unique.effectFilters.fade": "페이드 인 / 페이드 아웃",
@@ -2159,14 +2159,14 @@
       "top.unique.bgblend.after": "Fondu d’arrière-plan",
       "top.unique.colorAdjustValue.title": "Réglage des couleurs : valeur",
       "top.unique.colorAdjustValue.body":
-        "La valeur multiplie la clarté des couleurs (de -100 à +100 ; 0 ne change rien). Augmenter la luminosité fait virer même les traits noirs au gris, mais avec la valeur, le noir reste noir : on éclaircit les couleurs en gardant un encrage bien noir. Dans l’autre sens, on assombrit l’ensemble sans écraser les nuances des ombres. Ci-dessous, la même image avec luminosité +40 et avec valeur +40.",
+        "La valeur ajuste la clarté de l’image en noir et blanc, sa luminance (de -100 à +100 ; 0 ne change rien). Même les couleurs vives continuent de s’éclaircir en se rapprochant du blanc, sans buter sur leur canal le plus fort. Augmenter la luminosité fait virer même les traits noirs au gris, mais avec la valeur, le noir reste noir : on éclaircit les couleurs en gardant un encrage bien noir. Dans l’autre sens, on assombrit l’ensemble sans écraser les nuances des ombres. Ci-dessous, la même image avec luminosité +40 et avec valeur +40.",
       "top.unique.colorAdjustValue.original": "Original",
       "top.unique.colorAdjustValue.brightness": "Luminosité +40",
       "top.unique.colorAdjustValue.value": "Valeur +40",
       "top.unique.effectFilters.body":
         "Les vidéos ci-dessous montrent des filtres d’effet appliqués à un paysage. Appuyez sur lecture pour voir des mouvements comme la pluie, la neige et les pétales qui tombent. Les vidéos ne se lancent pas automatiquement.",
       "top.unique.effectFilters.colorAdjustmentBody":
-        "Les filtres d’effet comprennent aussi le réglage des couleurs (saturation, luminosité, contraste et valeur), la courbe des tonalités et les niveaux. Ils ajustent les couleurs et les tons de l’image composée sur la plage d’images choisie. La valeur multiplie la clarté des couleurs : on peut éclaircir ou assombrir l’image pendant que le noir reste noir.",
+        "Les filtres d’effet comprennent aussi le réglage des couleurs (saturation, luminosité, contraste et valeur), la courbe des tonalités et les niveaux. Ils ajustent les couleurs et les tons de l’image composée sur la plage d’images choisie. La valeur ajuste la clarté de l’image en noir et blanc (sa luminance) : on peut éclaircir ou assombrir l’image pendant que le noir reste noir.",
       "top.unique.effectFilters.customScatterBody":
         "Avec la dispersion personnalisée, choisissez n’importe quelle image et dispersez-la à l’écran comme de la neige ou des pétales. Réglez finement la densité, la vitesse, la direction, la taille, la rotation, le scintillement, le balancement, la gravité, le vent et le changement de couleur ; chaque réglage peut être activé ou désactivé sans perdre sa valeur. Désactivez le déplacement pour ne garder que le balancement et le scintillement sur place. Enregistrez-la avec un nom pour l’ajouter à la liste des filtres d’effet, ou transmettez-la avec une carte de partage.",
       "top.unique.effectFilters.fade": "Fondu entrant / sortant",
@@ -2578,14 +2578,14 @@
       "top.unique.bgblend.after": "Mimetismo de fondo",
       "top.unique.colorAdjustValue.title": "Ajuste de color: valor",
       "top.unique.colorAdjustValue.body":
-        "El valor multiplica el brillo de los colores (de -100 a +100; 0 no cambia nada). Subir el brillo aclara hasta las líneas negras hasta volverlas grises, pero con el valor el negro sigue siendo negro: puedes aclarar los colores manteniendo el trazo bien negro. Al oscurecer ocurre lo mismo: bajas toda la imagen sin aplastar los matices de las sombras. Abajo, la misma imagen con brillo +40 y con valor +40.",
+        "El valor ajusta la claridad de la imagen en blanco y negro, su luminancia (de -100 a +100; 0 no cambia nada). Incluso los colores vivos siguen aclarándose acercándose al blanco, sin quedarse detenidos en su canal más fuerte. Subir el brillo aclara hasta las líneas negras hasta volverlas grises, pero con el valor el negro sigue siendo negro: puedes aclarar los colores manteniendo el trazo bien negro. Al oscurecer ocurre lo mismo: bajas toda la imagen sin aplastar los matices de las sombras. Abajo, la misma imagen con brillo +40 y con valor +40.",
       "top.unique.colorAdjustValue.original": "Original",
       "top.unique.colorAdjustValue.brightness": "Brillo +40",
       "top.unique.colorAdjustValue.value": "Valor +40",
       "top.unique.effectFilters.body":
         "Los vídeos siguientes muestran filtros de efecto aplicados a un paisaje. Pulsa reproducir para ver movimientos como la lluvia, la nieve y los pétalos que caen. Los vídeos no se reproducen automáticamente.",
       "top.unique.effectFilters.colorAdjustmentBody":
-        "Los filtros de efecto también incluyen Ajuste de color (saturación, brillo, contraste y valor), Curva de tonos y Niveles. Ajustan el color y la gama tonal de la imagen compuesta dentro del intervalo de fotogramas elegido. El valor multiplica el brillo de los colores, así que puedes aclarar u oscurecer la imagen manteniendo el negro negro.",
+        "Los filtros de efecto también incluyen Ajuste de color (saturación, brillo, contraste y valor), Curva de tonos y Niveles. Ajustan el color y la gama tonal de la imagen compuesta dentro del intervalo de fotogramas elegido. El valor ajusta la claridad de la imagen en blanco y negro (su luminancia), así que puedes aclararla u oscurecerla manteniendo el negro negro.",
       "top.unique.effectFilters.customScatterBody":
         "Con la dispersión personalizada, elige cualquier imagen y espárcela por la pantalla como nieve o pétalos. Ajusta con detalle la densidad, la velocidad, la dirección, el tamaño, la rotación, el parpadeo, el balanceo, la gravedad, el viento y el cambio de color; cada ajuste se puede activar o desactivar sin perder su valor. Desactiva el movimiento para dejar solo el balanceo y el parpadeo en el sitio. Guárdala con un nombre para añadirla a la lista de filtros de efecto, o pásala con una tarjeta para compartir.",
       "top.unique.effectFilters.fade": "Fundido de entrada / salida",
