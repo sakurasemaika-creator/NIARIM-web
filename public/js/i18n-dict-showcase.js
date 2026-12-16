@@ -1761,10 +1761,10 @@
   var dict = window.NIARIM_I18N_DICT || (window.NIARIM_I18N_DICT = {});
   var labels = {
     ja: {
-      "top.unique.valueFilter.title": "バリュー揃え",
-      "top.unique.valueFilter.body": "バリュー揃えは、色相と色味をできるだけ保ちながら、絵全体の輝度（白黒にしたときの明るさ）を、指定した基準輝度にそろえます。適用量を下げるほど元の輝度が残り、彩度で色味の強さを調整できます。下の元の絵は、青・緑・赤・紫・黄・シアン・橙・ピンク・黄緑の9つの球体で、同系色の中で色相を少しずつ変え、影には反対色を差しています。適用量100にすると輝度がそろい、白黒化すると一様な灰色になります。",
+      "top.unique.valueFilter.title": "バリューそろえ",
+      "top.unique.valueFilter.body": "バリューそろえは、色相と色味をできるだけ保ちながら、絵全体の輝度（白黒にしたときの明るさ）を、指定した基準輝度にそろえます。適用量を下げるほど元の輝度が残り、彩度で色味の強さを調整できます。下の元の絵は、青・緑・赤・紫・黄・シアン・橙・ピンク・黄緑の9つの球体で、同系色の中で色相を少しずつ変え、影には反対色を差しています。適用量100にすると輝度がそろい、白黒化すると一様な灰色になります。",
       "top.unique.valueFilter.original": "元の絵（輝度ばらばら）",
-      "top.unique.valueFilter.after": "バリュー揃え適用後（基準輝度190・適用量100・彩度50）",
+      "top.unique.valueFilter.after": "バリューそろえ適用後（基準輝度190・適用量100・彩度50）",
       "top.unique.valueFilter.originalGray": "元の絵を白黒化",
       "top.unique.valueFilter.afterGray": "適用後を白黒化（そろう）",
     },
