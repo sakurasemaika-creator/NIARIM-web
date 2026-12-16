@@ -71,7 +71,7 @@
       "top.unique.bucket.case.cshape": "C字の輪郭",
       "top.unique.bucket.before": "補完前",
       "top.unique.bucket.after": "補完後",
-      "top.unique.bucket.case.face": "山の輪郭",
+      "top.unique.bucket.case.face": "顔の輪郭",
       "top.unique.bucket.case.corner": "直角の角",
       "top.unique.bucket.case.edge": "キャンバス端で切れた輪郭",
       "top.unique.bucket.scope":
@@ -181,7 +181,7 @@
       "top.unique.effectFilters.heatHazeBody":
         "画面下部に熱による景色のゆらぎを加えます。",
       "top.unique.tone.body":
-        "線画に網点・クロスハッチ・ストッキングやタイツなどのトーンを貼れます。ペンで描くほか、自動塗りのパーツに設定して線画の中を一度に埋めることもできます。30デニール未満がストッキング、30デニール以上がタイツです。デニールが上がるほど糸が太くなり、色が濃く、肌が透けにくくなります。見本は夕日の丘の面に貼った例で、デニールが上がるほど夕色が透けにくくなります。",
+        "線画に網点・クロスハッチ・ストッキングやタイツなどのトーンを貼れます。ペンで描くほか、自動塗りのパーツに設定して線画の中を一度に埋めることもできます。30デニール未満がストッキング、30デニール以上がタイツです。デニールが上がるほど糸が太くなり、色が濃く、肌が透けにくくなります。",
       "top.unique.tone.halftone": "網点",
       "top.unique.tone.hatch": "クロスハッチ",
       "top.unique.tone.tights":
@@ -476,7 +476,7 @@
       "top.unique.bucket.case.cshape": "C-shaped contour",
       "top.unique.bucket.before": "Before",
       "top.unique.bucket.after": "After",
-      "top.unique.bucket.case.face": "Mountain contour",
+      "top.unique.bucket.case.face": "Face contour",
       "top.unique.bucket.case.corner": "Sharp right-angle corners",
       "top.unique.bucket.case.edge": "Contour cut by the canvas edge",
       "top.unique.bucket.scope":
@@ -587,7 +587,7 @@
       "top.unique.effectFilters.heatHazeBody":
         "Distort the lower part of the image to create the wavering look of hot air.",
       "top.unique.tone.body":
-        "Add screentones such as halftone dots, crosshatching, pantyhose and tights to your line art. Draw them with a pen, or set them on an autofill part to fill the line art in one go. Styles under 40 denier are called pantyhose and those of 40 denier or more are called tights; the higher the denier, the thicker the yarn, so the tone looks darker and shows less skin. In the sample, the tones are applied to the faces of a hill at sunset; the higher the denier, the less the sunset colors show through.",
+        "Add screentones such as halftone dots, crosshatching, pantyhose and tights to your line art. Draw them with a pen, or set them on an autofill part to fill the line art in one go. Styles under 40 denier are called pantyhose and those of 40 denier or more are called tights; the higher the denier, the thicker the yarn, so the tone looks darker and shows less skin.",
       "top.unique.tone.halftone": "Halftone dots",
       "top.unique.tone.hatch": "Crosshatch",
       "top.unique.tone.tights": "Pantyhose 20D, Tights 40D and 80D",
@@ -886,7 +886,7 @@
       "top.unique.bucket.case.cshape": "C形轮廓",
       "top.unique.bucket.before": "补全前",
       "top.unique.bucket.after": "补全后",
-      "top.unique.bucket.case.face": "山的轮廓",
+      "top.unique.bucket.case.face": "脸部轮廓",
       "top.unique.bucket.case.corner": "直角边角",
       "top.unique.bucket.case.edge": "被画布边缘截断的轮廓",
       "top.unique.bucket.scope":
@@ -994,7 +994,7 @@
       "top.unique.effectFilters.heatHazeBody":
         "让画面下方产生热空气造成的景物波动效果。",
       "top.unique.tone.body":
-        "可以在线稿上贴网点、排线、丝袜、打底袜等网点纸。既可以用笔画，也可以设到自动上色的部分里，一次填满线稿内部。不到 50D 的称为丝袜，50D 及以上的称为打底袜；D 数越高，纱线越粗，看起来颜色越深、越不透肤。样例是贴在夕阳下丘陵的面上，D数越高，夕阳的颜色越不透。",
+        "可以在线稿上贴网点、排线、丝袜、打底袜等网点纸。既可以用笔画，也可以设到自动上色的部分里，一次填满线稿内部。不到 50D 的称为丝袜，50D 及以上的称为打底袜；D 数越高，纱线越粗，看起来颜色越深、越不透肤。",
       "top.unique.tone.halftone": "网点",
       "top.unique.tone.hatch": "排线",
       "top.unique.tone.tights": "丝袜 20D 和 40D、打底袜 80D",
@@ -1281,7 +1281,7 @@
       "top.unique.bucket.case.cshape": "C形輪廓",
       "top.unique.bucket.before": "補全前",
       "top.unique.bucket.after": "補全後",
-      "top.unique.bucket.case.face": "山的輪廓",
+      "top.unique.bucket.case.face": "臉部輪廓",
       "top.unique.bucket.case.corner": "直角邊角",
       "top.unique.bucket.case.edge": "被畫布邊緣截斷的輪廓",
       "top.unique.bucket.scope":
@@ -1388,7 +1388,7 @@
       "top.unique.effectFilters.heatHazeBody":
         "讓畫面下方出現熱氣造成的景物變形效果。",
       "top.unique.tone.body":
-        "可以在線稿上貼網點、排線、絲襪、褲襪等網點紙。既可以用筆畫，也可以設到自動上色的部分裡，一次填滿線稿內部。未滿 30D 的稱為絲襪，30D 以上的稱為褲襪；D 數越高，紗線越粗，看起來顏色越深、越不透膚。樣例是貼在夕陽下丘陵的面上，D數越高，夕陽的顏色越不透。",
+        "可以在線稿上貼網點、排線、絲襪、褲襪等網點紙。既可以用筆畫，也可以設到自動上色的部分裡，一次填滿線稿內部。未滿 30D 的稱為絲襪，30D 以上的稱為褲襪；D 數越高，紗線越粗，看起來顏色越深、越不透膚。",
       "top.unique.tone.halftone": "網點",
       "top.unique.tone.hatch": "排線",
       "top.unique.tone.tights": "絲襪 20D、褲襪 40D 和 80D",
@@ -1679,7 +1679,7 @@
       "top.unique.bucket.case.cshape": "C자 윤곽",
       "top.unique.bucket.before": "보완 전",
       "top.unique.bucket.after": "보완 후",
-      "top.unique.bucket.case.face": "산의 윤곽",
+      "top.unique.bucket.case.face": "안면 윤곽",
       "top.unique.bucket.case.corner": "직각 모서리",
       "top.unique.bucket.case.edge": "캔버스 가장자리에서 잘린 윤곽",
       "top.unique.bucket.scope":
@@ -1789,7 +1789,7 @@
       "top.unique.effectFilters.heatHazeBody":
         "화면 아래쪽에 뜨거운 공기로 풍경이 흔들리는 듯한 효과를 더합니다.",
       "top.unique.tone.body":
-        "선화에 망점, 격자, 스타킹이나 타이츠 같은 스크린톤을 붙일 수 있습니다. 펜으로 그리거나, 자동 채색 파츠에 설정해 선화 안을 한 번에 채울 수도 있습니다. 50데니어 미만은 스타킹, 50데니어 이상은 타이츠라고 부르며, 데니어가 높을수록 실이 굵어져 더 진하고 피부가 덜 비칩니다.견본은 노을 진 언덕의 면에 붙인 예로, 데니어가 높을수록 노을빛이 덜 비칩니다.",
+        "선화에 망점, 격자, 스타킹이나 타이츠 같은 스크린톤을 붙일 수 있습니다. 펜으로 그리거나, 자동 채색 파츠에 설정해 선화 안을 한 번에 채울 수도 있습니다. 50데니어 미만은 스타킹, 50데니어 이상은 타이츠라고 부르며, 데니어가 높을수록 실이 굵어져 더 진하고 피부가 덜 비칩니다.",
       "top.unique.tone.halftone": "망점",
       "top.unique.tone.hatch": "격자",
       "top.unique.tone.tights": "스타킹 20D·40D, 타이츠 80D",
@@ -2083,7 +2083,7 @@
       "top.unique.bucket.case.cshape": "Contour en C",
       "top.unique.bucket.before": "Avant",
       "top.unique.bucket.after": "Après",
-      "top.unique.bucket.case.face": "Contour de la montagne",
+      "top.unique.bucket.case.face": "Contour du visage",
       "top.unique.bucket.case.corner": "Angles droits",
       "top.unique.bucket.case.edge": "Contour coupé par le bord du canevas",
       "top.unique.bucket.scope":
@@ -2195,7 +2195,7 @@
       "top.unique.effectFilters.heatHazeBody":
         "Déforme le bas de l’image pour créer le tremblement visuel de l’air chaud.",
       "top.unique.tone.body":
-        "Posez des trames comme des points de demi-teinte, des hachures ou des collants sur votre trait. Tracez-les à la plume, ou attribuez-les à une partie du remplissage auto pour remplir le trait d’un coup. Les collants sont nommés selon l’usage : voile sous 25 deniers, semi-opaque de 25 à 49 deniers, opaque dès 50 deniers ; plus le denier est élevé, plus le fil est épais, et plus la trame paraît foncée et laisse peu voir la peau. Dans l’exemple, les trames sont posées sur les faces d’une colline au coucher du soleil ; plus le denier est élevé, moins les couleurs du couchant transparaissent.",
+        "Posez des trames comme des points de demi-teinte, des hachures ou des collants sur votre trait. Tracez-les à la plume, ou attribuez-les à une partie du remplissage auto pour remplir le trait d’un coup. Les collants sont nommés selon l’usage : voile sous 25 deniers, semi-opaque de 25 à 49 deniers, opaque dès 50 deniers ; plus le denier est élevé, plus le fil est épais, et plus la trame paraît foncée et laisse peu voir la peau.",
       "top.unique.tone.halftone": "Points de demi-teinte",
       "top.unique.tone.hatch": "Hachures croisées",
       "top.unique.tone.tights":
@@ -2502,7 +2502,7 @@
       "top.unique.bucket.case.cshape": "Contorno en C",
       "top.unique.bucket.before": "Antes",
       "top.unique.bucket.after": "Después",
-      "top.unique.bucket.case.face": "Contorno de la montaña",
+      "top.unique.bucket.case.face": "Contorno de la cara",
       "top.unique.bucket.case.corner": "Esquinas rectas",
       "top.unique.bucket.case.edge": "Contorno cortado por el borde del lienzo",
       "top.unique.bucket.scope":
@@ -2616,7 +2616,7 @@
       "top.unique.effectFilters.heatHazeBody":
         "Deforma la parte inferior de la imagen para crear el temblor visual del aire caliente.",
       "top.unique.tone.body":
-        "Añade tramas como puntos de semitono, tramados y medias a tu dibujo lineal. Dibújalas con una pluma o asígnalas a una parte del relleno automático para rellenar el dibujo de una vez. Las de menos de 40 deniers se llaman medias y las de 40 deniers o más, medias opacas; cuanto más alto es el denier, más grueso es el hilo, así que la trama se ve más oscura y deja ver menos la piel. En el ejemplo, las tramas están aplicadas a las caras de una colina al atardecer; cuanto mayor es el denier, menos se transparentan los colores del atardecer.",
+        "Añade tramas como puntos de semitono, tramados y medias a tu dibujo lineal. Dibújalas con una pluma o asígnalas a una parte del relleno automático para rellenar el dibujo de una vez. Las de menos de 40 deniers se llaman medias y las de 40 deniers o más, medias opacas; cuanto más alto es el denier, más grueso es el hilo, así que la trama se ve más oscura y deja ver menos la piel.",
       "top.unique.tone.halftone": "Puntos de semitono",
       "top.unique.tone.hatch": "Tramado",
       "top.unique.tone.tights": "Medias 20D, medias opacas 40D y 80D",
