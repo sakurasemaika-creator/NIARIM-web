@@ -143,13 +143,13 @@
         "人物などのレイヤーを背景の色と光になじませます。左は月夜の背景に人物を重ねただけ、右は背景馴染ませを初期値のままかけた結果です。肌と服の色が夜の色みに寄り、輪郭の線は暗いまま残ります。",
       "top.unique.bgblend.before": "重ねただけ",
       "top.unique.bgblend.after": "背景馴染ませ",
-      "top.unique.valueFilter.title": "バリューフィルター：明度（V）をそろえる",
+      "top.unique.valueFilter.title": "バリューフィルター：輝度をそろえる",
       "top.unique.valueFilter.body":
-        "バリューフィルターは、大陸塗りのようにHSB/HSVの明度（B/V）を基準明度に固定し、色相と彩度を保ちながら絵全体の明度をそろえます。赤や青も鮮やかなまま残ります。適用量を下げるほど元の明度が残り、彩度で色味の強さを調整できます。下の元の絵は、空・太陽・山・海・草原の明度がばらばらです。基準明度220・適用量100・彩度0でかけると、色相と彩度はそのままに明度だけがそろいます。",
-      "top.unique.valueFilter.original": "元の絵（明度ばらばら）",
+        "バリューフィルターは、大陸塗りのように色相と色味をできるだけ保ちながら、絵全体の輝度（白黒にしたときの明るさ）を、指定した基準輝度にそろえます。適用量を下げるほど元の輝度が残り、彩度で色味の強さを調整できます。下の元の絵は、円錐と球を輝度の明暗で描いたもので、赤・青・黄の球も輝度がばらばらです。基準輝度140・適用量100・彩度50でかけると、赤・青・黄の色は残ったまま輝度だけがそろい、形は色相と彩度の差で見えます。白黒化すると一様な灰色になります。",
+      "top.unique.valueFilter.original": "元の絵（輝度ばらばら）",
       "top.unique.valueFilter.after": "バリューフィルター適用後",
-      "top.unique.valueFilter.originalValue": "元の絵の明度（V）",
-      "top.unique.valueFilter.afterValue": "適用後の明度（Vがそろう）",
+      "top.unique.valueFilter.originalGray": "元の絵を白黒化",
+      "top.unique.valueFilter.afterGray": "適用後を白黒化（そろう）",
       "top.unique.effectFilters.body":
         "下の動画は、風景の絵に演出フィルターをかけた例です。再生ボタンを押すと、雨や雪、花びらなどの動きを確認できます。動画は自動では再生されません。",
       "top.unique.effectFilters.colorAdjustmentBody":
@@ -550,13 +550,13 @@
         "Blends a layer, such as a character, into the colors and light of the background. On the left, the character is simply placed over a moonlit background; on the right, Background Blend is applied with its default settings. The skin and clothes take on the colors of the night, while the outlines stay dark.",
       "top.unique.bgblend.before": "Simply placed on top",
       "top.unique.bgblend.after": "Background Blend",
-      "top.unique.valueFilter.title": "Value Filter: aligning brightness (V)",
+      "top.unique.valueFilter.title": "Value Filter: aligning luminance",
       "top.unique.valueFilter.body":
-        "The Value Filter fixes the HSB/HSV brightness (B/V) at the target value and aligns the whole picture to it, keeping hue and saturation, in the manner of continental-style painting. Reds and blues stay vivid. Lowering the amount keeps more of the original brightness, and Saturation adjusts how strong the colours are. In the original below, the sky, sun, mountains, sea and meadow all have very different brightness. Applied at target brightness 220, amount 100 and saturation 0, hue and saturation stay as they are and only the brightness is aligned.",
-      "top.unique.valueFilter.original": "Original (brightness scattered)",
+        "The Value Filter aligns the luminance of the whole picture — how bright it is in black and white — to the target luminance you set, keeping hue and colour as far as possible, in the manner of continental-style painting. Lowering the amount keeps more of the original luminance, and Saturation adjusts how strong the colours are. In the original below, a cone and spheres are shaded by luminance, and the red, blue and yellow spheres all have very different luminance. Applied at target luminance 140, amount 100 and saturation 50, the red, blue and yellow colours remain but the luminance is aligned, and the shapes are read from hue and saturation. In black and white the picture becomes one even grey.",
+      "top.unique.valueFilter.original": "Original (luminance scattered)",
       "top.unique.valueFilter.after": "After the Value Filter",
-      "top.unique.valueFilter.originalValue": "Original brightness (V)",
-      "top.unique.valueFilter.afterValue": "After: brightness (V aligned)",
+      "top.unique.valueFilter.originalGray": "Original in black and white",
+      "top.unique.valueFilter.afterGray": "After, in black and white (aligned)",
       "top.unique.effectFilters.body":
         "The videos below show effect filters applied to a landscape picture. Press play to see movements such as rain, snow and falling petals. Videos do not play automatically.",
       "top.unique.effectFilters.colorAdjustmentBody":
@@ -959,13 +959,13 @@
         "让人物等图层融入背景的颜色与光线。左图只是把人物叠在月夜背景上，右图是以默认设置应用“背景融入”的结果。皮肤和衣服的颜色偏向夜晚的色调，轮廓线仍保持深色。",
       "top.unique.bgblend.before": "仅叠加",
       "top.unique.bgblend.after": "背景融入",
-      "top.unique.valueFilter.title": "明度统一：统一明度（V）",
+      "top.unique.valueFilter.title": "明度统一：统一辉度",
       "top.unique.valueFilter.body":
-        "明度统一滤镜会像大陆涂法那样，把HSB/HSV的明度（B/V）固定在基准明度，保留色相和饱和度，将整幅画的明度统一。红色和蓝色也能保持鲜艳。降低应用量会保留更多原来的明度，饱和度可以调整色彩的浓淡。下方原图中，天空、太阳、山、海和草原的明度各不相同。以基准明度220、应用量100、饱和度0应用后，色相和饱和度不变，只有明度被统一。",
-      "top.unique.valueFilter.original": "原图（明度各不相同）",
+        "明度统一滤镜会像大陆涂法那样，尽可能保留色相和色彩，把整幅画的辉度（转为黑白时的明亮程度）统一到所设定的基准辉度。降低应用量会保留更多原来的辉度，饱和度可以调整色彩的浓淡。下方原图中的圆锥和球体以辉度明暗描绘，红、蓝、黄球的辉度也各不相同。以基准辉度140、应用量100、饱和度50应用后，红、蓝、黄的颜色保留、只有辉度被统一，形状靠色相和饱和度的差异呈现。转为黑白时会变成均匀的灰色。",
+      "top.unique.valueFilter.original": "原图（辉度各不相同）",
       "top.unique.valueFilter.after": "应用明度统一后",
-      "top.unique.valueFilter.originalValue": "原图的明度（V）",
-      "top.unique.valueFilter.afterValue": "应用后的明度（V已统一）",
+      "top.unique.valueFilter.originalGray": "原图转为黑白",
+      "top.unique.valueFilter.afterGray": "应用后转为黑白（已统一）",
       "top.unique.effectFilters.body":
         "下方视频是将演出滤镜应用于风景图画的示例。按播放按钮可以查看雨、雪、花瓣等动态效果。视频不会自动播放。",
       "top.unique.effectFilters.colorAdjustmentBody":
@@ -1355,13 +1355,13 @@
         "讓人物等圖層融入背景的顏色與光線。左圖只是把人物疊在月夜背景上，右圖是以預設設定套用「背景融入」的結果。皮膚和衣服的顏色偏向夜晚的色調，輪廓線仍保持深色。",
       "top.unique.bgblend.before": "僅疊加",
       "top.unique.bgblend.after": "背景融入",
-      "top.unique.valueFilter.title": "明度統一：統一明度（V）",
+      "top.unique.valueFilter.title": "明度統一：統一輝度",
       "top.unique.valueFilter.body":
-        "明度統一濾鏡會像大陸塗法那樣，把HSB/HSV的明度（B/V）固定在基準明度，保留色相與飽和度，將整幅畫的明度統一。紅色和藍色也能保持鮮豔。降低套用量會保留更多原來的明度，飽和度可以調整色彩的濃淡。下方原圖中，天空、太陽、山、海和草原的明度各不相同。以基準明度220、套用量100、飽和度0套用後，色相與飽和度不變，只有明度被統一。",
-      "top.unique.valueFilter.original": "原圖（明度各不相同）",
+        "明度統一濾鏡會像大陸塗法那樣，盡可能保留色相與色彩，把整幅畫的輝度（轉為黑白時的明亮程度）統一到所設定的基準輝度。降低套用量會保留更多原來的輝度，飽和度可以調整色彩的濃淡。下方原圖中的圓錐和球體以輝度明暗描繪，紅、藍、黃球的輝度也各不相同。以基準輝度140、套用量100、飽和度50套用後，紅、藍、黃的顏色保留、只有輝度被統一，形狀靠色相和飽和度的差異呈現。轉為黑白時會變成均勻的灰色。",
+      "top.unique.valueFilter.original": "原圖（輝度各不相同）",
       "top.unique.valueFilter.after": "套用明度統一後",
-      "top.unique.valueFilter.originalValue": "原圖的明度（V）",
-      "top.unique.valueFilter.afterValue": "套用後的明度（V已統一）",
+      "top.unique.valueFilter.originalGray": "原圖轉為黑白",
+      "top.unique.valueFilter.afterGray": "套用後轉為黑白（已統一）",
       "top.unique.effectFilters.body":
         "下方影片是將演出濾鏡套用到風景圖畫的範例。按播放按鈕可以查看雨、雪、花瓣等動態效果。影片不會自動播放。",
       "top.unique.effectFilters.colorAdjustmentBody":
@@ -1755,13 +1755,13 @@
         "인물 등의 레이어를 배경의 색과 빛에 어우러지게 합니다. 왼쪽은 달밤 배경에 인물을 겹치기만 한 것, 오른쪽은 배경 어우러짐을 기본값 그대로 적용한 결과입니다. 피부와 옷의 색이 밤의 색조에 가까워지고, 윤곽선은 어두운 그대로 남습니다.",
       "top.unique.bgblend.before": "겹치기만 한 것",
       "top.unique.bgblend.after": "배경 어우러짐",
-      "top.unique.valueFilter.title": "밸류 필터: 명도(V) 맞추기",
+      "top.unique.valueFilter.title": "밸류 필터: 휘도 맞추기",
       "top.unique.valueFilter.body":
-        "밸류 필터는 대륙 채색처럼 HSB/HSV의 명도(B/V)를 기준 명도에 고정하고 색상과 채도를 유지하면서 그림 전체의 명도를 맞춥니다. 빨강과 파랑도 선명하게 남습니다. 적용량을 낮출수록 원래 명도가 더 남고, 채도로 색감의 강도를 조정할 수 있습니다. 아래 원본은 하늘·태양·산·바다·초원의 명도가 제각각입니다. 기준 명도 220·적용량 100·채도 0으로 적용하면 색상과 채도는 그대로, 명도만 맞춰집니다.",
-      "top.unique.valueFilter.original": "원본(명도 제각각)",
+        "밸류 필터는 대륙 채색처럼 색상과 색감을 가능한 한 유지하면서 그림 전체의 휘도(흑백으로 바꿨을 때의 밝기)를 설정한 기준 휘도에 맞춥니다. 적용량을 낮출수록 원래 휘도가 더 남고, 채도로 색감의 강도를 조정할 수 있습니다. 아래 원본은 원뿔과 구를 휘도의 명암으로 그린 것으로, 빨강·파랑·노랑 구의 휘도도 제각각입니다. 기준 휘도 140·적용량 100·채도 50으로 적용하면 빨강·파랑·노랑 색은 남은 채 휘도만 맞춰지고, 형태는 색상과 채도의 차이로 보입니다. 흑백으로 바꾸면 균일한 회색이 됩니다.",
+      "top.unique.valueFilter.original": "원본(휘도 제각각)",
       "top.unique.valueFilter.after": "밸류 필터 적용 후",
-      "top.unique.valueFilter.originalValue": "원본의 명도(V)",
-      "top.unique.valueFilter.afterValue": "적용 후의 명도(V 맞춰짐)",
+      "top.unique.valueFilter.originalGray": "원본을 흑백으로",
+      "top.unique.valueFilter.afterGray": "적용 후를 흑백으로(맞춰짐)",
       "top.unique.effectFilters.body":
         "아래 영상은 풍경 그림에 연출 필터를 적용한 예시입니다. 재생 버튼을 누르면 비와 눈, 꽃잎 등의 움직임을 확인할 수 있습니다. 영상은 자동으로 재생되지 않습니다.",
       "top.unique.effectFilters.colorAdjustmentBody":
@@ -2162,14 +2162,13 @@
         "Fond un calque, comme un personnage, dans les couleurs et la lumière de l’arrière-plan. À gauche, le personnage est simplement posé sur un fond de nuit au clair de lune ; à droite, le Fondu d’arrière-plan est appliqué avec ses réglages par défaut. La peau et les vêtements prennent les teintes de la nuit, tandis que les contours restent sombres.",
       "top.unique.bgblend.before": "Simplement superposé",
       "top.unique.bgblend.after": "Fondu d’arrière-plan",
-      "top.unique.valueFilter.title":
-        "Filtre de valeur : aligner la luminosité (V)",
+      "top.unique.valueFilter.title": "Filtre de valeur : aligner la luminance",
       "top.unique.valueFilter.body":
-        "Le filtre de valeur fixe la luminosité HSB/HSV (B/V) à la valeur cible et y aligne toute l’image, en préservant la teinte et la saturation, à la manière de la peinture continentale. Les rouges et les bleus restent vifs. Réduire la quantité conserve davantage la luminosité d’origine, et la Saturation règle la force des couleurs. Dans l’original ci-dessous, le ciel, le soleil, les montagnes, la mer et la prairie ont des luminosités très différentes. Appliqué avec une luminosité cible de 220, une quantité de 100 et une saturation de 0, la teinte et la saturation restent inchangées et seule la luminosité est alignée.",
-      "top.unique.valueFilter.original": "Original (luminosités éparses)",
+        "Le filtre de valeur aligne la luminance de toute l’image — sa clarté en noir et blanc — sur la luminance cible définie, en préservant autant que possible la teinte et la couleur, à la manière de la peinture continentale. Réduire la quantité conserve davantage la luminance d’origine, et la Saturation règle la force des couleurs. Dans l’original ci-dessous, un cône et des sphères sont ombrés par la luminance, et les sphères rouge, bleue et jaune ont des luminances très différentes. Appliqué avec une luminance cible de 140, une quantité de 100 et une saturation de 50, les couleurs rouge, bleue et jaune restent mais la luminance est alignée, et les formes se lisent par la teinte et la saturation. En noir et blanc, l’image devient un gris uniforme.",
+      "top.unique.valueFilter.original": "Original (luminances éparses)",
       "top.unique.valueFilter.after": "Après le filtre de valeur",
-      "top.unique.valueFilter.originalValue": "Luminosité de l’original (V)",
-      "top.unique.valueFilter.afterValue": "Après : luminosité (V alignée)",
+      "top.unique.valueFilter.originalGray": "Original en noir et blanc",
+      "top.unique.valueFilter.afterGray": "Après, en noir et blanc (aligné)",
       "top.unique.effectFilters.body":
         "Les vidéos ci-dessous montrent des filtres d’effet appliqués à un paysage. Appuyez sur lecture pour voir des mouvements comme la pluie, la neige et les pétales qui tombent. Les vidéos ne se lancent pas automatiquement.",
       "top.unique.effectFilters.colorAdjustmentBody":
@@ -2583,13 +2582,14 @@
         "Integra una capa, como un personaje, en los colores y la luz del fondo. A la izquierda, el personaje solo está colocado sobre un fondo de noche de luna; a la derecha, se aplica Mimetismo de fondo con sus ajustes predeterminados. La piel y la ropa toman los tonos de la noche, y los contornos siguen oscuros.",
       "top.unique.bgblend.before": "Solo superpuesto",
       "top.unique.bgblend.after": "Mimetismo de fondo",
-      "top.unique.valueFilter.title": "Filtro de valor: igualar el brillo (V)",
+      "top.unique.valueFilter.title": "Filtro de valor: igualar la luminancia",
       "top.unique.valueFilter.body":
-        "El filtro de valor fija el brillo HSB/HSV (B/V) en el valor de referencia e iguala toda la imagen a ese valor, conservando el tono y la saturación, al estilo de la pintura continental. Los rojos y azules se mantienen vivos. Al bajar la cantidad se conserva más el brillo original, y la Saturación ajusta la fuerza de los colores. En el original de abajo, el cielo, el sol, las montañas, el mar y la pradera tienen brillos muy distintos. Aplicado con brillo de referencia 220, intensidad 100 y saturación 0, el tono y la saturación se mantienen y solo se iguala el brillo.",
-      "top.unique.valueFilter.original": "Original (brillo dispar)",
+        "El filtro de valor iguala la luminancia de toda la imagen —su claridad en blanco y negro— a la luminancia de referencia definida, conservando el tono y el color en la medida posible, al estilo de la pintura continental. Al bajar la cantidad se conserva más la luminancia original, y la Saturación ajusta la fuerza de los colores. En el original de abajo, un cono y unas esferas están sombreados por luminancia, y las esferas roja, azul y amarilla tienen luminancias muy distintas. Aplicado con luminancia de referencia 140, intensidad 100 y saturación 50, los colores rojo, azul y amarillo se mantienen pero la luminancia queda igualada, y las formas se leen por el tono y la saturación. En blanco y negro la imagen se vuelve un gris uniforme.",
+      "top.unique.valueFilter.original": "Original (luminancia dispar)",
       "top.unique.valueFilter.after": "Tras el filtro de valor",
-      "top.unique.valueFilter.originalValue": "Brillo del original (V)",
-      "top.unique.valueFilter.afterValue": "Después: brillo (V igualado)",
+      "top.unique.valueFilter.originalGray": "Original en blanco y negro",
+      "top.unique.valueFilter.afterGray":
+        "Después, en blanco y negro (igualado)",
       "top.unique.effectFilters.body":
         "Los vídeos siguientes muestran filtros de efecto aplicados a un paisaje. Pulsa reproducir para ver movimientos como la lluvia, la nieve y los pétalos que caen. Los vídeos no se reproducen automáticamente.",
       "top.unique.effectFilters.colorAdjustmentBody":
