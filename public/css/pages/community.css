@@ -1188,13 +1188,18 @@ html
   margin: 0;
 }
 
+/* Same device bezel as the capture mocks on the other pages (features:
+   6px bezel, 22px radius), so the plaza screens read as the same device. */
 #main .prod-screen img {
   display: block;
+  box-sizing: border-box;
   width: 100%;
   height: auto;
-  border: 1px solid var(--rule);
-  border-radius: clamp(12px, 1.6vw, 20px);
-  box-shadow: 0 18px 40px rgba(40, 36, 44, 0.12);
+  border: 6px solid #25212b;
+  border-radius: 22px;
+  box-shadow:
+    0 0 0 1px rgba(37, 33, 43, 0.72),
+    0 16px 34px rgba(25, 20, 28, 0.15);
 }
 
 #main .prod-screen figcaption {
