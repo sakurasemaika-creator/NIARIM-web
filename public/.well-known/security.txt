@@ -1,4 +1,6 @@
+Contact: mailto:support@miranima-studio.com?subject=%5Bsecurity%5D
 Contact: https://niarim.miranima-studio.com/contact/
-Canonical: https://niarim.miranima-studio.com/.well-known/security.txt
+Expires: 2027-12-15T00:00:00Z
 Preferred-Languages: ja, en
-Expires: 2027-09-08T00:00:00Z
+Canonical: https://niarim.miranima-studio.com/.well-known/security.txt
+Policy: https://github.com/sakurasemaika-creator/NIARIM/blob/dev_branch/SECURITY.md
