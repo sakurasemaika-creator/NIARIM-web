@@ -299,6 +299,32 @@
       ];
     }
 
+    /** The receiving server's SPF/DKIM/DMARC verdict for a mail inquiry.
+     *  A failure (or no recorded result) means the From address may be
+     *  spoofed: do not trust it for account actions or send it anything
+     *  sensitive. A pass proves the sending domain, not the person. */
+    function senderAuthBadge(inquiry) {
+      if (inquiry.source !== "mail") return null;
+      const auth =
+        inquiry.senderAuth && typeof inquiry.senderAuth === "object"
+          ? inquiry.senderAuth
+          : null;
+      const result = (value) =>
+        ["pass", "fail", "softfail", "neutral", "none", "temperror", "permerror"].includes(
+          value,
+        )
+          ? value
+          : "unknown";
+      const detail = auth
+        ? `（SPF ${result(auth.spf)}・DKIM ${result(auth.dkim)}・DMARC ${result(auth.dmarc)}）`
+        : "";
+      if (auth && auth.verdict === "pass")
+        return badge(`差出人認証：成功${detail}`, "ok");
+      if (auth && auth.verdict === "fail")
+        return badge(`差出人認証：失敗・なりすましの可能性${detail}`, "warn");
+      return badge(`差出人認証：未確認${detail}`, "warn");
+    }
+
     function renderCard(inquiry) {
       const id = A.inquiryIdOf(inquiry);
       const detailed = state.expanded.has(id);
@@ -311,6 +337,8 @@
       const badges = [badge(status, inquiry.status)];
       if (source) badges.push(badge(`送信元：${source}`));
       if (kind) badges.push(badge(kind));
+      const authBadge = senderAuthBadge(inquiry);
+      if (authBadge) badges.push(authBadge);
       return h(
         "article",
         {
