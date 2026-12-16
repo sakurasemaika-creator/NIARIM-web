@@ -85,7 +85,7 @@ test("effect playback uses native controls without CSS-generated effects", () =>
 test("explicit-colour pixel art uses the dot-count source and exactly 48x48 pixels", () => {
   assert.match(
     html,
-    /src="\/assets\/images\/engine\/effects\/dot-color-explicit-48-v2\.webp"\s+width="48"\s+height="48"/,
+    /src="\/assets\/images\/engine\/effects\/dot-color-explicit-48-v1\.webp"\s+width="48"\s+height="48"/,
   );
   assert.doesNotMatch(
     html,
@@ -132,7 +132,7 @@ test("pixel-mode tone samples are image files, not CSS approximations", () => {
     assert.match(
       html,
       new RegExp(
-        `src="/assets/images/engine/pixel-tones/${pattern}-48-v3\\.webp"`,
+        `src="/assets/images/engine/pixel-tones/${pattern}-48-v2\\.webp"`,
       ),
     );
   }

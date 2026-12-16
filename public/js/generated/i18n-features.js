@@ -77,7 +77,7 @@
       "top.unique.bucket.scope":
         "同じ補完処理は投げ縄塗りの「囲って塗る」と自動塗りにも対応します。選択ツールの「線に吸着」は別の機能です。",
       "top.unique.fill.body":
-        "自動塗り設定で、空・山・海やその影など、パーツごとの色を先に決めておきます。描く人はパーツごとに専用の自動塗り用線画レイヤーを作り、塗ってほしい範囲をすき間なく線で囲むだけです。パーツの「とぎれた線をつないで塗る」をオンにすると、少し途切れた線も、その向きと曲がりのまま延ばしてつないでから塗ります。色を塗るのはアプリです。タイムラインのメニューから「自動塗り実行」を選ぶと、指定したフレーム範囲や1つのシーン、プロジェクト全体のフレームが決めた色でまとめて塗られます。",
+        "自動塗り設定で、肌・髪・服やその影など、パーツごとの色を先に決めておきます。描く人はパーツごとに専用の自動塗り用線画レイヤーを作り、塗ってほしい範囲をすき間なく線で囲むだけです。パーツの「とぎれた線をつないで塗る」をオンにすると、少し途切れた線も、その向きと曲がりのまま延ばしてつないでから塗ります。色を塗るのはアプリです。タイムラインのメニューから「自動塗り実行」を選ぶと、指定したフレーム範囲や1つのシーン、プロジェクト全体のフレームが決めた色でまとめて塗られます。",
       "top.unique.fill.body2":
         "設定でパーツの色を変えてから自動塗りし直すと、すべてのフレームが新しい色で一度に塗り直されます。プロジェクトを共有するときは自動塗り設定も一緒に渡せるので、原画にパーツごとの範囲の線を描く人と塗り色を決める人で、作業を分けて何度でもやり取りできます。色を変えて送り返しても、パーツを割り当て直す必要はありません。",
       "top.unique.fill.note":
@@ -115,7 +115,7 @@
       "top.unique.filters.monitor": "モニター風",
       "top.unique.monitor.title": "モニター風：各スライダーの違い",
       "top.unique.monitor.body":
-        "絵の全体を縮めて見せると細かい画面の画素は見えなくなるため、上の「元の絵」を1080×1080のキャンバスに広げてからかけ、家のまわりを2倍に拡大して並べています。各組では「画素の大きさ」または「見る距離」の一方だけを0・初期値・100に変更しています。もう一方とその他の設定は初期値のままです。",
+        "絵の全体を縮めて見せると細かい画面の画素は見えなくなるため、上の「元の絵」を1080×1080のキャンバスに広げてからかけ、目と前髪のあたりを2倍に拡大して並べています。各組では「画素の大きさ」または「見る距離」の一方だけを0・初期値・100に変更しています。もう一方とその他の設定は初期値のままです。",
       "top.unique.monitor.size": "画素の大きさ",
       "top.unique.monitor.sizeDesc":
         "小さい値ではPCやテレビの細かな画素、大きい値では大型LEDビジョンの丸い粒になります。",
@@ -140,7 +140,7 @@
       "top.unique.dither.on": "ディザリング：オン",
       "top.unique.bgblend.title": "背景馴染ませ",
       "top.unique.bgblend.body":
-        "灯台などのレイヤーを背景の色と光になじませます。左は月夜の背景に昼の灯台を重ねただけ、右は背景馴染ませを初期値のままかけた結果です。白い塔と岩の色が夜の色みに寄り、輪郭の線は暗いまま残ります。",
+        "人物などのレイヤーを背景の色と光になじませます。左は月夜の背景に人物を重ねただけ、右は背景馴染ませを初期値のままかけた結果です。肌と服の色が夜の色みに寄り、輪郭の線は暗いまま残ります。",
       "top.unique.bgblend.before": "重ねただけ",
       "top.unique.bgblend.after": "背景馴染ませ",
       "top.unique.colorAdjustValue.title": "色調調整：バリュー",
@@ -258,9 +258,9 @@
         "/assets/images/engine/autofill-settings-parts-v3-ja.webp",
       "top.unique.fill.s1.alt": "パーツごとに色を決めた自動塗り設定の画面",
       "top.unique.fill.s2.alt":
-        "空・雲・山・海・丘と、山の影や太陽・波の光の範囲を、パーツごとの専用レイヤーに線だけで囲んだ絵",
+        "肌・髪・服と、その影やハイライトの範囲を、パーツごとの専用レイヤーに線だけで囲んだ絵",
       "top.unique.fill.s3.alt":
-        "影は水色の塗りと青い線、ハイライトは黄色の塗りと赤い線、二号影はピンクの塗りと赤紫の線、空・雲・山・海・丘は白にして、アプリが自動塗りした絵",
+        "影は水色の塗りと青い線、ハイライトは黄色の塗りと赤い線、二号影はピンクの塗りと赤紫の線、肌・髪・服は白にして、アプリが自動塗りした絵",
       "top.unique.fill.s4.alt":
         "同じ絵を、パーツの色を1の設定の色に変えて、アプリが自動塗りし直した絵",
       "img.share-project-detail":
@@ -482,7 +482,7 @@
       "top.unique.bucket.scope":
         "The same joining is available in Lasso Fill’s “Fill enclosed area” mode and AutoFill. Selection’s “Snap to lines” is a separate feature.",
       "top.unique.fill.body":
-        "In Autofill Settings, choose each part’s color first: sky, mountains, sea, their shadows and so on. When drawing, you make a dedicated autofill line art layer for each part and simply outline, with no gaps, the area it should fill. With the part’s “Join open lines and fill” turned on, a small break in a line is closed by extending the line along its own direction and curve before filling. The app does the coloring: choose “Run autofill” from the timeline menu, and a frame range, a scene or the whole project is filled with those colors in one go.",
+        "In Autofill Settings, choose each part’s color first: skin, hair, clothes, their shadows and so on. When drawing, you make a dedicated autofill line art layer for each part and simply outline, with no gaps, the area it should fill. With the part’s “Join open lines and fill” turned on, a small break in a line is closed by extending the line along its own direction and curve before filling. The app does the coloring: choose “Run autofill” from the timeline menu, and a frame range, a scene or the whole project is filled with those colors in one go.",
       "top.unique.fill.body2":
         "Change a part’s color in the settings and run autofill again, and every frame is refilled with the new color at once. When you share a project, its autofill settings can go with it, so the person who draws the part outlines on the key drawings and the person who chooses the colors can pass the work back and forth as often as needed. Sending it back with new colors never means reassigning the parts.",
       "top.unique.fill.note":
@@ -520,7 +520,7 @@
       "top.unique.filters.monitor": "Monitor-style",
       "top.unique.monitor.title": "Monitor-style: slider comparisons",
       "top.unique.monitor.body":
-        "The fine pixels of the screen disappear when the whole picture is shrunk, so each set applies the filter to the original artwork above spread over a 1080×1080 canvas and shows the area around the house at 2× magnification. Only one control—pixel size or viewing distance—changes to 0, its default, or 100; the other control and all remaining settings stay at their defaults.",
+        "The fine pixels of the screen disappear when the whole picture is shrunk, so each set applies the filter to the original artwork above spread over a 1080×1080 canvas and shows the eye and bangs at 2× magnification. Only one control—pixel size or viewing distance—changes to 0, its default, or 100; the other control and all remaining settings stay at their defaults.",
       "top.unique.monitor.size": "Pixel size",
       "top.unique.monitor.sizeDesc":
         "Lower values create fine PC/TV-like pixels; higher values create coarse, round LED-wall dots.",
@@ -546,7 +546,7 @@
       "top.unique.dither.on": "Dithering: on",
       "top.unique.bgblend.title": "Background Blend",
       "top.unique.bgblend.body":
-        "Blends a layer, such as a lighthouse, into the colors and light of the background. On the left, a daytime lighthouse is simply placed over a moonlit background; on the right, Background Blend is applied with its default settings. The white tower and rocks take on the colors of the night, while the outlines stay dark.",
+        "Blends a layer, such as a character, into the colors and light of the background. On the left, the character is simply placed over a moonlit background; on the right, Background Blend is applied with its default settings. The skin and clothes take on the colors of the night, while the outlines stay dark.",
       "top.unique.bgblend.before": "Simply placed on top",
       "top.unique.bgblend.after": "Background Blend",
       "top.unique.colorAdjustValue.title": "Color adjustment: Value",
@@ -669,9 +669,9 @@
       "top.unique.fill.s1.alt":
         "The Autofill Settings screen, with a color set for each part",
       "top.unique.fill.s2.alt":
-        "Sky, clouds, mountains, sea and hill and the areas of the mountain shadow and the light on the sun and waves, each drawn as an outline alone on its own dedicated layer",
+        "Skin, hair, clothes and the areas of their shadows and highlight, each drawn as an outline alone on its own dedicated layer",
       "top.unique.fill.s3.alt":
-        "The drawing autofilled by the app with light blue fill and blue lines for the shadows, yellow fill and a red line for the highlight, pink fill and a magenta line for the second shadow, and white for the sky, clouds, mountains, sea and hill",
+        "The drawing autofilled by the app with light blue fill and blue lines for the shadows, yellow fill and a red line for the highlight, pink fill and a magenta line for the second shadow, and white for the skin, hair and clothes",
       "top.unique.fill.s4.alt":
         "The same drawing autofilled again by the app after changing the parts’ colors to those set in step 1",
       "img.share-project-detail":
@@ -892,7 +892,7 @@
       "top.unique.bucket.scope":
         "同样的补全处理也适用于套索填充的「填充封闭区域」和自动填充。「线条吸附」是选择工具的另一项功能。",
       "top.unique.fill.body":
-        "先在自动上色设置中，为天空、山、海及其阴影等各部分定好颜色。绘画的人只需为每个部分建立专用的自动上色用线稿图层，用不留缺口的线圈出要上色的范围。打开该部分的“连接断开的线条后填充”后，即使线条有小的断开，也会顺着线条的方向和弯曲延长连接后再上色。上色由应用完成：在时间轴菜单中选择“执行自动上色”，指定的帧范围、一个场景或整个项目的帧就会一次性涂上设定好的颜色。",
+        "先在自动上色设置中，为皮肤、头发、衣服及其阴影等各部分定好颜色。绘画的人只需为每个部分建立专用的自动上色用线稿图层，用不留缺口的线圈出要上色的范围。打开该部分的“连接断开的线条后填充”后，即使线条有小的断开，也会顺着线条的方向和弯曲延长连接后再上色。上色由应用完成：在时间轴菜单中选择“执行自动上色”，指定的帧范围、一个场景或整个项目的帧就会一次性涂上设定好的颜色。",
       "top.unique.fill.body2":
         "在设置中修改部分的颜色后重新执行自动上色，所有帧都会一次性以新颜色重新上色。共享项目时可以连同自动上色设置一起传递，因此在原画上画出各部分范围的线的人和决定填充颜色的人可以分工，并反复来回传递。改了颜色再传回去，也不需要重新分配部分。",
       "top.unique.fill.note":
@@ -929,7 +929,7 @@
       "top.unique.filters.monitor": "显示器效果",
       "top.unique.monitor.title": "显示器效果：滑块对比",
       "top.unique.monitor.body":
-        "整幅图缩小后，屏幕的细小像素就看不见了，因此每组都先将上方的原图放大到1080×1080的画布再应用效果，并把房子周围放大2倍展示。每组只将“像素大小”或“观看距离”其中一项改为0、默认值或100，另一项及其他设置均保持默认值。",
+        "整幅图缩小后，屏幕的细小像素就看不见了，因此每组都先将上方的原图放大到1080×1080的画布再应用效果，并把眼睛和刘海附近放大2倍展示。每组只将“像素大小”或“观看距离”其中一项改为0、默认值或100，另一项及其他设置均保持默认值。",
       "top.unique.monitor.size": "像素大小",
       "top.unique.monitor.sizeDesc":
         "数值较小时呈现电脑或电视般的细小像素，数值较大时则变成大型LED屏幕般的圆点。",
@@ -954,7 +954,7 @@
       "top.unique.dither.on": "抖动：开",
       "top.unique.bgblend.title": "背景融入",
       "top.unique.bgblend.body":
-        "让灯塔等图层融入背景的颜色与光线。左图只是把白天的灯塔叠在月夜背景上，右图是以默认设置应用“背景融入”的结果。白色塔身和岩石的颜色偏向夜晚的色调，轮廓线仍保持深色。",
+        "让人物等图层融入背景的颜色与光线。左图只是把人物叠在月夜背景上，右图是以默认设置应用“背景融入”的结果。皮肤和衣服的颜色偏向夜晚的色调，轮廓线仍保持深色。",
       "top.unique.bgblend.before": "仅叠加",
       "top.unique.bgblend.after": "背景融入",
       "top.unique.colorAdjustValue.title": "色调调整：明度值",
@@ -1070,9 +1070,9 @@
         "/assets/images/engine/autofill-settings-parts-v3-zh-Hans.webp",
       "top.unique.fill.s1.alt": "为各部分设定颜色的自动上色设置界面",
       "top.unique.fill.s2.alt":
-        "天空、云、山、海、丘陵以及山的阴影和太阳与波浪的光的范围，只用线分别圈在各自专用图层上的画",
+        "皮肤、头发、衣服及其阴影和高光的范围，只用线分别圈在各自专用图层上的画",
       "top.unique.fill.s3.alt":
-        "应用自动上色的画：阴影为浅蓝色填充和蓝线，高光为黄色填充和红线，二层阴影为粉色填充和紫红色线，天空、云、山、海、丘陵为白色",
+        "应用自动上色的画：阴影为浅蓝色填充和蓝线，高光为黄色填充和红线，二层阴影为粉色填充和紫红色线，皮肤、头发、衣服为白色",
       "top.unique.fill.s4.alt":
         "把各部分的颜色改成第 1 步设定的颜色后，应用重新自动上色的同一幅画",
       "img.share-project-detail":
@@ -1288,7 +1288,7 @@
       "top.unique.bucket.scope":
         "相同的補全處理也適用於套索填色的「填滿封閉區域」和自動填色。「線條吸附」則是選取工具的另一項功能。",
       "top.unique.fill.body":
-        "先在自動上色設定中，為天空、山、海及其陰影等各部分定好顏色。繪畫的人只需為每個部分建立專用的自動上色用線稿圖層，用不留缺口的線圈出要上色的範圍。開啟該部分的「連接斷開的線條後填色」後，即使線條有小的斷開，也會順著線條的方向和彎曲延長連接後再上色。上色由應用程式完成：在時間軸選單中選擇「執行自動上色」，指定的影格範圍、一個場景或整個專案的影格就會一次塗上設定好的顏色。",
+        "先在自動上色設定中，為皮膚、頭髮、衣服及其陰影等各部分定好顏色。繪畫的人只需為每個部分建立專用的自動上色用線稿圖層，用不留缺口的線圈出要上色的範圍。開啟該部分的「連接斷開的線條後填色」後，即使線條有小的斷開，也會順著線條的方向和彎曲延長連接後再上色。上色由應用程式完成：在時間軸選單中選擇「執行自動上色」，指定的影格範圍、一個場景或整個專案的影格就會一次塗上設定好的顏色。",
       "top.unique.fill.body2":
         "在設定中修改部分的顏色後重新執行自動上色，所有影格都會一次以新顏色重新上色。共享專案時可以連同自動上色設定一起傳遞，因此在原畫上畫出各部分範圍的線的人和決定填色的人可以分工，並反覆來回傳遞。改了顏色再傳回去，也不需要重新分配部分。",
       "top.unique.fill.note":
@@ -1325,7 +1325,7 @@
       "top.unique.filters.monitor": "螢幕效果",
       "top.unique.monitor.title": "螢幕效果：滑桿比較",
       "top.unique.monitor.body":
-        "整張圖縮小後，螢幕的細小像素就看不見了，因此每組都先將上方的原圖放大到1080×1080的畫布再套用效果，並把房子周圍放大2倍顯示。每組只將「像素大小」或「觀看距離」其中一項改為0、預設值或100，另一項及其他設定均維持預設值。",
+        "整張圖縮小後，螢幕的細小像素就看不見了，因此每組都先將上方的原圖放大到1080×1080的畫布再套用效果，並把眼睛和瀏海附近放大2倍顯示。每組只將「像素大小」或「觀看距離」其中一項改為0、預設值或100，另一項及其他設定均維持預設值。",
       "top.unique.monitor.size": "像素大小",
       "top.unique.monitor.sizeDesc":
         "數值較小時呈現電腦或電視般的細小像素，數值較大時則變成大型LED螢幕般的圓點。",
@@ -1350,7 +1350,7 @@
       "top.unique.dither.on": "混色抖動：開",
       "top.unique.bgblend.title": "背景融入",
       "top.unique.bgblend.body":
-        "讓燈塔等圖層融入背景的顏色與光線。左圖只是把白天的燈塔疊在月夜背景上，右圖是以預設設定套用「背景融入」的結果。白色塔身與岩石的顏色偏向夜晚的色調，輪廓線仍保持深色。",
+        "讓人物等圖層融入背景的顏色與光線。左圖只是把人物疊在月夜背景上，右圖是以預設設定套用「背景融入」的結果。皮膚和衣服的顏色偏向夜晚的色調，輪廓線仍保持深色。",
       "top.unique.bgblend.before": "僅疊加",
       "top.unique.bgblend.after": "背景融入",
       "top.unique.colorAdjustValue.title": "色調調整：明度值",
@@ -1465,9 +1465,9 @@
         "/assets/images/engine/autofill-settings-parts-v3-zh-Hant.webp",
       "top.unique.fill.s1.alt": "為各部分設定顏色的自動上色設定畫面",
       "top.unique.fill.s2.alt":
-        "天空、雲、山、海、丘陵以及山的陰影與太陽和波浪的光的範圍，只用線分別圈在各自專用圖層上的畫",
+        "皮膚、頭髮、衣服及其陰影與高光的範圍，只用線分別圈在各自專用圖層上的畫",
       "top.unique.fill.s3.alt":
-        "應用程式自動上色的畫：陰影為淺藍色填色和藍線，高光為黃色填色和紅線，二層陰影為粉色填色和紫紅色線，天空、雲、山、海、丘陵為白色",
+        "應用程式自動上色的畫：陰影為淺藍色填色和藍線，高光為黃色填色和紅線，二層陰影為粉色填色和紫紅色線，皮膚、頭髮、衣服為白色",
       "top.unique.fill.s4.alt":
         "把各部分的顏色改成第 1 步設定的顏色後，應用程式重新自動上色的同一幅畫",
       "img.share-project-detail":
@@ -1686,7 +1686,7 @@
       "top.unique.bucket.scope":
         "같은 보완 처리는 올가미 채우기의 '닫힌 영역 채우기'와 자동 채우기에서도 사용할 수 있습니다. 선택 도구의 '선에 맞추기'와는 별개의 기능입니다.",
       "top.unique.fill.body":
-        '자동 채색 설정에서 하늘·산·바다와 그 그림자 등 파츠별 색을 먼저 정해 둡니다. 그리는 사람은 파츠마다 전용 자동 채색용 선화 레이어를 만들고, 칠할 범위를 빈틈없이 선으로 두르기만 하면 됩니다. 파츠의 "끊긴 선을 이어서 채우기"를 켜 두면 선이 조금 끊겨 있어도 선의 방향과 휘어짐 그대로 늘려 이은 뒤 칠합니다. 색은 앱이 칠합니다. 타임라인 메뉴에서 "자동 채색 실행"을 고르면 지정한 프레임 범위나 한 씬, 프로젝트 전체의 프레임이 정한 색으로 한꺼번에 칠해집니다.',
+        '자동 채색 설정에서 피부·머리카락·옷과 그 그림자 등 파츠별 색을 먼저 정해 둡니다. 그리는 사람은 파츠마다 전용 자동 채색용 선화 레이어를 만들고, 칠할 범위를 빈틈없이 선으로 두르기만 하면 됩니다. 파츠의 "끊긴 선을 이어서 채우기"를 켜 두면 선이 조금 끊겨 있어도 선의 방향과 휘어짐 그대로 늘려 이은 뒤 칠합니다. 색은 앱이 칠합니다. 타임라인 메뉴에서 "자동 채색 실행"을 고르면 지정한 프레임 범위나 한 씬, 프로젝트 전체의 프레임이 정한 색으로 한꺼번에 칠해집니다.',
       "top.unique.fill.body2":
         "설정에서 파츠의 색을 바꾼 뒤 자동 채색을 다시 실행하면 모든 프레임이 새 색으로 한 번에 다시 칠해집니다. 프로젝트를 공유할 때 자동 채색 설정도 함께 보낼 수 있어서, 원화에 파츠별 범위의 선을 그리는 사람과 채색할 색을 정하는 사람이 작업을 나눠 몇 번이든 주고받을 수 있습니다. 색을 바꿔 돌려보내도 파츠를 다시 지정할 필요가 없습니다.",
       "top.unique.fill.note":
@@ -1723,7 +1723,7 @@
       "top.unique.filters.monitor": "모니터 효과",
       "top.unique.monitor.title": "모니터 효과: 슬라이더 비교",
       "top.unique.monitor.body":
-        "그림 전체를 축소하면 화면의 세밀한 픽셀이 보이지 않으므로, 위의 원본 그림을 1080×1080 캔버스로 키운 뒤 효과를 적용하고 집 주변을 2배로 확대해 보여 줍니다. 각 그룹에서는 픽셀 크기 또는 보는 거리 중 하나만 0, 기본값, 100으로 바꾸고 나머지 설정은 기본값으로 유지합니다.",
+        "그림 전체를 축소하면 화면의 세밀한 픽셀이 보이지 않으므로, 위의 원본 그림을 1080×1080 캔버스로 키운 뒤 효과를 적용하고 눈과 앞머리 부분을 2배로 확대해 보여 줍니다. 각 그룹에서는 픽셀 크기 또는 보는 거리 중 하나만 0, 기본값, 100으로 바꾸고 나머지 설정은 기본값으로 유지합니다.",
       "top.unique.monitor.size": "픽셀 크기",
       "top.unique.monitor.sizeDesc":
         "값이 작으면 PC·TV처럼 세밀한 픽셀로, 크면 대형 LED 화면처럼 둥근 점으로 표시됩니다.",
@@ -1749,7 +1749,7 @@
       "top.unique.dither.on": "디더링: 사용",
       "top.unique.bgblend.title": "배경 어우러짐",
       "top.unique.bgblend.body":
-        "등대 등의 레이어를 배경의 색과 빛에 어우러지게 합니다. 왼쪽은 달밤 배경에 낮의 등대를 겹치기만 한 것, 오른쪽은 배경 어우러짐을 기본값 그대로 적용한 결과입니다. 흰 탑과 바위의 색이 밤의 색조에 가까워지고, 윤곽선은 어두운 그대로 남습니다.",
+        "인물 등의 레이어를 배경의 색과 빛에 어우러지게 합니다. 왼쪽은 달밤 배경에 인물을 겹치기만 한 것, 오른쪽은 배경 어우러짐을 기본값 그대로 적용한 결과입니다. 피부와 옷의 색이 밤의 색조에 가까워지고, 윤곽선은 어두운 그대로 남습니다.",
       "top.unique.bgblend.before": "겹치기만 한 것",
       "top.unique.bgblend.after": "배경 어우러짐",
       "top.unique.colorAdjustValue.title": "색조 조정: 밸류",
@@ -1866,9 +1866,9 @@
         "/assets/images/engine/autofill-settings-parts-v3-ko.webp",
       "top.unique.fill.s1.alt": "파츠별로 색을 정한 자동 채색 설정 화면",
       "top.unique.fill.s2.alt":
-        "하늘·구름·산·바다·언덕과 산의 그림자, 태양과 파도의 빛의 범위를 파츠별 전용 레이어에 선으로만 둘러 그린 그림",
+        "피부·머리카락·옷과 그 그림자, 하이라이트의 범위를 파츠별 전용 레이어에 선으로만 둘러 그린 그림",
       "top.unique.fill.s3.alt":
-        "그림자는 하늘색 채우기와 파란 선, 하이라이트는 노란색 채우기와 빨간 선, 2차 그림자는 분홍색 채우기와 자주색 선, 하늘·구름·산·바다·언덕은 흰색으로 설정해 앱이 자동 채색한 그림",
+        "그림자는 하늘색 채우기와 파란 선, 하이라이트는 노란색 채우기와 빨간 선, 2차 그림자는 분홍색 채우기와 자주색 선, 피부·머리카락·옷은 흰색으로 설정해 앱이 자동 채색한 그림",
       "top.unique.fill.s4.alt":
         "파츠의 색을 1에서 정한 색으로 바꿔 앱이 다시 자동 채색한 같은 그림",
       "img.share-project-detail":
@@ -2090,7 +2090,7 @@
       "top.unique.bucket.scope":
         "La même liaison est disponible dans le mode « Remplir la zone fermée » du remplissage au lasso et dans le remplissage automatique. L’option « Accrocher aux traits » de la sélection est différente.",
       "top.unique.fill.body":
-        "Dans les réglages de remplissage auto, choisissez d’abord la couleur de chaque partie : ciel, montagnes, mer, leurs ombres, etc. Pour dessiner, il suffit de créer pour chaque partie un calque de trait pour remplissage auto qui lui est réservé, et d’y entourer d’un trait fermé la zone à remplir. Avec l’option « Relier les traits ouverts et remplir » de la partie, une petite coupure est refermée en prolongeant le trait selon sa direction et sa courbe avant le remplissage. C’est l’application qui met la couleur : choisissez « Exécuter le remplissage automatique » dans le menu de la timeline, et une plage d’images, une scène ou tout le projet se remplit d’un coup avec ces couleurs.",
+        "Dans les réglages de remplissage auto, choisissez d’abord la couleur de chaque partie : peau, cheveux, vêtements, leurs ombres, etc. Pour dessiner, il suffit de créer pour chaque partie un calque de trait pour remplissage auto qui lui est réservé, et d’y entourer d’un trait fermé la zone à remplir. Avec l’option « Relier les traits ouverts et remplir » de la partie, une petite coupure est refermée en prolongeant le trait selon sa direction et sa courbe avant le remplissage. C’est l’application qui met la couleur : choisissez « Exécuter le remplissage automatique » dans le menu de la timeline, et une plage d’images, une scène ou tout le projet se remplit d’un coup avec ces couleurs.",
       "top.unique.fill.body2":
         "Changez la couleur d’une partie dans les réglages, relancez le remplissage auto, et toutes les images sont remplies d’un coup avec la nouvelle couleur. Le projet partagé peut emporter ses réglages de remplissage auto : la personne qui trace les contours des parties sur les dessins clés et celle qui choisit les couleurs peuvent ainsi se renvoyer le travail autant de fois que nécessaire, sans jamais réattribuer les parties.",
       "top.unique.fill.note":
@@ -2128,7 +2128,7 @@
       "top.unique.filters.monitor": "Effet moniteur",
       "top.unique.monitor.title": "Effet moniteur : comparaison des curseurs",
       "top.unique.monitor.body":
-        "Les pixels fins de l’écran disparaissent quand on réduit l’image entière : chaque série applique donc le filtre à l’image d’origine ci-dessus, agrandie sur une toile de 1080×1080, et montre la zone autour de la maison agrandie deux fois. Seul l’un des deux réglages — taille des pixels ou distance de vision — passe à 0, à sa valeur par défaut ou à 100 ; tous les autres réglages restent à leur valeur initiale.",
+        "Les pixels fins de l’écran disparaissent quand on réduit l’image entière : chaque série applique donc le filtre à l’image d’origine ci-dessus, agrandie sur une toile de 1080×1080, et montre la zone de l’œil et de la frange agrandie deux fois. Seul l’un des deux réglages — taille des pixels ou distance de vision — passe à 0, à sa valeur par défaut ou à 100 ; tous les autres réglages restent à leur valeur initiale.",
       "top.unique.monitor.size": "Taille des pixels",
       "top.unique.monitor.sizeDesc":
         "Une valeur faible produit des pixels fins, comme sur un PC ou un téléviseur ; une valeur élevée crée de gros points ronds de mur LED.",
@@ -2155,7 +2155,7 @@
       "top.unique.dither.on": "Tramage : activé",
       "top.unique.bgblend.title": "Fondu d’arrière-plan",
       "top.unique.bgblend.body":
-        "Fond un calque, comme un phare, dans les couleurs et la lumière de l’arrière-plan. À gauche, un phare de jour est simplement posé sur un fond de nuit au clair de lune ; à droite, le Fondu d’arrière-plan est appliqué avec ses réglages par défaut. La tour blanche et les rochers prennent les teintes de la nuit, tandis que les contours restent sombres.",
+        "Fond un calque, comme un personnage, dans les couleurs et la lumière de l’arrière-plan. À gauche, le personnage est simplement posé sur un fond de nuit au clair de lune ; à droite, le Fondu d’arrière-plan est appliqué avec ses réglages par défaut. La peau et les vêtements prennent les teintes de la nuit, tandis que les contours restent sombres.",
       "top.unique.bgblend.before": "Simplement superposé",
       "top.unique.bgblend.after": "Fondu d’arrière-plan",
       "top.unique.colorAdjustValue.title": "Réglage des couleurs : valeur",
@@ -2280,9 +2280,9 @@
       "top.unique.fill.s1.alt":
         "L’écran des réglages de remplissage auto, avec une couleur par partie",
       "top.unique.fill.s2.alt":
-        "Le ciel, les nuages, les montagnes, la mer et la colline et les zones de l’ombre de la montagne et de la lumière du soleil et des vagues, seulement entourés d’un trait, chacun sur son propre calque",
+        "La peau, les cheveux, les vêtements et les zones de leurs ombres et du reflet, seulement entourés d’un trait, chacun sur son propre calque",
       "top.unique.fill.s3.alt":
-        "Le dessin rempli par l’application avec du bleu clair et des lignes bleues pour les ombres, du jaune et une ligne rouge pour le reflet, du rose et une ligne magenta pour l’ombre secondaire, et du blanc pour le ciel, les nuages, les montagnes, la mer et la colline",
+        "Le dessin rempli par l’application avec du bleu clair et des lignes bleues pour les ombres, du jaune et une ligne rouge pour le reflet, du rose et une ligne magenta pour l’ombre secondaire, et du blanc pour la peau, les cheveux et les vêtements",
       "top.unique.fill.s4.alt":
         "Le même dessin rempli à nouveau par l’application après avoir donné aux parties les couleurs de l’étape 1",
       "img.share-project-detail":
@@ -2509,7 +2509,7 @@
       "top.unique.bucket.scope":
         "La misma unión está disponible en el modo «Rellenar área cerrada» del relleno con lazo y en el relleno automático. «Ajustar a líneas» de la selección es una función distinta.",
       "top.unique.fill.body":
-        "En los ajustes de relleno automático, primero eliges el color de cada parte: cielo, montañas, mar, sus sombras, etc. Para dibujar, basta con crear para cada parte su propia capa de líneas para relleno automático y rodear en ella, con una línea cerrada, la zona que debe rellenarse. Con la opción «Unir líneas abiertas y rellenar» de la parte activada, un pequeño corte se cierra prolongando la línea según su dirección y su curva antes de rellenar. El color lo pone la aplicación: elige «Ejecutar relleno automático» en el menú de la línea de tiempo y un intervalo de fotogramas, una escena o todo el proyecto se rellena a la vez con esos colores.",
+        "En los ajustes de relleno automático, primero eliges el color de cada parte: piel, pelo, ropa, sus sombras, etc. Para dibujar, basta con crear para cada parte su propia capa de líneas para relleno automático y rodear en ella, con una línea cerrada, la zona que debe rellenarse. Con la opción «Unir líneas abiertas y rellenar» de la parte activada, un pequeño corte se cierra prolongando la línea según su dirección y su curva antes de rellenar. El color lo pone la aplicación: elige «Ejecutar relleno automático» en el menú de la línea de tiempo y un intervalo de fotogramas, una escena o todo el proyecto se rellena a la vez con esos colores.",
       "top.unique.fill.body2":
         "Si cambias el color de una parte en los ajustes y vuelves a ejecutar el relleno automático, todos los fotogramas se rellenan a la vez con el nuevo color. Al compartir un proyecto, sus ajustes de relleno automático pueden ir con él, así que quien traza los contornos de las partes en los dibujos clave y quien elige los colores pueden pasarse el trabajo tantas veces como haga falta, sin volver a asignar las partes.",
       "top.unique.fill.note":
@@ -2547,7 +2547,7 @@
       "top.unique.filters.monitor": "Efecto de monitor",
       "top.unique.monitor.title": "Efecto de monitor: comparación de controles",
       "top.unique.monitor.body":
-        "Al reducir la ilustración completa, los píxeles finos de la pantalla dejan de verse; por eso, cada grupo aplica el filtro a la ilustración original de arriba ampliada a un lienzo de 1080×1080 y muestra la zona alrededor de la casa ampliada al doble. Solo cambia uno de los dos controles —tamaño de píxel o distancia de visión— a 0, su valor predeterminado o 100; los demás ajustes permanecen en sus valores iniciales.",
+        "Al reducir la ilustración completa, los píxeles finos de la pantalla dejan de verse; por eso, cada grupo aplica el filtro a la ilustración original de arriba ampliada a un lienzo de 1080×1080 y muestra la zona del ojo y el flequillo ampliada al doble. Solo cambia uno de los dos controles —tamaño de píxel o distancia de visión— a 0, su valor predeterminado o 100; los demás ajustes permanecen en sus valores iniciales.",
       "top.unique.monitor.size": "Tamaño de píxel",
       "top.unique.monitor.sizeDesc":
         "Los valores bajos crean píxeles finos como los de un PC o televisor; los altos crean puntos redondos como los de una gran pantalla LED.",
@@ -2574,7 +2574,7 @@
       "top.unique.dither.on": "Tramado: activado",
       "top.unique.bgblend.title": "Mimetismo de fondo",
       "top.unique.bgblend.body":
-        "Integra una capa, como un faro, en los colores y la luz del fondo. A la izquierda, un faro diurno solo está colocado sobre un fondo de noche de luna; a la derecha, se aplica Mimetismo de fondo con sus ajustes predeterminados. La torre blanca y las rocas toman los tonos de la noche, y los contornos siguen oscuros.",
+        "Integra una capa, como un personaje, en los colores y la luz del fondo. A la izquierda, el personaje solo está colocado sobre un fondo de noche de luna; a la derecha, se aplica Mimetismo de fondo con sus ajustes predeterminados. La piel y la ropa toman los tonos de la noche, y los contornos siguen oscuros.",
       "top.unique.bgblend.before": "Solo superpuesto",
       "top.unique.bgblend.after": "Mimetismo de fondo",
       "top.unique.colorAdjustValue.title": "Ajuste de color: valor",
@@ -2699,9 +2699,9 @@
       "top.unique.fill.s1.alt":
         "La pantalla de ajustes de relleno automático, con un color para cada parte",
       "top.unique.fill.s2.alt":
-        "Cielo, nubes, montañas, mar y colina y las zonas de la sombra de la montaña y la luz del sol y las olas, solo rodeadas con una línea, cada una en su propia capa",
+        "Piel, pelo, ropa y las zonas de sus sombras y su brillo, solo rodeadas con una línea, cada una en su propia capa",
       "top.unique.fill.s3.alt":
-        "El dibujo rellenado por la aplicación con celeste y líneas azules para las sombras, amarillo y línea roja para el brillo, rosa y línea magenta para la segunda sombra, y blanco para el cielo, las nubes, las montañas, el mar y la colina",
+        "El dibujo rellenado por la aplicación con celeste y líneas azules para las sombras, amarillo y línea roja para el brillo, rosa y línea magenta para la segunda sombra, y blanco para la piel, el pelo y la ropa",
       "top.unique.fill.s4.alt":
         "El mismo dibujo rellenado de nuevo por la aplicación tras cambiar los colores de las partes por los del paso 1",
       "img.share-project-detail":
