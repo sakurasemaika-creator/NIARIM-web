@@ -3,6 +3,12 @@
   "name": "niarim-web",
   "main": "src/worker.js",
   "compatibility_date": "2026-08-25",
+  // 本番URLはカスタムドメイン https://niarim.miranima-studio.com のみ。
+  // workers.dev サブドメインとプレビューURLは迂回口になるため無効を明示する
+  // （旧 workers.dev ホストからの転送 src/canonical-host.js も無効化後は
+  // 到達しなくなる。正規URL自体は変わらない）。
+  "workers_dev": false,
+  "preview_urls": false,
   "build": {
     "command": "node tools/generate-seo-i18n.mjs && node tools/build-css.mjs && node tools/build-js.mjs",
     "watch_dir": ["public/js", "public/css", "tools"],
