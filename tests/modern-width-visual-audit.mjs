@@ -337,6 +337,8 @@ try {
     });
   });
   await loadPage(page, "/community/");
+  // The plaza hierarchy: New / Ranking first, and the periods only under
+  // Ranking (the bookmark metric), so a period is reached through Ranking.
   for (const view of [
     "latest",
     "overall",
@@ -345,7 +347,12 @@ try {
     "monthly",
     "yearly",
   ]) {
-    await page.locator('[data-community-tab="' + view + '"]').click();
+    if (view === "latest") {
+      await page.locator('[data-community-mode="latest"]').click();
+    } else {
+      await page.locator('[data-community-mode="ranking"]').click();
+      await page.locator('[data-community-tab="' + view + '"]').click();
+    }
     await page.waitForFunction(
       () =>
         document

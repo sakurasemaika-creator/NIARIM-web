@@ -114,8 +114,12 @@ for (const width of widths) {
       fail("heading-mismatch", { heading: state.heading });
     if (state.number !== "01")
       fail("section-number-mismatch", { number: state.number });
+    // Descriptions are set to a readable measure: at most 880px inside the
+    // 1040px column (home.css .tp-unique), full width below that.
     const narrowDescriptions = state.descriptionCopies.filter(
-      (copy) => copy.width < copy.containerWidth * 0.95,
+      (copy) =>
+        copy.width < Math.min(copy.containerWidth, 880) * 0.95 ||
+        copy.width > 881,
     );
     if (narrowDescriptions.length)
       fail("feature-descriptions-do-not-use-full-width", {

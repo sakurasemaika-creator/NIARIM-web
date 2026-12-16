@@ -192,12 +192,13 @@ jobs:
               "checker", "grid", "scatter", "stripe", "stripe-vertical",
               "stripe-diagonal", "diagonal", "brick", "dither", "sand",
           ]
-          # Remove the previous unversioned samples. Their dimensions were
-          # not guaranteed to match the 48x48 grid, so they must not remain
-          # beside the new native 48x48 assets.
+          # Remove the previous unversioned and v1 samples. Their dimensions
+          # were not guaranteed to match the 48x48 grid, so they must not
+          # remain beside the new native 48x48 assets (the site shows v2).
           (effect_assets / "dot-color-explicit.webp").unlink(missing_ok=True)
           for name in pixel_tone_names:
               (pixel_tone_assets / f"{name}.webp").unlink(missing_ok=True)
+              (pixel_tone_assets / f"{name}-48-v1.webp").unlink(missing_ok=True)
           pixel_tone_hashes = set()
           for name in pixel_tone_names:
               source = pixel_tone_source / f"pixel-tone-{name}.png"
@@ -207,7 +208,7 @@ jobs:
                   if im.size != (48, 48):
                       raise SystemExit(f"Expected 48x48 ToneEngine sample for {name}, got {im.size}")
                   im.load()
-                  im.save(pixel_tone_assets / f"{name}-48-v1.webp", "WEBP", lossless=True, method=6)
+                  im.save(pixel_tone_assets / f"{name}-48-v2.webp", "WEBP", lossless=True, method=6)
               pixel_tone_hashes.add(hashlib.sha256(source.read_bytes()).hexdigest())
           if len(pixel_tone_hashes) != len(pixel_tone_names):
               raise SystemExit("Pixel-mode ToneEngine samples are not all distinct")

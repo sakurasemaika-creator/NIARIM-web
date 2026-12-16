@@ -156,6 +156,17 @@
   padding: 0.6rem 0.8rem;
   border-bottom: 1px solid var(--rule);
 }
+/* 代表者の氏名は英語・フランス語・スペイン語でも「Mizuki Nakura（名倉瑞月）」
+   と漢字を添える。漢字は latin の小さいファイルにあるが、閉じ括弧「）」は
+   かなとカーニングする kern のファイルにしかない（tools/font_chunks.py の
+   PART_ALIASES）。このページの本文だけ、ラテン言語のスタックに kern の
+   別名を足す（フォントライセンスのページと同じ扱い）。 */
+html:root[data-latin-only] body[data-i18n-title="meta.tokushoho.title"] #main {
+  --font-sans:
+    "HakkouMincho", "HakkouMinchoLatinFallback", "HakkouMinchoCJKLatin",
+    "HakkouMinchoCJKKana", "Noto Serif", "Hiragino Mincho ProN", "Yu Mincho",
+    serif;
+}
 /* 特定商取引法に基づく表記（/tokushoho/）：項目名と内容の組を1行ずつ並べる。
    行の間は条文と同じ細い線だけ（カード・影・色の帯は付けない）。広い画面では
    項目名を左の列に、スマホでは項目名の下に内容を置く。項目名はサイトの dt の

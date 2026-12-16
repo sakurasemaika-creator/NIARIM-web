@@ -64,9 +64,9 @@ for (const page of ["terms", "privacy"]) {
 
 // The notice under the Specified Commercial Transactions Act (/tokushoho/):
 // the static Japanese text is the dictionary's, every language has every
-// item, the representative, address and telephone number are all "disclosed
-// on request" (owner, 2026-11-25), and the prices are the ones /premium/
-// shows.
+// item, the representative is named (the same proper name in every
+// language), the address and telephone number are "disclosed on request"
+// (owner, 2026-11-25), and the prices are the ones /premium/ shows.
 function tokushoho() {
   const window = { NIARIM_I18N_DICT: {} };
   const context = vm.createContext({ window });
@@ -119,7 +119,9 @@ test("tokushoho has every item in every language", () => {
   for (const lang of ["en", "zh-Hans", "zh-Hant", "ko", "fr", "es"]) {
     for (const key of keys) {
       assert.ok(dict[lang]?.[key], `${lang} ${key}`);
-      if (!/\.seller\.value$/.test(key))
+      // The seller and the representative are proper names, written the
+      // same in every language; everything else is translated.
+      if (!/\.(seller|representative)\.value$/.test(key))
         assert.notEqual(dict[lang][key], dict.ja[key], `${lang} ${key}`);
     }
     for (const field of ["title", "description"])
@@ -127,12 +129,21 @@ test("tokushoho has every item in every language", () => {
   }
   for (const [lang, table] of Object.entries(dict)) {
     if (!table["tokushoho.representative.value"]) continue;
-    for (const item of ["address", "phone"])
-      assert.equal(
-        table[`tokushoho.${item}.value`],
-        table["tokushoho.representative.value"],
-        `${lang} ${item} is disclosed on request`,
-      );
+    assert.equal(
+      table["tokushoho.representative.value"],
+      "Mizuki Nakura（名倉瑞月）",
+      `${lang} representative is named`,
+    );
+    assert.equal(
+      table["tokushoho.phone.value"],
+      table["tokushoho.address.value"],
+      `${lang} address and phone are disclosed on request`,
+    );
+    assert.notEqual(
+      table["tokushoho.address.value"],
+      table["tokushoho.representative.value"],
+      `${lang} address is not the representative's name`,
+    );
   }
 });
 

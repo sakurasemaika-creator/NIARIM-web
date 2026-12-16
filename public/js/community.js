@@ -14,9 +14,7 @@
     ...document.querySelectorAll("[data-community-metric]"),
   ];
   const periodButtons = [...document.querySelectorAll("[data-community-tab]")];
-  const rankingControls = document.querySelector(
-    ".community-ranking-controls",
-  );
+  const rankingControls = document.querySelector(".community-ranking-controls");
   const periodRow = document.querySelector(".community-tabs--period");
   const sideButtons = [...document.querySelectorAll("[data-community-side]")];
   const gallery = document.querySelector("[data-community-gallery]");

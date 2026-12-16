@@ -272,17 +272,23 @@ try {
               });
           }
           if (language === "ja" && route === "/community/") {
+            // The hierarchy as in the app: New / Ranking, then the metric
+            // (bookmark count / recommendation count), then the periods.
             const labels = [
-              ...document.querySelectorAll("[data-community-tab]"),
+              ...document.querySelectorAll(
+                "[data-community-mode],[data-community-metric],[data-community-tab]",
+              ),
             ].map((x) => x.textContent.trim());
             const expected = [
               "新着",
+              "ランキング",
+              "ブックマーク数",
+              "おすすめ数",
               "デイリー",
               "週間",
               "月間",
               "年間",
               "累計",
-              "おすすめ",
             ];
             if (JSON.stringify(labels) !== JSON.stringify(expected))
               discovered.push({

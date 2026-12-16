@@ -91,15 +91,16 @@ try {
     }
     // The hero shows the canvas phone; from 1180px wide the layers and
     // timeline phones stand behind it on each side (owner's request,
-    // 2026-11-25: fill the space beside the copy with real screens). PC mode
-    // has its own section further down.
+    // 2026-11-25: fill the space beside the copy with real screens), and
+    // at 760px and below the side screens peek out tilted (2026-12-15 SP
+    // finish). PC mode has its own section further down.
     const stagePhones = await page
       .locator(".nr-hero-showcase [data-capture]")
       .evaluateAll(
         (figures) =>
           figures.filter((f) => f.getBoundingClientRect().width > 0).length,
       );
-    if (stagePhones !== (width >= 1180 ? 3 : 1))
+    if (stagePhones !== (width >= 1180 || width <= 760 ? 3 : 1))
       log("Hero phone captures", width, stagePhones);
     const missingPair = await page.evaluate(
       () =>
@@ -505,9 +506,11 @@ try {
           .gridTemplateColumns.split(" ")
           .filter(Boolean).length
       : 0;
+    // Face-interior points of the v2 pixel-tone artwork (48x48): the tone
+    // fills the hair and clothes only, so none of these may carry a tone
+    // dot. (35,15) is hair in the v2 artwork, not face, so it is not here.
     const faceEdgeDots = [
       [12, 15],
-      [35, 15],
       [12, 17],
       [12, 18],
       [13, 18],

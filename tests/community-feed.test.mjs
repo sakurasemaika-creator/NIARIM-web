@@ -120,9 +120,7 @@ test("repost periods use the period ranking with metric=reposts", async () => {
   for (const period of ["daily", "weekly", "monthly", "yearly"]) {
     let called = "";
     const res = await handleCommunityFeed(
-      new Request(
-        "https://test.example/api/community?view=reposts-" + period,
-      ),
+      new Request("https://test.example/api/community?view=reposts-" + period),
       env,
       async (url) => {
         called = url;

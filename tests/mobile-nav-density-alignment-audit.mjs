@@ -70,7 +70,9 @@ for (const width of [320, 390, 768, 900, 901, 1024, 1180]) {
       )
     )
       issues.push({ width, index, kind: "mobile-nav-not-left-aligned", link });
-    if (link.height > 50)
+    // The 2026-12-15 SP finish made the full-screen menu rows 64px tall
+    // (site.css); taller than that is a row that wrapped or grew.
+    if (link.height > 64)
       issues.push({ width, index, kind: "mobile-nav-row-too-tall", link });
   });
   if (state.links.length > 1) {
