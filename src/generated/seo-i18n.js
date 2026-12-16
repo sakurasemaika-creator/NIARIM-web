@@ -4587,8 +4587,8 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRight": "右巻き",
       "top.unique.brush.curlLeft": "左巻き",
       "top.unique.brush.hairGroup": "髪の毛のプリセット",
-      "top.unique.brush.bangs": "前髪（草の束）",
-      "top.unique.brush.crescent": "三日月カールヘア（波）",
+      "top.unique.brush.bangs": "前髪",
+      "top.unique.brush.crescent": "三日月カールヘア",
       "top.unique.brush.pixelGroup": "ドット絵モード",
       "top.unique.brush.pixelOff": "オフ",
       "top.unique.brush.pixelOn": "オン",
@@ -4795,9 +4795,9 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRightAlt": "「リボン（右巻き）」で描いた線",
       "top.unique.brush.curlLeftAlt": "「リボン（左巻き）」で描いた線",
       "top.unique.brush.bangsAlt":
-        "「前髪」で同じ長さの短い線を3本引き、草の束のように毛先のぎざぎざが見えるよう拡大した絵",
+        "「前髪」で同じ長さの短い線を3本引き、毛先のぎざぎざが見えるよう拡大した絵",
       "top.unique.brush.crescentAlt":
-        "「三日月カールヘア」で上から下へ「し」の字のようにカールさせた波の1本の線",
+        "「三日月カールヘア」で上から下へ「し」の字のようにカールさせた1本の線",
       "top.unique.brush.pixelOffAlt":
         "ドット絵モード：オフで描いたハート（32ピクセル四方を拡大）",
       "top.unique.brush.pixelOnAlt":
@@ -4900,8 +4900,8 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRight": "Right curl",
       "top.unique.brush.curlLeft": "Left curl",
       "top.unique.brush.hairGroup": "Hair presets",
-      "top.unique.brush.bangs": "Bangs (tufts of grass)",
-      "top.unique.brush.crescent": "Crescent hair curl (wave)",
+      "top.unique.brush.bangs": "Bangs",
+      "top.unique.brush.crescent": "Crescent hair curl",
       "top.unique.brush.pixelGroup": "Pixel mode",
       "top.unique.brush.pixelOff": "Off",
       "top.unique.brush.pixelOn": "On",
@@ -5112,9 +5112,9 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlLeftAlt":
         "A stroke drawn with “Ribbon curl (left)”",
       "top.unique.brush.bangsAlt":
-        "Three short strokes of the same length drawn with “Bangs” like tufts of grass, zoomed in on the jagged tips",
+        "Three short strokes of the same length drawn with “Bangs”, zoomed in on the jagged tips",
       "top.unique.brush.crescentAlt":
-        "One wave stroke drawn top to bottom with “Crescent hair curl”, curling up at the end",
+        "One stroke drawn top to bottom with “Crescent hair curl”, curling up at the end",
       "top.unique.brush.pixelOffAlt":
         "A heart drawn with pixel mode off (a 32-pixel square canvas, enlarged)",
       "top.unique.brush.pixelOnAlt":
@@ -5218,8 +5218,8 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRight": "右卷",
       "top.unique.brush.curlLeft": "左卷",
       "top.unique.brush.hairGroup": "头发预设",
-      "top.unique.brush.bangs": "刘海（草丛）",
-      "top.unique.brush.crescent": "月牙卷发（波浪）",
+      "top.unique.brush.bangs": "刘海",
+      "top.unique.brush.crescent": "月牙卷发",
       "top.unique.brush.pixelGroup": "像素模式",
       "top.unique.brush.pixelOff": "关",
       "top.unique.brush.pixelOn": "开",
@@ -5420,9 +5420,8 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRightAlt": "用“丝带（右卷）”画的线",
       "top.unique.brush.curlLeftAlt": "用“丝带（左卷）”画的线",
       "top.unique.brush.bangsAlt":
-        "用“刘海”画的3条同样长的短线，如草丛一般，放大后可见锯齿状的尖端",
-      "top.unique.brush.crescentAlt":
-        "用“月牙卷发”从上往下画出末端卷起的1条波浪线",
+        "用“刘海”画的3条同样长的短线，放大后可见发梢的锯齿",
+      "top.unique.brush.crescentAlt": "用“月牙卷发”从上往下画出末端卷起的1条线",
       "top.unique.brush.pixelOffAlt":
         "关闭像素模式画的爱心（32像素见方的画布，已放大）",
       "top.unique.brush.pixelOnAlt":
@@ -5524,8 +5523,8 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRight": "右捲",
       "top.unique.brush.curlLeft": "左捲",
       "top.unique.brush.hairGroup": "頭髮預設集",
-      "top.unique.brush.bangs": "瀏海（草叢）",
-      "top.unique.brush.crescent": "月牙捲髮（波浪）",
+      "top.unique.brush.bangs": "瀏海",
+      "top.unique.brush.crescent": "月牙捲髮",
       "top.unique.brush.pixelGroup": "像素模式",
       "top.unique.brush.pixelOff": "關",
       "top.unique.brush.pixelOn": "開",
@@ -5725,9 +5724,9 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRightAlt": "用「緞帶（右捲）」畫的線",
       "top.unique.brush.curlLeftAlt": "用「緞帶（左捲）」畫的線",
       "top.unique.brush.bangsAlt":
-        "用「瀏海」畫的3條同樣長的短線，如草叢一般，放大後可見鋸齒狀的尖端",
+        "用「瀏海」畫的3條同樣長的短線，放大後可見髮梢的鋸齒",
       "top.unique.brush.crescentAlt":
-        "用「月牙捲髮」從上往下畫出末端捲起的1條波浪線",
+        "用「月牙捲髮」從上往下畫出末端捲起的1條線",
       "top.unique.brush.pixelOffAlt":
         "關閉像素模式畫的愛心（32像素見方的畫布，已放大）",
       "top.unique.brush.pixelOnAlt":
@@ -5829,8 +5828,8 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRight": "오른쪽 컬",
       "top.unique.brush.curlLeft": "왼쪽 컬",
       "top.unique.brush.hairGroup": "머리카락 프리셋",
-      "top.unique.brush.bangs": "앞머리(풀 다발)",
-      "top.unique.brush.crescent": "초승달 컬(파도)",
+      "top.unique.brush.bangs": "앞머리",
+      "top.unique.brush.crescent": "초승달 컬",
       "top.unique.brush.pixelGroup": "픽셀 모드",
       "top.unique.brush.pixelOff": "사용 안 함",
       "top.unique.brush.pixelOn": "사용",
@@ -6035,9 +6034,9 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRightAlt": "‘리본 (오른쪽 컬)’로 그린 선",
       "top.unique.brush.curlLeftAlt": "‘리본 (왼쪽 컬)’로 그린 선",
       "top.unique.brush.bangsAlt":
-        "‘앞머리’로 풀 다발처럼 같은 길이의 짧은 선 3개를 긋고 톱니 모양의 끝이 보이게 확대한 그림",
+        "‘앞머리’로 같은 길이의 짧은 선 3개를 긋고 머리끝의 톱니 모양이 보이게 확대한 그림",
       "top.unique.brush.crescentAlt":
-        "‘초승달 컬’로 위에서 아래로 끝을 말아 올린 파도 선 1개",
+        "‘초승달 컬’로 위에서 아래로 끝을 말아 올린 선 1개",
       "top.unique.brush.pixelOffAlt":
         "픽셀 모드를 끄고 그린 하트 (32픽셀 정사각형 캔버스, 확대)",
       "top.unique.brush.pixelOnAlt":
@@ -6140,8 +6139,8 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRight": "Boucle à droite",
       "top.unique.brush.curlLeft": "Boucle à gauche",
       "top.unique.brush.hairGroup": "Préréglages pour cheveux",
-      "top.unique.brush.bangs": "Frange (touffes d’herbe)",
-      "top.unique.brush.crescent": "Boucle en croissant (vague)",
+      "top.unique.brush.bangs": "Frange",
+      "top.unique.brush.crescent": "Boucle en croissant",
       "top.unique.brush.pixelGroup": "Mode pixel",
       "top.unique.brush.pixelOff": "Désactivé",
       "top.unique.brush.pixelOn": "Activé",
@@ -6356,9 +6355,9 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlLeftAlt":
         "Trait tracé avec « Ruban bouclé à gauche »",
       "top.unique.brush.bangsAlt":
-        "Trois traits courts de même longueur tracés avec « Frange » comme des touffes d’herbe, agrandis sur les pointes dentelées",
+        "Trois traits courts de même longueur tracés avec « Frange », agrandis sur les pointes dentelées",
       "top.unique.brush.crescentAlt":
-        "Un trait de vague tracé de haut en bas avec « Boucle en croissant », dont la fin s’enroule",
+        "Un trait tracé de haut en bas avec « Boucle en croissant », dont la fin s’enroule",
       "top.unique.brush.pixelOffAlt":
         "Cœur dessiné avec le mode pixel désactivé (canevas de 32 pixels de côté, agrandi)",
       "top.unique.brush.pixelOnAlt":
@@ -6464,8 +6463,8 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlRight": "Rizo a la derecha",
       "top.unique.brush.curlLeft": "Rizo a la izquierda",
       "top.unique.brush.hairGroup": "Preajustes de pelo",
-      "top.unique.brush.bangs": "Flequillo (matas de hierba)",
-      "top.unique.brush.crescent": "Rizo de media luna (ola)",
+      "top.unique.brush.bangs": "Flequillo",
+      "top.unique.brush.crescent": "Rizo de media luna",
       "top.unique.brush.pixelGroup": "Modo píxel",
       "top.unique.brush.pixelOff": "Desactivado",
       "top.unique.brush.pixelOn": "Activado",
@@ -6680,9 +6679,9 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.brush.curlLeftAlt":
         "Trazo dibujado con «Cinta rizada a la izquierda»",
       "top.unique.brush.bangsAlt":
-        "Tres trazos cortos de la misma longitud con «Flequillo» como matas de hierba, ampliados en las puntas dentadas",
+        "Tres trazos cortos de la misma longitud con «Flequillo», ampliados en las puntas dentadas",
       "top.unique.brush.crescentAlt":
-        "Un trazo de ola de arriba abajo con «Rizo de media luna», con el final enroscado",
+        "Un trazo de arriba abajo con «Rizo de media luna», con el final enroscado",
       "top.unique.brush.pixelOffAlt":
         "Corazón dibujado con el modo píxel desactivado (lienzo de 32 píxeles de lado, ampliado)",
       "top.unique.brush.pixelOnAlt":
