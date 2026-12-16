@@ -1762,52 +1762,66 @@
   var labels = {
     ja: {
       "top.unique.colorAdjustValue.title": "色調調整：バリュー",
-      "top.unique.colorAdjustValue.body": "バリューは、白黒にしたときの明るさ（輝度）を調整します（-100〜+100、0で変化なし）。鮮やかな色も白へ寄せながら輝度を上げるので、頭打ちにならずに明るくなります。明度を上げると黒い線まで灰色に浮きますが、バリューでは黒は黒のまま、線画の黒を保って色だけを明るくできます。逆に暗くするときも、影の階調を潰さずに全体を落とせます。下は同じ絵に明度+40とバリュー+40をかけた比較です。",
+      "top.unique.colorAdjustValue.body": "バリューは、白黒にしたときの明るさ（輝度）を調整します（-100〜+100、0で変化なし）。鮮やかな色も白へ寄せながら輝度を上げるので、頭打ちにならずに明るくなります。明度を上げると黒い線まで灰色に浮きますが、バリューでは黒は黒のまま、線画の黒を保って色だけを明るくできます。逆に暗くするときも、影の階調を潰さずに全体を落とせます。下は同じ絵に明度+40とバリュー+40、明度-40とバリュー-40をかけた比較です。明度-40では山の影が黒に沈んで階調が潰れますが、バリュー-40では影の階調が残ったまま全体が暗くなります。",
       "top.unique.colorAdjustValue.original": "元の絵",
       "top.unique.colorAdjustValue.brightness": "明度 +40",
-      "top.unique.colorAdjustValue.value": "バリュー +40"
+      "top.unique.colorAdjustValue.value": "バリュー +40",
+      "top.unique.colorAdjustValue.brightnessMinus": "明度 -40",
+      "top.unique.colorAdjustValue.valueMinus": "バリュー -40"
     },
     en: {
       "top.unique.colorAdjustValue.title": "Color adjustment: Value",
-      "top.unique.colorAdjustValue.body": "Value adjusts how bright the picture is in black and white — its luminance (from -100 to +100; 0 means no change). Even vivid colours keep getting brighter, moving toward white as their luminance rises, instead of stopping at their strongest channel. Raising brightness lifts even black lines to grey, but with value, black stays black, so you can brighten the colours while keeping your line art solid black. Darkening works the same way: the whole picture comes down without crushing the shading. Below, the same picture is shown with brightness +40 and with value +40.",
+      "top.unique.colorAdjustValue.body": "Value adjusts how bright the picture is in black and white — its luminance (from -100 to +100; 0 means no change). Even vivid colours keep getting brighter, moving toward white as their luminance rises, instead of stopping at their strongest channel. Raising brightness lifts even black lines to grey, but with value, black stays black, so you can brighten the colours while keeping your line art solid black. Darkening works the same way: the whole picture comes down without crushing the shading. Below, the same picture is shown with brightness +40 and value +40, and with brightness -40 and value -40. With brightness -40 the shading on the mountains sinks into black and its gradation is crushed, while value -40 darkens the whole picture and keeps the gradation in the shading.",
       "top.unique.colorAdjustValue.original": "Original",
       "top.unique.colorAdjustValue.brightness": "Brightness +40",
-      "top.unique.colorAdjustValue.value": "Value +40"
+      "top.unique.colorAdjustValue.value": "Value +40",
+      "top.unique.colorAdjustValue.brightnessMinus": "Brightness -40",
+      "top.unique.colorAdjustValue.valueMinus": "Value -40"
     },
     "zh-Hans": {
       "top.unique.colorAdjustValue.title": "色调调整：明度值",
-      "top.unique.colorAdjustValue.body": "明度值调整的是画面转为黑白时的明亮程度（辉度）（-100～+100，0为无变化）。鲜艳的颜色也会一边向白色靠近一边提高辉度，不会停在某个颜色通道的上限。提高亮度会连黑色线条一起变成灰色，但使用明度值时黑色仍保持黑色，可以在保留线稿纯黑的同时只调亮颜色。调暗时也一样，不会压扁阴影的层次就能让整体变暗。下方是同一幅画分别应用亮度+40与明度值+40的比较。",
+      "top.unique.colorAdjustValue.body": "明度值调整的是画面转为黑白时的明亮程度（辉度）（-100～+100，0为无变化）。鲜艳的颜色也会一边向白色靠近一边提高辉度，不会停在某个颜色通道的上限。提高亮度会连黑色线条一起变成灰色，但使用明度值时黑色仍保持黑色，可以在保留线稿纯黑的同时只调亮颜色。调暗时也一样，不会压扁阴影的层次就能让整体变暗。下方是同一幅画分别应用亮度+40与明度值+40、亮度-40与明度值-40的比较。亮度-40会让山体的阴影沉入黑色、层次被压扁；明度值-40则在保留阴影层次的同时让整体变暗。",
       "top.unique.colorAdjustValue.original": "原图",
       "top.unique.colorAdjustValue.brightness": "亮度 +40",
-      "top.unique.colorAdjustValue.value": "明度值 +40"
+      "top.unique.colorAdjustValue.value": "明度值 +40",
+      "top.unique.colorAdjustValue.brightnessMinus": "亮度 -40",
+      "top.unique.colorAdjustValue.valueMinus": "明度值 -40"
     },
     "zh-Hant": {
       "top.unique.colorAdjustValue.title": "色調調整：明度值",
-      "top.unique.colorAdjustValue.body": "明度值調整的是畫面轉為黑白時的明亮程度（輝度）（-100～+100，0為無變化）。鮮豔的顏色也會一邊向白色靠近一邊提高輝度，不會停在某個顏色通道的上限。提高亮度會連黑色線條一起變成灰色，但使用明度值時黑色仍保持黑色，可以在保留線稿純黑的同時只調亮顏色。調暗時也一樣，不會壓扁陰影的層次就能讓整體變暗。下方是同一幅畫分別套用亮度+40與明度值+40的比較。",
+      "top.unique.colorAdjustValue.body": "明度值調整的是畫面轉為黑白時的明亮程度（輝度）（-100～+100，0為無變化）。鮮豔的顏色也會一邊向白色靠近一邊提高輝度，不會停在某個顏色通道的上限。提高亮度會連黑色線條一起變成灰色，但使用明度值時黑色仍保持黑色，可以在保留線稿純黑的同時只調亮顏色。調暗時也一樣，不會壓扁陰影的層次就能讓整體變暗。下方是同一幅畫分別套用亮度+40與明度值+40、亮度-40與明度值-40的比較。亮度-40會讓山體的陰影沉入黑色、層次被壓扁；明度值-40則在保留陰影層次的同時讓整體變暗。",
       "top.unique.colorAdjustValue.original": "原圖",
       "top.unique.colorAdjustValue.brightness": "亮度 +40",
-      "top.unique.colorAdjustValue.value": "明度值 +40"
+      "top.unique.colorAdjustValue.value": "明度值 +40",
+      "top.unique.colorAdjustValue.brightnessMinus": "亮度 -40",
+      "top.unique.colorAdjustValue.valueMinus": "明度值 -40"
     },
     ko: {
       "top.unique.colorAdjustValue.title": "색조 조정: 밸류",
-      "top.unique.colorAdjustValue.body": "밸류는 흑백으로 바꿨을 때의 밝기(휘도)를 조정합니다(-100~+100, 0이면 변화 없음). 선명한 색도 흰색 쪽으로 가까워지면서 휘도가 올라가, 한 채널의 상한에서 멈추지 않고 밝아집니다. 밝기를 올리면 검은 선도 회색으로 뜨지만, 밸류에서는 검정이 검정 그대로 남아 선화의 검정을 지키면서 색만 밝게 할 수 있습니다. 어둡게 할 때도 그림자의 단계가 뭉개지지 않고 전체를 내릴 수 있습니다. 아래는 같은 그림에 밝기 +40과 밸류 +40을 적용한 비교입니다.",
+      "top.unique.colorAdjustValue.body": "밸류는 흑백으로 바꿨을 때의 밝기(휘도)를 조정합니다(-100~+100, 0이면 변화 없음). 선명한 색도 흰색 쪽으로 가까워지면서 휘도가 올라가, 한 채널의 상한에서 멈추지 않고 밝아집니다. 밝기를 올리면 검은 선도 회색으로 뜨지만, 밸류에서는 검정이 검정 그대로 남아 선화의 검정을 지키면서 색만 밝게 할 수 있습니다. 어둡게 할 때도 그림자의 단계가 뭉개지지 않고 전체를 내릴 수 있습니다. 아래는 같은 그림에 밝기 +40과 밸류 +40, 밝기 -40과 밸류 -40을 적용한 비교입니다. 밝기 -40에서는 산의 그림자가 검정에 잠겨 단계가 뭉개지지만, 밸류 -40에서는 그림자의 단계가 남은 채 전체가 어두워집니다.",
       "top.unique.colorAdjustValue.original": "원본",
       "top.unique.colorAdjustValue.brightness": "밝기 +40",
-      "top.unique.colorAdjustValue.value": "밸류 +40"
+      "top.unique.colorAdjustValue.value": "밸류 +40",
+      "top.unique.colorAdjustValue.brightnessMinus": "밝기 -40",
+      "top.unique.colorAdjustValue.valueMinus": "밸류 -40"
     },
     fr: {
       "top.unique.colorAdjustValue.title": "Réglage des couleurs : valeur",
-      "top.unique.colorAdjustValue.body": "La valeur ajuste la clarté de l’image en noir et blanc, sa luminance (de -100 à +100 ; 0 ne change rien). Même les couleurs vives continuent de s’éclaircir en se rapprochant du blanc, sans buter sur leur canal le plus fort. Augmenter la luminosité fait virer même les traits noirs au gris, mais avec la valeur, le noir reste noir : on éclaircit les couleurs en gardant un encrage bien noir. Dans l’autre sens, on assombrit l’ensemble sans écraser les nuances des ombres. Ci-dessous, la même image avec luminosité +40 et avec valeur +40.",
+      "top.unique.colorAdjustValue.body": "La valeur ajuste la clarté de l’image en noir et blanc, sa luminance (de -100 à +100 ; 0 ne change rien). Même les couleurs vives continuent de s’éclaircir en se rapprochant du blanc, sans buter sur leur canal le plus fort. Augmenter la luminosité fait virer même les traits noirs au gris, mais avec la valeur, le noir reste noir : on éclaircit les couleurs en gardant un encrage bien noir. Dans l’autre sens, on assombrit l’ensemble sans écraser les nuances des ombres. Ci-dessous, la même image avec luminosité +40 et valeur +40, puis avec luminosité -40 et valeur -40. Avec luminosité -40, les ombres des montagnes sombrent dans le noir et leurs nuances sont écrasées, tandis que valeur -40 assombrit l’ensemble en gardant les nuances des ombres.",
       "top.unique.colorAdjustValue.original": "Original",
       "top.unique.colorAdjustValue.brightness": "Luminosité +40",
-      "top.unique.colorAdjustValue.value": "Valeur +40"
+      "top.unique.colorAdjustValue.value": "Valeur +40",
+      "top.unique.colorAdjustValue.brightnessMinus": "Luminosité -40",
+      "top.unique.colorAdjustValue.valueMinus": "Valeur -40"
     },
     es: {
       "top.unique.colorAdjustValue.title": "Ajuste de color: valor",
-      "top.unique.colorAdjustValue.body": "El valor ajusta la claridad de la imagen en blanco y negro, su luminancia (de -100 a +100; 0 no cambia nada). Incluso los colores vivos siguen aclarándose acercándose al blanco, sin quedarse detenidos en su canal más fuerte. Subir el brillo aclara hasta las líneas negras hasta volverlas grises, pero con el valor el negro sigue siendo negro: puedes aclarar los colores manteniendo el trazo bien negro. Al oscurecer ocurre lo mismo: bajas toda la imagen sin aplastar los matices de las sombras. Abajo, la misma imagen con brillo +40 y con valor +40.",
+      "top.unique.colorAdjustValue.body": "El valor ajusta la claridad de la imagen en blanco y negro, su luminancia (de -100 a +100; 0 no cambia nada). Incluso los colores vivos siguen aclarándose acercándose al blanco, sin quedarse detenidos en su canal más fuerte. Subir el brillo aclara hasta las líneas negras hasta volverlas grises, pero con el valor el negro sigue siendo negro: puedes aclarar los colores manteniendo el trazo bien negro. Al oscurecer ocurre lo mismo: bajas toda la imagen sin aplastar los matices de las sombras. Abajo, la misma imagen con brillo +40 y valor +40, y con brillo -40 y valor -40. Con brillo -40, las sombras de las montañas se hunden en el negro y sus matices se aplastan, mientras que valor -40 oscurece toda la imagen conservando los matices de las sombras.",
       "top.unique.colorAdjustValue.original": "Original",
       "top.unique.colorAdjustValue.brightness": "Brillo +40",
-      "top.unique.colorAdjustValue.value": "Valor +40"
+      "top.unique.colorAdjustValue.value": "Valor +40",
+      "top.unique.colorAdjustValue.brightnessMinus": "Brillo -40",
+      "top.unique.colorAdjustValue.valueMinus": "Valor -40"
     }
   };
   for (var entry of Object.entries(labels)) {

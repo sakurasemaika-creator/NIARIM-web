@@ -191,11 +191,13 @@ test("all seven languages describe the app-rendered effect samples", () => {
   }
 });
 
-test("value sample compares original, brightness and value in one row", () => {
+test("value sample compares original, brightness and value brightening and darkening", () => {
   for (const name of [
     "filter-value-original-v2",
     "filter-value-brightness-plus40-v2",
     "filter-value-plus40-v2",
+    "filter-value-brightness-minus40-v2",
+    "filter-value-minus40-v2",
   ]) {
     assert.match(
       html,
@@ -209,6 +211,8 @@ test("value sample compares original, brightness and value in one row", () => {
     "top.unique.colorAdjustValue.original",
     "top.unique.colorAdjustValue.brightness",
     "top.unique.colorAdjustValue.value",
+    "top.unique.colorAdjustValue.brightnessMinus",
+    "top.unique.colorAdjustValue.valueMinus",
   ]) {
     assert.equal(
       (
