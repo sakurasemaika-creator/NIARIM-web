@@ -60,7 +60,8 @@ try {
   await page.goto(base + "/community/?lang=ja", {
     waitUntil: "domcontentloaded",
   });
-  await page.locator('[data-community-tab="daily"]').click();
+  // Ranking opens on the bookmark-count daily ranking.
+  await page.locator('[data-community-mode="ranking"]').click();
   await page.waitForFunction(
     () =>
       document.querySelectorAll("[data-community-gallery] .community-card")

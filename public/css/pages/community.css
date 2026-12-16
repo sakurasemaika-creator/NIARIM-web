@@ -923,7 +923,8 @@ html
    The tabs pick the list and are filled; the side shown is marked more
    quietly (a tint, the accent text colour and a bar under it), so the two
    rows do not read as one row of equal choices. */
-.community-sides {
+.community-sides,
+.community-metric {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   width: 100%;
@@ -934,7 +935,8 @@ html
   background: var(--niarim-surface);
   overflow: hidden;
 }
-.community-sides button {
+.community-sides button,
+.community-metric button {
   min-height: 44px;
   padding: 0.5rem 0.75rem;
   color: var(--ink);
@@ -944,19 +946,55 @@ html
     background var(--duration-fast) var(--ease-out),
     color var(--duration-fast) var(--ease-out);
 }
-.community-sides button + button {
+.community-sides button + button,
+.community-metric button + button {
   border-inline-start: 1px solid var(--niarim-line);
 }
-.community-sides button:focus-visible {
+.community-sides button:focus-visible,
+.community-metric button:focus-visible {
   outline-offset: -3px;
 }
-.community-sides button.is-active {
+.community-sides button.is-active,
+.community-metric button.is-active {
   background: var(--niarim-accent-soft);
   box-shadow: inset 0 -3px 0 var(--color-accent-strong);
   color: var(--color-accent-text);
 }
-.community-sides button:hover:not(.is-active) {
+.community-sides button:hover:not(.is-active),
+.community-metric button:hover:not(.is-active) {
   background: var(--niarim-soft);
+}
+/* Ranking controls sit under New / Ranking and read as its children: the
+   metric switch reuses the quiet joined shape of the side switch, the
+   bookmark periods are smaller pills, and the recommendation ranking
+   replaces the periods with its all-time note. */
+.community-ranking-controls[hidden],
+.community-tabs--period[hidden],
+.community-ranking-cumulative[hidden] {
+  display: none;
+}
+.community-tabs--period {
+  margin-top: 0.5rem;
+}
+.community-tabs--period button {
+  min-height: 40px;
+  padding: 0.4rem 0.95rem;
+}
+@media (max-width: 600px) {
+  /* Five periods fit a phone panel without scrolling once they are the
+     only row: tighter pills than the top tabs. */
+  .community-tabs--period {
+    gap: 0.35rem;
+  }
+  .community-tabs--period button {
+    padding-inline: 0.65rem;
+  }
+}
+.community-ranking-cumulative {
+  margin: 0.6rem 0 0;
+  color: var(--ink-2);
+  font-size: var(--fs-small);
+  line-height: 1.7;
 }
 .community-gallery {
   gap: 0.9rem;

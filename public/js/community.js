@@ -9,13 +9,29 @@
  */
 (function () {
   "use strict";
-  const buttons = [...document.querySelectorAll("[data-community-tab]")];
+  const modeButtons = [...document.querySelectorAll("[data-community-mode]")];
+  const metricButtons = [
+    ...document.querySelectorAll("[data-community-metric]"),
+  ];
+  const periodButtons = [...document.querySelectorAll("[data-community-tab]")];
+  const rankingControls = document.querySelector(
+    ".community-ranking-controls",
+  );
+  const periodRow = document.querySelector(".community-tabs--period");
+  const cumulativeNote = document.querySelector(
+    ".community-ranking-cumulative",
+  );
   const sideButtons = [...document.querySelectorAll("[data-community-side]")];
   const gallery = document.querySelector("[data-community-gallery]");
-  if (!gallery || !buttons.length) return;
-  let current =
-    buttons.find((b) => b.classList.contains("is-active"))?.dataset
-      .communityTab || "latest";
+  if (!gallery || !modeButtons.length) return;
+  // The app's hierarchy: New / Ranking, then (ranking only) the metric —
+  // bookmark count with its periods, or recommendation count, which is
+  // all-time only. The API view is derived from the three choices, so the
+  // existing views (latest, the bookmark periods, reposts) are unchanged.
+  let mode = "latest";
+  let metric = "bookmarks";
+  let period = "daily";
+  let current = "latest";
   const SIDE_KEY = "niarim.community.side";
   const sides = ["landscape", "portrait"];
   let side = "landscape";
@@ -379,15 +395,34 @@
   }
   function select(view, { keepFeedback = false } = {}) {
     current = view;
+    // Keep the three choices in step with the view being shown, whichever
+    // control (or retry) asked for it.
+    if (view === "latest") {
+      mode = "latest";
+    } else if (view === "reposts") {
+      mode = "ranking";
+      metric = "reposts";
+    } else {
+      mode = "ranking";
+      metric = "bookmarks";
+      period = view;
+    }
     if (!keepFeedback) {
       playbackMessage = null;
       renderFeedback();
     }
-    buttons.forEach((b) => {
-      const pressed = b.dataset.communityTab === view;
-      b.classList.toggle("is-active", pressed);
-      b.setAttribute("aria-pressed", String(pressed));
-    });
+    const mark = (list, value, key) =>
+      list.forEach((b) => {
+        const pressed = b.dataset[key] === value;
+        b.classList.toggle("is-active", pressed);
+        b.setAttribute("aria-pressed", String(pressed));
+      });
+    mark(modeButtons, mode, "communityMode");
+    mark(metricButtons, metric, "communityMetric");
+    mark(periodButtons, period, "communityTab");
+    if (rankingControls) rankingControls.hidden = mode !== "ranking";
+    if (periodRow) periodRow.hidden = metric !== "bookmarks";
+    if (cumulativeNote) cumulativeNote.hidden = metric !== "reposts";
     sideButtons.forEach((b) => {
       const pressed = b.dataset.communitySide === side;
       b.classList.toggle("is-active", pressed);
@@ -450,7 +485,25 @@
     }
     select(current);
   }
-  buttons.forEach((button) =>
+  modeButtons.forEach((button) =>
+    button.addEventListener("click", () =>
+      select(
+        button.dataset.communityMode === "ranking"
+          ? metric === "reposts"
+            ? "reposts"
+            : period
+          : "latest",
+      ),
+    ),
+  );
+  metricButtons.forEach((button) =>
+    button.addEventListener("click", () =>
+      select(
+        button.dataset.communityMetric === "reposts" ? "reposts" : period,
+      ),
+    ),
+  );
+  periodButtons.forEach((button) =>
     button.addEventListener("click", () => select(button.dataset.communityTab)),
   );
   sideButtons.forEach((button) =>

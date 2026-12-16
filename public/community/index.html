@@ -190,57 +190,100 @@
             </div>
 
             <div class="plaza-feed">
+              <!-- Hierarchy as in the app: New / Ranking first. Only the
+                   ranking opens the metric switch (bookmark count /
+                   recommendation count) below it; the periods belong to
+                   the bookmark ranking alone, and the recommendation
+                   ranking is all-time only, which its note says. -->
               <div class="community-tabs reveal">
                 <button
                   type="button"
                   class="is-active"
-                  data-community-tab="latest"
+                  aria-pressed="true"
+                  data-community-mode="latest"
                   data-i18n="communityPage.tabs.latest"
                 >
                   新着
                 </button>
                 <button
                   type="button"
-                  data-community-tab="daily"
-                  data-i18n="communityPage.tabs.daily"
+                  aria-pressed="false"
+                  data-community-mode="ranking"
+                  data-i18n="communityPage.tabs.ranking"
                 >
-                  デイリー
+                  ランキング
                 </button>
-                <button
-                  type="button"
-                  data-community-tab="weekly"
-                  data-i18n="communityPage.tabs.weekly"
+              </div>
+              <div class="community-ranking-controls" hidden>
+                <div class="community-metric">
+                  <button
+                    type="button"
+                    class="is-active"
+                    aria-pressed="true"
+                    data-community-metric="bookmarks"
+                    data-i18n="communityPage.tabs.bookmarks"
+                  >
+                    ブックマーク数
+                  </button>
+                  <button
+                    type="button"
+                    aria-pressed="false"
+                    data-community-metric="reposts"
+                    data-i18n="communityPage.tabs.reposts"
+                  >
+                    おすすめ数
+                  </button>
+                </div>
+                <div class="community-tabs community-tabs--period">
+                  <button
+                    type="button"
+                    class="is-active"
+                    aria-pressed="true"
+                    data-community-tab="daily"
+                    data-i18n="communityPage.tabs.daily"
+                  >
+                    デイリー
+                  </button>
+                  <button
+                    type="button"
+                    aria-pressed="false"
+                    data-community-tab="weekly"
+                    data-i18n="communityPage.tabs.weekly"
+                  >
+                    週間
+                  </button>
+                  <button
+                    type="button"
+                    aria-pressed="false"
+                    data-community-tab="monthly"
+                    data-i18n="communityPage.tabs.monthly"
+                  >
+                    月間
+                  </button>
+                  <button
+                    type="button"
+                    aria-pressed="false"
+                    data-community-tab="yearly"
+                    data-i18n="communityPage.tabs.yearly"
+                  >
+                    年間
+                  </button>
+                  <button
+                    type="button"
+                    aria-pressed="false"
+                    data-community-tab="overall"
+                    data-i18n="communityPage.tabs.overall"
+                  >
+                    累計
+                  </button>
+                </div>
+                <p
+                  class="community-ranking-cumulative"
+                  data-i18n="communityPage.ranking.cumulativeOnly"
+                  hidden
                 >
-                  週間
-                </button>
-                <button
-                  type="button"
-                  data-community-tab="monthly"
-                  data-i18n="communityPage.tabs.monthly"
-                >
-                  月間
-                </button>
-                <button
-                  type="button"
-                  data-community-tab="yearly"
-                  data-i18n="communityPage.tabs.yearly"
-                >
-                  年間
-                </button>
-                <button
-                  type="button"
-                  data-community-tab="overall"
-                  data-i18n="communityPage.tabs.overall"
-                >
-                  累計
-                </button>
-                <button
-                  type="button"
-                  data-community-tab="reposts"
-                  data-i18n="communityPage.tabs.reposts"
-                >
-                  おすすめ
-                </button>
+                  おすすめ数は累計のみです。
+                </p>
               </div>
               <div
                 class="community-sides reveal"
@@ -860,7 +903,7 @@
     <script src="/js/i18n-dict-intl.js"></script>
     <script src="/js/i18n-dict-nav-extra.js"></script>
     <script src="/js/i18n-dict-showcase.js"></script>
-    <script src="/js/i18n-dict-community.js?v=20261204-sides"></script>
+    <script src="/js/i18n-dict-community.js?v=20261216-ranking"></script>
     <script src="/js/i18n-dict-narrative.js"></script>
     <script src="/js/i18n-dict-refresh-2026.js?v=20261112-visitor"></script>
     <script src="/js/i18n-dict-community-live.js?v=20261204-sides"></script>
@@ -868,7 +911,7 @@
     <script src="/js/i18n.js"></script>
     <script src="/js/main.js"></script>
     <script src="/js/animations.js"></script>
-    <script src="/js/community.js?v=20261205-body"></script>
+    <script src="/js/community.js?v=20261216-ranking"></script>
     <script src="/js/config-links.js"></script>
     <script defer src="/js/brand-direction.js?v=20261112"></script>
     <script defer src="/js/store-release-link.js?v=20261119"></script>

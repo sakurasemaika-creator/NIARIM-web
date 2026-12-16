@@ -111,10 +111,52 @@ try {
     "縦画面の作品を見る",
   );
 
-  // The weekly ranking shows the backend's places within the side.
+  // Ranking opens the metric switch and the bookmark periods under it;
+  // the weekly ranking shows the backend's places within the side.
+  await page.locator('[data-community-mode="ranking"]').click();
   await page.locator('[data-community-tab="weekly"]').click();
   await cards(4);
   assert.deepEqual(await badges(), ["1", "2", "2", "5"]);
+  assert.equal(asked.at(-1), "weekly:landscape");
+  // The hierarchy: New / Ranking on top, the metric switch under Ranking,
+  // and the periods only on the bookmark side. The recommendation side
+  // asks for the all-time reposts view and says so instead of periods.
+  assert.deepEqual(
+    await page.locator("[data-community-mode]").allTextContents(),
+    ["新着", "ランキング"],
+  );
+  assert.deepEqual(
+    await page.locator("[data-community-metric]").allTextContents(),
+    ["ブックマーク数", "おすすめ数"],
+  );
+  await page.locator('[data-community-metric="reposts"]').click();
+  await cards(4);
+  assert.equal(asked.at(-1), "reposts:landscape");
+  assert.equal(
+    await page.locator(".community-tabs--period").isHidden(),
+    true,
+  );
+  assert.equal(
+    await page.locator(".community-ranking-cumulative").innerText(),
+    "おすすめ数は累計のみです。",
+  );
+  await page.locator('[data-community-metric="bookmarks"]').click();
+  await cards(4);
+  assert.equal(asked.at(-1), "weekly:landscape");
+  assert.equal(
+    await page.locator(".community-tabs--period").isVisible(),
+    true,
+  );
+  await page.locator('[data-community-mode="latest"]').click();
+  await page.waitForFunction(() =>
+    document.querySelector(".community-live-message"),
+  );
+  assert.equal(
+    await page.locator(".community-ranking-controls").isHidden(),
+    true,
+  );
+  await page.locator('[data-community-mode="ranking"]').click();
+  await cards(4);
   assert.equal(asked.at(-1), "weekly:landscape");
 
   // The portrait side: its own works and places, and the choice is kept.
