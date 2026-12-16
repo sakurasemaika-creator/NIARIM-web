@@ -310,9 +310,15 @@
           ? inquiry.senderAuth
           : null;
       const result = (value) =>
-        ["pass", "fail", "softfail", "neutral", "none", "temperror", "permerror"].includes(
-          value,
-        )
+        [
+          "pass",
+          "fail",
+          "softfail",
+          "neutral",
+          "none",
+          "temperror",
+          "permerror",
+        ].includes(value)
           ? value
           : "unknown";
       const detail = auth
