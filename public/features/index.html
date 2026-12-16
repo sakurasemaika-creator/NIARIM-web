@@ -1335,108 +1335,74 @@
               </figure>
             </li>
           </ul>
-          <h3 class="tp-subhead" data-i18n="top.unique.colorAdjustValue.title">
-            色調調整：バリュー
+          <h3 class="tp-subhead" data-i18n="top.unique.valueFilter.title">
+            バリューフィルター：輝度をそろえる
           </h3>
-          <p class="tp-subnote" data-i18n="top.unique.colorAdjustValue.body">
-            バリューは、白黒にしたときの明るさ（輝度）を調整します（-100〜+100、0で変化なし）。鮮やかな色も白へ寄せながら輝度を上げるので、頭打ちにならずに明るくなります。明度を上げると黒い線まで灰色に浮きますが、バリューでは黒は黒のまま、線画の黒を保って色だけを明るくできます。逆に暗くするときも、影の階調を潰さずに全体を落とせます。下は同じ絵に明度+40とバリュー+40、明度-40とバリュー-40をかけた比較です。明度-40では山の影が黒に沈んで階調が潰れますが、バリュー-40では影の階調が残ったまま全体が暗くなります。
+          <p class="tp-subnote" data-i18n="top.unique.valueFilter.body">
+            バリューフィルターは、大陸塗りのように色相と色味をできるだけ保ちながら、絵全体の輝度（白黒にしたときの明るさ）を、指定した基準色の明るさにそろえます。適用量を下げるほど元の輝度が残ります。下の元の絵は、空・太陽・山・海・草原の輝度がばらばらです。フィルターをかけると色は残ったまま輝度だけがそろうので、白黒化すると一様な灰色になります。
           </p>
           <ul class="tp-filter-grid tp-value-grid">
             <li>
               <figure>
                 <img
-                  src="/assets/images/engine/filter-value-original-v2.webp"
+                  src="/assets/images/engine/filter-value-align-original-v3.webp"
                   width="400"
                   height="400"
                   alt=""
-                  data-i18n-attr="alt:top.unique.colorAdjustValue.original"
+                  data-i18n-attr="alt:top.unique.valueFilter.original"
                   loading="lazy"
                   decoding="async"
                 />
-                <figcaption data-i18n="top.unique.colorAdjustValue.original">
-                  元の絵
+                <figcaption data-i18n="top.unique.valueFilter.original">
+                  元の絵（輝度ばらばら）
                 </figcaption>
               </figure>
             </li>
             <li>
               <figure>
                 <img
-                  src="/assets/images/engine/filter-value-brightness-plus40-v2.webp"
+                  src="/assets/images/engine/filter-value-align-after-v3.webp"
                   width="400"
                   height="400"
                   alt=""
-                  data-i18n-attr="alt:top.unique.colorAdjustValue.brightness"
+                  data-i18n-attr="alt:top.unique.valueFilter.after"
                   loading="lazy"
                   decoding="async"
                 />
-                <figcaption data-i18n="top.unique.colorAdjustValue.brightness">
-                  明度 +40
+                <figcaption data-i18n="top.unique.valueFilter.after">
+                  バリューフィルター適用後
                 </figcaption>
               </figure>
             </li>
             <li>
               <figure>
                 <img
-                  src="/assets/images/engine/filter-value-plus40-v2.webp"
+                  src="/assets/images/engine/filter-value-align-original-gray-v3.webp"
                   width="400"
                   height="400"
                   alt=""
-                  data-i18n-attr="alt:top.unique.colorAdjustValue.value"
+                  data-i18n-attr="alt:top.unique.valueFilter.originalGray"
                   loading="lazy"
                   decoding="async"
                 />
-                <figcaption data-i18n="top.unique.colorAdjustValue.value">
-                  バリュー +40
+                <figcaption data-i18n="top.unique.valueFilter.originalGray">
+                  元の絵を白黒化
                 </figcaption>
               </figure>
             </li>
             <li>
               <figure>
                 <img
-                  src="/assets/images/engine/filter-value-original-v2.webp"
+                  src="/assets/images/engine/filter-value-align-after-gray-v3.webp"
                   width="400"
                   height="400"
                   alt=""
-                  data-i18n-attr="alt:top.unique.colorAdjustValue.original"
+                  data-i18n-attr="alt:top.unique.valueFilter.afterGray"
                   loading="lazy"
                   decoding="async"
                 />
-                <figcaption data-i18n="top.unique.colorAdjustValue.original">
-                  元の絵
-                </figcaption>
-              </figure>
-            </li>
-            <li>
-              <figure>
-                <img
-                  src="/assets/images/engine/filter-value-brightness-minus40-v2.webp"
-                  width="400"
-                  height="400"
-                  alt=""
-                  data-i18n-attr="alt:top.unique.colorAdjustValue.brightnessMinus"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <figcaption
-                  data-i18n="top.unique.colorAdjustValue.brightnessMinus"
-                >
-                  明度 -40
-                </figcaption>
-              </figure>
-            </li>
-            <li>
-              <figure>
-                <img
-                  src="/assets/images/engine/filter-value-minus40-v2.webp"
-                  width="400"
-                  height="400"
-                  alt=""
-                  data-i18n-attr="alt:top.unique.colorAdjustValue.valueMinus"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <figcaption data-i18n="top.unique.colorAdjustValue.valueMinus">
-                  バリュー -40
+                <figcaption data-i18n="top.unique.valueFilter.afterGray">
+                  適用後を白黒化（そろう）
                 </figcaption>
               </figure>
             </li>
@@ -1453,7 +1419,7 @@
               class="tp-effect-color-adjustment"
               data-i18n="top.unique.effectFilters.colorAdjustmentBody"
             >
-              演出フィルターには「色調調整」（彩度・明度・コントラスト・バリュー）、「トーンカーブ」、「レベル補正」もあります。画面全体の色や明暗を、フレーム範囲を指定して調整できます。バリューは白黒にしたときの明るさ（輝度）を調整するもので、黒は黒のまま明るくしたり暗くしたりできます。
+              演出フィルターには「色調調整」（彩度・明度・コントラスト・輝度）、「トーンカーブ」、「レベル補正」もあります。画面全体の色や明暗を、フレーム範囲を指定して調整できます。輝度は白黒にしたときの明るさを調整するもので、黒は黒のまま明るくしたり暗くしたりできます。
             </p>
             <p
               class="tp-effect-custom-scatter"

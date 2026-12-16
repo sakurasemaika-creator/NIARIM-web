@@ -1647,37 +1647,37 @@
   var labels = {
     ja: {
       "top.unique.effectFilters.body": "下の動画は、風景の絵に演出フィルターをかけた例です。再生ボタンを押すと、雨や雪、花びらなどの動きを確認できます。動画は自動では再生されません。",
-      "top.unique.effectFilters.colorAdjustmentBody": "演出フィルターには「色調調整」（彩度・明度・コントラスト・バリュー）、「トーンカーブ」、「レベル補正」もあります。画面全体の色や明暗を、フレーム範囲を指定して調整できます。バリューは白黒にしたときの明るさ（輝度）を調整するもので、黒は黒のまま明るくしたり暗くしたりできます。",
+      "top.unique.effectFilters.colorAdjustmentBody": "演出フィルターには「色調調整」（彩度・明度・コントラスト・輝度）、「トーンカーブ」、「レベル補正」もあります。画面全体の色や明暗を、フレーム範囲を指定して調整できます。輝度は白黒にしたときの明るさを調整するもので、黒は黒のまま明るくしたり暗くしたりできます。",
       "top.unique.effectFilters.customScatterBody": "「カスタム散らし」では、好きな画像を選んで、雪や花びらのように画面へ散らせます。密度・速さ・向き・大きさ・回転・明滅・ゆらぎ・重力・風・色の変化などを細かく決められ、各項目はオン・オフしても値が残ります。移動をオフにすれば、その場でゆらぎや明滅だけもできます。名前を付けて保存すると演出フィルターの一覧に並び、共有カードで渡すこともできます。"
     },
     en: {
       "top.unique.effectFilters.body": "The videos below show effect filters applied to a landscape picture. Press play to see movements such as rain, snow and falling petals. Videos do not play automatically.",
-      "top.unique.effectFilters.colorAdjustmentBody": "Effect filters also include Color adjustment (saturation, brightness, contrast and value), Tone curve, and Levels. They adjust the overall colour and tonal range of the composited frames within the selected frame range. Value adjusts how bright the picture is in black and white (its luminance), so you can brighten or darken it while black stays black.",
+      "top.unique.effectFilters.colorAdjustmentBody": "Effect filters also include Color adjustment (saturation, brightness, contrast and luminance), Tone curve, and Levels. They adjust the overall colour and tonal range of the composited frames within the selected frame range. Luminance adjusts how bright the picture is in black and white (its luminance), so you can brighten or darken it while black stays black.",
       "top.unique.effectFilters.customScatterBody": "With Custom scatter, pick any image and scatter it across the screen like snow or petals. Fine-tune density, speed, direction, size, rotation, flicker, sway, gravity, wind and colour change; each setting can be switched on or off without losing its value. Turn movement off to keep only the sway and flicker in place. Save it with a name to add it to the effect filter list, or pass it on with a share card."
     },
     "zh-Hans": {
       "top.unique.effectFilters.body": "下方视频是将演出滤镜应用于风景图画的示例。按播放按钮可以查看雨、雪、花瓣等动态效果。视频不会自动播放。",
-      "top.unique.effectFilters.colorAdjustmentBody": "演出滤镜还包括色调调整（饱和度、亮度、对比度、明度值）、曲线和色阶，可在指定帧范围内调整合成画面的整体色彩和明暗。明度值调整的是画面转为黑白时的明亮程度（辉度），调亮或调暗时黑色仍保持黑色。",
+      "top.unique.effectFilters.colorAdjustmentBody": "演出滤镜还包括色调调整（饱和度、亮度、对比度、辉度）、曲线和色阶，可在指定帧范围内调整合成画面的整体色彩和明暗。辉度调整的是画面转为黑白时的明亮程度，调亮或调暗时黑色仍保持黑色。",
       "top.unique.effectFilters.customScatterBody": "使用“自定义散布”，可以选择任意图片，像雪花或花瓣一样散布到画面中。可以细致调整密度、速度、方向、大小、旋转、闪烁、摇摆、重力、风和颜色变化；每一项都可以开关，关闭后数值也会保留。关闭移动后，可以只让它在原地摇摆和闪烁。命名保存后会出现在演出滤镜列表中，也可以通过分享卡传递给别人。"
     },
     "zh-Hant": {
       "top.unique.effectFilters.body": "下方影片是將演出濾鏡套用到風景圖畫的範例。按播放按鈕可以查看雨、雪、花瓣等動態效果。影片不會自動播放。",
-      "top.unique.effectFilters.colorAdjustmentBody": "演出濾鏡也包含色調調整（飽和度、亮度、對比、明度值）、曲線和色階，可在指定影格範圍內調整合成畫面的整體色彩與明暗。明度值調整的是畫面轉為黑白時的明亮程度（輝度），調亮或調暗時黑色仍保持黑色。",
+      "top.unique.effectFilters.colorAdjustmentBody": "演出濾鏡也包含色調調整（飽和度、亮度、對比、輝度）、曲線和色階，可在指定影格範圍內調整合成畫面的整體色彩與明暗。輝度調整的是畫面轉為黑白時的明亮程度，調亮或調暗時黑色仍保持黑色。",
       "top.unique.effectFilters.customScatterBody": "使用「自訂散布」，可以選擇任意圖片，像雪花或花瓣一樣散布到畫面中。可以細緻調整密度、速度、方向、大小、旋轉、閃爍、搖擺、重力、風和顏色變化；每一項都可以開關，關閉後數值也會保留。關閉移動後，可以只讓它在原地搖擺和閃爍。命名儲存後會出現在演出濾鏡清單中，也可以透過分享卡傳給別人。"
     },
     ko: {
       "top.unique.effectFilters.body": "아래 영상은 풍경 그림에 연출 필터를 적용한 예시입니다. 재생 버튼을 누르면 비와 눈, 꽃잎 등의 움직임을 확인할 수 있습니다. 영상은 자동으로 재생되지 않습니다.",
-      "top.unique.effectFilters.colorAdjustmentBody": "연출 필터에는 채도·밝기·대비·밸류를 조정하는 색조 조정, 톤 커브, 레벨도 있습니다. 지정한 프레임 범위의 합성 화면 전체 색상과 명암을 조절합니다. 밸류는 흑백으로 바꿨을 때의 밝기(휘도)를 조정하므로, 검정은 검정 그대로 밝게 하거나 어둡게 할 수 있습니다.",
+      "top.unique.effectFilters.colorAdjustmentBody": "연출 필터에는 채도·밝기·대비·휘도를 조정하는 색조 조정, 톤 커브, 레벨도 있습니다. 지정한 프레임 범위의 합성 화면 전체 색상과 명암을 조절합니다. 휘도는 흑백으로 바꿨을 때의 밝기를 조정하므로, 검정은 검정 그대로 밝게 하거나 어둡게 할 수 있습니다.",
       "top.unique.effectFilters.customScatterBody": "'커스텀 흩뿌리기'에서는 원하는 이미지를 골라 눈이나 꽃잎처럼 화면에 흩뿌릴 수 있습니다. 밀도·속도·방향·크기·회전·깜빡임·흔들림·중력·바람·색 변화 등을 세밀하게 정할 수 있고, 각 항목은 켜고 꺼도 값이 남습니다. 이동을 끄면 그 자리에서 흔들림과 깜빡임만 줄 수도 있습니다. 이름을 붙여 저장하면 연출 필터 목록에 나타나고, 공유 카드로 건넬 수도 있습니다."
     },
     fr: {
       "top.unique.effectFilters.body": "Les vidéos ci-dessous montrent des filtres d’effet appliqués à un paysage. Appuyez sur lecture pour voir des mouvements comme la pluie, la neige et les pétales qui tombent. Les vidéos ne se lancent pas automatiquement.",
-      "top.unique.effectFilters.colorAdjustmentBody": "Les filtres d’effet comprennent aussi le réglage des couleurs (saturation, luminosité, contraste et valeur), la courbe des tonalités et les niveaux. Ils ajustent les couleurs et les tons de l’image composée sur la plage d’images choisie. La valeur ajuste la clarté de l’image en noir et blanc (sa luminance) : on peut éclaircir ou assombrir l’image pendant que le noir reste noir.",
+      "top.unique.effectFilters.colorAdjustmentBody": "Les filtres d’effet comprennent aussi le réglage des couleurs (saturation, luminosité, contraste et luminance), la courbe des tonalités et les niveaux. Ils ajustent les couleurs et les tons de l’image composée sur la plage d’images choisie. La luminance ajuste la clarté de l’image en noir et blanc (sa luminance) : on peut éclaircir ou assombrir l’image pendant que le noir reste noir.",
       "top.unique.effectFilters.customScatterBody": "Avec la dispersion personnalisée, choisissez n’importe quelle image et dispersez-la à l’écran comme de la neige ou des pétales. Réglez finement la densité, la vitesse, la direction, la taille, la rotation, le scintillement, le balancement, la gravité, le vent et le changement de couleur ; chaque réglage peut être activé ou désactivé sans perdre sa valeur. Désactivez le déplacement pour ne garder que le balancement et le scintillement sur place. Enregistrez-la avec un nom pour l’ajouter à la liste des filtres d’effet, ou transmettez-la avec une carte de partage."
     },
     es: {
       "top.unique.effectFilters.body": "Los vídeos siguientes muestran filtros de efecto aplicados a un paisaje. Pulsa reproducir para ver movimientos como la lluvia, la nieve y los pétalos que caen. Los vídeos no se reproducen automáticamente.",
-      "top.unique.effectFilters.colorAdjustmentBody": "Los filtros de efecto también incluyen Ajuste de color (saturación, brillo, contraste y valor), Curva de tonos y Niveles. Ajustan el color y la gama tonal de la imagen compuesta dentro del intervalo de fotogramas elegido. El valor ajusta la claridad de la imagen en blanco y negro (su luminancia), así que puedes aclararla u oscurecerla manteniendo el negro negro.",
+      "top.unique.effectFilters.colorAdjustmentBody": "Los filtros de efecto también incluyen Ajuste de color (saturación, brillo, contraste y luminancia), Curva de tonos y Niveles. Ajustan el color y la gama tonal de la imagen compuesta dentro del intervalo de fotogramas elegido. La luminancia ajusta la claridad de la imagen en blanco y negro (su luminancia), así que puedes aclararla u oscurecerla manteniendo el negro negro.",
       "top.unique.effectFilters.customScatterBody": "Con la dispersión personalizada, elige cualquier imagen y espárcela por la pantalla como nieve o pétalos. Ajusta con detalle la densidad, la velocidad, la dirección, el tamaño, la rotación, el parpadeo, el balanceo, la gravedad, el viento y el cambio de color; cada ajuste se puede activar o desactivar sin perder su valor. Desactiva el movimiento para dejar solo el balanceo y el parpadeo en el sitio. Guárdala con un nombre para añadirla a la lista de filtros de efecto, o pásala con una tarjeta para compartir."
     }
   };
@@ -1761,67 +1761,60 @@
   var dict = window.NIARIM_I18N_DICT || (window.NIARIM_I18N_DICT = {});
   var labels = {
     ja: {
-      "top.unique.colorAdjustValue.title": "色調調整：バリュー",
-      "top.unique.colorAdjustValue.body": "バリューは、白黒にしたときの明るさ（輝度）を調整します（-100〜+100、0で変化なし）。鮮やかな色も白へ寄せながら輝度を上げるので、頭打ちにならずに明るくなります。明度を上げると黒い線まで灰色に浮きますが、バリューでは黒は黒のまま、線画の黒を保って色だけを明るくできます。逆に暗くするときも、影の階調を潰さずに全体を落とせます。下は同じ絵に明度+40とバリュー+40、明度-40とバリュー-40をかけた比較です。明度-40では山の影が黒に沈んで階調が潰れますが、バリュー-40では影の階調が残ったまま全体が暗くなります。",
-      "top.unique.colorAdjustValue.original": "元の絵",
-      "top.unique.colorAdjustValue.brightness": "明度 +40",
-      "top.unique.colorAdjustValue.value": "バリュー +40",
-      "top.unique.colorAdjustValue.brightnessMinus": "明度 -40",
-      "top.unique.colorAdjustValue.valueMinus": "バリュー -40"
+      "top.unique.valueFilter.title": "バリューフィルター：輝度をそろえる",
+      "top.unique.valueFilter.body": "バリューフィルターは、大陸塗りのように色相と色味をできるだけ保ちながら、絵全体の輝度（白黒にしたときの明るさ）を、指定した基準色の明るさにそろえます。適用量を下げるほど元の輝度が残ります。下の元の絵は、空・太陽・山・海・草原の輝度がばらばらです。フィルターをかけると色は残ったまま輝度だけがそろうので、白黒化すると一様な灰色になります。",
+      "top.unique.valueFilter.original": "元の絵（輝度ばらばら）",
+      "top.unique.valueFilter.after": "バリューフィルター適用後",
+      "top.unique.valueFilter.originalGray": "元の絵を白黒化",
+      "top.unique.valueFilter.afterGray": "適用後を白黒化（そろう）",
     },
     en: {
-      "top.unique.colorAdjustValue.title": "Color adjustment: Value",
-      "top.unique.colorAdjustValue.body": "Value adjusts how bright the picture is in black and white — its luminance (from -100 to +100; 0 means no change). Even vivid colours keep getting brighter, moving toward white as their luminance rises, instead of stopping at their strongest channel. Raising brightness lifts even black lines to grey, but with value, black stays black, so you can brighten the colours while keeping your line art solid black. Darkening works the same way: the whole picture comes down without crushing the shading. Below, the same picture is shown with brightness +40 and value +40, and with brightness -40 and value -40. With brightness -40 the shading on the mountains sinks into black and its gradation is crushed, while value -40 darkens the whole picture and keeps the gradation in the shading.",
-      "top.unique.colorAdjustValue.original": "Original",
-      "top.unique.colorAdjustValue.brightness": "Brightness +40",
-      "top.unique.colorAdjustValue.value": "Value +40",
-      "top.unique.colorAdjustValue.brightnessMinus": "Brightness -40",
-      "top.unique.colorAdjustValue.valueMinus": "Value -40"
+      "top.unique.valueFilter.title": "Value Filter: aligning luminance",
+      "top.unique.valueFilter.body": "The Value Filter aligns the luminance of the whole picture — how bright it is in black and white — to a target colour you choose, keeping hue and colour as far as possible, in the manner of continental-style painting. Lowering the amount keeps more of the original luminance. In the original below, the sky, sun, mountains, sea and meadow all have very different luminance. After the filter the colours remain but the luminance is aligned, so in black and white the picture becomes one even grey.",
+      "top.unique.valueFilter.original": "Original (luminance scattered)",
+      "top.unique.valueFilter.after": "After the Value Filter",
+      "top.unique.valueFilter.originalGray": "Original in black and white",
+      "top.unique.valueFilter.afterGray": "After, in black and white (aligned)",
     },
     "zh-Hans": {
-      "top.unique.colorAdjustValue.title": "色调调整：明度值",
-      "top.unique.colorAdjustValue.body": "明度值调整的是画面转为黑白时的明亮程度（辉度）（-100～+100，0为无变化）。鲜艳的颜色也会一边向白色靠近一边提高辉度，不会停在某个颜色通道的上限。提高亮度会连黑色线条一起变成灰色，但使用明度值时黑色仍保持黑色，可以在保留线稿纯黑的同时只调亮颜色。调暗时也一样，不会压扁阴影的层次就能让整体变暗。下方是同一幅画分别应用亮度+40与明度值+40、亮度-40与明度值-40的比较。亮度-40会让山体的阴影沉入黑色、层次被压扁；明度值-40则在保留阴影层次的同时让整体变暗。",
-      "top.unique.colorAdjustValue.original": "原图",
-      "top.unique.colorAdjustValue.brightness": "亮度 +40",
-      "top.unique.colorAdjustValue.value": "明度值 +40",
-      "top.unique.colorAdjustValue.brightnessMinus": "亮度 -40",
-      "top.unique.colorAdjustValue.valueMinus": "明度值 -40"
+      "top.unique.valueFilter.title": "明度统一：统一辉度",
+      "top.unique.valueFilter.body": "明度统一滤镜会像大陆涂法那样，尽可能保留色相和色彩，把整幅画的辉度（转为黑白时的明亮程度）统一到所选基准色的明亮程度。降低应用量会保留更多原来的辉度。下方原图中，天空、太阳、山、海和草原的辉度各不相同。应用滤镜后颜色保留、只有辉度被统一，所以转为黑白时会变成均匀的灰色。",
+      "top.unique.valueFilter.original": "原图（辉度各不相同）",
+      "top.unique.valueFilter.after": "应用明度统一后",
+      "top.unique.valueFilter.originalGray": "原图转为黑白",
+      "top.unique.valueFilter.afterGray": "应用后转为黑白（已统一）",
     },
     "zh-Hant": {
-      "top.unique.colorAdjustValue.title": "色調調整：明度值",
-      "top.unique.colorAdjustValue.body": "明度值調整的是畫面轉為黑白時的明亮程度（輝度）（-100～+100，0為無變化）。鮮豔的顏色也會一邊向白色靠近一邊提高輝度，不會停在某個顏色通道的上限。提高亮度會連黑色線條一起變成灰色，但使用明度值時黑色仍保持黑色，可以在保留線稿純黑的同時只調亮顏色。調暗時也一樣，不會壓扁陰影的層次就能讓整體變暗。下方是同一幅畫分別套用亮度+40與明度值+40、亮度-40與明度值-40的比較。亮度-40會讓山體的陰影沉入黑色、層次被壓扁；明度值-40則在保留陰影層次的同時讓整體變暗。",
-      "top.unique.colorAdjustValue.original": "原圖",
-      "top.unique.colorAdjustValue.brightness": "亮度 +40",
-      "top.unique.colorAdjustValue.value": "明度值 +40",
-      "top.unique.colorAdjustValue.brightnessMinus": "亮度 -40",
-      "top.unique.colorAdjustValue.valueMinus": "明度值 -40"
+      "top.unique.valueFilter.title": "明度統一：統一輝度",
+      "top.unique.valueFilter.body": "明度統一濾鏡會像大陸塗法那樣，盡可能保留色相與色彩，把整幅畫的輝度（轉為黑白時的明亮程度）統一到所選基準色的明亮程度。降低套用量會保留更多原來的輝度。下方原圖中，天空、太陽、山、海和草原的輝度各不相同。套用濾鏡後顏色保留、只有輝度被統一，所以轉為黑白時會變成均勻的灰色。",
+      "top.unique.valueFilter.original": "原圖（輝度各不相同）",
+      "top.unique.valueFilter.after": "套用明度統一後",
+      "top.unique.valueFilter.originalGray": "原圖轉為黑白",
+      "top.unique.valueFilter.afterGray": "套用後轉為黑白（已統一）",
     },
     ko: {
-      "top.unique.colorAdjustValue.title": "색조 조정: 밸류",
-      "top.unique.colorAdjustValue.body": "밸류는 흑백으로 바꿨을 때의 밝기(휘도)를 조정합니다(-100~+100, 0이면 변화 없음). 선명한 색도 흰색 쪽으로 가까워지면서 휘도가 올라가, 한 채널의 상한에서 멈추지 않고 밝아집니다. 밝기를 올리면 검은 선도 회색으로 뜨지만, 밸류에서는 검정이 검정 그대로 남아 선화의 검정을 지키면서 색만 밝게 할 수 있습니다. 어둡게 할 때도 그림자의 단계가 뭉개지지 않고 전체를 내릴 수 있습니다. 아래는 같은 그림에 밝기 +40과 밸류 +40, 밝기 -40과 밸류 -40을 적용한 비교입니다. 밝기 -40에서는 산의 그림자가 검정에 잠겨 단계가 뭉개지지만, 밸류 -40에서는 그림자의 단계가 남은 채 전체가 어두워집니다.",
-      "top.unique.colorAdjustValue.original": "원본",
-      "top.unique.colorAdjustValue.brightness": "밝기 +40",
-      "top.unique.colorAdjustValue.value": "밸류 +40",
-      "top.unique.colorAdjustValue.brightnessMinus": "밝기 -40",
-      "top.unique.colorAdjustValue.valueMinus": "밸류 -40"
+      "top.unique.valueFilter.title": "밸류 필터: 휘도 맞추기",
+      "top.unique.valueFilter.body": "밸류 필터는 대륙 채색처럼 색상과 색감을 가능한 한 유지하면서 그림 전체의 휘도(흑백으로 바꿨을 때의 밝기)를 선택한 기준 색상의 밝기에 맞춥니다. 적용량을 낮출수록 원래 휘도가 더 남습니다. 아래 원본은 하늘·태양·산·바다·초원의 휘도가 제각각입니다. 필터를 적용하면 색은 남은 채 휘도만 맞춰지므로, 흑백으로 바꾸면 균일한 회색이 됩니다.",
+      "top.unique.valueFilter.original": "원본(휘도 제각각)",
+      "top.unique.valueFilter.after": "밸류 필터 적용 후",
+      "top.unique.valueFilter.originalGray": "원본을 흑백으로",
+      "top.unique.valueFilter.afterGray": "적용 후를 흑백으로(맞춰짐)",
     },
     fr: {
-      "top.unique.colorAdjustValue.title": "Réglage des couleurs : valeur",
-      "top.unique.colorAdjustValue.body": "La valeur ajuste la clarté de l’image en noir et blanc, sa luminance (de -100 à +100 ; 0 ne change rien). Même les couleurs vives continuent de s’éclaircir en se rapprochant du blanc, sans buter sur leur canal le plus fort. Augmenter la luminosité fait virer même les traits noirs au gris, mais avec la valeur, le noir reste noir : on éclaircit les couleurs en gardant un encrage bien noir. Dans l’autre sens, on assombrit l’ensemble sans écraser les nuances des ombres. Ci-dessous, la même image avec luminosité +40 et valeur +40, puis avec luminosité -40 et valeur -40. Avec luminosité -40, les ombres des montagnes sombrent dans le noir et leurs nuances sont écrasées, tandis que valeur -40 assombrit l’ensemble en gardant les nuances des ombres.",
-      "top.unique.colorAdjustValue.original": "Original",
-      "top.unique.colorAdjustValue.brightness": "Luminosité +40",
-      "top.unique.colorAdjustValue.value": "Valeur +40",
-      "top.unique.colorAdjustValue.brightnessMinus": "Luminosité -40",
-      "top.unique.colorAdjustValue.valueMinus": "Valeur -40"
+      "top.unique.valueFilter.title": "Filtre de valeur : aligner la luminance",
+      "top.unique.valueFilter.body": "Le filtre de valeur aligne la luminance de toute l’image — sa clarté en noir et blanc — sur une couleur cible choisie, en préservant autant que possible la teinte et la couleur, à la manière de la peinture continentale. Réduire la quantité conserve davantage la luminance d’origine. Dans l’original ci-dessous, le ciel, le soleil, les montagnes, la mer et la prairie ont des luminances très différentes. Après le filtre, les couleurs restent mais la luminance est alignée : en noir et blanc, l’image devient un gris uniforme.",
+      "top.unique.valueFilter.original": "Original (luminances éparses)",
+      "top.unique.valueFilter.after": "Après le filtre de valeur",
+      "top.unique.valueFilter.originalGray": "Original en noir et blanc",
+      "top.unique.valueFilter.afterGray": "Après, en noir et blanc (aligné)",
     },
     es: {
-      "top.unique.colorAdjustValue.title": "Ajuste de color: valor",
-      "top.unique.colorAdjustValue.body": "El valor ajusta la claridad de la imagen en blanco y negro, su luminancia (de -100 a +100; 0 no cambia nada). Incluso los colores vivos siguen aclarándose acercándose al blanco, sin quedarse detenidos en su canal más fuerte. Subir el brillo aclara hasta las líneas negras hasta volverlas grises, pero con el valor el negro sigue siendo negro: puedes aclarar los colores manteniendo el trazo bien negro. Al oscurecer ocurre lo mismo: bajas toda la imagen sin aplastar los matices de las sombras. Abajo, la misma imagen con brillo +40 y valor +40, y con brillo -40 y valor -40. Con brillo -40, las sombras de las montañas se hunden en el negro y sus matices se aplastan, mientras que valor -40 oscurece toda la imagen conservando los matices de las sombras.",
-      "top.unique.colorAdjustValue.original": "Original",
-      "top.unique.colorAdjustValue.brightness": "Brillo +40",
-      "top.unique.colorAdjustValue.value": "Valor +40",
-      "top.unique.colorAdjustValue.brightnessMinus": "Brillo -40",
-      "top.unique.colorAdjustValue.valueMinus": "Valor -40"
+      "top.unique.valueFilter.title": "Filtro de valor: igualar la luminancia",
+      "top.unique.valueFilter.body": "El filtro de valor iguala la luminancia de toda la imagen —su claridad en blanco y negro— a un color de referencia elegido, conservando el tono y el color en la medida posible, al estilo de la pintura continental. Al bajar la cantidad se conserva más la luminancia original. En el original de abajo, el cielo, el sol, las montañas, el mar y la pradera tienen luminancias muy distintas. Tras el filtro los colores se mantienen pero la luminancia queda igualada, así que en blanco y negro la imagen se vuelve un gris uniforme.",
+      "top.unique.valueFilter.original": "Original (luminancia dispar)",
+      "top.unique.valueFilter.after": "Tras el filtro de valor",
+      "top.unique.valueFilter.originalGray": "Original en blanco y negro",
+      "top.unique.valueFilter.afterGray": "Después, en blanco y negro (igualado)",
     }
   };
   for (var entry of Object.entries(labels)) {

@@ -2445,11 +2445,11 @@ body:has(.capture-viewer[open]) {
 #main :is(.tp-tone-grid, .tp-dots-grid) {
   --tp-cols: 3;
 }
-/* The value comparison is three states of one picture (original,
-   brightness, value): like the monitor values it stays in one row on
-   phones too, so the black can be compared across the three at a glance. */
+/* The value-filter comparison is two rows of one picture (original and
+   after, then both in black and white): two columns keep each pair
+   side by side so the aligned luminance can be compared at a glance. */
 #main .tp-filter-grid.tp-value-grid {
-  --tp-cols: 3;
+  --tp-cols: 2;
 }
 /* The dithering samples are landscape (4:3): like the colour-mixing ones,
    a tile and a half wide, so they take the next whole enlargement. */

@@ -168,11 +168,12 @@ test("all seven languages describe the app-rendered effect samples", () => {
     "top.unique.effectFilters.body",
     "top.unique.effectFilters.fade",
     "top.unique.effectFilters.colorAdjustmentBody",
-    "top.unique.colorAdjustValue.title",
-    "top.unique.colorAdjustValue.body",
-    "top.unique.colorAdjustValue.original",
-    "top.unique.colorAdjustValue.brightness",
-    "top.unique.colorAdjustValue.value",
+    "top.unique.valueFilter.title",
+    "top.unique.valueFilter.body",
+    "top.unique.valueFilter.original",
+    "top.unique.valueFilter.after",
+    "top.unique.valueFilter.originalGray",
+    "top.unique.valueFilter.afterGray",
     "top.unique.effectFilters.fog",
     "top.unique.effectFilters.noiseStaticSnow",
     "top.unique.effectFilters.noiseOldFilm",
@@ -191,13 +192,12 @@ test("all seven languages describe the app-rendered effect samples", () => {
   }
 });
 
-test("value sample compares original, brightness and value brightening and darkening", () => {
+test("value filter sample shows scattered luminance aligned after", () => {
   for (const name of [
-    "filter-value-original-v2",
-    "filter-value-brightness-plus40-v2",
-    "filter-value-plus40-v2",
-    "filter-value-brightness-minus40-v2",
-    "filter-value-minus40-v2",
+    "filter-value-align-original-v3",
+    "filter-value-align-after-v3",
+    "filter-value-align-original-gray-v3",
+    "filter-value-align-after-gray-v3",
   ]) {
     assert.match(
       html,
@@ -206,18 +206,17 @@ test("value sample compares original, brightness and value brightening and darke
   }
   assert.match(html, /class="tp-filter-grid tp-value-grid"/);
   for (const key of [
-    "top.unique.colorAdjustValue.title",
-    "top.unique.colorAdjustValue.body",
-    "top.unique.colorAdjustValue.original",
-    "top.unique.colorAdjustValue.brightness",
-    "top.unique.colorAdjustValue.value",
-    "top.unique.colorAdjustValue.brightnessMinus",
-    "top.unique.colorAdjustValue.valueMinus",
+    "top.unique.valueFilter.title",
+    "top.unique.valueFilter.body",
+    "top.unique.valueFilter.original",
+    "top.unique.valueFilter.after",
+    "top.unique.valueFilter.originalGray",
+    "top.unique.valueFilter.afterGray",
   ]) {
     assert.equal(
       (
         dictionary.match(
-          new RegExp(`"${key.replaceAll(".", "\.")}"\s*:`, "g"),
+          new RegExp(`"${key.replaceAll(".", "\\.")}"\\s*:`, "g"),
         ) || []
       ).length,
       7,
@@ -225,9 +224,9 @@ test("value sample compares original, brightness and value brightening and darke
     );
   }
   assert.match(css, /\.tp-filter-grid\.tp-value-grid/);
-  // The value block sits in the drawing-filter section, before the
+  // The value-filter block sits in the drawing-filter section, before the
   // effect-filter section, so it is not read as an effect-only feature.
-  const valueBlock = html.indexOf("top.unique.colorAdjustValue.title");
+  const valueBlock = html.indexOf("top.unique.valueFilter.title");
   const effectSection = html.indexOf('id="tool-effect-filters"');
   assert.ok(valueBlock >= 0 && effectSection > valueBlock);
 });
