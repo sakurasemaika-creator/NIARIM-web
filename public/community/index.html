@@ -184,7 +184,7 @@
                   NIARIMのブックマークランキング
                 </h2>
                 <p data-i18n="narrative.community.3.body">
-                  ランキングは、その期間に新しく付いたブックマークの数で順位が決まります。デイリーは日本時間の0時から24時、週間は月曜0時から日曜24時、月間は1日0時から月末24時、年間は1月1日0時から12月31日24時までです。期間中はブックマークが付くたびに順位が入れ替わり、期間が終わった時点の順位で確定します。ミッションの判定も、この確定した順位で行います。累計は全期間のブックマーク数の合計で、おすすめの数は累計のみです。YouTubeで限定公開の作品もランキングの対象です。
+                  ランキングは、その期間に新しく付いたブックマーク数またはおすすめ数で順位が決まります。デイリーは日本時間の0時から24時、週間は月曜0時から日曜24時、月間は1日0時から月末24時、年間は1月1日0時から12月31日24時までです。期間中はブックマークやおすすめが付くたびに順位が入れ替わり、期間が終わった時点の順位で確定します。ミッションの判定も、この確定した順位で行います。累計は全期間の合計です。ブックマーク数とおすすめ数のどちらも、デイリー・週間・月間・年間・累計で切り替えられます。YouTubeで限定公開の作品もランキングの対象です。
                 </p>
               </div>
             </div>
@@ -192,9 +192,8 @@
             <div class="plaza-feed">
               <!-- Hierarchy as in the app: New / Ranking first. Only the
                    ranking opens the metric switch (bookmark count /
-                   recommendation count) below it; the periods belong to
-                   the bookmark ranking alone, and the recommendation
-                   ranking is all-time only, which its note says. -->
+                   recommendation count) below it, and both metrics share
+                   the period switch under that. -->
               <div class="community-tabs reveal">
                 <button
                   type="button"
@@ -277,13 +276,6 @@
                     累計
                   </button>
                 </div>
-                <p
-                  class="community-ranking-cumulative"
-                  data-i18n="communityPage.ranking.cumulativeOnly"
-                  hidden
-                >
-                  おすすめ数は累計のみです。
-                </p>
               </div>
               <div
                 class="community-sides reveal"
@@ -313,7 +305,7 @@
                 class="community-ranking-note reveal"
                 data-i18n="communityPage.ranking.note"
               >
-                NIARIMアプリと同じデータを使い、日間・週間・月間・年間・累計のブックマークランキングと、累計おすすめランキングを表示します。YouTubeで限定公開の作品もランキングの対象です。
+                NIARIMアプリと同じデータを使い、ブックマーク数とおすすめ数のランキングを、日間・週間・月間・年間・累計で切り替えて表示します。YouTubeで限定公開の作品もランキングの対象です。
               </p>
 
               <div
@@ -490,7 +482,7 @@
                   ランキング
                 </h3>
                 <p data-i18n="communityPage.screens.ranking.body">
-                  ブックマークの多い作品を、デイリー・週間・月間・年間・累計のランキングで見られます。
+                  ブックマーク数とおすすめ数の多い作品を、デイリー・週間・月間・年間・累計のランキングで見られます。
                 </p>
               </div>
               <div class="plaza-screen-pair">

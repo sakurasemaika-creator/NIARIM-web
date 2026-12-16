@@ -12,6 +12,10 @@ const ALLOWED = new Map([
   ["latest", "/works/latest?limit=9"],
   ["overall", "/ranking/bookmarks?limit=9"],
   ["reposts", "/ranking/reposts?limit=9"],
+  ["reposts-daily", "/ranking/daily?metric=reposts&limit=9"],
+  ["reposts-weekly", "/ranking/weekly?metric=reposts&limit=9"],
+  ["reposts-monthly", "/ranking/monthly?metric=reposts&limit=9"],
+  ["reposts-yearly", "/ranking/yearly?metric=reposts&limit=9"],
   ["daily", "/ranking/daily?limit=9"],
   ["weekly", "/ranking/weekly?limit=9"],
   ["monthly", "/ranking/monthly?limit=9"],
@@ -54,6 +58,11 @@ function publicWork(value) {
       Number.isSafeInteger(value.periodBookmarkCount) &&
       value.periodBookmarkCount >= 0
         ? value.periodBookmarkCount
+        : null,
+    periodRepostCount:
+      Number.isSafeInteger(value.periodRepostCount) &&
+      value.periodRepostCount >= 0
+        ? value.periodRepostCount
         : null,
     isShort: value.isShort === true,
     rankingPlace:
@@ -183,9 +192,11 @@ export async function handleCommunityFeed(request, env, fetchPublic = fetch) {
         metric:
           payload.metric === "reposts"
             ? "reposts"
-            : payload.metric === "periodBookmarks"
-              ? "periodBookmarks"
-              : "bookmarks",
+            : payload.metric === "periodReposts"
+              ? "periodReposts"
+              : payload.metric === "periodBookmarks"
+                ? "periodBookmarks"
+                : "bookmarks",
         windowId:
           typeof payload.windowId === "string" &&
           /^[0-9W]{4,9}$/.test(payload.windowId)

@@ -18,16 +18,13 @@
     ".community-ranking-controls",
   );
   const periodRow = document.querySelector(".community-tabs--period");
-  const cumulativeNote = document.querySelector(
-    ".community-ranking-cumulative",
-  );
   const sideButtons = [...document.querySelectorAll("[data-community-side]")];
   const gallery = document.querySelector("[data-community-gallery]");
   if (!gallery || !modeButtons.length) return;
   // The app's hierarchy: New / Ranking, then (ranking only) the metric —
-  // bookmark count with its periods, or recommendation count, which is
-  // all-time only. The API view is derived from the three choices, so the
-  // existing views (latest, the bookmark periods, reposts) are unchanged.
+  // bookmark count or recommendation count, each with the same periods
+  // (daily / weekly / monthly / yearly / all-time). The API view is derived
+  // from the three choices.
   let mode = "latest";
   let metric = "bookmarks";
   let period = "daily";
@@ -60,6 +57,7 @@
       unavailable:
         "現在、この期間のランキングを取得できません。時間をおいてもう一度お試しください。",
       periodCount: "期間内ブックマーク",
+      periodCountReposts: "期間内おすすめ",
       error:
         "作品データを取得できませんでした。時間をおいて再度ご確認ください。",
       hidden: "この作品は非公開になりました。",
@@ -76,6 +74,7 @@
       unavailable:
         "We could not load the ranking for this period. Please try again later.",
       periodCount: "Bookmarks this period",
+      periodCountReposts: "Recommendations this period",
       error: "Couldn’t load published works. Please try again later.",
       hidden: "This work is no longer public.",
       count: "Bookmarks",
@@ -87,6 +86,7 @@
     "zh-Hans": {
       hidden: "该作品已设为私密。",
       periodCount: "本期收藏",
+      periodCountReposts: "本期推荐",
       loading: "正在读取公开作品……",
       empty: "目前没有可显示的公开作品。从 NIARIM 投稿的作品会显示在这里。",
       unavailable: "暂时无法加载这段时间的排行，请稍后重试。",
@@ -100,6 +100,7 @@
     "zh-Hant": {
       hidden: "這部作品已設為私人。",
       periodCount: "本期書籤",
+      periodCountReposts: "本期推薦",
       loading: "正在讀取公開作品……",
       empty: "目前沒有可顯示的公開作品。從 NIARIM 投稿的作品會顯示在這裡。",
       unavailable: "暫時無法載入這段時間的排行，請稍後再試。",
@@ -113,6 +114,7 @@
     ko: {
       hidden: "이 작품은 비공개로 전환되었습니다.",
       periodCount: "기간 내 북마크",
+      periodCountReposts: "기간 내 추천",
       loading: "공개 작품을 불러오는 중...",
       empty:
         "지금 표시할 공개 작품이 없습니다. NIARIM에서 게시된 작품이 이곳에 표시됩니다.",
@@ -128,6 +130,7 @@
     fr: {
       hidden: "Cette œuvre n’est plus publique.",
       periodCount: "Favoris de la période",
+      periodCountReposts: "Recommandations de la période",
       loading: "Chargement des œuvres publiques…",
       empty:
         "Aucune œuvre publique à afficher pour le moment. Les œuvres publiées depuis NIARIM apparaîtront ici.",
@@ -143,6 +146,7 @@
     es: {
       hidden: "Esta obra ya no es pública.",
       periodCount: "Marcadores del período",
+      periodCountReposts: "Recomendaciones del período",
       loading: "Cargando obras públicas…",
       empty:
         "No hay obras públicas que mostrar por ahora. Las obras publicadas desde NIARIM aparecerán aquí.",
@@ -372,9 +376,12 @@
       };
       appendCount(copy().count, work.bookmarkCount);
       appendCount(copy().reposts, work.repostCount ?? 0);
-      const period = ["daily", "weekly", "monthly", "yearly"].includes(current);
+      const period = /^(reposts-)?(daily|weekly|monthly|yearly)$/.test(current);
       if (period && Number.isSafeInteger(work.periodBookmarkCount)) {
         appendCount(copy().periodCount, work.periodBookmarkCount);
+      }
+      if (period && Number.isSafeInteger(work.periodRepostCount)) {
+        appendCount(copy().periodCountReposts, work.periodRepostCount);
       }
       meta.append(author, counts);
     }
@@ -399,9 +406,10 @@
     // control (or retry) asked for it.
     if (view === "latest") {
       mode = "latest";
-    } else if (view === "reposts") {
+    } else if (view === "reposts" || view.startsWith("reposts-")) {
       mode = "ranking";
       metric = "reposts";
+      period = view === "reposts" ? "overall" : view.slice("reposts-".length);
     } else {
       mode = "ranking";
       metric = "bookmarks";
@@ -421,8 +429,7 @@
     mark(metricButtons, metric, "communityMetric");
     mark(periodButtons, period, "communityTab");
     if (rankingControls) rankingControls.hidden = mode !== "ranking";
-    if (periodRow) periodRow.hidden = metric !== "bookmarks";
-    if (cumulativeNote) cumulativeNote.hidden = metric !== "reposts";
+    if (periodRow) periodRow.hidden = false;
     sideButtons.forEach((b) => {
       const pressed = b.dataset.communitySide === side;
       b.classList.toggle("is-active", pressed);
@@ -485,26 +492,30 @@
     }
     select(current);
   }
+  const rankingView = (nextMetric, nextPeriod) =>
+    nextMetric === "reposts"
+      ? nextPeriod === "overall"
+        ? "reposts"
+        : "reposts-" + nextPeriod
+      : nextPeriod;
   modeButtons.forEach((button) =>
     button.addEventListener("click", () =>
       select(
         button.dataset.communityMode === "ranking"
-          ? metric === "reposts"
-            ? "reposts"
-            : period
+          ? rankingView(metric, period)
           : "latest",
       ),
     ),
   );
   metricButtons.forEach((button) =>
     button.addEventListener("click", () =>
-      select(
-        button.dataset.communityMetric === "reposts" ? "reposts" : period,
-      ),
+      select(rankingView(button.dataset.communityMetric, period)),
     ),
   );
   periodButtons.forEach((button) =>
-    button.addEventListener("click", () => select(button.dataset.communityTab)),
+    button.addEventListener("click", () =>
+      select(rankingView(metric, button.dataset.communityTab)),
+    ),
   );
   sideButtons.forEach((button) =>
     button.addEventListener("click", () =>

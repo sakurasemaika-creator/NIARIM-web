@@ -25,7 +25,7 @@
         "投稿されたばかりの作品を新着順でチェック。まだ知られていない作品の中から、あなた好みの作品が見つかるかもしれません。",
       "narrative.community.3.heading": "NIARIMのブックマークランキング",
       "narrative.community.3.body":
-        "ランキングは、その期間に新しく付いたブックマークの数で順位が決まります。デイリーは日本時間の0時から24時、週間は月曜0時から日曜24時、月間は1日0時から月末24時、年間は1月1日0時から12月31日24時までです。期間中はブックマークが付くたびに順位が入れ替わり、期間が終わった時点の順位で確定します。ミッションの判定も、この確定した順位で行います。累計は全期間のブックマーク数の合計で、おすすめの数は累計のみです。YouTubeで限定公開の作品もランキングの対象です。",
+        "ランキングは、その期間に新しく付いたブックマーク数またはおすすめ数で順位が決まります。デイリーは日本時間の0時から24時、週間は月曜0時から日曜24時、月間は1日0時から月末24時、年間は1月1日0時から12月31日24時までです。期間中はブックマークやおすすめが付くたびに順位が入れ替わり、期間が終わった時点の順位で確定します。ミッションの判定も、この確定した順位で行います。累計は全期間の合計です。ブックマーク数とおすすめ数のどちらも、デイリー・週間・月間・年間・累計で切り替えられます。YouTubeで限定公開の作品もランキングの対象です。",
       "communityPage.tabs.latest": "新着",
       "communityPage.tabs.ranking": "ランキング",
       "communityPage.tabs.bookmarks": "ブックマーク数",
@@ -35,11 +35,10 @@
       "communityPage.tabs.monthly": "月間",
       "communityPage.tabs.yearly": "年間",
       "communityPage.tabs.overall": "累計",
-      "communityPage.ranking.cumulativeOnly": "おすすめ数は累計のみです。",
       "communityLive.side.landscape": "横画面",
       "communityLive.side.portrait": "縦画面",
       "communityPage.ranking.note":
-        "NIARIMアプリと同じデータを使い、日間・週間・月間・年間・累計のブックマークランキングと、累計おすすめランキングを表示します。YouTubeで限定公開の作品もランキングの対象です。",
+        "NIARIMアプリと同じデータを使い、ブックマーク数とおすすめ数のランキングを、日間・週間・月間・年間・累計で切り替えて表示します。YouTubeで限定公開の作品もランキングの対象です。",
       "communityLive.loading": "作品を読み込んでいます。",
       "communityPage.search.title": "探し方はいろいろ",
       "communityPage.search.lead":
@@ -80,7 +79,7 @@
       "communityPage.screens.spCaption": "スマートフォン",
       "communityPage.screens.ranking.title": "ランキング",
       "communityPage.screens.ranking.body":
-        "ブックマークの多い作品を、デイリー・週間・月間・年間・累計のランキングで見られます。",
+        "ブックマーク数とおすすめ数の多い作品を、デイリー・週間・月間・年間・累計のランキングで見られます。",
       "communityPage.screens.following.title": "フォロー中",
       "communityPage.screens.following.body":
         "フォローした作者の新着作品や、その作者がおすすめした作品をまとめて追いかけられます。",
@@ -192,7 +191,7 @@
         "Check freshly posted work in order of newest first. You might find something you love among pieces nobody’s discovered yet.",
       "narrative.community.3.heading": "Check what’s trending on the rankings",
       "narrative.community.3.body":
-        "Rankings are based on the number of new bookmarks added during each period. Daily runs from 00:00 to 24:00 Japan time, weekly from Monday 00:00 to Sunday 24:00, monthly from 00:00 on the 1st to 24:00 on the last day of the month, and yearly from 00:00 on January 1 to 24:00 on December 31. Rankings update in real time as bookmarks are added, and are finalized at the end of each period. Missions are judged using these finalized rankings. All-time is the total number of bookmarks ever received, and recommendations are counted all-time only. Works that are unlisted on YouTube are also included in the rankings.",
+        "Rankings are based on the number of new bookmarks or recommendations added during each period. Daily runs from 00:00 to 24:00 Japan time, weekly from Monday 00:00 to Sunday 24:00, monthly from 00:00 on the 1st to 24:00 on the last day of the month, and yearly from 00:00 on January 1 to 24:00 on December 31. Rankings update in real time as bookmarks and recommendations are added, and are finalized at the end of each period. Missions are judged using these finalized rankings. All-time is the total ever received. Both bookmark counts and recommendation counts can be switched between daily, weekly, monthly, yearly, and all-time. Works that are unlisted on YouTube are also included in the rankings.",
       "communityPage.tabs.latest": "New",
       "communityPage.tabs.ranking": "Ranking",
       "communityPage.tabs.bookmarks": "Bookmarks",
@@ -202,12 +201,10 @@
       "communityPage.tabs.monthly": "Monthly",
       "communityPage.tabs.yearly": "Yearly",
       "communityPage.tabs.overall": "All-time",
-      "communityPage.ranking.cumulativeOnly":
-        "Recommendations are counted all-time only.",
       "communityLive.side.landscape": "Landscape",
       "communityLive.side.portrait": "Portrait",
       "communityPage.ranking.note":
-        "Using the same data as the NIARIM app, this page shows bookmark rankings (daily, weekly, monthly, yearly and all-time) plus an all-time recommendation ranking. Works that are unlisted on YouTube are also included in the rankings.",
+        "Using the same data as the NIARIM app, this page shows bookmark-count and recommendation-count rankings, switchable between daily, weekly, monthly, yearly and all-time. Works that are unlisted on YouTube are also included in the rankings.",
       "communityLive.loading": "Loading published works...",
       "communityPage.search.title": "More ways to discover",
       "communityPage.search.lead":
@@ -247,7 +244,7 @@
       "communityPage.screens.spCaption": "Smartphone",
       "communityPage.screens.ranking.title": "Rankings",
       "communityPage.screens.ranking.body":
-        "See the most-bookmarked works in daily, weekly, monthly, yearly, and all-time rankings.",
+        "See the most-bookmarked and most-recommended works in daily, weekly, monthly, yearly, and all-time rankings.",
       "communityPage.screens.following.title": "Following",
       "communityPage.screens.following.body":
         "Catch up on new works by creators you follow, and works they have recommended, all in one place.",
@@ -361,7 +358,7 @@
         "按最新发布顺序查看刚刚上传的作品。也许能在还未被大众发现的作品中，找到你喜欢的那一部。",
       "narrative.community.3.heading": "从排行榜，看看现在的热门作品",
       "narrative.community.3.body":
-        "排行榜按每个期间内新增的收藏数决定名次。每日为日本时间0时至24时，每周为周一0时至周日24时，每月为1日0时至月末24时，每年为1月1日0时至12月31日24时。期间内每新增一个收藏，名次都会实时变化，并在期间结束时确定最终名次。任务判定也以这一最终名次为准。累计为全部期间的收藏总数，推荐数只有累计。在 YouTube 上设为不公开列出的作品也属于排行榜的对象。",
+        "排行榜按每个期间内新增的收藏数或推荐数决定名次。每日为日本时间0时至24时，每周为周一0时至周日24时，每月为1日0时至月末24时，每年为1月1日0时至12月31日24时。期间内每新增一个收藏或推荐，名次都会实时变化，并在期间结束时确定最终名次。任务判定也以这一最终名次为准。累计为全部期间的总数。收藏数和推荐数都可以切换每日、每周、每月、每年和累计。在 YouTube 上设为不公开列出的作品也属于排行榜的对象。",
       "communityPage.tabs.latest": "最新",
       "communityPage.tabs.ranking": "排行榜",
       "communityPage.tabs.bookmarks": "收藏数",
@@ -371,11 +368,10 @@
       "communityPage.tabs.monthly": "月度",
       "communityPage.tabs.yearly": "年度",
       "communityPage.tabs.overall": "累计",
-      "communityPage.ranking.cumulativeOnly": "推荐数只有累计。",
       "communityLive.side.landscape": "横屏",
       "communityLive.side.portrait": "竖屏",
       "communityPage.ranking.note":
-        "使用与 NIARIM 应用相同的数据，显示每日、每周、每月、每年及累计收藏排行榜，以及累计推荐排行榜。在 YouTube 上设为不公开列出的作品也属于排行榜的对象。",
+        "使用与 NIARIM 应用相同的数据，显示收藏数和推荐数排行榜，可切换每日、每周、每月、每年和累计。在 YouTube 上设为不公开列出的作品也属于排行榜的对象。",
       "communityLive.loading": "正在读取公开作品……",
       "communityPage.search.title": "多种发现方式",
       "communityPage.search.lead":
@@ -415,7 +411,7 @@
       "communityPage.screens.spCaption": "智能手机",
       "communityPage.screens.ranking.title": "排行榜",
       "communityPage.screens.ranking.body":
-        "可以按日榜、周榜、月榜、年榜和总榜查看收藏数最多的作品。",
+        "可以按日榜、周榜、月榜、年榜和总榜查看收藏数和推荐数最多的作品。",
       "communityPage.screens.following.title": "关注中",
       "communityPage.screens.following.body":
         "可以集中追看关注作者的新作，以及他们推荐的作品。",
@@ -531,7 +527,7 @@
         "依最新發布順序查看剛剛上傳的作品。也許能在還未被大眾發現的作品中，找到你喜歡的那一部。",
       "narrative.community.3.heading": "從排行榜，看看現在的熱門作品",
       "narrative.community.3.body":
-        "排行榜依每個期間內新增的書籤數決定名次。每日為日本時間0時至24時，每週為週一0時至週日24時，每月為1日0時至月末24時，每年為1月1日0時至12月31日24時。期間內每新增一個書籤，名次都會即時變化，並在期間結束時確定最終名次。任務判定也以這一最終名次為準。累計為全部期間的書籤總數，推薦數只有累計。在 YouTube 上設為不公開列出的作品也屬於排行榜的對象。",
+        "排行榜依每個期間內新增的書籤數或推薦數決定名次。每日為日本時間0時至24時，每週為週一0時至週日24時，每月為1日0時至月末24時，每年為1月1日0時至12月31日24時。期間內每新增一個書籤或推薦，名次都會即時變化，並在期間結束時確定最終名次。任務判定也以這一最終名次為準。累計為全部期間的總數。書籤數和推薦數都可以切換每日、每週、每月、每年和累計。在 YouTube 上設為不公開列出的作品也屬於排行榜的對象。",
       "communityPage.tabs.latest": "最新",
       "communityPage.tabs.ranking": "排行榜",
       "communityPage.tabs.bookmarks": "收藏數",
@@ -541,11 +537,10 @@
       "communityPage.tabs.monthly": "月度",
       "communityPage.tabs.yearly": "年度",
       "communityPage.tabs.overall": "累計",
-      "communityPage.ranking.cumulativeOnly": "推薦數只有累計。",
       "communityLive.side.landscape": "橫向",
       "communityLive.side.portrait": "直向",
       "communityPage.ranking.note":
-        "使用與 NIARIM 應用相同的資料，顯示每日、每週、每月、每年及累計收藏排行榜，以及累計推薦排行榜。在 YouTube 上設為不公開列出的作品也屬於排行榜的對象。",
+        "使用與 NIARIM 應用相同的資料，顯示書籤數和推薦數排行榜，可切換每日、每週、每月、每年和累計。在 YouTube 上設為不公開列出的作品也屬於排行榜的對象。",
       "communityLive.loading": "正在讀取公開作品……",
       "communityPage.search.title": "多種發現方式",
       "communityPage.search.lead":
@@ -585,7 +580,7 @@
       "communityPage.screens.spCaption": "智慧型手機",
       "communityPage.screens.ranking.title": "排行榜",
       "communityPage.screens.ranking.body":
-        "可以依日榜、週榜、月榜、年榜和總榜查看收藏數最多的作品。",
+        "可以依日榜、週榜、月榜、年榜和總榜查看書籤數和推薦數最多的作品。",
       "communityPage.screens.following.title": "追蹤中",
       "communityPage.screens.following.body":
         "可以集中追看追蹤作者的新作，以及他們推薦的作品。",
@@ -701,7 +696,7 @@
         "막 게시된 작품을 최신순으로 확인. 아직 알려지지 않은 작품 중에서 당신 취향의 작품을 발견할 수 있을지도 모릅니다.",
       "narrative.community.3.heading": "랭킹으로, 지금 화제인 작품을 확인",
       "narrative.community.3.body":
-        "랭킹은 각 기간에 새로 받은 북마크 수로 순위가 정해집니다. 데일리는 일본 시간 0시부터 24시, 주간은 월요일 0시부터 일요일 24시, 월간은 1일 0시부터 말일 24시, 연간은 1월 1일 0시부터 12월 31일 24시까지입니다. 기간 중에는 북마크가 추가될 때마다 순위가 바뀌고, 기간이 끝나는 시점의 순위로 확정됩니다. 미션 판정도 이 확정된 순위로 합니다. 누적은 전체 기간의 북마크 수 합계이며, 추천 수는 누적만 있습니다. YouTube에서 일부 공개인 작품도 랭킹 대상입니다.",
+        "랭킹은 각 기간에 새로 받은 북마크 수 또는 추천 수로 순위가 정해집니다. 데일리는 일본 시간 0시부터 24시, 주간은 월요일 0시부터 일요일 24시, 월간은 1일 0시부터 말일 24시, 연간은 1월 1일 0시부터 12월 31일 24시까지입니다. 기간 중에는 북마크나 추천이 추가될 때마다 순위가 바뀌고, 기간이 끝나는 시점의 순위로 확정됩니다. 미션 판정도 이 확정된 순위로 합니다. 누적은 전체 기간의 합계입니다. 북마크 수와 추천 수 모두 일간·주간·월간·연간·누적으로 전환할 수 있습니다. YouTube에서 일부 공개인 작품도 랭킹 대상입니다.",
       "communityPage.tabs.latest": "신작",
       "communityPage.tabs.ranking": "랭킹",
       "communityPage.tabs.bookmarks": "북마크 수",
@@ -711,11 +706,10 @@
       "communityPage.tabs.monthly": "월간",
       "communityPage.tabs.yearly": "연간",
       "communityPage.tabs.overall": "누적",
-      "communityPage.ranking.cumulativeOnly": "추천 수는 누적만 있습니다.",
       "communityLive.side.landscape": "가로 화면",
       "communityLive.side.portrait": "세로 화면",
       "communityPage.ranking.note":
-        "NIARIM 앱과 동일한 데이터를 사용해 일간·주간·월간·연간·누적 북마크 랭킹과 누적 추천 랭킹을 표시합니다. YouTube에서 일부 공개인 작품도 랭킹 대상입니다.",
+        "NIARIM 앱과 동일한 데이터를 사용해 북마크 수와 추천 수 랭킹을 일간·주간·월간·연간·누적으로 전환해 표시합니다. YouTube에서 일부 공개인 작품도 랭킹 대상입니다.",
       "communityLive.loading": "공개 작품을 불러오는 중...",
       "communityPage.search.title": "다양한 탐색 방법",
       "communityPage.search.lead":
@@ -755,7 +749,7 @@
       "communityPage.screens.spCaption": "스마트폰",
       "communityPage.screens.ranking.title": "랭킹",
       "communityPage.screens.ranking.body":
-        "북마크가 많은 작품을 일간·주간·월간·연간·누적 랭킹으로 볼 수 있습니다.",
+        "북마크 수와 추천 수가 많은 작품을 일간·주간·월간·연간·누적 랭킹으로 볼 수 있습니다.",
       "communityPage.screens.following.title": "팔로우 중",
       "communityPage.screens.following.body":
         "팔로우한 작가의 신작과 그 작가가 추천한 작품을 한곳에서 따라갈 수 있습니다.",
@@ -869,7 +863,7 @@
       "narrative.community.3.heading":
         "Découvrez ce qui fait tendance dans les classements",
       "narrative.community.3.body":
-        "Les classements sont basés sur le nombre de nouveaux favoris ajoutés pendant chaque période. Le classement quotidien va de 00 h 00 à 24 h 00 (heure du Japon), l’hebdomadaire du lundi 00 h 00 au dimanche 24 h 00, le mensuel du 1er à 00 h 00 au dernier jour du mois à 24 h 00, et l’annuel du 1er janvier à 00 h 00 au 31 décembre à 24 h 00. Les classements évoluent en temps réel à chaque nouveau favori et sont figés à la fin de chaque période. Les missions sont jugées sur ces classements finaux. Le total cumule tous les favoris reçus, et les recommandations ne sont comptés qu’en total. Les œuvres non répertoriées sur YouTube sont aussi incluses dans les classements.",
+        "Les classements sont basés sur le nombre de nouveaux favoris ou de nouvelles recommandations ajoutés pendant chaque période. Le classement quotidien va de 00 h 00 à 24 h 00 (heure du Japon), l’hebdomadaire du lundi 00 h 00 au dimanche 24 h 00, le mensuel du 1er à 00 h 00 au dernier jour du mois à 24 h 00, et l’annuel du 1er janvier à 00 h 00 au 31 décembre à 24 h 00. Les classements évoluent en temps réel à chaque nouveau favori ou recommandation et sont figés à la fin de chaque période. Les missions sont jugées sur ces classements finaux. Le total cumule tout ce qui a été reçu. Les favoris comme les recommandations peuvent être affichés en quotidien, hebdomadaire, mensuel, annuel ou total. Les œuvres non répertoriées sur YouTube sont aussi incluses dans les classements.",
       "communityPage.tabs.latest": "Nouveautés",
       "communityPage.tabs.ranking": "Classement",
       "communityPage.tabs.bookmarks": "Favoris",
@@ -879,12 +873,10 @@
       "communityPage.tabs.monthly": "Mensuel",
       "communityPage.tabs.yearly": "Annuel",
       "communityPage.tabs.overall": "Total",
-      "communityPage.ranking.cumulativeOnly":
-        "Les recommandations ne sont comptées qu’en total.",
       "communityLive.side.landscape": "Horizontal",
       "communityLive.side.portrait": "Vertical",
       "communityPage.ranking.note":
-        "Cette page utilise les mêmes données que l’application NIARIM : classements des favoris (quotidien, hebdomadaire, mensuel, annuel et global) et classement global des recommandations. Les œuvres non répertoriées sur YouTube sont aussi incluses dans les classements.",
+        "Cette page utilise les mêmes données que l’application NIARIM : classements des favoris et des recommandations, affichables en quotidien, hebdomadaire, mensuel, annuel ou global. Les œuvres non répertoriées sur YouTube sont aussi incluses dans les classements.",
       "communityLive.loading": "Chargement des œuvres publiques…",
       "communityPage.search.title": "Plusieurs façons de découvrir",
       "communityPage.search.lead":
@@ -927,7 +919,7 @@
       "communityPage.screens.spCaption": "Smartphone",
       "communityPage.screens.ranking.title": "Classements",
       "communityPage.screens.ranking.body":
-        "Voyez les œuvres les plus mises en favori dans les classements du jour, de la semaine, du mois, de l’année et de tous les temps.",
+        "Voyez les œuvres les plus mises en favori et les plus recommandées dans les classements du jour, de la semaine, du mois, de l’année et de tous les temps.",
       "communityPage.screens.following.title": "Abonnements",
       "communityPage.screens.following.body":
         "Suivez au même endroit les nouveautés des créateurs que vous suivez et les œuvres qu’ils ont recommandées.",
@@ -1045,7 +1037,7 @@
       "narrative.community.3.heading":
         "Descubre lo que es tendencia en las clasificaciones",
       "narrative.community.3.body":
-        "Las clasificaciones se basan en el número de marcadores nuevos añadidos en cada periodo. La diaria va de 00:00 a 24:00 (hora de Japón), la semanal del lunes 00:00 al domingo 24:00, la mensual del día 1 a las 00:00 al último día del mes a las 24:00, y la anual del 1 de enero a las 00:00 al 31 de diciembre a las 24:00. Las clasificaciones cambian en tiempo real con cada marcador nuevo y se fijan al final de cada periodo. Las misiones se juzgan con estas clasificaciones finales. El total suma todos los marcadores recibidos, y las recomendaciones solo se cuentan en el total. Las obras no listadas en YouTube también entran en las clasificaciones.",
+        "Las clasificaciones se basan en el número de marcadores o recomendaciones nuevos añadidos en cada periodo. La diaria va de 00:00 a 24:00 (hora de Japón), la semanal del lunes 00:00 al domingo 24:00, la mensual del día 1 a las 00:00 al último día del mes a las 24:00, y la anual del 1 de enero a las 00:00 al 31 de diciembre a las 24:00. Las clasificaciones cambian en tiempo real con cada marcador o recomendación nuevos y se fijan al final de cada periodo. Las misiones se juzgan con estas clasificaciones finales. El total suma todo lo recibido. Tanto los marcadores como las recomendaciones se pueden ver por día, semana, mes, año o en total. Las obras no listadas en YouTube también entran en las clasificaciones.",
       "communityPage.tabs.latest": "Novedades",
       "communityPage.tabs.ranking": "Ranking",
       "communityPage.tabs.bookmarks": "Marcadores",
@@ -1055,12 +1047,10 @@
       "communityPage.tabs.monthly": "Mensual",
       "communityPage.tabs.yearly": "Anual",
       "communityPage.tabs.overall": "Total",
-      "communityPage.ranking.cumulativeOnly":
-        "Las recomendaciones solo se cuentan en el total.",
       "communityLive.side.landscape": "Horizontal",
       "communityLive.side.portrait": "Vertical",
       "communityPage.ranking.note":
-        "Esta página usa los mismos datos que la app de NIARIM: rankings de marcadores (diario, semanal, mensual, anual y total), además de un ranking total de recomendaciones. Las obras no listadas en YouTube también entran en las clasificaciones.",
+        "Esta página usa los mismos datos que la app de NIARIM: rankings de marcadores y de recomendaciones, con vista diaria, semanal, mensual, anual o total. Las obras no listadas en YouTube también entran en las clasificaciones.",
       "communityLive.loading": "Cargando obras públicas…",
       "communityPage.search.title": "Muchas formas de descubrir",
       "communityPage.search.lead":
@@ -1101,7 +1091,7 @@
       "communityPage.screens.spCaption": "Smartphone",
       "communityPage.screens.ranking.title": "Clasificaciones",
       "communityPage.screens.ranking.body":
-        "Ve las obras con más marcadores en las clasificaciones diaria, semanal, mensual, anual y total.",
+        "Ve las obras con más marcadores y más recomendaciones en las clasificaciones diaria, semanal, mensual, anual y total.",
       "communityPage.screens.following.title": "Siguiendo",
       "communityPage.screens.following.body":
         "Sigue en un solo lugar las novedades de los creadores que sigues y las obras que han recomendado.",

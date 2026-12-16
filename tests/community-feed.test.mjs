@@ -116,6 +116,33 @@ test("daily, weekly, monthly and yearly use the app's real period ranking", asyn
     assert.equal(body.works[0].repostCount, 7);
   }
 });
+test("repost periods use the period ranking with metric=reposts", async () => {
+  for (const period of ["daily", "weekly", "monthly", "yearly"]) {
+    let called = "";
+    const res = await handleCommunityFeed(
+      new Request(
+        "https://test.example/api/community?view=reposts-" + period,
+      ),
+      env,
+      async (url) => {
+        called = url;
+        return Response.json({
+          period,
+          metric: "periodReposts",
+          windowId: "20261109",
+          works: [{ ...valid, periodRepostCount: 3 }],
+        });
+      },
+    );
+    assert.match(
+      called,
+      new RegExp("/ranking/" + period + "\\?metric=reposts&limit=9$"),
+    );
+    const body = await res.json();
+    assert.equal(body.metric, "periodReposts");
+    assert.equal(body.works[0].periodRepostCount, 3);
+  }
+});
 test("period not implemented is never substituted with made-up ranking", async () => {
   const res = await handleCommunityFeed(
     new Request("https://test.example/api/community?view=daily"),
