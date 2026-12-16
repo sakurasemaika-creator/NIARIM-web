@@ -1336,10 +1336,10 @@
             </li>
           </ul>
           <h3 class="tp-subhead" data-i18n="top.unique.valueFilter.title">
-            バリューフィルター：輝度をそろえる
+            バリューフィルター：明度（V）をそろえる
           </h3>
           <p class="tp-subnote" data-i18n="top.unique.valueFilter.body">
-            バリューフィルターは、大陸塗りのように色相と色味をできるだけ保ちながら、絵全体の輝度（白黒にしたときの明るさ）を、指定した基準輝度にそろえます。適用量を下げるほど元の輝度が残り、彩度で色味の強さを調整できます。下の元の絵は、空・太陽・山・海・草原の輝度がばらばらです。基準輝度240・適用量100・彩度-40でかけると色は残ったまま輝度だけがそろうので、白黒化すると一様な灰色になります。
+            バリューフィルターは、大陸塗りのようにHSB/HSVの明度（B/V）を基準明度に固定し、色相と彩度を保ちながら絵全体の明度をそろえます。赤や青も鮮やかなまま残ります。適用量を下げるほど元の明度が残り、彩度で色味の強さを調整できます。下の元の絵は、空・太陽・山・海・草原の明度がばらばらです。基準明度220・適用量100・彩度0でかけると、色相と彩度はそのままに明度だけがそろいます。
           </p>
           <ul class="tp-filter-grid tp-value-grid">
             <li>
@@ -1354,14 +1354,14 @@
                   decoding="async"
                 />
                 <figcaption data-i18n="top.unique.valueFilter.original">
-                  元の絵（輝度ばらばら）
+                  元の絵（明度ばらばら）
                 </figcaption>
               </figure>
             </li>
             <li>
               <figure>
                 <img
-                  src="/assets/images/engine/filter-value-align-after-v4.webp"
+                  src="/assets/images/engine/filter-value-align-after-v5.webp"
                   width="400"
                   height="400"
                   alt=""
@@ -1377,32 +1377,32 @@
             <li>
               <figure>
                 <img
-                  src="/assets/images/engine/filter-value-align-original-gray-v3.webp"
+                  src="/assets/images/engine/filter-value-align-original-value-v5.webp"
                   width="400"
                   height="400"
                   alt=""
-                  data-i18n-attr="alt:top.unique.valueFilter.originalGray"
+                  data-i18n-attr="alt:top.unique.valueFilter.originalValue"
                   loading="lazy"
                   decoding="async"
                 />
-                <figcaption data-i18n="top.unique.valueFilter.originalGray">
-                  元の絵を白黒化
+                <figcaption data-i18n="top.unique.valueFilter.originalValue">
+                  元の絵の明度（V）
                 </figcaption>
               </figure>
             </li>
             <li>
               <figure>
                 <img
-                  src="/assets/images/engine/filter-value-align-after-gray-v4.webp"
+                  src="/assets/images/engine/filter-value-align-after-value-v5.webp"
                   width="400"
                   height="400"
                   alt=""
-                  data-i18n-attr="alt:top.unique.valueFilter.afterGray"
+                  data-i18n-attr="alt:top.unique.valueFilter.afterValue"
                   loading="lazy"
                   decoding="async"
                 />
-                <figcaption data-i18n="top.unique.valueFilter.afterGray">
-                  適用後を白黒化（そろう）
+                <figcaption data-i18n="top.unique.valueFilter.afterValue">
+                  適用後の明度（Vがそろう）
                 </figcaption>
               </figure>
             </li>

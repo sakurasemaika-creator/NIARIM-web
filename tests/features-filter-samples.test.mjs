@@ -172,8 +172,8 @@ test("all seven languages describe the app-rendered effect samples", () => {
     "top.unique.valueFilter.body",
     "top.unique.valueFilter.original",
     "top.unique.valueFilter.after",
-    "top.unique.valueFilter.originalGray",
-    "top.unique.valueFilter.afterGray",
+    "top.unique.valueFilter.originalValue",
+    "top.unique.valueFilter.afterValue",
     "top.unique.effectFilters.fog",
     "top.unique.effectFilters.noiseStaticSnow",
     "top.unique.effectFilters.noiseOldFilm",
@@ -195,9 +195,9 @@ test("all seven languages describe the app-rendered effect samples", () => {
 test("value filter sample shows scattered luminance aligned after", () => {
   for (const name of [
     "filter-value-align-original-v3",
-    "filter-value-align-after-v4",
-    "filter-value-align-original-gray-v3",
-    "filter-value-align-after-gray-v4",
+    "filter-value-align-after-v5",
+    "filter-value-align-original-value-v5",
+    "filter-value-align-after-value-v5",
   ]) {
     assert.match(
       html,
@@ -210,8 +210,8 @@ test("value filter sample shows scattered luminance aligned after", () => {
     "top.unique.valueFilter.body",
     "top.unique.valueFilter.original",
     "top.unique.valueFilter.after",
-    "top.unique.valueFilter.originalGray",
-    "top.unique.valueFilter.afterGray",
+    "top.unique.valueFilter.originalValue",
+    "top.unique.valueFilter.afterValue",
   ]) {
     assert.equal(
       (
