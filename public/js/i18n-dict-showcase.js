@@ -1762,7 +1762,7 @@
   var labels = {
     ja: {
       "top.unique.valueFilter.title": "バリュー揃え",
-      "top.unique.valueFilter.body": "バリュー揃えは、大陸塗りのように色相と色味をできるだけ保ちながら、絵全体の輝度（白黒にしたときの明るさ）を、指定した基準輝度にそろえます。適用量を下げるほど元の輝度が残り、彩度で色味の強さを調整できます。下の元の絵は、青・緑・赤・紫・黄・シアン・橙・ピンク・黄緑の9つの球体で、同系色の中で色相を少しずつ変え、影には反対色を差しています。適用量100にすると輝度がそろい、白黒化すると一様な灰色になります。",
+      "top.unique.valueFilter.body": "バリュー揃えは、色相と色味をできるだけ保ちながら、絵全体の輝度（白黒にしたときの明るさ）を、指定した基準輝度にそろえます。適用量を下げるほど元の輝度が残り、彩度で色味の強さを調整できます。下の元の絵は、青・緑・赤・紫・黄・シアン・橙・ピンク・黄緑の9つの球体で、同系色の中で色相を少しずつ変え、影には反対色を差しています。適用量100にすると輝度がそろい、白黒化すると一様な灰色になります。",
       "top.unique.valueFilter.original": "元の絵（輝度ばらばら）",
       "top.unique.valueFilter.after": "バリュー揃え適用後（基準輝度190・適用量100・彩度50）",
       "top.unique.valueFilter.originalGray": "元の絵を白黒化",
@@ -1770,7 +1770,7 @@
     },
     en: {
       "top.unique.valueFilter.title": "Value Alignment",
-      "top.unique.valueFilter.body": "Value Alignment aligns the luminance of the whole picture — how bright it is in black and white — to the target luminance you set, keeping hue and colour as far as possible, in the manner of continental-style painting. Lowering the amount keeps more of the original luminance, and Saturation adjusts how strong the colours are. The original below shows nine spheres — blue, green, red, lavender, yellow, cyan, orange, pink and lime — each shifting hue a little within its own colour family, with an opposite colour in the shadow. With the amount set to 100, the luminance is aligned, and in black and white it becomes one even grey.",
+      "top.unique.valueFilter.body": "Value Alignment aligns the luminance of the whole picture — how bright it is in black and white — to the target luminance you set, keeping hue and colour as far as possible. Lowering the amount keeps more of the original luminance, and Saturation adjusts how strong the colours are. The original below shows nine spheres — blue, green, red, lavender, yellow, cyan, orange, pink and lime — each shifting hue a little within its own colour family, with an opposite colour in the shadow. With the amount set to 100, the luminance is aligned, and in black and white it becomes one even grey.",
       "top.unique.valueFilter.original": "Original (luminance scattered)",
       "top.unique.valueFilter.after": "After Value Alignment (target luminance 190, amount 100, saturation 50)",
       "top.unique.valueFilter.originalGray": "Original in black and white",
@@ -1778,7 +1778,7 @@
     },
     "zh-Hans": {
       "top.unique.valueFilter.title": "明度对齐",
-      "top.unique.valueFilter.body": "明度对齐会像大陆涂法那样，尽可能保留色相和色彩，把整幅画的辉度（转为黑白时的明亮程度）对齐到所设定的基准辉度。降低应用量会保留更多原来的辉度，饱和度可以调整色彩的浓淡。下方原图是蓝、绿、红、紫、黄、青、橙、粉、黄绿九个球体，每个球体在同系色中一点点改变色相，阴影处加入反差色。将应用量设为100时，辉度会被对齐，转为黑白时会变成均匀的灰色。",
+      "top.unique.valueFilter.body": "明度对齐会尽可能保留色相和色彩，把整幅画的辉度（转为黑白时的明亮程度）对齐到所设定的基准辉度。降低应用量会保留更多原来的辉度，饱和度可以调整色彩的浓淡。下方原图是蓝、绿、红、紫、黄、青、橙、粉、黄绿九个球体，每个球体在同系色中一点点改变色相，阴影处加入反差色。将应用量设为100时，辉度会被对齐，转为黑白时会变成均匀的灰色。",
       "top.unique.valueFilter.original": "原图（辉度各不相同）",
       "top.unique.valueFilter.after": "应用明度对齐后（基准辉度190、应用量100、饱和度50）",
       "top.unique.valueFilter.originalGray": "原图转为黑白",
@@ -1786,7 +1786,7 @@
     },
     "zh-Hant": {
       "top.unique.valueFilter.title": "明度對齊",
-      "top.unique.valueFilter.body": "明度對齊會像大陸塗法那樣，盡可能保留色相與色彩，把整幅畫的輝度（轉為黑白時的明亮程度）對齊到所設定的基準輝度。降低套用量會保留更多原來的輝度，飽和度可以調整色彩的濃淡。下方原圖是藍、綠、紅、紫、黃、青、橙、粉、黃綠九個球體，每個球體在同系色中一點點改變色相，陰影處加入反差色。將套用量設為100時，輝度會被對齊，轉為黑白時會變成均勻的灰色。",
+      "top.unique.valueFilter.body": "明度對齊會盡可能保留色相與色彩，把整幅畫的輝度（轉為黑白時的明亮程度）對齊到所設定的基準輝度。降低套用量會保留更多原來的輝度，飽和度可以調整色彩的濃淡。下方原圖是藍、綠、紅、紫、黃、青、橙、粉、黃綠九個球體，每個球體在同系色中一點點改變色相，陰影處加入反差色。將套用量設為100時，輝度會被對齊，轉為黑白時會變成均勻的灰色。",
       "top.unique.valueFilter.original": "原圖（輝度各不相同）",
       "top.unique.valueFilter.after": "套用明度對齊後（基準輝度190、套用量100、飽和度50）",
       "top.unique.valueFilter.originalGray": "原圖轉為黑白",
@@ -1794,7 +1794,7 @@
     },
     ko: {
       "top.unique.valueFilter.title": "밸류 맞추기",
-      "top.unique.valueFilter.body": "밸류 맞추기는 대륙 채색처럼 색상과 색감을 가능한 한 유지하면서 그림 전체의 휘도(흑백으로 바꿨을 때의 밝기)를 설정한 기준 휘도에 맞춥니다. 적용량을 낮출수록 원래 휘도가 더 남고, 채도로 색감의 강도를 조정할 수 있습니다. 아래 원본은 파랑·초록·빨강·보라·노랑·시안·주황·분홍·연두 아홉 개의 구로, 각 구는 같은 계열 안에서 색상을 조금씩 바꾸고 그림자에는 반대색을 넣었습니다. 적용량을 100으로 하면 휘도가 맞춰지고, 흑백으로 바꾸면 균일한 회색이 됩니다.",
+      "top.unique.valueFilter.body": "밸류 맞추기는 색상과 색감을 가능한 한 유지하면서 그림 전체의 휘도(흑백으로 바꿨을 때의 밝기)를 설정한 기준 휘도에 맞춥니다. 적용량을 낮출수록 원래 휘도가 더 남고, 채도로 색감의 강도를 조정할 수 있습니다. 아래 원본은 파랑·초록·빨강·보라·노랑·시안·주황·분홍·연두 아홉 개의 구로, 각 구는 같은 계열 안에서 색상을 조금씩 바꾸고 그림자에는 반대색을 넣었습니다. 적용량을 100으로 하면 휘도가 맞춰지고, 흑백으로 바꾸면 균일한 회색이 됩니다.",
       "top.unique.valueFilter.original": "원본(휘도 제각각)",
       "top.unique.valueFilter.after": "밸류 맞추기 적용 후(기준 휘도 190·적용량 100·채도 50)",
       "top.unique.valueFilter.originalGray": "원본을 흑백으로",
@@ -1802,7 +1802,7 @@
     },
     fr: {
       "top.unique.valueFilter.title": "Alignement de valeur",
-      "top.unique.valueFilter.body": "L’alignement de valeur aligne la luminance de toute l’image — sa clarté en noir et blanc — sur la luminance cible définie, en préservant autant que possible la teinte et la couleur, à la manière de la peinture continentale. Réduire la quantité conserve davantage la luminance d’origine, et la Saturation règle la force des couleurs. L’original ci-dessous montre neuf sphères — bleue, verte, rouge, lavande, jaune, cyan, orange, rose et vert citron — dont la teinte glisse peu à peu dans la même famille de couleurs, avec une couleur opposée dans l’ombre. Avec une quantité de 100, la luminance est alignée, et en noir et blanc elle devient un gris uniforme.",
+      "top.unique.valueFilter.body": "L’alignement de valeur aligne la luminance de toute l’image — sa clarté en noir et blanc — sur la luminance cible définie, en préservant autant que possible la teinte et la couleur. Réduire la quantité conserve davantage la luminance d’origine, et la Saturation règle la force des couleurs. L’original ci-dessous montre neuf sphères — bleue, verte, rouge, lavande, jaune, cyan, orange, rose et vert citron — dont la teinte glisse peu à peu dans la même famille de couleurs, avec une couleur opposée dans l’ombre. Avec une quantité de 100, la luminance est alignée, et en noir et blanc elle devient un gris uniforme.",
       "top.unique.valueFilter.original": "Original (luminances éparses)",
       "top.unique.valueFilter.after": "Après l’alignement de valeur (luminance cible 190, quantité 100, saturation 50)",
       "top.unique.valueFilter.originalGray": "Original en noir et blanc",
@@ -1810,7 +1810,7 @@
     },
     es: {
       "top.unique.valueFilter.title": "Alineación de valor",
-      "top.unique.valueFilter.body": "La alineación de valor iguala la luminancia de toda la imagen —su claridad en blanco y negro— a la luminancia de referencia definida, conservando el tono y el color en la medida posible, al estilo de la pintura continental. Al bajar la cantidad se conserva más la luminancia original, y la Saturación ajusta la fuerza de los colores. El original de abajo muestra nueve esferas —azul, verde, roja, lavanda, amarilla, cian, naranja, rosa y lima— cuyo tono cambia poco a poco dentro de la misma familia de colores, con un color opuesto en la sombra. Con la intensidad en 100, la luminancia queda igualada, y en blanco y negro se vuelve un gris uniforme.",
+      "top.unique.valueFilter.body": "La alineación de valor iguala la luminancia de toda la imagen —su claridad en blanco y negro— a la luminancia de referencia definida, conservando el tono y el color en la medida posible. Al bajar la cantidad se conserva más la luminancia original, y la Saturación ajusta la fuerza de los colores. El original de abajo muestra nueve esferas —azul, verde, roja, lavanda, amarilla, cian, naranja, rosa y lima— cuyo tono cambia poco a poco dentro de la misma familia de colores, con un color opuesto en la sombra. Con la intensidad en 100, la luminancia queda igualada, y en blanco y negro se vuelve un gris uniforme.",
       "top.unique.valueFilter.original": "Original (luminancia dispar)",
       "top.unique.valueFilter.after": "Tras la alineación de valor (luminancia de referencia 190, intensidad 100, saturación 50)",
       "top.unique.valueFilter.originalGray": "Original en blanco y negro",
