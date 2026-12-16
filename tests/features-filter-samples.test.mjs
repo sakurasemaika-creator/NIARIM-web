@@ -195,9 +195,9 @@ test("all seven languages describe the app-rendered effect samples", () => {
 test("value filter sample shows scattered luminance aligned after", () => {
   for (const name of [
     "filter-value-align-original-v3",
-    "filter-value-align-after-v3",
+    "filter-value-align-after-v4",
     "filter-value-align-original-gray-v3",
-    "filter-value-align-after-gray-v3",
+    "filter-value-align-after-gray-v4",
   ]) {
     assert.match(
       html,

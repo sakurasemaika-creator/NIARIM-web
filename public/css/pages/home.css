@@ -2445,11 +2445,11 @@ body:has(.capture-viewer[open]) {
 #main :is(.tp-tone-grid, .tp-dots-grid) {
   --tp-cols: 3;
 }
-/* The value-filter comparison is two rows of one picture (original and
-   after, then both in black and white): two columns keep each pair
-   side by side so the aligned luminance can be compared at a glance. */
+/* The value-filter comparison is one row of four on PC (original, after,
+   then both in black and white) so the set stays compact; phones keep
+   two columns (see the max-width: 599px block). */
 #main .tp-filter-grid.tp-value-grid {
-  --tp-cols: 2;
+  --tp-cols: 4;
 }
 /* The dithering samples are landscape (4:3): like the colour-mixing ones,
    a tile and a half wide, so they take the next whole enlargement. */
@@ -2687,6 +2687,10 @@ body:has(.capture-viewer[open]) {
   }
 
   #main :is(.tp-tone-grid, .tp-dots-grid, .tp-theme-grid) {
+    --tp-cols: 2;
+  }
+
+  #main .tp-filter-grid.tp-value-grid {
     --tp-cols: 2;
   }
 

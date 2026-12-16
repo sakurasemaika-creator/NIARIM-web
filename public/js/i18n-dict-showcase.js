@@ -1762,7 +1762,7 @@
   var labels = {
     ja: {
       "top.unique.valueFilter.title": "バリューフィルター：輝度をそろえる",
-      "top.unique.valueFilter.body": "バリューフィルターは、大陸塗りのように色相と色味をできるだけ保ちながら、絵全体の輝度（白黒にしたときの明るさ）を、指定した基準色の明るさにそろえます。適用量を下げるほど元の輝度が残ります。下の元の絵は、空・太陽・山・海・草原の輝度がばらばらです。フィルターをかけると色は残ったまま輝度だけがそろうので、白黒化すると一様な灰色になります。",
+      "top.unique.valueFilter.body": "バリューフィルターは、大陸塗りのように色相と色味をできるだけ保ちながら、絵全体の輝度（白黒にしたときの明るさ）を、指定した基準輝度にそろえます。適用量を下げるほど元の輝度が残り、彩度で色味の強さを調整できます。下の元の絵は、空・太陽・山・海・草原の輝度がばらばらです。基準輝度240・適用量100・彩度-40でかけると色は残ったまま輝度だけがそろうので、白黒化すると一様な灰色になります。",
       "top.unique.valueFilter.original": "元の絵（輝度ばらばら）",
       "top.unique.valueFilter.after": "バリューフィルター適用後",
       "top.unique.valueFilter.originalGray": "元の絵を白黒化",
@@ -1770,7 +1770,7 @@
     },
     en: {
       "top.unique.valueFilter.title": "Value Filter: aligning luminance",
-      "top.unique.valueFilter.body": "The Value Filter aligns the luminance of the whole picture — how bright it is in black and white — to a target colour you choose, keeping hue and colour as far as possible, in the manner of continental-style painting. Lowering the amount keeps more of the original luminance. In the original below, the sky, sun, mountains, sea and meadow all have very different luminance. After the filter the colours remain but the luminance is aligned, so in black and white the picture becomes one even grey.",
+      "top.unique.valueFilter.body": "The Value Filter aligns the luminance of the whole picture — how bright it is in black and white — to the target luminance you set, keeping hue and colour as far as possible, in the manner of continental-style painting. Lowering the amount keeps more of the original luminance, and Saturation adjusts how strong the colours are. In the original below, the sky, sun, mountains, sea and meadow all have very different luminance. Applied at target luminance 240, amount 100 and saturation -40, the colours remain but the luminance is aligned, so in black and white the picture becomes one even grey.",
       "top.unique.valueFilter.original": "Original (luminance scattered)",
       "top.unique.valueFilter.after": "After the Value Filter",
       "top.unique.valueFilter.originalGray": "Original in black and white",
@@ -1778,7 +1778,7 @@
     },
     "zh-Hans": {
       "top.unique.valueFilter.title": "明度统一：统一辉度",
-      "top.unique.valueFilter.body": "明度统一滤镜会像大陆涂法那样，尽可能保留色相和色彩，把整幅画的辉度（转为黑白时的明亮程度）统一到所选基准色的明亮程度。降低应用量会保留更多原来的辉度。下方原图中，天空、太阳、山、海和草原的辉度各不相同。应用滤镜后颜色保留、只有辉度被统一，所以转为黑白时会变成均匀的灰色。",
+      "top.unique.valueFilter.body": "明度统一滤镜会像大陆涂法那样，尽可能保留色相和色彩，把整幅画的辉度（转为黑白时的明亮程度）统一到所设定的基准辉度。降低应用量会保留更多原来的辉度，饱和度可以调整色彩的浓淡。下方原图中，天空、太阳、山、海和草原的辉度各不相同。以基准辉度240、应用量100、饱和度-40应用后，颜色保留、只有辉度被统一，所以转为黑白时会变成均匀的灰色。",
       "top.unique.valueFilter.original": "原图（辉度各不相同）",
       "top.unique.valueFilter.after": "应用明度统一后",
       "top.unique.valueFilter.originalGray": "原图转为黑白",
@@ -1786,7 +1786,7 @@
     },
     "zh-Hant": {
       "top.unique.valueFilter.title": "明度統一：統一輝度",
-      "top.unique.valueFilter.body": "明度統一濾鏡會像大陸塗法那樣，盡可能保留色相與色彩，把整幅畫的輝度（轉為黑白時的明亮程度）統一到所選基準色的明亮程度。降低套用量會保留更多原來的輝度。下方原圖中，天空、太陽、山、海和草原的輝度各不相同。套用濾鏡後顏色保留、只有輝度被統一，所以轉為黑白時會變成均勻的灰色。",
+      "top.unique.valueFilter.body": "明度統一濾鏡會像大陸塗法那樣，盡可能保留色相與色彩，把整幅畫的輝度（轉為黑白時的明亮程度）統一到所設定的基準輝度。降低套用量會保留更多原來的輝度，飽和度可以調整色彩的濃淡。下方原圖中，天空、太陽、山、海和草原的輝度各不相同。以基準輝度240、套用量100、飽和度-40套用後，顏色保留、只有輝度被統一，所以轉為黑白時會變成均勻的灰色。",
       "top.unique.valueFilter.original": "原圖（輝度各不相同）",
       "top.unique.valueFilter.after": "套用明度統一後",
       "top.unique.valueFilter.originalGray": "原圖轉為黑白",
@@ -1794,7 +1794,7 @@
     },
     ko: {
       "top.unique.valueFilter.title": "밸류 필터: 휘도 맞추기",
-      "top.unique.valueFilter.body": "밸류 필터는 대륙 채색처럼 색상과 색감을 가능한 한 유지하면서 그림 전체의 휘도(흑백으로 바꿨을 때의 밝기)를 선택한 기준 색상의 밝기에 맞춥니다. 적용량을 낮출수록 원래 휘도가 더 남습니다. 아래 원본은 하늘·태양·산·바다·초원의 휘도가 제각각입니다. 필터를 적용하면 색은 남은 채 휘도만 맞춰지므로, 흑백으로 바꾸면 균일한 회색이 됩니다.",
+      "top.unique.valueFilter.body": "밸류 필터는 대륙 채색처럼 색상과 색감을 가능한 한 유지하면서 그림 전체의 휘도(흑백으로 바꿨을 때의 밝기)를 설정한 기준 휘도에 맞춥니다. 적용량을 낮출수록 원래 휘도가 더 남고, 채도로 색감의 강도를 조정할 수 있습니다. 아래 원본은 하늘·태양·산·바다·초원의 휘도가 제각각입니다. 기준 휘도 240·적용량 100·채도 -40으로 적용하면 색은 남은 채 휘도만 맞춰지므로, 흑백으로 바꾸면 균일한 회색이 됩니다.",
       "top.unique.valueFilter.original": "원본(휘도 제각각)",
       "top.unique.valueFilter.after": "밸류 필터 적용 후",
       "top.unique.valueFilter.originalGray": "원본을 흑백으로",
@@ -1802,7 +1802,7 @@
     },
     fr: {
       "top.unique.valueFilter.title": "Filtre de valeur : aligner la luminance",
-      "top.unique.valueFilter.body": "Le filtre de valeur aligne la luminance de toute l’image — sa clarté en noir et blanc — sur une couleur cible choisie, en préservant autant que possible la teinte et la couleur, à la manière de la peinture continentale. Réduire la quantité conserve davantage la luminance d’origine. Dans l’original ci-dessous, le ciel, le soleil, les montagnes, la mer et la prairie ont des luminances très différentes. Après le filtre, les couleurs restent mais la luminance est alignée : en noir et blanc, l’image devient un gris uniforme.",
+      "top.unique.valueFilter.body": "Le filtre de valeur aligne la luminance de toute l’image — sa clarté en noir et blanc — sur la luminance cible définie, en préservant autant que possible la teinte et la couleur, à la manière de la peinture continentale. Réduire la quantité conserve davantage la luminance d’origine, et la Saturation règle la force des couleurs. Dans l’original ci-dessous, le ciel, le soleil, les montagnes, la mer et la prairie ont des luminances très différentes. Appliqué avec une luminance cible de 240, une quantité de 100 et une saturation de -40, les couleurs restent mais la luminance est alignée : en noir et blanc, l’image devient un gris uniforme.",
       "top.unique.valueFilter.original": "Original (luminances éparses)",
       "top.unique.valueFilter.after": "Après le filtre de valeur",
       "top.unique.valueFilter.originalGray": "Original en noir et blanc",
@@ -1810,7 +1810,7 @@
     },
     es: {
       "top.unique.valueFilter.title": "Filtro de valor: igualar la luminancia",
-      "top.unique.valueFilter.body": "El filtro de valor iguala la luminancia de toda la imagen —su claridad en blanco y negro— a un color de referencia elegido, conservando el tono y el color en la medida posible, al estilo de la pintura continental. Al bajar la cantidad se conserva más la luminancia original. En el original de abajo, el cielo, el sol, las montañas, el mar y la pradera tienen luminancias muy distintas. Tras el filtro los colores se mantienen pero la luminancia queda igualada, así que en blanco y negro la imagen se vuelve un gris uniforme.",
+      "top.unique.valueFilter.body": "El filtro de valor iguala la luminancia de toda la imagen —su claridad en blanco y negro— a la luminancia de referencia definida, conservando el tono y el color en la medida posible, al estilo de la pintura continental. Al bajar la cantidad se conserva más la luminancia original, y la Saturación ajusta la fuerza de los colores. En el original de abajo, el cielo, el sol, las montañas, el mar y la pradera tienen luminancias muy distintas. Aplicado con luminancia de referencia 240, intensidad 100 y saturación -40, los colores se mantienen pero la luminancia queda igualada, así que en blanco y negro la imagen se vuelve un gris uniforme.",
       "top.unique.valueFilter.original": "Original (luminancia dispar)",
       "top.unique.valueFilter.after": "Tras el filtro de valor",
       "top.unique.valueFilter.originalGray": "Original en blanco y negro",
