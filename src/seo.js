@@ -63,7 +63,7 @@ export const SEO_PAGE_IMAGES = {
     "/assets/images/app-captures/plaza-detail-ja.webp",
   ],
   "/features/": [
-    "/assets/images/engine/lineart-clean.webp",
+    "/assets/images/engine/lineart-clean-v3.webp",
     "/assets/images/engine/mixing-oil-v3.webp",
     "/assets/images/engine/mixing-watercolor-v3.webp",
     "/assets/images/engine/autofill-colour.webp",
