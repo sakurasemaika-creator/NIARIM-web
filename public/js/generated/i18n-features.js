@@ -155,6 +155,8 @@
         "下の動画は、風景の絵に演出フィルターをかけた例です。再生ボタンを押すと、雨や雪、花びらなどの動きを確認できます。動画は自動では再生されません。",
       "top.unique.effectFilters.colorAdjustmentBody":
         "演出フィルターには「色調調整」（彩度・明度・コントラスト・輝度）、「トーンカーブ」、「レベル補正」もあります。画面全体の色や明暗を、フレーム範囲を指定して調整できます。輝度は白黒にしたときの明るさを調整するもので、黒は黒のまま明るくしたり暗くしたりできます。",
+      "top.unique.effectFilters.valueAlignmentBody":
+        "「バリューそろえ」も演出フィルターにあります。描画フィルターでは選択中のレイヤーに、演出フィルターではフレーム範囲を指定して画面全体にかけられます。色相と色味をできるだけ保ちながら、絵全体の輝度（白黒にしたときの明るさ）を指定した基準輝度（初期値128）にそろえます。適用量は初期値100で、100にすると輝度がそろい、白黒化すると一様な灰色になります。適用量を下げるほど元の輝度が残り、彩度ではそろえた輝度を保ったまま色味の強さを調整できます。輝度はRec.2020の輝度でそろえます。",
       "top.unique.effectFilters.customScatterBody":
         "「カスタム散らし」では、好きな画像を選んで、雪や花びらのように画面へ散らせます。密度・速さ・向き・大きさ・回転・明滅・ゆらぎ・重力・風・色の変化などを細かく決められ、各項目はオン・オフしても値が残ります。移動をオフにすれば、その場でゆらぎや明滅だけもできます。名前を付けて保存すると演出フィルターの一覧に並び、共有カードで渡すこともできます。",
       "top.unique.effectFilters.fade": "フェードイン・フェードアウト",
@@ -563,6 +565,8 @@
         "The videos below show effect filters applied to a landscape picture. Press play to see movements such as rain, snow and falling petals. Videos do not play automatically.",
       "top.unique.effectFilters.colorAdjustmentBody":
         "Effect filters also include Color adjustment (saturation, brightness, contrast and luminance), Tone curve, and Levels. They adjust the overall colour and tonal range of the composited frames within the selected frame range. Luminance adjusts how bright the picture is in black and white (its luminance), so you can brighten or darken it while black stays black.",
+      "top.unique.effectFilters.valueAlignmentBody":
+        "Value Alignment is also available as an effect filter. As a draw filter it applies to the selected layer; as an effect filter you can apply it to the whole picture over a chosen frame range. It aligns the luminance of the whole picture — how bright it is in black and white — to the target luminance you set (128 to start with), keeping hue and colour as far as possible. The amount starts at 100; at 100 the luminance is aligned, and in black and white it becomes one even grey. Lowering the amount keeps more of the original luminance, and Saturation adjusts how strong the colours are while keeping the aligned luminance. Luminance is Rec. 2020 luminance.",
       "top.unique.effectFilters.customScatterBody":
         "With Custom scatter, pick any image and scatter it across the screen like snow or petals. Fine-tune density, speed, direction, size, rotation, flicker, sway, gravity, wind and colour change; each setting can be switched on or off without losing its value. Turn movement off to keep only the sway and flicker in place. Save it with a name to add it to the effect filter list, or pass it on with a share card.",
       "top.unique.effectFilters.fade": "Fade in / Fade out",
@@ -973,6 +977,8 @@
         "下方视频是将演出滤镜应用于风景图画的示例。按播放按钮可以查看雨、雪、花瓣等动态效果。视频不会自动播放。",
       "top.unique.effectFilters.colorAdjustmentBody":
         "演出滤镜还包括色调调整（饱和度、亮度、对比度、辉度）、曲线和色阶，可在指定帧范围内调整合成画面的整体色彩和明暗。辉度调整的是画面转为黑白时的明亮程度，调亮或调暗时黑色仍保持黑色。",
+      "top.unique.effectFilters.valueAlignmentBody":
+        "明度对齐也收录在演出滤镜中。作为绘图滤镜时应用于所选图层；作为演出滤镜时，可以指定帧范围，应用于整个画面。它会尽可能保留色相和色彩，把整幅画的辉度（转为黑白时的明亮程度）对齐到所设定的基准辉度（初始为128）。应用量初始为100；设为100时辉度会被对齐，转为黑白时会变成均匀的灰色。降低应用量会保留更多原来的辉度，饱和度可以在保持对齐后辉度的同时调整色彩的浓淡。辉度为 Rec. 2020 辉度。",
       "top.unique.effectFilters.customScatterBody":
         "使用“自定义散布”，可以选择任意图片，像雪花或花瓣一样散布到画面中。可以细致调整密度、速度、方向、大小、旋转、闪烁、摇摆、重力、风和颜色变化；每一项都可以开关，关闭后数值也会保留。关闭移动后，可以只让它在原地摇摆和闪烁。命名保存后会出现在演出滤镜列表中，也可以通过分享卡传递给别人。",
       "top.unique.effectFilters.fade": "淡入 / 淡出",
@@ -1370,6 +1376,8 @@
         "下方影片是將演出濾鏡套用到風景圖畫的範例。按播放按鈕可以查看雨、雪、花瓣等動態效果。影片不會自動播放。",
       "top.unique.effectFilters.colorAdjustmentBody":
         "演出濾鏡也包含色調調整（飽和度、亮度、對比、輝度）、曲線和色階，可在指定影格範圍內調整合成畫面的整體色彩與明暗。輝度調整的是畫面轉為黑白時的明亮程度，調亮或調暗時黑色仍保持黑色。",
+      "top.unique.effectFilters.valueAlignmentBody":
+        "明度對齊也收錄在特效濾鏡中。作為繪圖濾鏡時套用於所選圖層；作為特效濾鏡時，可以指定影格範圍，套用到整個畫面。它會盡可能保留色相與色彩，把整幅畫的輝度（轉為黑白時的明亮程度）對齊到所設定的基準輝度（初始為128）。套用量初始為100；設為100時輝度會被對齊，轉為黑白時會變成均勻的灰色。降低套用量會保留更多原來的輝度，飽和度可以在保持對齊後輝度的同時調整色彩的濃淡。輝度為 Rec. 2020 輝度。",
       "top.unique.effectFilters.customScatterBody":
         "使用「自訂散布」，可以選擇任意圖片，像雪花或花瓣一樣散布到畫面中。可以細緻調整密度、速度、方向、大小、旋轉、閃爍、搖擺、重力、風和顏色變化；每一項都可以開關，關閉後數值也會保留。關閉移動後，可以只讓它在原地搖擺和閃爍。命名儲存後會出現在演出濾鏡清單中，也可以透過分享卡傳給別人。",
       "top.unique.effectFilters.fade": "淡入 / 淡出",
@@ -1771,6 +1779,8 @@
         "아래 영상은 풍경 그림에 연출 필터를 적용한 예시입니다. 재생 버튼을 누르면 비와 눈, 꽃잎 등의 움직임을 확인할 수 있습니다. 영상은 자동으로 재생되지 않습니다.",
       "top.unique.effectFilters.colorAdjustmentBody":
         "연출 필터에는 채도·밝기·대비·휘도를 조정하는 색조 조정, 톤 커브, 레벨도 있습니다. 지정한 프레임 범위의 합성 화면 전체 색상과 명암을 조절합니다. 휘도는 흑백으로 바꿨을 때의 밝기를 조정하므로, 검정은 검정 그대로 밝게 하거나 어둡게 할 수 있습니다.",
+      "top.unique.effectFilters.valueAlignmentBody":
+        "밸류 맞추기는 연출 필터에도 있습니다. 그리기 필터에서는 선택한 레이어에, 연출 필터에서는 프레임 범위를 지정해 화면 전체에 적용할 수 있습니다. 색상과 색감을 가능한 한 유지하면서 그림 전체의 휘도(흑백으로 바꿨을 때의 밝기)를 설정한 기준 휘도(처음에는 128)에 맞춥니다. 적용량은 처음에 100이며, 100으로 하면 휘도가 맞춰지고 흑백으로 바꾸면 균일한 회색이 됩니다. 적용량을 낮출수록 원래 휘도가 더 남고, 채도는 맞춘 휘도를 유지하면서 색감의 강도를 조정합니다. 휘도는 Rec. 2020 휘도입니다.",
       "top.unique.effectFilters.customScatterBody":
         "'커스텀 흩뿌리기'에서는 원하는 이미지를 골라 눈이나 꽃잎처럼 화면에 흩뿌릴 수 있습니다. 밀도·속도·방향·크기·회전·깜빡임·흔들림·중력·바람·색 변화 등을 세밀하게 정할 수 있고, 각 항목은 켜고 꺼도 값이 남습니다. 이동을 끄면 그 자리에서 흔들림과 깜빡임만 줄 수도 있습니다. 이름을 붙여 저장하면 연출 필터 목록에 나타나고, 공유 카드로 건넬 수도 있습니다.",
       "top.unique.effectFilters.fade": "페이드 인 / 페이드 아웃",
@@ -2179,6 +2189,8 @@
         "Les vidéos ci-dessous montrent des filtres d’effet appliqués à un paysage. Appuyez sur lecture pour voir des mouvements comme la pluie, la neige et les pétales qui tombent. Les vidéos ne se lancent pas automatiquement.",
       "top.unique.effectFilters.colorAdjustmentBody":
         "Les filtres d’effet comprennent aussi le réglage des couleurs (saturation, luminosité, contraste et luminance), la courbe des tonalités et les niveaux. Ils ajustent les couleurs et les tons de l’image composée sur la plage d’images choisie. La luminance ajuste la clarté de l’image en noir et blanc (sa luminance) : on peut éclaircir ou assombrir l’image pendant que le noir reste noir.",
+      "top.unique.effectFilters.valueAlignmentBody":
+        "L’alignement de valeur existe aussi en filtre d’effet. En filtre de dessin, il s’applique au calque sélectionné ; en filtre d’effet, vous pouvez l’appliquer à toute l’image sur la plage d’images choisie. Il aligne la luminance de toute l’image — sa clarté en noir et blanc — sur la luminance cible définie (128 au départ), en préservant autant que possible la teinte et la couleur. La quantité commence à 100 ; à 100, la luminance est alignée et, en noir et blanc, elle devient un gris uniforme. Réduire la quantité conserve davantage la luminance d’origine, et la Saturation règle la force des couleurs en gardant la luminance alignée. La luminance est celle de Rec. 2020.",
       "top.unique.effectFilters.customScatterBody":
         "Avec la dispersion personnalisée, choisissez n’importe quelle image et dispersez-la à l’écran comme de la neige ou des pétales. Réglez finement la densité, la vitesse, la direction, la taille, la rotation, le scintillement, le balancement, la gravité, le vent et le changement de couleur ; chaque réglage peut être activé ou désactivé sans perdre sa valeur. Désactivez le déplacement pour ne garder que le balancement et le scintillement sur place. Enregistrez-la avec un nom pour l’ajouter à la liste des filtres d’effet, ou transmettez-la avec une carte de partage.",
       "top.unique.effectFilters.fade": "Fondu entrant / sortant",
@@ -2601,6 +2613,8 @@
         "Los vídeos siguientes muestran filtros de efecto aplicados a un paisaje. Pulsa reproducir para ver movimientos como la lluvia, la nieve y los pétalos que caen. Los vídeos no se reproducen automáticamente.",
       "top.unique.effectFilters.colorAdjustmentBody":
         "Los filtros de efecto también incluyen Ajuste de color (saturación, brillo, contraste y luminancia), Curva de tonos y Niveles. Ajustan el color y la gama tonal de la imagen compuesta dentro del intervalo de fotogramas elegido. La luminancia ajusta la claridad de la imagen en blanco y negro (su luminancia), así que puedes aclararla u oscurecerla manteniendo el negro negro.",
+      "top.unique.effectFilters.valueAlignmentBody":
+        "La alineación de valor también está entre los filtros de efecto. Como filtro de dibujo se aplica a la capa seleccionada; como filtro de efecto puedes aplicarla a toda la imagen en el intervalo de fotogramas elegido. Iguala la luminancia de toda la imagen —su claridad en blanco y negro— a la luminancia de referencia definida (128 al principio), conservando el tono y el color en la medida posible. La cantidad empieza en 100; con 100 la luminancia queda igualada y en blanco y negro se convierte en un gris uniforme. Al bajar la cantidad se conserva más la luminancia original, y la Saturación ajusta la fuerza de los colores manteniendo la luminancia igualada. La luminancia es la de Rec. 2020.",
       "top.unique.effectFilters.customScatterBody":
         "Con la dispersión personalizada, elige cualquier imagen y espárcela por la pantalla como nieve o pétalos. Ajusta con detalle la densidad, la velocidad, la dirección, el tamaño, la rotación, el parpadeo, el balanceo, la gravedad, el viento y el cambio de color; cada ajuste se puede activar o desactivar sin perder su valor. Desactiva el movimiento para dejar solo el balanceo y el parpadeo en el sitio. Guárdala con un nombre para añadirla a la lista de filtros de efecto, o pásala con una tarjeta para compartir.",
       "top.unique.effectFilters.fade": "Fundido de entrada / salida",

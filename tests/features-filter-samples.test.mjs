@@ -168,6 +168,7 @@ test("all seven languages describe the app-rendered effect samples", () => {
     "top.unique.effectFilters.body",
     "top.unique.effectFilters.fade",
     "top.unique.effectFilters.colorAdjustmentBody",
+    "top.unique.effectFilters.valueAlignmentBody",
     "top.unique.valueFilter.title",
     "top.unique.valueFilter.body",
     "top.unique.valueFilter.original",
