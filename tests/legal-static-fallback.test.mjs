@@ -175,3 +175,57 @@ test("privacy page describes the website's own handling of information", () => {
     assert.ok(ja["legal.privacy.site.body"].includes(word), word);
   }
 });
+
+// Microsoft Store / Windows (2026-12-17 resync with the app): every
+// language's terms and privacy policy name the Microsoft Store route for
+// premium purchase/cancellation, the Windows differences (no ads, no push
+// notifications), and carry the same last-updated date.
+test("legal text covers Microsoft Store and Windows in every language", () => {
+  const window = { NIARIM_I18N_DICT: {} };
+  const context = vm.createContext({ window });
+  for (const file of [
+    "i18n-dict.js",
+    "i18n-dict-intl.js",
+    "i18n-dict-legal.js",
+  ]) {
+    vm.runInContext(
+      fs.readFileSync(path.join(root, "public", "js", file), "utf8"),
+      context,
+    );
+  }
+  const dict = window.NIARIM_I18N_DICT;
+  for (const lang of ["ja", "en", "zh-Hans", "zh-Hant", "ko", "fr", "es"]) {
+    const table = dict[lang];
+    assert.ok(table, lang);
+    assert.match(table["legal.updated"], /2026/, `${lang} updated year`);
+    assert.match(table["legal.updated"], /17/, `${lang} updated day`);
+    for (const key of [
+      "legal.terms.art2.body",
+      "legal.terms.art6.body",
+      "legal.privacy.art3.body",
+      "legal.privacy.art7.body",
+    ]) {
+      assert.ok(table[key].includes("Microsoft Store"), `${lang} ${key}`);
+    }
+    assert.ok(
+      table["legal.terms.art6.body"].includes(
+        "https://account.microsoft.com/services",
+      ),
+      `${lang} Microsoft Store cancellation URL`,
+    );
+    assert.ok(
+      table["legal.privacy.art6.body"].includes("Microsoft Corporation"),
+      `${lang} cross-border transfer`,
+    );
+    for (const key of [
+      "legal.terms.art2.body",
+      "legal.terms.art6.body",
+      "legal.terms.art7.body",
+      "legal.terms.art12.body",
+      "legal.privacy.art3.body",
+      "legal.privacy.art4.body",
+    ]) {
+      assert.ok(table[key].includes("Windows"), `${lang} ${key}`);
+    }
+  }
+});
