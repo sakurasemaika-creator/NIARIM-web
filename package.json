@@ -13,6 +13,6 @@
   "devDependencies": {
     "playwright": "^1.62.1",
     "prettier": "3.6.2",
-    "wrangler": "^4.126.0"
+    "wrangler": "^4.175.0"
   }
 }
