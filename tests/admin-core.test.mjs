@@ -499,6 +499,45 @@ test("links and images accept only http(s), and thumbnails only YouTube's image 
     assert.equal(A.parseWorkId(input), id, input);
 });
 
+test("a reply mailto cannot smuggle Bcc or body headers in the address", () => {
+  // "?", "&" and "=" are legal in a local part, and the contact form
+  // accepts this address; unencoded it opened the owner's mail app with a
+  // sender-chosen Bcc and body.
+  const url = A.mailtoUrl(
+    "a?bcc=victim%40example.com&body=pwned@evil.example",
+    '"><svg onload=alert(1)>',
+  );
+  const parsed = new URL(url);
+  assert.equal(parsed.protocol, "mailto:");
+  assert.deepEqual([...parsed.searchParams.keys()], ["subject"]);
+  assert.equal(
+    parsed.searchParams.get("subject"),
+    'Re: "><svg onload=alert(1)>',
+  );
+  assert.equal(
+    decodeURIComponent(parsed.pathname),
+    "a?bcc=victim%40example.com&body=pwned@evil.example",
+  );
+  assert.equal(
+    A.mailtoUrl("user+tag@example.co.jp", "件名"),
+    "mailto:user%2Btag@example.co.jp?subject=Re%3A%20%E4%BB%B6%E5%90%8D",
+  );
+  assert.equal(
+    A.mailtoUrl("user@example.co.jp", ""),
+    "mailto:user@example.co.jp",
+  );
+  for (const bad of [
+    "",
+    "no-at-sign",
+    "a@b@c.example",
+    "a b@example.com",
+    "<a@example.com>",
+    null,
+    42,
+  ])
+    assert.equal(A.mailtoUrl(bad, "x"), null, String(bad));
+});
+
 test("AI triage, AI mode and token expiry are read defensively", () => {
   assert.equal(A.aiTriageView(null).summary, "AI判定なし");
   assert.equal(
@@ -652,6 +691,7 @@ test("the page's scripts have no HTML sinks and keep the token out of storage", 
     "public/js/admin.js",
     "public/js/admin-core.js",
     "public/js/admin-gifts.js",
+    "public/js/admin-inquiries.js",
   ]) {
     const source = readFileSync(
       new URL("../" + file, import.meta.url),

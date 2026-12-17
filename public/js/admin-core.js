@@ -207,6 +207,31 @@
     return id && VIDEO_ID.test(id) ? id : null;
   }
 
+  /**
+   * A mailto: URL for replying to an inquiry in the owner's mail app, or
+   * null when the stored address is not a single mailbox. The address is
+   * percent-encoded (the "@" is put back, as mailto: expects it literally)
+   * so characters that are legal in a local part — "?", "&", "=" — cannot
+   * turn into mailto headers: an inquiry sent from
+   * "a?bcc=victim%40example.com&body=…@evil.example" must open a draft to
+   * that address, not a draft with a Bcc and a body the sender chose. The
+   * subject is encoded the same way.
+   */
+  function mailtoUrl(email, subject) {
+    const address = text(email).trim();
+    if (
+      !address ||
+      address.length > 254 ||
+      /[\s<>]/.test(address) ||
+      (address.match(/@/g) || []).length !== 1
+    )
+      return null;
+    const query = text(subject)
+      ? "?subject=" + encodeURIComponent("Re: " + text(subject))
+      : "";
+    return "mailto:" + encodeURIComponent(address).replace(/%40/g, "@") + query;
+  }
+
   // ---- Time (Japan) -----------------------------------------------------
 
   function parseTime(value) {
@@ -1566,6 +1591,7 @@
     safeHttpUrl,
     safeThumbnailUrl,
     safeYoutubeUrl,
+    mailtoUrl,
     parseWorkId,
     isVideoId: (value) => typeof value === "string" && VIDEO_ID.test(value),
     isUserId: (value) => typeof value === "string" && USER_ID.test(value),

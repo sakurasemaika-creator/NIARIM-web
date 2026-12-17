@@ -221,11 +221,10 @@
         "メールアプリで返信する",
       );
       mailButton.addEventListener("click", () => {
-        if (!email) return;
-        const query = subject
-          ? `?subject=${encodeURIComponent(`Re: ${subject}`)}`
-          : "";
-        window.location.href = `mailto:${email}${query}`;
+        // The sender chose this address: A.mailtoUrl encodes it so a local
+        // part containing "?bcc=…&body=…" cannot become mail headers.
+        const url = A.mailtoUrl(email, subject);
+        if (url) window.location.href = url;
       });
       return [
         renderReplyHistory(inquiry),
