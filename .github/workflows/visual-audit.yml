@@ -7,13 +7,16 @@ concurrency:
   group: visual-audit-${{ github.ref }}
   cancel-in-progress: true
 
+permissions:
+  contents: read
+
 jobs:
   format:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: "22"
           cache: npm
@@ -55,7 +58,7 @@ jobs:
           done
       - name: Upload canonical formatting for diagnosis
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: canonical-prettier-output
           path: artifacts/canonical-prettier-output/
@@ -66,8 +69,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: "22"
       - name: Install Playwright
@@ -139,7 +142,7 @@ jobs:
         run: node tests/page-heading-signature-audit.mjs
       - name: Upload cross-width eye-review evidence
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: cross-width-eye-review
           path: artifacts/autonomous-browser-audit/cross-width-eye-review/
@@ -147,7 +150,7 @@ jobs:
           retention-days: 14
       - name: Upload screenshots and report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: autonomous-browser-audit
           path: |
@@ -161,8 +164,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: "22"
       - name: Install Playwright
@@ -201,7 +204,7 @@ jobs:
           done
       - name: Upload final matrix evidence
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: final-visual-matrix
           path: artifacts/final-matrix/
@@ -217,8 +220,8 @@ jobs:
         lang: [ja, en, zh-Hans, zh-Hant, ko, fr, es]
         viewport: [pc, sp]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: "22"
       - name: Install Playwright
@@ -250,7 +253,7 @@ jobs:
         run: node tests/all-pages-responsive-quality-audit.mjs
       - name: Upload responsive findings and captures
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: responsive-quality-${{ matrix.lang }}-${{ matrix.viewport }}
           path: artifacts/responsive-quality/${{ matrix.lang }}/${{ matrix.viewport }}/
@@ -258,7 +261,7 @@ jobs:
           retention-days: 14
       - name: Upload eye-review PNGs
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: fullpage-eye-review-${{ matrix.lang }}-${{ matrix.viewport }}
           path: artifacts/fullpage-eye-review/${{ matrix.lang }}/${{ matrix.viewport }}/
