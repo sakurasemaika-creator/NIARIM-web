@@ -1,0 +1,21 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  // MTA-STS ポリシー配信専用 Worker。サイト本体（niarim-web）とは別 Worker で、
+  // デプロイはこのディレクトリで `npx wrangler deploy`（リポジトリ直下の
+  // wrangler.jsonc はサイト本体用なので混同しないこと）。
+  "name": "mta-sts",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-08-25",
+  // ポリシー本文は公開情報で、DNS（mta-sts.miranima-studio.com）登録前でも
+  // https://mta-sts.niarim.workers.dev/.well-known/mta-sts.txt で応答を
+  // 確認できるよう workers.dev を有効にする。プレビューURLは無効のまま。
+  "workers_dev": true,
+  "preview_urls": false,
+  // 本番ホストへの割当（ルート）は DNS 登録とセットで Cloudflare ダッシュボード
+  // から行うため、ここには書かない。手順は README.md を参照。
+  // Workers Logs（監視用）。無料プランでは取り込み上限で課金ではなく停止になる。
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true, "head_sampling_rate": 1 },
+  },
+}
