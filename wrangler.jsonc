@@ -47,6 +47,13 @@
       "new_sqlite_classes": ["ContactRateLimiter"],
     },
   ],
+  // Workers Logs（監視用）。無料プランでは取り込み上限（0.5GB/日・保持7日）に
+  // 達すると課金ではなく取り込み停止になるため、費用は発生しない。
+  // エラー調査用に全件記録する（console.error 等）。次回 wrangler デプロイで反映。
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true, "head_sampling_rate": 1 },
+  },
   // RESEND_API_KEY は `npx wrangler secret put RESEND_API_KEY` で設定すること（本ファイルには書かない）。
   // INQUIRY_INGEST_SECRET（お問い合わせの取り込み POST /inquiries 用の共有シークレット）も
   // `npx wrangler secret put INQUIRY_INGEST_SECRET` で設定すること。バックエンド側の
