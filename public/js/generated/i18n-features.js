@@ -268,7 +268,7 @@
       "top.unique.fill.s4.alt":
         "同じ絵を、パーツの色を1の設定の色に変えて、アプリが自動塗りし直した絵",
       "img.share-project-detail":
-        "/assets/images/engine/share-project-detail-v3-ja.webp",
+        "/assets/images/engine/share-project-detail-v4-ja.webp",
       "img.share-project-detail.h": "1109",
       "top.unique.share.alt":
         "プロジェクトの画面。線画のプレビューの下に「共有」のボタンがある",
@@ -278,9 +278,9 @@
       "img.timeline-speech-timestamps":
         "/assets/images/engine/timeline-speech-timestamps-v3-ja.webp",
       "img.save-tree-branches.srcset":
-        "/assets/images/engine/save-tree-branches-v3-ja-360w.webp 360w, /assets/images/engine/save-tree-branches-v3-ja-720w.webp 720w, /assets/images/engine/save-tree-branches-v3-ja.webp 1080w",
+        "/assets/images/engine/save-tree-branches-v4-ja-360w.webp 360w, /assets/images/engine/save-tree-branches-v4-ja-720w.webp 720w, /assets/images/engine/save-tree-branches-v4-ja.webp 1080w",
       "img.save-tree-branches":
-        "/assets/images/engine/save-tree-branches-v3-ja.webp",
+        "/assets/images/engine/save-tree-branches-v4-ja.webp",
       "top.unique.save.treeAlt":
         "ラフから線画、色の案へ枝分かれして保存したセーブツリー",
       "img.save-slots.srcset":
@@ -288,22 +288,22 @@
       "img.save-slots": "/assets/images/engine/save-slots-v4-ja.webp",
       "top.unique.save.slotAlt":
         "スロット1〜3にラフ・線画・色を保存したセーブスロット",
-      "img.theme-red-light": "/assets/images/engine/theme-red-light-v3-ja.webp",
+      "img.theme-red-light": "/assets/images/engine/theme-red-light-v4-ja.webp",
       "top.unique.theme.redLightAlt":
         "同じプロジェクトの画面をテーマ「レッド（ライト）」で表示したところ",
-      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v3-ja.webp",
+      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v4-ja.webp",
       "top.unique.theme.blueDarkAlt":
         "同じプロジェクトの画面をテーマ「ブルー（ダーク）」で表示したところ",
       "img.theme-dusty-green-light":
-        "/assets/images/engine/theme-dusty-green-light-v3-ja.webp",
+        "/assets/images/engine/theme-dusty-green-light-v4-ja.webp",
       "top.unique.theme.dustyGreenLightAlt":
         "同じプロジェクトの画面をテーマ「くすみグリーン（ライト）」で表示したところ",
       "img.theme-purple-dark":
-        "/assets/images/engine/theme-purple-dark-v3-ja.webp",
+        "/assets/images/engine/theme-purple-dark-v4-ja.webp",
       "top.unique.theme.purpleDarkAlt":
         "同じプロジェクトの画面をテーマ「パープル（ダーク）」で表示したところ",
       "img.theme-settings-colors":
-        "/assets/images/engine/theme-settings-colors-v3-ja.webp",
+        "/assets/images/engine/theme-settings-colors-v4-ja.webp",
       "top.unique.theme.customAlt": "テーマ・外観の設定のカラーカスタマイズ",
       "img.widget-create-theme":
         "/assets/images/engine/widget-create-theme-v5-ja.webp",
@@ -683,7 +683,7 @@
       "top.unique.fill.s4.alt":
         "The same drawing autofilled again by the app after changing the parts’ colors to those set in step 1",
       "img.share-project-detail":
-        "/assets/images/engine/share-project-detail-v3-en.webp",
+        "/assets/images/engine/share-project-detail-v4-en.webp",
       "img.share-project-detail.h": "1109",
       "top.unique.share.alt":
         "The project screen, with the Share button under the line art preview",
@@ -693,9 +693,9 @@
       "img.timeline-speech-timestamps":
         "/assets/images/engine/timeline-speech-timestamps-v3-en.webp",
       "img.save-tree-branches.srcset":
-        "/assets/images/engine/save-tree-branches-v3-en-360w.webp 360w, /assets/images/engine/save-tree-branches-v3-en-720w.webp 720w, /assets/images/engine/save-tree-branches-v3-en.webp 1080w",
+        "/assets/images/engine/save-tree-branches-v4-en-360w.webp 360w, /assets/images/engine/save-tree-branches-v4-en-720w.webp 720w, /assets/images/engine/save-tree-branches-v4-en.webp 1080w",
       "img.save-tree-branches":
-        "/assets/images/engine/save-tree-branches-v3-en.webp",
+        "/assets/images/engine/save-tree-branches-v4-en.webp",
       "top.unique.save.treeAlt":
         "A save tree branching from a rough sketch to line art and two color versions",
       "img.save-slots.srcset":
@@ -703,22 +703,22 @@
       "img.save-slots": "/assets/images/engine/save-slots-v4-en.webp",
       "top.unique.save.slotAlt":
         "Save slots 1 to 3 holding the rough sketch, the line art and the colored version",
-      "img.theme-red-light": "/assets/images/engine/theme-red-light-v3-en.webp",
+      "img.theme-red-light": "/assets/images/engine/theme-red-light-v4-en.webp",
       "top.unique.theme.redLightAlt":
         "The same project screen with the theme “Red (Light)”",
-      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v3-en.webp",
+      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v4-en.webp",
       "top.unique.theme.blueDarkAlt":
         "The same project screen with the theme “Blue (Dark)”",
       "img.theme-dusty-green-light":
-        "/assets/images/engine/theme-dusty-green-light-v3-en.webp",
+        "/assets/images/engine/theme-dusty-green-light-v4-en.webp",
       "top.unique.theme.dustyGreenLightAlt":
         "The same project screen with the theme “Dusty Green (Light)”",
       "img.theme-purple-dark":
-        "/assets/images/engine/theme-purple-dark-v3-en.webp",
+        "/assets/images/engine/theme-purple-dark-v4-en.webp",
       "top.unique.theme.purpleDarkAlt":
         "The same project screen with the theme “Purple (Dark)”",
       "img.theme-settings-colors":
-        "/assets/images/engine/theme-settings-colors-v3-en.webp",
+        "/assets/images/engine/theme-settings-colors-v4-en.webp",
       "top.unique.theme.customAlt":
         "Color Customization in the Theme & Appearance settings",
       "img.widget-create-theme":
@@ -1087,7 +1087,7 @@
       "top.unique.fill.s4.alt":
         "把各部分的颜色改成第 1 步设定的颜色后，应用重新自动上色的同一幅画",
       "img.share-project-detail":
-        "/assets/images/engine/share-project-detail-v3-zh-Hans.webp",
+        "/assets/images/engine/share-project-detail-v4-zh-Hans.webp",
       "img.share-project-detail.h": "1077",
       "top.unique.share.alt": "项目界面，线稿预览下方有“分享”按钮",
       "top.unique.speech.alt": "带有时间戳的时间轴",
@@ -1096,32 +1096,32 @@
       "img.timeline-speech-timestamps":
         "/assets/images/engine/timeline-speech-timestamps-v3-zh-Hans.webp",
       "img.save-tree-branches.srcset":
-        "/assets/images/engine/save-tree-branches-v3-zh-Hans-360w.webp 360w, /assets/images/engine/save-tree-branches-v3-zh-Hans-720w.webp 720w, /assets/images/engine/save-tree-branches-v3-zh-Hans.webp 1080w",
+        "/assets/images/engine/save-tree-branches-v4-zh-Hans-360w.webp 360w, /assets/images/engine/save-tree-branches-v4-zh-Hans-720w.webp 720w, /assets/images/engine/save-tree-branches-v4-zh-Hans.webp 1080w",
       "img.save-tree-branches":
-        "/assets/images/engine/save-tree-branches-v3-zh-Hans.webp",
+        "/assets/images/engine/save-tree-branches-v4-zh-Hans.webp",
       "top.unique.save.treeAlt": "从草稿到线稿、再分支出两种配色保存的存档树",
       "img.save-slots.srcset":
         "/assets/images/engine/save-slots-v4-zh-Hans-360w.webp 360w, /assets/images/engine/save-slots-v4-zh-Hans-720w.webp 720w, /assets/images/engine/save-slots-v4-zh-Hans.webp 1080w",
       "img.save-slots": "/assets/images/engine/save-slots-v4-zh-Hans.webp",
       "top.unique.save.slotAlt": "在存档槽1到3中保存了草稿、线稿和上色版本",
       "img.theme-red-light":
-        "/assets/images/engine/theme-red-light-v3-zh-Hans.webp",
+        "/assets/images/engine/theme-red-light-v4-zh-Hans.webp",
       "top.unique.theme.redLightAlt":
         "同一个项目界面使用“红色（浅色）”主题的样子",
       "img.theme-blue-dark":
-        "/assets/images/engine/theme-blue-dark-v3-zh-Hans.webp",
+        "/assets/images/engine/theme-blue-dark-v4-zh-Hans.webp",
       "top.unique.theme.blueDarkAlt":
         "同一个项目界面使用“蓝色（深色）”主题的样子",
       "img.theme-dusty-green-light":
-        "/assets/images/engine/theme-dusty-green-light-v3-zh-Hans.webp",
+        "/assets/images/engine/theme-dusty-green-light-v4-zh-Hans.webp",
       "top.unique.theme.dustyGreenLightAlt":
         "同一个项目界面使用“灰绿色（浅色）”主题的样子",
       "img.theme-purple-dark":
-        "/assets/images/engine/theme-purple-dark-v3-zh-Hans.webp",
+        "/assets/images/engine/theme-purple-dark-v4-zh-Hans.webp",
       "top.unique.theme.purpleDarkAlt":
         "同一个项目界面使用“紫色（深色）”主题的样子",
       "img.theme-settings-colors":
-        "/assets/images/engine/theme-settings-colors-v3-zh-Hans.webp",
+        "/assets/images/engine/theme-settings-colors-v4-zh-Hans.webp",
       "top.unique.theme.customAlt": "主题、外观设置中的颜色自定义",
       "img.widget-create-theme":
         "/assets/images/engine/widget-create-theme-v5-zh-Hans.webp",
@@ -1486,7 +1486,7 @@
       "top.unique.fill.s4.alt":
         "把各部分的顏色改成第 1 步設定的顏色後，應用程式重新自動上色的同一幅畫",
       "img.share-project-detail":
-        "/assets/images/engine/share-project-detail-v3-zh-Hant.webp",
+        "/assets/images/engine/share-project-detail-v4-zh-Hant.webp",
       "img.share-project-detail.h": "1205",
       "top.unique.share.alt": "專案畫面，線稿預覽下方有「分享」按鈕",
       "top.unique.speech.alt": "帶有時間戳記的時間軸",
@@ -1495,32 +1495,32 @@
       "img.timeline-speech-timestamps":
         "/assets/images/engine/timeline-speech-timestamps-v3-zh-Hant.webp",
       "img.save-tree-branches.srcset":
-        "/assets/images/engine/save-tree-branches-v3-zh-Hant-360w.webp 360w, /assets/images/engine/save-tree-branches-v3-zh-Hant-720w.webp 720w, /assets/images/engine/save-tree-branches-v3-zh-Hant.webp 1080w",
+        "/assets/images/engine/save-tree-branches-v4-zh-Hant-360w.webp 360w, /assets/images/engine/save-tree-branches-v4-zh-Hant-720w.webp 720w, /assets/images/engine/save-tree-branches-v4-zh-Hant.webp 1080w",
       "img.save-tree-branches":
-        "/assets/images/engine/save-tree-branches-v3-zh-Hant.webp",
+        "/assets/images/engine/save-tree-branches-v4-zh-Hant.webp",
       "top.unique.save.treeAlt": "從草稿到線稿、再分支出兩種配色儲存的存檔樹",
       "img.save-slots.srcset":
         "/assets/images/engine/save-slots-v4-zh-Hant-360w.webp 360w, /assets/images/engine/save-slots-v4-zh-Hant-720w.webp 720w, /assets/images/engine/save-slots-v4-zh-Hant.webp 1080w",
       "img.save-slots": "/assets/images/engine/save-slots-v4-zh-Hant.webp",
       "top.unique.save.slotAlt": "在存檔槽1到3中儲存了草稿、線稿和上色版本",
       "img.theme-red-light":
-        "/assets/images/engine/theme-red-light-v3-zh-Hant.webp",
+        "/assets/images/engine/theme-red-light-v4-zh-Hant.webp",
       "top.unique.theme.redLightAlt":
         "同一個專案畫面使用「紅色（淺色）」主題的樣子",
       "img.theme-blue-dark":
-        "/assets/images/engine/theme-blue-dark-v3-zh-Hant.webp",
+        "/assets/images/engine/theme-blue-dark-v4-zh-Hant.webp",
       "top.unique.theme.blueDarkAlt":
         "同一個專案畫面使用「藍色（深色）」主題的樣子",
       "img.theme-dusty-green-light":
-        "/assets/images/engine/theme-dusty-green-light-v3-zh-Hant.webp",
+        "/assets/images/engine/theme-dusty-green-light-v4-zh-Hant.webp",
       "top.unique.theme.dustyGreenLightAlt":
         "同一個專案畫面使用「灰綠色（淺色）」主題的樣子",
       "img.theme-purple-dark":
-        "/assets/images/engine/theme-purple-dark-v3-zh-Hant.webp",
+        "/assets/images/engine/theme-purple-dark-v4-zh-Hant.webp",
       "top.unique.theme.purpleDarkAlt":
         "同一個專案畫面使用「紫色（深色）」主題的樣子",
       "img.theme-settings-colors":
-        "/assets/images/engine/theme-settings-colors-v3-zh-Hant.webp",
+        "/assets/images/engine/theme-settings-colors-v4-zh-Hant.webp",
       "top.unique.theme.customAlt": "主題、外觀設定中的顏色自訂",
       "img.widget-create-theme":
         "/assets/images/engine/widget-create-theme-v5-zh-Hant.webp",
@@ -1891,7 +1891,7 @@
       "top.unique.fill.s4.alt":
         "파츠의 색을 1에서 정한 색으로 바꿔 앱이 다시 자동 채색한 같은 그림",
       "img.share-project-detail":
-        "/assets/images/engine/share-project-detail-v3-ko.webp",
+        "/assets/images/engine/share-project-detail-v4-ko.webp",
       "img.share-project-detail.h": "1111",
       "top.unique.share.alt":
         "프로젝트 화면. 선화 미리보기 아래에 공유 버튼이 있다",
@@ -1901,9 +1901,9 @@
       "img.timeline-speech-timestamps":
         "/assets/images/engine/timeline-speech-timestamps-v3-ko.webp",
       "img.save-tree-branches.srcset":
-        "/assets/images/engine/save-tree-branches-v3-ko-360w.webp 360w, /assets/images/engine/save-tree-branches-v3-ko-720w.webp 720w, /assets/images/engine/save-tree-branches-v3-ko.webp 1080w",
+        "/assets/images/engine/save-tree-branches-v4-ko-360w.webp 360w, /assets/images/engine/save-tree-branches-v4-ko-720w.webp 720w, /assets/images/engine/save-tree-branches-v4-ko.webp 1080w",
       "img.save-tree-branches":
-        "/assets/images/engine/save-tree-branches-v3-ko.webp",
+        "/assets/images/engine/save-tree-branches-v4-ko.webp",
       "top.unique.save.treeAlt":
         "러프에서 선화, 색 버전으로 가지를 나눠 저장한 세이브 트리",
       "img.save-slots.srcset":
@@ -1911,22 +1911,22 @@
       "img.save-slots": "/assets/images/engine/save-slots-v4-ko.webp",
       "top.unique.save.slotAlt":
         "슬롯 1~3에 러프, 선화, 색을 저장한 세이브 슬롯",
-      "img.theme-red-light": "/assets/images/engine/theme-red-light-v3-ko.webp",
+      "img.theme-red-light": "/assets/images/engine/theme-red-light-v4-ko.webp",
       "top.unique.theme.redLightAlt":
         "같은 프로젝트 화면을 ‘레드 (라이트)’ 테마로 표시한 모습",
-      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v3-ko.webp",
+      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v4-ko.webp",
       "top.unique.theme.blueDarkAlt":
         "같은 프로젝트 화면을 ‘블루 (다크)’ 테마로 표시한 모습",
       "img.theme-dusty-green-light":
-        "/assets/images/engine/theme-dusty-green-light-v3-ko.webp",
+        "/assets/images/engine/theme-dusty-green-light-v4-ko.webp",
       "top.unique.theme.dustyGreenLightAlt":
         "같은 프로젝트 화면을 ‘더스티 그린 (라이트)’ 테마로 표시한 모습",
       "img.theme-purple-dark":
-        "/assets/images/engine/theme-purple-dark-v3-ko.webp",
+        "/assets/images/engine/theme-purple-dark-v4-ko.webp",
       "top.unique.theme.purpleDarkAlt":
         "같은 프로젝트 화면을 ‘퍼플 (다크)’ 테마로 표시한 모습",
       "img.theme-settings-colors":
-        "/assets/images/engine/theme-settings-colors-v3-ko.webp",
+        "/assets/images/engine/theme-settings-colors-v4-ko.webp",
       "top.unique.theme.customAlt": "테마·외관 설정의 색상 커스터마이즈",
       "img.widget-create-theme":
         "/assets/images/engine/widget-create-theme-v5-ko.webp",
@@ -2309,7 +2309,7 @@
       "top.unique.fill.s4.alt":
         "Le même dessin rempli à nouveau par l’application après avoir donné aux parties les couleurs de l’étape 1",
       "img.share-project-detail":
-        "/assets/images/engine/share-project-detail-v3-fr.webp",
+        "/assets/images/engine/share-project-detail-v4-fr.webp",
       "img.share-project-detail.h": "1109",
       "top.unique.share.alt":
         "L’écran du projet, avec le bouton Partager sous l’aperçu du trait",
@@ -2319,9 +2319,9 @@
       "img.timeline-speech-timestamps":
         "/assets/images/engine/timeline-speech-timestamps-v3-fr.webp",
       "img.save-tree-branches.srcset":
-        "/assets/images/engine/save-tree-branches-v3-fr-360w.webp 360w, /assets/images/engine/save-tree-branches-v3-fr-720w.webp 720w, /assets/images/engine/save-tree-branches-v3-fr.webp 1080w",
+        "/assets/images/engine/save-tree-branches-v4-fr-360w.webp 360w, /assets/images/engine/save-tree-branches-v4-fr-720w.webp 720w, /assets/images/engine/save-tree-branches-v4-fr.webp 1080w",
       "img.save-tree-branches":
-        "/assets/images/engine/save-tree-branches-v3-fr.webp",
+        "/assets/images/engine/save-tree-branches-v4-fr.webp",
       "top.unique.save.treeAlt":
         "Arbre de sauvegarde qui part d’un croquis vers le trait puis deux versions en couleur",
       "img.save-slots.srcset":
@@ -2329,22 +2329,22 @@
       "img.save-slots": "/assets/images/engine/save-slots-v4-fr.webp",
       "top.unique.save.slotAlt":
         "Emplacements 1 à 3 avec le croquis, le trait et la version en couleur",
-      "img.theme-red-light": "/assets/images/engine/theme-red-light-v3-fr.webp",
+      "img.theme-red-light": "/assets/images/engine/theme-red-light-v4-fr.webp",
       "top.unique.theme.redLightAlt":
         "Le même écran de projet avec le thème « Rouge (mode clair) »",
-      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v3-fr.webp",
+      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v4-fr.webp",
       "top.unique.theme.blueDarkAlt":
         "Le même écran de projet avec le thème « Bleu (mode sombre) »",
       "img.theme-dusty-green-light":
-        "/assets/images/engine/theme-dusty-green-light-v3-fr.webp",
+        "/assets/images/engine/theme-dusty-green-light-v4-fr.webp",
       "top.unique.theme.dustyGreenLightAlt":
         "Le même écran de projet avec le thème « Vert grisé (mode clair) »",
       "img.theme-purple-dark":
-        "/assets/images/engine/theme-purple-dark-v3-fr.webp",
+        "/assets/images/engine/theme-purple-dark-v4-fr.webp",
       "top.unique.theme.purpleDarkAlt":
         "Le même écran de projet avec le thème « Violet (mode sombre) »",
       "img.theme-settings-colors":
-        "/assets/images/engine/theme-settings-colors-v3-fr.webp",
+        "/assets/images/engine/theme-settings-colors-v4-fr.webp",
       "top.unique.theme.customAlt":
         "Personnalisation des couleurs dans les réglages Thème et apparence",
       "img.widget-create-theme":
@@ -2733,7 +2733,7 @@
       "top.unique.fill.s4.alt":
         "El mismo dibujo rellenado de nuevo por la aplicación tras cambiar los colores de las partes por los del paso 1",
       "img.share-project-detail":
-        "/assets/images/engine/share-project-detail-v3-es.webp",
+        "/assets/images/engine/share-project-detail-v4-es.webp",
       "img.share-project-detail.h": "1237",
       "top.unique.share.alt":
         "La pantalla del proyecto, con el botón Compartir bajo la vista previa del dibujo",
@@ -2743,9 +2743,9 @@
       "img.timeline-speech-timestamps":
         "/assets/images/engine/timeline-speech-timestamps-v3-es.webp",
       "img.save-tree-branches.srcset":
-        "/assets/images/engine/save-tree-branches-v3-es-360w.webp 360w, /assets/images/engine/save-tree-branches-v3-es-720w.webp 720w, /assets/images/engine/save-tree-branches-v3-es.webp 1080w",
+        "/assets/images/engine/save-tree-branches-v4-es-360w.webp 360w, /assets/images/engine/save-tree-branches-v4-es-720w.webp 720w, /assets/images/engine/save-tree-branches-v4-es.webp 1080w",
       "img.save-tree-branches":
-        "/assets/images/engine/save-tree-branches-v3-es.webp",
+        "/assets/images/engine/save-tree-branches-v4-es.webp",
       "top.unique.save.treeAlt":
         "Árbol de guardado que se ramifica de un boceto al dibujo lineal y a dos versiones de color",
       "img.save-slots.srcset":
@@ -2753,22 +2753,22 @@
       "img.save-slots": "/assets/images/engine/save-slots-v4-es.webp",
       "top.unique.save.slotAlt":
         "Ranuras 1 a 3 con el boceto, el dibujo lineal y la versión en color",
-      "img.theme-red-light": "/assets/images/engine/theme-red-light-v3-es.webp",
+      "img.theme-red-light": "/assets/images/engine/theme-red-light-v4-es.webp",
       "top.unique.theme.redLightAlt":
         "La misma pantalla de proyecto con el tema «Rojo (modo claro)»",
-      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v3-es.webp",
+      "img.theme-blue-dark": "/assets/images/engine/theme-blue-dark-v4-es.webp",
       "top.unique.theme.blueDarkAlt":
         "La misma pantalla de proyecto con el tema «Azul (modo oscuro)»",
       "img.theme-dusty-green-light":
-        "/assets/images/engine/theme-dusty-green-light-v3-es.webp",
+        "/assets/images/engine/theme-dusty-green-light-v4-es.webp",
       "top.unique.theme.dustyGreenLightAlt":
         "La misma pantalla de proyecto con el tema «Verde apagado (modo claro)»",
       "img.theme-purple-dark":
-        "/assets/images/engine/theme-purple-dark-v3-es.webp",
+        "/assets/images/engine/theme-purple-dark-v4-es.webp",
       "top.unique.theme.purpleDarkAlt":
         "La misma pantalla de proyecto con el tema «Púrpura (modo oscuro)»",
       "img.theme-settings-colors":
-        "/assets/images/engine/theme-settings-colors-v3-es.webp",
+        "/assets/images/engine/theme-settings-colors-v4-es.webp",
       "top.unique.theme.customAlt":
         "Personalización de colores en los ajustes de Tema y apariencia",
       "img.widget-create-theme":
