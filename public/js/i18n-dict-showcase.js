@@ -5,7 +5,7 @@
   "ja": {
     "img.share-project-detail": "/assets/images/engine/share-project-detail-v4-ja.webp",
     "img.share-project-detail.h": "1109",
-    "img.autofill-settings-parts": "/assets/images/engine/autofill-settings-parts-v8-ja.webp",
+    "img.autofill-settings-parts": "/assets/images/engine/autofill-settings-parts-v9-ja.webp",
     "img.plaza": "/assets/images/app-captures/plaza-v7-ja.webp",
     "refresh.plaza.sampleNote": "画面の作品は見本です",
     "img.timeline-speech-timestamps": "/assets/images/engine/timeline-speech-timestamps-v3-ja.webp",
@@ -177,7 +177,7 @@
   "en": {
     "img.share-project-detail": "/assets/images/engine/share-project-detail-v4-en.webp",
     "img.share-project-detail.h": "1109",
-    "img.autofill-settings-parts": "/assets/images/engine/autofill-settings-parts-v8-en.webp",
+    "img.autofill-settings-parts": "/assets/images/engine/autofill-settings-parts-v9-en.webp",
     "img.plaza": "/assets/images/app-captures/plaza-v7-en.webp",
     "refresh.plaza.sampleNote": "The works shown are samples",
     "img.timeline-speech-timestamps": "/assets/images/engine/timeline-speech-timestamps-v3-en.webp",
@@ -349,7 +349,7 @@
   "zh-Hans": {
     "img.share-project-detail": "/assets/images/engine/share-project-detail-v4-zh-Hans.webp",
     "img.share-project-detail.h": "1077",
-    "img.autofill-settings-parts": "/assets/images/engine/autofill-settings-parts-v8-zh-Hans.webp",
+    "img.autofill-settings-parts": "/assets/images/engine/autofill-settings-parts-v9-zh-Hans.webp",
     "img.plaza": "/assets/images/app-captures/plaza-v7-zh-Hans.webp",
     "refresh.plaza.sampleNote": "界面中的作品为示例",
     "img.timeline-speech-timestamps": "/assets/images/engine/timeline-speech-timestamps-v3-zh-Hans.webp",
@@ -521,7 +521,7 @@
   "zh-Hant": {
     "img.share-project-detail": "/assets/images/engine/share-project-detail-v4-zh-Hant.webp",
     "img.share-project-detail.h": "1205",
-    "img.autofill-settings-parts": "/assets/images/engine/autofill-settings-parts-v8-zh-Hant.webp",
+    "img.autofill-settings-parts": "/assets/images/engine/autofill-settings-parts-v9-zh-Hant.webp",
     "img.plaza": "/assets/images/app-captures/plaza-v7-zh-Hant.webp",
     "refresh.plaza.sampleNote": "畫面中的作品為範例",
     "img.timeline-speech-timestamps": "/assets/images/engine/timeline-speech-timestamps-v3-zh-Hant.webp",
@@ -693,7 +693,7 @@
   "ko": {
     "img.share-project-detail": "/assets/images/engine/share-project-detail-v4-ko.webp",
     "img.share-project-detail.h": "1111",
-    "img.autofill-settings-parts": "/assets/images/engine/autofill-settings-parts-v8-ko.webp",
+    "img.autofill-settings-parts": "/assets/images/engine/autofill-settings-parts-v9-ko.webp",
     "img.plaza": "/assets/images/app-captures/plaza-v7-ko.webp",
     "refresh.plaza.sampleNote": "화면의 작품은 예시입니다",
     "img.timeline-speech-timestamps": "/assets/images/engine/timeline-speech-timestamps-v3-ko.webp",
@@ -865,7 +865,7 @@
   "fr": {
     "img.share-project-detail": "/assets/images/engine/share-project-detail-v4-fr.webp",
     "img.share-project-detail.h": "1109",
-    "img.autofill-settings-parts": "/assets/images/engine/autofill-settings-parts-v8-fr.webp",
+    "img.autofill-settings-parts": "/assets/images/engine/autofill-settings-parts-v9-fr.webp",
     "img.plaza": "/assets/images/app-captures/plaza-v7-fr.webp",
     "refresh.plaza.sampleNote": "Les œuvres affichées sont des exemples",
     "img.timeline-speech-timestamps": "/assets/images/engine/timeline-speech-timestamps-v3-fr.webp",
@@ -1037,7 +1037,7 @@
   "es": {
     "img.share-project-detail": "/assets/images/engine/share-project-detail-v4-es.webp",
     "img.share-project-detail.h": "1237",
-    "img.autofill-settings-parts": "/assets/images/engine/autofill-settings-parts-v8-es.webp",
+    "img.autofill-settings-parts": "/assets/images/engine/autofill-settings-parts-v9-es.webp",
     "img.plaza": "/assets/images/app-captures/plaza-v7-es.webp",
     "refresh.plaza.sampleNote": "Las obras de la imagen son de muestra",
     "img.timeline-speech-timestamps": "/assets/images/engine/timeline-speech-timestamps-v3-es.webp",
