@@ -259,7 +259,7 @@
       "top.unique.brush.pixelOnAlt":
         "ドット絵モード：オンで描いたハート（32ピクセル四方を拡大）",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v3-ja.webp",
+        "/assets/images/engine/autofill-settings-parts-v4-ja.webp",
       "top.unique.fill.s1.alt": "パーツごとに色を決めた自動塗り設定の画面",
       "top.unique.fill.s2.alt":
         "肌・髪・服と、その影やハイライトの範囲を、パーツごとの専用レイヤーに線だけで囲んだ絵",
@@ -284,8 +284,8 @@
       "top.unique.save.treeAlt":
         "ラフから線画、色の案へ枝分かれして保存したセーブツリー",
       "img.save-slots.srcset":
-        "/assets/images/engine/save-slots-v3-ja-360w.webp 360w, /assets/images/engine/save-slots-v3-ja-720w.webp 720w, /assets/images/engine/save-slots-v3-ja.webp 1080w",
-      "img.save-slots": "/assets/images/engine/save-slots-v3-ja.webp",
+        "/assets/images/engine/save-slots-v4-ja-360w.webp 360w, /assets/images/engine/save-slots-v4-ja-720w.webp 720w, /assets/images/engine/save-slots-v4-ja.webp 1080w",
+      "img.save-slots": "/assets/images/engine/save-slots-v4-ja.webp",
       "top.unique.save.slotAlt":
         "スロット1〜3にラフ・線画・色を保存したセーブスロット",
       "img.theme-red-light": "/assets/images/engine/theme-red-light-v3-ja.webp",
@@ -673,7 +673,7 @@
       "top.unique.brush.pixelOnAlt":
         "A heart drawn with pixel mode on (a 32-pixel square canvas, enlarged)",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v3-en.webp",
+        "/assets/images/engine/autofill-settings-parts-v4-en.webp",
       "top.unique.fill.s1.alt":
         "The Autofill Settings screen, with a color set for each part",
       "top.unique.fill.s2.alt":
@@ -699,8 +699,8 @@
       "top.unique.save.treeAlt":
         "A save tree branching from a rough sketch to line art and two color versions",
       "img.save-slots.srcset":
-        "/assets/images/engine/save-slots-v3-en-360w.webp 360w, /assets/images/engine/save-slots-v3-en-720w.webp 720w, /assets/images/engine/save-slots-v3-en.webp 1080w",
-      "img.save-slots": "/assets/images/engine/save-slots-v3-en.webp",
+        "/assets/images/engine/save-slots-v4-en-360w.webp 360w, /assets/images/engine/save-slots-v4-en-720w.webp 720w, /assets/images/engine/save-slots-v4-en.webp 1080w",
+      "img.save-slots": "/assets/images/engine/save-slots-v4-en.webp",
       "top.unique.save.slotAlt":
         "Save slots 1 to 3 holding the rough sketch, the line art and the colored version",
       "img.theme-red-light": "/assets/images/engine/theme-red-light-v3-en.webp",
@@ -1078,7 +1078,7 @@
       "top.unique.brush.pixelOnAlt":
         "打开像素模式画的爱心（32像素见方的画布，已放大）",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v3-zh-Hans.webp",
+        "/assets/images/engine/autofill-settings-parts-v4-zh-Hans.webp",
       "top.unique.fill.s1.alt": "为各部分设定颜色的自动上色设置界面",
       "top.unique.fill.s2.alt":
         "皮肤、头发、衣服及其阴影和高光的范围，只用线分别圈在各自专用图层上的画",
@@ -1101,8 +1101,8 @@
         "/assets/images/engine/save-tree-branches-v3-zh-Hans.webp",
       "top.unique.save.treeAlt": "从草稿到线稿、再分支出两种配色保存的存档树",
       "img.save-slots.srcset":
-        "/assets/images/engine/save-slots-v3-zh-Hans-360w.webp 360w, /assets/images/engine/save-slots-v3-zh-Hans-720w.webp 720w, /assets/images/engine/save-slots-v3-zh-Hans.webp 1080w",
-      "img.save-slots": "/assets/images/engine/save-slots-v3-zh-Hans.webp",
+        "/assets/images/engine/save-slots-v4-zh-Hans-360w.webp 360w, /assets/images/engine/save-slots-v4-zh-Hans-720w.webp 720w, /assets/images/engine/save-slots-v4-zh-Hans.webp 1080w",
+      "img.save-slots": "/assets/images/engine/save-slots-v4-zh-Hans.webp",
       "top.unique.save.slotAlt": "在存档槽1到3中保存了草稿、线稿和上色版本",
       "img.theme-red-light":
         "/assets/images/engine/theme-red-light-v3-zh-Hans.webp",
@@ -1477,7 +1477,7 @@
       "top.unique.brush.pixelOnAlt":
         "開啟像素模式畫的愛心（32像素見方的畫布，已放大）",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v3-zh-Hant.webp",
+        "/assets/images/engine/autofill-settings-parts-v4-zh-Hant.webp",
       "top.unique.fill.s1.alt": "為各部分設定顏色的自動上色設定畫面",
       "top.unique.fill.s2.alt":
         "皮膚、頭髮、衣服及其陰影與高光的範圍，只用線分別圈在各自專用圖層上的畫",
@@ -1500,8 +1500,8 @@
         "/assets/images/engine/save-tree-branches-v3-zh-Hant.webp",
       "top.unique.save.treeAlt": "從草稿到線稿、再分支出兩種配色儲存的存檔樹",
       "img.save-slots.srcset":
-        "/assets/images/engine/save-slots-v3-zh-Hant-360w.webp 360w, /assets/images/engine/save-slots-v3-zh-Hant-720w.webp 720w, /assets/images/engine/save-slots-v3-zh-Hant.webp 1080w",
-      "img.save-slots": "/assets/images/engine/save-slots-v3-zh-Hant.webp",
+        "/assets/images/engine/save-slots-v4-zh-Hant-360w.webp 360w, /assets/images/engine/save-slots-v4-zh-Hant-720w.webp 720w, /assets/images/engine/save-slots-v4-zh-Hant.webp 1080w",
+      "img.save-slots": "/assets/images/engine/save-slots-v4-zh-Hant.webp",
       "top.unique.save.slotAlt": "在存檔槽1到3中儲存了草稿、線稿和上色版本",
       "img.theme-red-light":
         "/assets/images/engine/theme-red-light-v3-zh-Hant.webp",
@@ -1882,7 +1882,7 @@
       "top.unique.brush.pixelOnAlt":
         "픽셀 모드를 켜고 그린 하트 (32픽셀 정사각형 캔버스, 확대)",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v3-ko.webp",
+        "/assets/images/engine/autofill-settings-parts-v4-ko.webp",
       "top.unique.fill.s1.alt": "파츠별로 색을 정한 자동 채색 설정 화면",
       "top.unique.fill.s2.alt":
         "피부·머리카락·옷과 그 그림자, 하이라이트의 범위를 파츠별 전용 레이어에 선으로만 둘러 그린 그림",
@@ -1907,8 +1907,8 @@
       "top.unique.save.treeAlt":
         "러프에서 선화, 색 버전으로 가지를 나눠 저장한 세이브 트리",
       "img.save-slots.srcset":
-        "/assets/images/engine/save-slots-v3-ko-360w.webp 360w, /assets/images/engine/save-slots-v3-ko-720w.webp 720w, /assets/images/engine/save-slots-v3-ko.webp 1080w",
-      "img.save-slots": "/assets/images/engine/save-slots-v3-ko.webp",
+        "/assets/images/engine/save-slots-v4-ko-360w.webp 360w, /assets/images/engine/save-slots-v4-ko-720w.webp 720w, /assets/images/engine/save-slots-v4-ko.webp 1080w",
+      "img.save-slots": "/assets/images/engine/save-slots-v4-ko.webp",
       "top.unique.save.slotAlt":
         "슬롯 1~3에 러프, 선화, 색을 저장한 세이브 슬롯",
       "img.theme-red-light": "/assets/images/engine/theme-red-light-v3-ko.webp",
@@ -2299,7 +2299,7 @@
       "top.unique.brush.pixelOnAlt":
         "Cœur dessiné avec le mode pixel activé (canevas de 32 pixels de côté, agrandi)",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v3-fr.webp",
+        "/assets/images/engine/autofill-settings-parts-v4-fr.webp",
       "top.unique.fill.s1.alt":
         "L’écran des réglages de remplissage auto, avec une couleur par partie",
       "top.unique.fill.s2.alt":
@@ -2325,8 +2325,8 @@
       "top.unique.save.treeAlt":
         "Arbre de sauvegarde qui part d’un croquis vers le trait puis deux versions en couleur",
       "img.save-slots.srcset":
-        "/assets/images/engine/save-slots-v3-fr-360w.webp 360w, /assets/images/engine/save-slots-v3-fr-720w.webp 720w, /assets/images/engine/save-slots-v3-fr.webp 1080w",
-      "img.save-slots": "/assets/images/engine/save-slots-v3-fr.webp",
+        "/assets/images/engine/save-slots-v4-fr-360w.webp 360w, /assets/images/engine/save-slots-v4-fr-720w.webp 720w, /assets/images/engine/save-slots-v4-fr.webp 1080w",
+      "img.save-slots": "/assets/images/engine/save-slots-v4-fr.webp",
       "top.unique.save.slotAlt":
         "Emplacements 1 à 3 avec le croquis, le trait et la version en couleur",
       "img.theme-red-light": "/assets/images/engine/theme-red-light-v3-fr.webp",
@@ -2723,7 +2723,7 @@
       "top.unique.brush.pixelOnAlt":
         "Corazón dibujado con el modo píxel activado (lienzo de 32 píxeles de lado, ampliado)",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v3-es.webp",
+        "/assets/images/engine/autofill-settings-parts-v4-es.webp",
       "top.unique.fill.s1.alt":
         "La pantalla de ajustes de relleno automático, con un color para cada parte",
       "top.unique.fill.s2.alt":
@@ -2749,8 +2749,8 @@
       "top.unique.save.treeAlt":
         "Árbol de guardado que se ramifica de un boceto al dibujo lineal y a dos versiones de color",
       "img.save-slots.srcset":
-        "/assets/images/engine/save-slots-v3-es-360w.webp 360w, /assets/images/engine/save-slots-v3-es-720w.webp 720w, /assets/images/engine/save-slots-v3-es.webp 1080w",
-      "img.save-slots": "/assets/images/engine/save-slots-v3-es.webp",
+        "/assets/images/engine/save-slots-v4-es-360w.webp 360w, /assets/images/engine/save-slots-v4-es-720w.webp 720w, /assets/images/engine/save-slots-v4-es.webp 1080w",
+      "img.save-slots": "/assets/images/engine/save-slots-v4-es.webp",
       "top.unique.save.slotAlt":
         "Ranuras 1 a 3 con el boceto, el dibujo lineal y la versión en color",
       "img.theme-red-light": "/assets/images/engine/theme-red-light-v3-es.webp",
