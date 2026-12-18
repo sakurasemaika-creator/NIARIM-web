@@ -144,6 +144,29 @@
 
     <main id="main" class="nr-main">
       <section class="nr-hero" aria-labelledby="nr-hero-title">
+        <svg
+          class="nr-hero-line"
+          viewBox="0 0 1200 160"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path
+            d="M-20 128 C 180 40, 340 150, 560 84 S 980 20, 1220 96"
+            fill="none"
+            stroke="#ff5c7a"
+            stroke-width="5"
+            stroke-linecap="round"
+          />
+          <path
+            d="M-20 146 C 220 70, 420 158, 640 104 S 1010 48, 1220 118"
+            fill="none"
+            stroke="#4381f5"
+            stroke-width="3"
+            stroke-linecap="round"
+            opacity=".55"
+          />
+        </svg>
         <div class="nr-wrap nr-hero-grid">
           <div class="nr-hero-copy">
             <h1 id="nr-hero-title" class="nr-hero-wordmark">
@@ -214,6 +237,14 @@
           </div>
           <div class="nr-hero-showcase">
             <div class="nr-hero-phones">
+              <span
+                class="nr-onion-frame nr-onion-frame--prev"
+                aria-hidden="true"
+              ></span>
+              <span
+                class="nr-onion-frame nr-onion-frame--next"
+                aria-hidden="true"
+              ></span>
               <figure
                 class="nr-shot nr-shot--sp nr-hero-phone nr-hero-phone--side nr-hero-phone--left"
                 data-capture="layers"
@@ -598,6 +629,9 @@
       <section class="nr-flow nr-wrap" aria-labelledby="nr-statement-title">
         <header class="nr-head">
           <span class="tp-index" aria-hidden="true">01</span>
+          <span class="nr-kicker-en" lang="en" aria-hidden="true"
+            >HOW IT WORKS</span
+          >
           <h2 id="nr-statement-title" data-i18n-html="refresh.story.title">
             NIARIMでアニメを作る流れ
           </h2>
@@ -709,6 +743,9 @@
         <header class="nr-head nr-head--split">
           <div>
             <span class="tp-index" aria-hidden="true">02</span>
+            <span class="nr-kicker-en" lang="en" aria-hidden="true"
+              >FEATURED TOOLS</span
+            >
             <h2 id="nr-tools-title" data-i18n="top.unique.title">
               NIARIMのおすすめ機能
             </h2>
@@ -808,6 +845,9 @@
         <div class="nr-wrap nr-workspace-grid">
           <div class="nr-workspace-copy">
             <span class="tp-index" aria-hidden="true">03</span>
+            <span class="nr-kicker-en" lang="en" aria-hidden="true"
+              >PHONE &amp; PC</span
+            >
             <h2
               id="nr-workspace-title"
               data-i18n-html="refresh.workspace.title"
@@ -863,6 +903,9 @@
         <div class="nr-wrap nr-plaza-grid">
           <div>
             <span class="tp-index" aria-hidden="true">04</span>
+            <span class="nr-kicker-en" lang="en" aria-hidden="true"
+              >WORK PLAZA</span
+            >
             <h2 data-i18n-html="refresh.plaza.title">
               作品広場（コミュニティ）
             </h2>
@@ -899,11 +942,20 @@
             </figure>
           </div>
         </div>
+        <div class="nr-wrap nr-plaza-live" data-plaza-live hidden>
+          <p class="nr-plaza-live-label" lang="en" aria-hidden="true">
+            TODAY'S WORKS
+          </p>
+          <ul class="nr-plaza-live-list" data-plaza-live-list></ul>
+        </div>
       </section>
       <section class="nr-gallery nr-wrap" id="nr-gallery">
         <div class="nr-section-header">
           <div>
             <span class="tp-index" aria-hidden="true">05</span>
+            <span class="nr-kicker-en" lang="en" aria-hidden="true"
+              >APP SCREENS</span
+            >
             <h2 data-i18n="refresh.gallery.title">
               スマホ版・PCモード版のアプリ画面
             </h2>
@@ -1129,6 +1181,9 @@
         <div class="nr-wrap nr-pricing-grid">
           <div>
             <span class="tp-index" aria-hidden="true">06</span>
+            <span class="nr-kicker-en" lang="en" aria-hidden="true"
+              >PRICING</span
+            >
             <h2 data-i18n="refresh.price.title">基本の制作機能は無料です</h2>
             <p data-i18n="refresh.price.body">
               作画・アニメーション・音声編集・書き出しの基本機能を無料で使用できます。プレミアムには広告非表示などの特典があります。
@@ -1164,6 +1219,12 @@
         aria-labelledby="nr-launch-title"
       >
         <div class="nr-wrap">
+          <span
+            class="nr-kicker-en nr-kicker-en--center"
+            lang="en"
+            aria-hidden="true"
+            >LET'S ANIMATE</span
+          >
           <h2 id="nr-launch-title" data-i18n-html="narrative.home.cta.heading">
             実際にアニメーションを<br />つくってみよう！
           </h2>
@@ -1419,6 +1480,7 @@
     <script src="/js/common-ui.js?v=20261109"></script>
 
     <script src="/js/animations.js"></script>
+    <script defer src="/js/home-plaza-live.js"></script>
     <script src="/js/config-links.js"></script>
     <script src="/js/refresh-2026.js?v=20261109"></script>
     <script defer src="/js/pc-paired-captures.js?v=20261109"></script>

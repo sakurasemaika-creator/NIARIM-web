@@ -4289,3 +4289,488 @@ body:has(.capture-viewer[open]) {
     justify-content: center;
   }
 }
+
+/* ---- 2026-12-18: reference-level renewal (hare-onna.jp, translated) ----
+   Principles taken, assets/copy not taken: the picture dominates the first
+   view and the explanation is cut to one catch line plus actions; headings
+   are drawn at 3-5x body size as a two-layer English/Japanese pair; each
+   section is its own background world; cards tilt like a magazine collage
+   while keeping one size per role; the plaza shows today's real works.
+   NIARIM's own motifs carry it: frame cells, onion-skin overlaps, timeline
+   rulers and the pencil line. Pink #ff5c7a with white text stays fixed. */
+
+/* Hero: a saturated sky-paper world, the phones standing on it. */
+html body.nr-site #main .nr-hero {
+  overflow: hidden;
+  padding-top: clamp(36px, 5vw, 72px);
+  background:
+    radial-gradient(circle, rgba(255, 92, 122, 0.16) 0 2px, transparent 2.5px) 0
+      0 / 92px 92px,
+    radial-gradient(
+      58% 46% at 88% 6%,
+      rgba(255, 216, 63, 0.5),
+      transparent 70%
+    ),
+    radial-gradient(
+      52% 52% at 96% 62%,
+      rgba(255, 92, 122, 0.34),
+      transparent 72%
+    ),
+    radial-gradient(
+      46% 44% at 4% 88%,
+      rgba(67, 129, 245, 0.3),
+      transparent 72%
+    ),
+    linear-gradient(168deg, #dff2ff 0%, #fff7ec 46%, #ffe3ea 100%);
+}
+html body.nr-site #main .nr-hero-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 118px;
+  width: 100%;
+  height: clamp(70px, 10vw, 140px);
+  pointer-events: none;
+}
+html body.nr-site #main .nr-hero-line path {
+  stroke-dasharray: 1600;
+  stroke-dashoffset: 1600;
+  animation: nr-pencil-draw 1.6s ease-out 0.25s forwards;
+}
+@keyframes nr-pencil-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+html body.nr-site #main .nr-hero-grid {
+  position: relative;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+  gap: clamp(24px, 4vw, 64px);
+}
+html body.nr-site #main .nr-hero-brand-logo {
+  width: clamp(240px, 30vw, 430px);
+}
+html body.nr-site #main .nr-hero-name,
+html body.nr-site #main .nr-hero-concept {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85);
+  color: var(--ink);
+  font-weight: 600;
+}
+html body.nr-site #main .nr-hero-concept {
+  margin-left: 8px;
+}
+html body.nr-site #main .nr-hero-strap {
+  margin-top: clamp(22px, 3vw, 36px);
+  font-size: clamp(2rem, 1.2rem + 3.4vw, 3.7rem);
+  line-height: 1.28;
+  letter-spacing: 0.005em;
+}
+html body.nr-site #main .nr-hero-lead {
+  max-width: 29em;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+html body.nr-site #main .nr-hero-showcase {
+  position: relative;
+}
+html body.nr-site #main .nr-shot.nr-hero-phone {
+  width: clamp(220px, 21vw, 300px);
+}
+@media (min-width: 1180px) {
+  html body.nr-site #main .nr-hero-phones {
+    --nr-side-shift: clamp(150px, calc(12.5vw - 8px), 196px);
+  }
+}
+/* Onion-skin ghosts: the previous and next frame, translucent, behind the
+   real screens. */
+html body.nr-site #main .nr-onion-frame {
+  grid-area: 1 / 1;
+  width: clamp(200px, 19vw, 272px);
+  aspect-ratio: 9 / 17.5;
+  border: 3px solid;
+  border-radius: 34px;
+  pointer-events: none;
+}
+html body.nr-site #main .nr-onion-frame--prev {
+  border-color: rgba(255, 92, 122, 0.55);
+  background: rgba(255, 154, 162, 0.16);
+  transform: translate(-46%, 4%) rotate(-10deg);
+}
+html body.nr-site #main .nr-onion-frame--next {
+  border-color: rgba(67, 129, 245, 0.5);
+  background: rgba(159, 168, 245, 0.16);
+  transform: translate(46%, 4%) rotate(10deg);
+}
+html body.nr-site #main .nr-hero-caption {
+  padding: 4px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85);
+}
+/* Frame strip: a white sheet lifted off the sky, key frame in pink. */
+html body.nr-site #main .nr-frames {
+  position: relative;
+  margin-top: clamp(36px, 5vw, 64px);
+  padding: clamp(18px, 2.6vw, 32px);
+  border: 2px solid var(--ink);
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 10px 12px 0 rgba(255, 92, 122, 0.35);
+}
+
+/* Two-layer headings: a huge English word as the drawn heading, the
+   Japanese heading under it, the section number as a frame cell. */
+html body.nr-site #main .nr-kicker-en {
+  display: block;
+  margin: 10px 0 -0.14em;
+  color: rgba(184, 48, 77, 0.2);
+  font: 700 clamp(2.3rem, 6.2vw, 4.7rem) / 0.98 var(--font-serif);
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  pointer-events: none;
+}
+html body.nr-site #main .nr-kicker-en--center {
+  text-align: center;
+  margin-bottom: 6px;
+}
+html body.nr-site #main .tp-index {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px 5px 10px;
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  font-weight: 700;
+  line-height: 1.2;
+}
+html body.nr-site #main .tp-index::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #ff5c7a;
+}
+html
+  body.nr-site
+  #main
+  :is(
+    .nr-head h2,
+    .nr-workspace h2,
+    .nr-plaza h2,
+    .nr-gallery h2,
+    .nr-pricing h2,
+    .nr-launch h2
+  ) {
+  font-size: clamp(1.85rem, 1.25rem + 2.4vw, 3.1rem);
+  line-height: 1.3;
+}
+
+/* Background worlds per section, with uneven breathing room. */
+html body.nr-site #main .nr-flow {
+  padding-block: clamp(72px, 9vw, 160px) clamp(56px, 7vw, 104px);
+  border-top: 0;
+  background:
+    radial-gradient(circle, rgba(67, 129, 245, 0.18) 0 2px, transparent 2.5px) 0
+      0 / 84px 84px,
+    radial-gradient(
+      42% 30% at 8% 0%,
+      rgba(255, 255, 255, 0.95),
+      transparent 70%
+    ),
+    radial-gradient(
+      38% 28% at 96% 12%,
+      rgba(255, 255, 255, 0.9),
+      transparent 70%
+    ),
+    linear-gradient(180deg, #e3f2ff, #f4faff);
+}
+html body.nr-site #main .nr-tools {
+  padding-block: clamp(56px, 7vw, 104px) clamp(80px, 10vw, 168px);
+  border-top: 0;
+  background:
+    radial-gradient(circle, rgba(255, 152, 72, 0.2) 0 2px, transparent 2.5px) 0
+      0 / 84px 84px,
+    linear-gradient(180deg, #fff8dc, #fffdf4);
+}
+html body.nr-site #main .nr-workspace {
+  padding-block: clamp(88px, 11vw, 176px);
+  background:
+    radial-gradient(circle, rgba(255, 255, 255, 0.5) 0 1.5px, transparent 2px) 0
+      0 / 110px 110px,
+    radial-gradient(circle, rgba(255, 216, 63, 0.55) 0 1.5px, transparent 2px)
+      46px 62px / 150px 150px,
+    linear-gradient(180deg, #141d3d, #1d1430);
+}
+html body.nr-site #main .nr-workspace .nr-kicker-en {
+  color: rgba(255, 255, 255, 0.22);
+}
+html body.nr-site #main .nr-workspace-media .nr-duo > .nr-shot--pc {
+  max-width: 560px;
+}
+html body.nr-site #main .nr-plaza {
+  padding-block: clamp(80px, 10vw, 168px);
+  background:
+    radial-gradient(
+      46% 40% at 92% 4%,
+      rgba(255, 216, 63, 0.4),
+      transparent 70%
+    ),
+    radial-gradient(circle, rgba(255, 255, 255, 0.35) 0 1.5px, transparent 2px)
+      0 0 / 104px 104px,
+    linear-gradient(150deg, #27356b 0%, #6d2a63 58%, #c2335f 100%);
+  color: #fff;
+  overflow: hidden;
+}
+html body.nr-site #main .nr-plaza h2,
+html body.nr-site #main .nr-plaza p,
+html body.nr-site #main .nr-plaza .nr-plaza-note {
+  color: #fff;
+}
+html body.nr-site #main .nr-plaza .nr-kicker-en {
+  color: rgba(255, 255, 255, 0.26);
+}
+html body.nr-site #main .nr-plaza .nr-text-link {
+  color: #fff;
+  text-decoration-color: #ffd83f;
+}
+html body.nr-site #main .nr-plaza-art {
+  transform: rotate(2.5deg);
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.35);
+}
+html body.nr-site #main .nr-plaza-capture {
+  width: min(100%, 310px);
+}
+html body.nr-site #main .nr-plaza-capture figcaption {
+  color: rgba(255, 255, 255, 0.85);
+}
+/* Today's real works: tilted photo cards, one size, cut by the edge. */
+html body.nr-site #main .nr-plaza-live {
+  margin-top: clamp(48px, 6vw, 80px);
+}
+html body.nr-site #main .nr-plaza-live[hidden] {
+  display: none;
+}
+html body.nr-site #main .nr-plaza-live-label {
+  margin: 0 0 18px;
+  color: #ffd83f;
+  font: 700 clamp(1.6rem, 4vw, 2.6rem) / 1 var(--font-serif);
+  letter-spacing: 0.04em;
+}
+html body.nr-site #main .nr-plaza-live-list {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: min(72vw, 340px);
+  gap: 22px;
+  margin: 0;
+  padding: 14px 6px 22px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  list-style: none;
+  scrollbar-width: thin;
+}
+html body.nr-site #main .nr-plaza-live-card {
+  scroll-snap-align: start;
+  transform: rotate(-2deg);
+}
+html body.nr-site #main .nr-plaza-live-card:nth-child(even) {
+  transform: rotate(1.6deg) translateY(10px);
+}
+html body.nr-site #main .nr-plaza-live-card a {
+  display: block;
+  padding: 10px 10px 14px;
+  border-radius: 14px;
+  background: #fff;
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: 0 24px 44px -20px rgba(10, 8, 30, 0.65);
+  transition: transform 180ms ease;
+}
+html body.nr-site #main .nr-plaza-live-card a:hover,
+html body.nr-site #main .nr-plaza-live-card a:focus-visible {
+  transform: rotate(0deg) translateY(-4px);
+}
+html body.nr-site #main .nr-plaza-live-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  background: #ece7e2;
+}
+html body.nr-site #main .nr-plaza-live-title {
+  display: block;
+  margin-top: 10px;
+  overflow: hidden;
+  font: 600 1rem / 1.45 var(--font-sans);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+html body.nr-site #main .nr-plaza-live-author {
+  display: block;
+  margin-top: 2px;
+  overflow: hidden;
+  color: var(--ink-2);
+  font-size: 0.875rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+html body.nr-site #main .nr-gallery {
+  padding-block: clamp(64px, 8vw, 128px);
+}
+html body.nr-site #main .nr-pricing {
+  padding-block: clamp(64px, 8vw, 128px);
+  background:
+    radial-gradient(circle, rgba(255, 92, 122, 0.16) 0 2px, transparent 2.5px) 0
+      0 / 84px 84px,
+    linear-gradient(180deg, #ffeef3, #fff8f4);
+}
+html body.nr-site #main .nr-launch {
+  padding-block: clamp(88px, 11vw, 176px);
+  background:
+    radial-gradient(circle, rgba(255, 255, 255, 0.5) 0 1.5px, transparent 2px) 0
+      0 / 110px 110px,
+    radial-gradient(
+      50% 60% at 50% 0%,
+      rgba(255, 92, 122, 0.42),
+      transparent 72%
+    ),
+    linear-gradient(180deg, #1b1830, #14121f);
+  color: #fff;
+}
+html body.nr-site #main .nr-launch h2,
+html body.nr-site #main .nr-launch p {
+  color: #fff;
+}
+html body.nr-site #main .nr-launch .nr-kicker-en {
+  color: rgba(255, 255, 255, 0.24);
+}
+html body.nr-site #main .nr-launch .nr-btn-secondary {
+  border-color: rgba(255, 255, 255, 0.7);
+  color: #fff;
+  background: transparent;
+}
+
+/* Collage tilt, one size per role; straightens on hover/focus. */
+html body.nr-site #main .nr-flow-step {
+  border: 2px solid var(--ink);
+  border-radius: 20px;
+  box-shadow: 8px 10px 0 rgba(67, 129, 245, 0.28);
+}
+html body.nr-site #main .nr-flow-step:nth-child(1) {
+  transform: rotate(-1.1deg);
+}
+html body.nr-site #main .nr-flow-step:nth-child(2) {
+  transform: rotate(0.7deg) translateY(14px);
+}
+html body.nr-site #main .nr-flow-step:nth-child(3) {
+  transform: rotate(-0.6deg);
+}
+html body.nr-site #main .nr-flow-media {
+  min-height: 270px;
+}
+html body.nr-site #main .nr-flow-step:nth-child(1) .nr-flow-media {
+  background: #ffe0e7;
+}
+html body.nr-site #main .nr-flow-step:nth-child(2) .nr-flow-media {
+  background: #d9f2e4;
+}
+html body.nr-site #main .nr-flow-step:nth-child(3) .nr-flow-media {
+  background: #dcecff;
+}
+html body.nr-site #main .nr-flow-no {
+  background: #ff5c7a;
+  color: #fff;
+  border-radius: 8px;
+}
+html body.nr-site #main .nr-bento-tile a {
+  border: 2px solid var(--ink);
+  border-radius: 20px;
+  box-shadow: 7px 8px 0 rgba(255, 152, 72, 0.35);
+}
+html body.nr-site #main .nr-bento-art img {
+  filter: saturate(1.18);
+}
+html body.nr-site #main .nr-bento-name {
+  font-size: 1.2rem;
+}
+html body.nr-site #main .nr-gallery-item {
+  border: 2px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 6px 8px 0 rgba(40, 36, 44, 0.14);
+}
+html body.nr-site #main .nr-gallery-visual {
+  background: linear-gradient(160deg, #eaf4ff, #ffeef3);
+}
+html body.nr-site #main .nr-pricing-panel > div {
+  border: 2px solid var(--ink);
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 7px 8px 0 rgba(255, 92, 122, 0.3);
+}
+html body.nr-site #main .nr-pricing-panel > div:nth-child(2) {
+  transform: rotate(1.2deg);
+}
+
+/* Phones: the picture first, catch line and actions after it. */
+@media (max-width: 900px) {
+  html body.nr-site #main .nr-hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  html body.nr-site #main .nr-hero-showcase {
+    order: -1;
+    margin-top: 8px;
+  }
+  html body.nr-site #main .nr-shot.nr-hero-phone {
+    width: min(62vw, 250px);
+  }
+  html body.nr-site #main .nr-onion-frame {
+    width: min(56vw, 226px);
+  }
+  html body.nr-site #main .nr-hero-copy {
+    text-align: left;
+  }
+  html body.nr-site #main .nr-flow-step:nth-child(2) {
+    transform: rotate(0.7deg);
+  }
+  html body.nr-site #main .nr-plaza-art {
+    transform: rotate(1.5deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html body.nr-site #main .nr-hero-line path {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+  html body.nr-site #main .nr-plaza-live-card a {
+    transition: none;
+  }
+}
+
+/* 2026-12-18 renewal fixes from the first visual pass. */
+html body.nr-site #main :is(.nr-workspace h2, .nr-plaza h2) {
+  font-size: clamp(1.8rem, 1.2rem + 2vw, 2.7rem);
+}
+html body.nr-site #main .nr-hero-name,
+html body.nr-site #main .nr-hero-concept {
+  width: fit-content;
+  max-width: 100%;
+}
+@media (max-width: 1179px) {
+  html body.nr-site #main .nr-hero-phone--side {
+    display: none !important;
+  }
+}
+@media (max-width: 900px) {
+  html body.nr-site #main .nr-hero-strap {
+    font-size: clamp(1.9rem, 9vw, 2.6rem);
+  }
+  html body.nr-site #main .nr-kicker-en {
+    font-size: clamp(1.9rem, 10.5vw, 3rem);
+  }
+}

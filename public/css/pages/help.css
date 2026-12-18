@@ -1344,3 +1344,35 @@ html:lang(ja)
     --help-shot-h: 158px;
   }
 }
+
+/* 2026-12-18: help as a making notebook: ruled drawing paper, captures
+   taped in at a slight tilt. */
+#main[data-kicker] {
+  background:
+    repeating-linear-gradient(
+      180deg,
+      transparent 0 35px,
+      rgba(67, 129, 245, 0.13) 35px 36px
+    ),
+    radial-gradient(circle, rgba(255, 92, 122, 0.1) 0 1.5px, transparent 2px) 0
+      0 / 76px 76px,
+    linear-gradient(180deg, #fffaf4, var(--paper) 420px);
+}
+#main .feature-section .feature-section-head h2 {
+  font-size: clamp(1.9rem, 1.3rem + 2.2vw, 3rem);
+}
+#main figure {
+  position: relative;
+}
+#main figure::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  z-index: 2;
+  width: 92px;
+  height: 22px;
+  background: rgba(255, 216, 63, 0.55);
+  transform: translateX(-50%) rotate(-2deg);
+  pointer-events: none;
+}

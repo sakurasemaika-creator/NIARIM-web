@@ -338,3 +338,18 @@ No text is smaller than 14px (legal fine print included).
 
 Every page head has the same top space (`--page-head-pad`) and every section
 the same padding (`--section-pad`, 48 → 88px). Pages do not set their own.
+
+## 17. 2026-12-18 reference-level renewal (owner: hare-onna.jp level)
+
+Principles translated, assets/copy never copied: the picture dominates the
+first view (catch line + actions only), headings are a two-layer pair (huge
+English ghost word + Japanese title, section number as a frame cell with a
+pink current-frame dot), each section is its own saturated background
+world, cards tilt like a magazine collage at one size per role, the plaza
+section shows today's real works from the public API, and the nav is a
+white pill legible over the hero. NIARIM motifs carry it: frame cells,
+onion-skin overlaps, timeline rulers, the pencil line. Lower pages are
+"on the maker's desk": drawing-paper texture + ghost English word
+(`data-kicker` on `#main`), help as a ruled notebook with taped captures,
+premium as the one pop page, legal/news as plain documents on the same
+paper. Pink `#FF5C7A` with white text stays fixed.

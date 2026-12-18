@@ -985,3 +985,37 @@ html
 .premium-coin-crosslink {
   contain-intrinsic-size: auto 160px;
 }
+
+/* 2026-12-18: premium as the one pop page: saturated sky-paper head,
+   tilted plan cards, pink ribbon badge. */
+#main[data-kicker] {
+  background:
+    radial-gradient(circle, rgba(255, 92, 122, 0.16) 0 2px, transparent 2.5px) 0
+      0 / 84px 84px,
+    radial-gradient(
+      52% 34% at 94% 0%,
+      rgba(255, 216, 63, 0.5),
+      transparent 70%
+    ),
+    linear-gradient(
+      168deg,
+      #dff2ff 0%,
+      #fff7ec 340px,
+      #ffeef3 720px,
+      var(--paper)
+    );
+}
+#main .pricing-card {
+  border: 2px solid var(--ink);
+  border-radius: 22px;
+  box-shadow: 8px 10px 0 rgba(67, 129, 245, 0.25);
+}
+#main .pricing-card.is-premium {
+  transform: rotate(1deg);
+  box-shadow: 10px 12px 0 rgba(255, 92, 122, 0.38);
+}
+#main .pricing-plan-badge {
+  background: #ff5c7a;
+  color: #fff;
+  transform: rotate(-2deg);
+}

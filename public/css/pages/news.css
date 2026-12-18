@@ -312,3 +312,16 @@ html
 .is-fit-scaled {
   transition: none !important;
 }
+
+/* 2026-12-18: news stays a plain date list, on the same paper. */
+#main .news-item time {
+  font-variant-numeric: tabular-nums;
+  color: var(--pencil-ink);
+  font-weight: 700;
+}
+#main .news-tag {
+  border-radius: 4px 999px 999px 4px;
+  background: #ff5c7a;
+  color: #fff;
+  transform: rotate(-2deg);
+}

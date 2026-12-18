@@ -1068,3 +1068,31 @@ color: inherit;
 font-size: clamp(1.25rem, 0.95rem + 1.1vw, 1.875rem);
 line-height: 1.65;
 }
+.community-gallery[data-community-gallery] .community-card {
+border: 2px solid var(--ink);
+border-radius: 18px;
+background: #fff;
+box-shadow: 6px 8px 0 rgba(255, 92, 122, 0.28);
+}
+.community-gallery[data-community-gallery] .community-card:nth-child(odd) {
+transform: rotate(-0.8deg);
+}
+.community-gallery[data-community-gallery] .community-card:nth-child(even) {
+transform: rotate(0.7deg);
+}
+.community-gallery[data-community-gallery] .community-card:hover,
+.community-gallery[data-community-gallery] .community-card:focus-visible {
+transform: rotate(0deg) translateY(-3px);
+}
+.community-card .rank-badge {
+border: 0;
+border-radius: 4px 999px 999px 4px;
+background: #ff5c7a;
+color: #fff;
+transform: rotate(-3deg);
+}
+@media (prefers-reduced-motion: reduce) {
+.community-gallery[data-community-gallery] .community-card {
+transform: none;
+}
+}
