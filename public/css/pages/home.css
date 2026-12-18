@@ -4809,7 +4809,8 @@ html body.nr-site #main .nr-hero-concept {
     transform: translateX(var(--nr-side-shift)) translateY(16px) rotate(7deg)
       scale(0.86);
   }
-  html body.nr-site
+  html
+    body.nr-site
     #main
     .nr-hero-phones
     > .nr-hero-phone:not(.nr-hero-phone--side) {
@@ -4850,7 +4851,8 @@ html body.nr-site #main .nr-hero-concept {
   html body.nr-site #main .nr-hero-phone:hover :is(picture, img) {
     transform: none;
   }
-  html body.nr-site
+  html
+    body.nr-site
     #main
     .nr-hero-phones
     > .nr-hero-phone:not(.nr-hero-phone--side):hover {
@@ -4868,14 +4870,16 @@ html body.nr-site #main .nr-hero-concept {
 /* Only the hovered phone grows: cancel the older container-hover spread
    that enlarged both side phones whenever the group was hovered. */
 @media (hover: hover) and (pointer: fine) {
-  html body.nr-site
+  html
+    body.nr-site
     #main
     .nr-hero-phones:hover
     .nr-hero-phone--left:not(:hover) {
     transform: translateX(calc(-1 * var(--nr-side-shift, 150px)))
       translateY(18px) rotate(-7deg) scale(0.86);
   }
-  html body.nr-site
+  html
+    body.nr-site
     #main
     .nr-hero-phones:hover
     .nr-hero-phone--right:not(:hover) {
@@ -4884,14 +4888,16 @@ html body.nr-site #main .nr-hero-concept {
   }
 }
 @media (hover: hover) and (pointer: fine) and (max-width: 1179px) {
-  html body.nr-site
+  html
+    body.nr-site
     #main
     .nr-hero-phones:hover
     .nr-hero-phone--left:not(:hover) {
     transform: translateX(calc(-1 * var(--nr-side-shift))) translateY(16px)
       rotate(-7deg) scale(0.86);
   }
-  html body.nr-site
+  html
+    body.nr-site
     #main
     .nr-hero-phones:hover
     .nr-hero-phone--right:not(:hover) {
@@ -4900,14 +4906,16 @@ html body.nr-site #main .nr-hero-concept {
   }
 }
 @media (hover: hover) and (pointer: fine) and (max-width: 900px) {
-  html body.nr-site
+  html
+    body.nr-site
     #main
     .nr-hero-phones:hover
     .nr-hero-phone--left:not(:hover) {
     transform: translateX(calc(-1 * var(--nr-side-shift))) translateY(14px)
       rotate(-8deg) scale(0.84);
   }
-  html body.nr-site
+  html
+    body.nr-site
     #main
     .nr-hero-phones:hover
     .nr-hero-phone--right:not(:hover) {
