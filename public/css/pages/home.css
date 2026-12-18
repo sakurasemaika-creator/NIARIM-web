@@ -4425,9 +4425,10 @@ html body.nr-site #main .nr-frames {
    Japanese heading under it, the section number as a frame cell. */
 html body.nr-site #main .nr-kicker-en {
   display: block;
-  margin: 10px 0 -0.14em;
+  margin: 10px 0 0.04em;
+  padding-bottom: 0.06em;
   color: rgba(184, 48, 77, 0.2);
-  font: 700 clamp(2.3rem, 6.2vw, 4.7rem) / 0.98 var(--font-serif);
+  font: 700 clamp(2.3rem, 6.2vw, 4.7rem) / 1.05 var(--font-serif);
   letter-spacing: 0.01em;
   white-space: nowrap;
   pointer-events: none;

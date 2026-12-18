@@ -6067,11 +6067,10 @@ html body #main[data-kicker]::before {
   content: attr(data-kicker);
   display: block;
   box-sizing: content-box;
-  height: 0.78em;
-  overflow: hidden;
-  padding: clamp(18px, 3vw, 36px) 0 0 max(20px, calc((100% - 1220px) / 2));
+  padding: clamp(18px, 3vw, 36px) 0 0.08em
+    max(20px, calc((100% - 1220px) / 2));
   color: rgba(184, 48, 77, 0.16);
-  font: 700 clamp(2.6rem, 7.5vw, 5.4rem) / 0.98 var(--font-serif);
+  font: 700 clamp(2.6rem, 7.5vw, 5.4rem) / 1.05 var(--font-serif);
   letter-spacing: 0.01em;
   white-space: nowrap;
   pointer-events: none;

@@ -3811,9 +3811,10 @@ box-shadow: 10px 12px 0 rgba(255, 92, 122, 0.35);
 }
 html body.nr-site #main .nr-kicker-en {
 display: block;
-margin: 10px 0 -0.14em;
+margin: 10px 0 0.04em;
+padding-bottom: 0.06em;
 color: rgba(184, 48, 77, 0.2);
-font: 700 clamp(2.3rem, 6.2vw, 4.7rem) / 0.98 var(--font-serif);
+font: 700 clamp(2.3rem, 6.2vw, 4.7rem) / 1.05 var(--font-serif);
 letter-spacing: 0.01em;
 white-space: nowrap;
 pointer-events: none;
@@ -4177,7 +4178,8 @@ html body.nr-site #main .nr-hero-phone--right {
 transform: translateX(var(--nr-side-shift)) translateY(16px) rotate(7deg)
 scale(0.86);
 }
-html body.nr-site
+html
+body.nr-site
 #main
 .nr-hero-phones
 > .nr-hero-phone:not(.nr-hero-phone--side) {
@@ -4214,7 +4216,8 @@ z-index: 3;
 html body.nr-site #main .nr-hero-phone:hover :is(picture, img) {
 transform: none;
 }
-html body.nr-site
+html
+body.nr-site
 #main
 .nr-hero-phones
 > .nr-hero-phone:not(.nr-hero-phone--side):hover {
@@ -4230,14 +4233,16 @@ rotate(5deg) scale(0.95);
 }
 }
 @media (hover: hover) and (pointer: fine) {
-html body.nr-site
+html
+body.nr-site
 #main
 .nr-hero-phones:hover
 .nr-hero-phone--left:not(:hover) {
 transform: translateX(calc(-1 * var(--nr-side-shift, 150px)))
 translateY(18px) rotate(-7deg) scale(0.86);
 }
-html body.nr-site
+html
+body.nr-site
 #main
 .nr-hero-phones:hover
 .nr-hero-phone--right:not(:hover) {
@@ -4246,14 +4251,16 @@ rotate(7deg) scale(0.86);
 }
 }
 @media (hover: hover) and (pointer: fine) and (max-width: 1179px) {
-html body.nr-site
+html
+body.nr-site
 #main
 .nr-hero-phones:hover
 .nr-hero-phone--left:not(:hover) {
 transform: translateX(calc(-1 * var(--nr-side-shift))) translateY(16px)
 rotate(-7deg) scale(0.86);
 }
-html body.nr-site
+html
+body.nr-site
 #main
 .nr-hero-phones:hover
 .nr-hero-phone--right:not(:hover) {
@@ -4262,14 +4269,16 @@ scale(0.86);
 }
 }
 @media (hover: hover) and (pointer: fine) and (max-width: 900px) {
-html body.nr-site
+html
+body.nr-site
 #main
 .nr-hero-phones:hover
 .nr-hero-phone--left:not(:hover) {
 transform: translateX(calc(-1 * var(--nr-side-shift))) translateY(14px)
 rotate(-8deg) scale(0.84);
 }
-html body.nr-site
+html
+body.nr-site
 #main
 .nr-hero-phones:hover
 .nr-hero-phone--right:not(:hover) {
