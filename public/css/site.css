@@ -6003,8 +6003,12 @@ html body .site-footer::before {
     padding-inline: 15px;
     border-radius: 999px;
   }
+  /* Current page: pink label plus the accent underline (::after) only.
+     No black ring pill inside the white pill (user, 2026-12-18). */
   html body .site-header .main-nav > ul > li > a[aria-current] {
-    box-shadow: inset 0 0 0 2px var(--ink);
+    color: #b8264a;
+    font-weight: 700;
+    box-shadow: none;
   }
   html body .site-header .main-nav a.nav-release {
     border-radius: 999px;

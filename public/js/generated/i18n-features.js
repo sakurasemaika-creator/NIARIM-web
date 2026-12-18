@@ -259,7 +259,7 @@
       "top.unique.brush.pixelOnAlt":
         "ドット絵モード：オンで描いたハート（32ピクセル四方を拡大）",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v4-ja.webp",
+        "/assets/images/engine/autofill-settings-parts-v5-ja.webp",
       "top.unique.fill.s1.alt": "パーツごとに色を決めた自動塗り設定の画面",
       "top.unique.fill.s2.alt":
         "肌・髪・服と、その影やハイライトの範囲を、パーツごとの専用レイヤーに線だけで囲んだ絵",
@@ -673,7 +673,7 @@
       "top.unique.brush.pixelOnAlt":
         "A heart drawn with pixel mode on (a 32-pixel square canvas, enlarged)",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v4-en.webp",
+        "/assets/images/engine/autofill-settings-parts-v5-en.webp",
       "top.unique.fill.s1.alt":
         "The Autofill Settings screen, with a color set for each part",
       "top.unique.fill.s2.alt":
@@ -1078,7 +1078,7 @@
       "top.unique.brush.pixelOnAlt":
         "打开像素模式画的爱心（32像素见方的画布，已放大）",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v4-zh-Hans.webp",
+        "/assets/images/engine/autofill-settings-parts-v5-zh-Hans.webp",
       "top.unique.fill.s1.alt": "为各部分设定颜色的自动上色设置界面",
       "top.unique.fill.s2.alt":
         "皮肤、头发、衣服及其阴影和高光的范围，只用线分别圈在各自专用图层上的画",
@@ -1477,7 +1477,7 @@
       "top.unique.brush.pixelOnAlt":
         "開啟像素模式畫的愛心（32像素見方的畫布，已放大）",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v4-zh-Hant.webp",
+        "/assets/images/engine/autofill-settings-parts-v5-zh-Hant.webp",
       "top.unique.fill.s1.alt": "為各部分設定顏色的自動上色設定畫面",
       "top.unique.fill.s2.alt":
         "皮膚、頭髮、衣服及其陰影與高光的範圍，只用線分別圈在各自專用圖層上的畫",
@@ -1882,7 +1882,7 @@
       "top.unique.brush.pixelOnAlt":
         "픽셀 모드를 켜고 그린 하트 (32픽셀 정사각형 캔버스, 확대)",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v4-ko.webp",
+        "/assets/images/engine/autofill-settings-parts-v5-ko.webp",
       "top.unique.fill.s1.alt": "파츠별로 색을 정한 자동 채색 설정 화면",
       "top.unique.fill.s2.alt":
         "피부·머리카락·옷과 그 그림자, 하이라이트의 범위를 파츠별 전용 레이어에 선으로만 둘러 그린 그림",
@@ -2299,7 +2299,7 @@
       "top.unique.brush.pixelOnAlt":
         "Cœur dessiné avec le mode pixel activé (canevas de 32 pixels de côté, agrandi)",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v4-fr.webp",
+        "/assets/images/engine/autofill-settings-parts-v5-fr.webp",
       "top.unique.fill.s1.alt":
         "L’écran des réglages de remplissage auto, avec une couleur par partie",
       "top.unique.fill.s2.alt":
@@ -2723,7 +2723,7 @@
       "top.unique.brush.pixelOnAlt":
         "Corazón dibujado con el modo píxel activado (lienzo de 32 píxeles de lado, ampliado)",
       "img.autofill-settings-parts":
-        "/assets/images/engine/autofill-settings-parts-v4-es.webp",
+        "/assets/images/engine/autofill-settings-parts-v5-es.webp",
       "top.unique.fill.s1.alt":
         "La pantalla de ajustes de relleno automático, con un color para cada parte",
       "top.unique.fill.s2.alt":
