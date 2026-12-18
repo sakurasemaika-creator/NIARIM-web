@@ -274,9 +274,9 @@
         "プロジェクトの画面。線画のプレビューの下に「共有」のボタンがある",
       "top.unique.speech.alt": "タイムスタンプのあるタイムライン",
       "img.timeline-speech-timestamps.srcset":
-        "/assets/images/engine/timeline-speech-timestamps-v3-ja-1024w.webp 1024w, /assets/images/engine/timeline-speech-timestamps-v3-ja-1536w.webp 1536w, /assets/images/engine/timeline-speech-timestamps-v3-ja-2048w.webp 2048w, /assets/images/engine/timeline-speech-timestamps-v3-ja.webp 2560w",
+        "/assets/images/engine/timeline-speech-timestamps-v4-ja-1024w.webp 1024w, /assets/images/engine/timeline-speech-timestamps-v4-ja-1536w.webp 1536w, /assets/images/engine/timeline-speech-timestamps-v4-ja-2048w.webp 2048w, /assets/images/engine/timeline-speech-timestamps-v4-ja.webp 2560w",
       "img.timeline-speech-timestamps":
-        "/assets/images/engine/timeline-speech-timestamps-v3-ja.webp",
+        "/assets/images/engine/timeline-speech-timestamps-v4-ja.webp",
       "img.save-tree-branches.srcset":
         "/assets/images/engine/save-tree-branches-v4-ja-360w.webp 360w, /assets/images/engine/save-tree-branches-v4-ja-720w.webp 720w, /assets/images/engine/save-tree-branches-v4-ja.webp 1080w",
       "img.save-tree-branches":
@@ -689,9 +689,9 @@
         "The project screen, with the Share button under the line art preview",
       "top.unique.speech.alt": "A timeline with timestamps",
       "img.timeline-speech-timestamps.srcset":
-        "/assets/images/engine/timeline-speech-timestamps-v3-en-1024w.webp 1024w, /assets/images/engine/timeline-speech-timestamps-v3-en-1536w.webp 1536w, /assets/images/engine/timeline-speech-timestamps-v3-en-2048w.webp 2048w, /assets/images/engine/timeline-speech-timestamps-v3-en.webp 2560w",
+        "/assets/images/engine/timeline-speech-timestamps-v4-en-1024w.webp 1024w, /assets/images/engine/timeline-speech-timestamps-v4-en-1536w.webp 1536w, /assets/images/engine/timeline-speech-timestamps-v4-en-2048w.webp 2048w, /assets/images/engine/timeline-speech-timestamps-v4-en.webp 2560w",
       "img.timeline-speech-timestamps":
-        "/assets/images/engine/timeline-speech-timestamps-v3-en.webp",
+        "/assets/images/engine/timeline-speech-timestamps-v4-en.webp",
       "img.save-tree-branches.srcset":
         "/assets/images/engine/save-tree-branches-v4-en-360w.webp 360w, /assets/images/engine/save-tree-branches-v4-en-720w.webp 720w, /assets/images/engine/save-tree-branches-v4-en.webp 1080w",
       "img.save-tree-branches":
@@ -1092,9 +1092,9 @@
       "top.unique.share.alt": "项目界面，线稿预览下方有“分享”按钮",
       "top.unique.speech.alt": "带有时间戳的时间轴",
       "img.timeline-speech-timestamps.srcset":
-        "/assets/images/engine/timeline-speech-timestamps-v3-zh-Hans-1024w.webp 1024w, /assets/images/engine/timeline-speech-timestamps-v3-zh-Hans-1536w.webp 1536w, /assets/images/engine/timeline-speech-timestamps-v3-zh-Hans-2048w.webp 2048w, /assets/images/engine/timeline-speech-timestamps-v3-zh-Hans.webp 2560w",
+        "/assets/images/engine/timeline-speech-timestamps-v4-zh-Hans-1024w.webp 1024w, /assets/images/engine/timeline-speech-timestamps-v4-zh-Hans-1536w.webp 1536w, /assets/images/engine/timeline-speech-timestamps-v4-zh-Hans-2048w.webp 2048w, /assets/images/engine/timeline-speech-timestamps-v4-zh-Hans.webp 2560w",
       "img.timeline-speech-timestamps":
-        "/assets/images/engine/timeline-speech-timestamps-v3-zh-Hans.webp",
+        "/assets/images/engine/timeline-speech-timestamps-v4-zh-Hans.webp",
       "img.save-tree-branches.srcset":
         "/assets/images/engine/save-tree-branches-v4-zh-Hans-360w.webp 360w, /assets/images/engine/save-tree-branches-v4-zh-Hans-720w.webp 720w, /assets/images/engine/save-tree-branches-v4-zh-Hans.webp 1080w",
       "img.save-tree-branches":
@@ -1491,9 +1491,9 @@
       "top.unique.share.alt": "專案畫面，線稿預覽下方有「分享」按鈕",
       "top.unique.speech.alt": "帶有時間戳記的時間軸",
       "img.timeline-speech-timestamps.srcset":
-        "/assets/images/engine/timeline-speech-timestamps-v3-zh-Hant-1024w.webp 1024w, /assets/images/engine/timeline-speech-timestamps-v3-zh-Hant-1536w.webp 1536w, /assets/images/engine/timeline-speech-timestamps-v3-zh-Hant-2048w.webp 2048w, /assets/images/engine/timeline-speech-timestamps-v3-zh-Hant.webp 2560w",
+        "/assets/images/engine/timeline-speech-timestamps-v4-zh-Hant-1024w.webp 1024w, /assets/images/engine/timeline-speech-timestamps-v4-zh-Hant-1536w.webp 1536w, /assets/images/engine/timeline-speech-timestamps-v4-zh-Hant-2048w.webp 2048w, /assets/images/engine/timeline-speech-timestamps-v4-zh-Hant.webp 2560w",
       "img.timeline-speech-timestamps":
-        "/assets/images/engine/timeline-speech-timestamps-v3-zh-Hant.webp",
+        "/assets/images/engine/timeline-speech-timestamps-v4-zh-Hant.webp",
       "img.save-tree-branches.srcset":
         "/assets/images/engine/save-tree-branches-v4-zh-Hant-360w.webp 360w, /assets/images/engine/save-tree-branches-v4-zh-Hant-720w.webp 720w, /assets/images/engine/save-tree-branches-v4-zh-Hant.webp 1080w",
       "img.save-tree-branches":
@@ -1897,9 +1897,9 @@
         "프로젝트 화면. 선화 미리보기 아래에 공유 버튼이 있다",
       "top.unique.speech.alt": "타임스탬프가 있는 타임라인",
       "img.timeline-speech-timestamps.srcset":
-        "/assets/images/engine/timeline-speech-timestamps-v3-ko-1024w.webp 1024w, /assets/images/engine/timeline-speech-timestamps-v3-ko-1536w.webp 1536w, /assets/images/engine/timeline-speech-timestamps-v3-ko-2048w.webp 2048w, /assets/images/engine/timeline-speech-timestamps-v3-ko.webp 2560w",
+        "/assets/images/engine/timeline-speech-timestamps-v4-ko-1024w.webp 1024w, /assets/images/engine/timeline-speech-timestamps-v4-ko-1536w.webp 1536w, /assets/images/engine/timeline-speech-timestamps-v4-ko-2048w.webp 2048w, /assets/images/engine/timeline-speech-timestamps-v4-ko.webp 2560w",
       "img.timeline-speech-timestamps":
-        "/assets/images/engine/timeline-speech-timestamps-v3-ko.webp",
+        "/assets/images/engine/timeline-speech-timestamps-v4-ko.webp",
       "img.save-tree-branches.srcset":
         "/assets/images/engine/save-tree-branches-v4-ko-360w.webp 360w, /assets/images/engine/save-tree-branches-v4-ko-720w.webp 720w, /assets/images/engine/save-tree-branches-v4-ko.webp 1080w",
       "img.save-tree-branches":
@@ -2315,9 +2315,9 @@
         "L’écran du projet, avec le bouton Partager sous l’aperçu du trait",
       "top.unique.speech.alt": "Timeline avec des horodatages",
       "img.timeline-speech-timestamps.srcset":
-        "/assets/images/engine/timeline-speech-timestamps-v3-fr-1024w.webp 1024w, /assets/images/engine/timeline-speech-timestamps-v3-fr-1536w.webp 1536w, /assets/images/engine/timeline-speech-timestamps-v3-fr-2048w.webp 2048w, /assets/images/engine/timeline-speech-timestamps-v3-fr.webp 2560w",
+        "/assets/images/engine/timeline-speech-timestamps-v4-fr-1024w.webp 1024w, /assets/images/engine/timeline-speech-timestamps-v4-fr-1536w.webp 1536w, /assets/images/engine/timeline-speech-timestamps-v4-fr-2048w.webp 2048w, /assets/images/engine/timeline-speech-timestamps-v4-fr.webp 2560w",
       "img.timeline-speech-timestamps":
-        "/assets/images/engine/timeline-speech-timestamps-v3-fr.webp",
+        "/assets/images/engine/timeline-speech-timestamps-v4-fr.webp",
       "img.save-tree-branches.srcset":
         "/assets/images/engine/save-tree-branches-v4-fr-360w.webp 360w, /assets/images/engine/save-tree-branches-v4-fr-720w.webp 720w, /assets/images/engine/save-tree-branches-v4-fr.webp 1080w",
       "img.save-tree-branches":
@@ -2739,9 +2739,9 @@
         "La pantalla del proyecto, con el botón Compartir bajo la vista previa del dibujo",
       "top.unique.speech.alt": "Línea de tiempo con marcas de tiempo",
       "img.timeline-speech-timestamps.srcset":
-        "/assets/images/engine/timeline-speech-timestamps-v3-es-1024w.webp 1024w, /assets/images/engine/timeline-speech-timestamps-v3-es-1536w.webp 1536w, /assets/images/engine/timeline-speech-timestamps-v3-es-2048w.webp 2048w, /assets/images/engine/timeline-speech-timestamps-v3-es.webp 2560w",
+        "/assets/images/engine/timeline-speech-timestamps-v4-es-1024w.webp 1024w, /assets/images/engine/timeline-speech-timestamps-v4-es-1536w.webp 1536w, /assets/images/engine/timeline-speech-timestamps-v4-es-2048w.webp 2048w, /assets/images/engine/timeline-speech-timestamps-v4-es.webp 2560w",
       "img.timeline-speech-timestamps":
-        "/assets/images/engine/timeline-speech-timestamps-v3-es.webp",
+        "/assets/images/engine/timeline-speech-timestamps-v4-es.webp",
       "img.save-tree-branches.srcset":
         "/assets/images/engine/save-tree-branches-v4-es-360w.webp 360w, /assets/images/engine/save-tree-branches-v4-es-720w.webp 720w, /assets/images/engine/save-tree-branches-v4-es.webp 1080w",
       "img.save-tree-branches":
