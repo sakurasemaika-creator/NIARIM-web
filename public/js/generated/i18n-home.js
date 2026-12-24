@@ -142,7 +142,8 @@
       "refresh.screen.pcDevice": "PCモード（DeX）",
     },
     en: {
-      "meta.home.title": "NIARIM | Hand-drawn animation app for Android",
+      "meta.home.title":
+        "NIARIM | Hand-drawn animation app for Android and Windows",
       "meta.home.description":
         "NIARIM is a hand-drawn animation app for Android and Windows. Brushes, layers, frame editing, audio editing and video export are free. On wide screens it switches to PC mode.",
       "a11y.skipToMain": "Skip to main content",
@@ -281,7 +282,7 @@
       "refresh.screen.pcDevice": "PC / DeX",
     },
     "zh-Hans": {
-      "meta.home.title": "NIARIM｜Android 手绘动画制作应用",
+      "meta.home.title": "NIARIM｜Android 和 Windows 手绘动画制作应用",
       "meta.home.description":
         "NIARIM 是一款 Android 和 Windows 手绘动画制作应用。画笔、图层、帧编辑、音频编辑和视频导出均可免费使用，宽屏设备上会切换为 PC 模式。",
       "a11y.skipToMain": "跳至主要内容",
@@ -415,7 +416,7 @@
       "refresh.screen.pcDevice": "PC / DeX",
     },
     "zh-Hant": {
-      "meta.home.title": "NIARIM｜Android 手繪動畫製作應用程式",
+      "meta.home.title": "NIARIM｜Android 與 Windows 手繪動畫製作應用程式",
       "meta.home.description":
         "NIARIM 是一款 Android 與 Windows 手繪動畫製作應用程式。筆刷、圖層、影格編輯、音訊編輯與影片匯出皆可免費使用，寬螢幕裝置上會切換為 PC 模式。",
       "a11y.skipToMain": "跳至主要內容",
@@ -549,7 +550,7 @@
       "refresh.screen.pcDevice": "PC / DeX",
     },
     ko: {
-      "meta.home.title": "NIARIM | Android용 손그림 애니메이션 제작 앱",
+      "meta.home.title": "NIARIM | Android·Windows용 손그림 애니메이션 제작 앱",
       "meta.home.description":
         "NIARIM은 Android·Windows용 손그림 애니메이션 제작 앱입니다. 브러시, 레이어, 프레임 편집, 오디오 편집, 동영상 내보내기를 무료로 사용할 수 있으며, 넓은 화면에서는 PC 모드로 전환됩니다.",
       "a11y.skipToMain": "본문으로 건너뛰기",
@@ -687,7 +688,7 @@
     },
     fr: {
       "meta.home.title":
-        "NIARIM | Application d’animation dessinée à la main pour Android",
+        "NIARIM | Application d’animation dessinée à la main pour Android et Windows",
       "meta.home.description":
         "NIARIM est une application Android et Windows d’animation dessinée à la main. Pinceaux, calques, montage des images et du son et export vidéo sont gratuits. Sur grand écran, elle passe en mode PC.",
       "a11y.skipToMain": "Passer au contenu principal",
@@ -831,7 +832,7 @@
     },
     es: {
       "meta.home.title":
-        "NIARIM | App de animación dibujada a mano para Android",
+        "NIARIM | App de animación dibujada a mano para Android y Windows",
       "meta.home.description":
         "NIARIM es una app de animación dibujada a mano para Android y Windows. Pinceles, capas, edición de fotogramas y audio y exportación de vídeo son gratis. En pantallas anchas cambia al modo PC.",
       "a11y.skipToMain": "Saltar al contenido principal",
