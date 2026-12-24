@@ -34,10 +34,41 @@
       });
     }
 
-    // Do not start media automatically. Native video controls are the only
-    // playback entry point; pause the other samples when one is started.
+    // Thumbnail + play button first (2026-12-25): the native control bar
+    // is small, busy chrome over every sample, so it stays out of the
+    // page until the visitor asks for playback. The markup keeps
+    // `controls` so the samples stay playable without JavaScript; here
+    // each video trades its bar for one large play button covering the
+    // poster, and the first tap loads the player (controls on, play).
+    // Nothing autoplays, and preload="none" still holds, so no video
+    // bytes are fetched before that tap.
     videos.forEach((video) => {
-      // The centre PLAY overlay (home.css, phones) hides while playing.
+      const figure = video.closest("figure");
+      if (!figure) return;
+      video.removeAttribute("controls");
+      const playButton = document.createElement("button");
+      playButton.type = "button";
+      playButton.className = "tp-effect-play";
+      if (video.getAttribute("aria-label")) {
+        playButton.setAttribute(
+          "aria-label",
+          video.getAttribute("aria-label"),
+        );
+      }
+      if (video.dataset.i18nAttr) {
+        playButton.dataset.i18nAttr = video.dataset.i18nAttr;
+      }
+      playButton.addEventListener("click", () => {
+        figure.classList.add("is-loaded");
+        video.controls = true;
+        playButton.remove();
+        video.play();
+      });
+      figure.appendChild(playButton);
+    });
+
+    // Pause the other samples when one is started.
+    videos.forEach((video) => {
       const figure = video.closest("figure");
       video.addEventListener("play", () => {
         if (figure) figure.classList.add("is-playing");

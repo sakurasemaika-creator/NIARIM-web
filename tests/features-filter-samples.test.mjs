@@ -62,11 +62,21 @@ test("retired effect variants are absent from the website", () => {
   );
 });
 
-test("effect playback uses native controls without CSS-generated effects", () => {
+test("effect playback is thumbnail + play button until the first tap", () => {
   assert.match(
     script,
     /querySelectorAll\("#tool-effect-filters \.tp-effect-video"\)/,
   );
+  // No native control bar over the poster before playback is requested:
+  // the script removes it and puts one large play button in its place,
+  // and only that tap loads the player (controls back on, then play).
+  assert.match(script, /video\.removeAttribute\("controls"\)/);
+  assert.match(script, /playButton\.className = "tp-effect-play"/);
+  assert.match(script, /playButton\.addEventListener\("click"/);
+  assert.match(script, /video\.controls = true/);
+  assert.match(script, /video\.play\(\)/);
+  assert.match(css, /\.tp-effect-play \{/);
+  assert.match(html, /features-filter-samples\.js\?v=20261225/);
   assert.match(script, /video\.addEventListener\("play"/);
   assert.match(script, /other\.pause\(\)/);
   assert.match(script, /video\.pause\(\)/);
