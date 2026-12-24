@@ -1940,6 +1940,13 @@ p {
   position: relative;
   padding-block: 0.25rem;
 }
+
+/* Header links are tap targets too: keep them at least 44px tall. */
+.main-nav > ul > li > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
 /* .btn-accent(0-1-0)は.main-nav a(0-1-1)より詳細度が低く負けてしまい、
    背景色付きボタンなのに文字がグレーで読みにくくなっていたための上書き。 */
 .main-nav a.btn-accent {
@@ -6001,7 +6008,7 @@ html body .site-footer::before {
     border-left: 1px solid rgba(40, 36, 44, 0.12);
   }
   html body .site-header .main-nav > ul > li > a:not(.btn) {
-    min-height: 40px;
+    min-height: 44px;
     padding-inline: 15px;
     border-radius: 999px;
   }
