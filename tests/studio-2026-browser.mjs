@@ -164,16 +164,20 @@ try {
   const startTransform = await pc.evaluate(
     (el) => getComputedStyle(el).transform,
   );
-  await scene.hover();
+  await pc.hover();
   await motion.waitForTimeout(900);
   const endTransform = await pc.evaluate(
     (el) => getComputedStyle(el).transform,
   );
-  // The refreshed hero uses authentic, static app captures. Hover must not
-  // invent a perspective/scale animation that makes the screenshots look
-  // interactive when they are not. Motion is tested on actual controls below.
-  if (startTransform !== endTransform)
-    bad.push("Static hero capture changed transform on hover");
+  // Hover grows the whole phone figure, bezel and all (home.css); the
+  // picture inside never scales on its own.
+  if (startTransform === endTransform)
+    bad.push("Hero phone did not grow on hover");
+  const imgTransform = await pc.evaluate(
+    (el) => getComputedStyle(el.querySelector("img")).transform,
+  );
+  if (imgTransform !== "none")
+    bad.push("Hero capture image scaled on its own: " + imgTransform);
   const bar = motion.locator(".brand-reading-progress");
   await bar.waitFor({ state: "attached" });
   await motion.evaluate(() =>

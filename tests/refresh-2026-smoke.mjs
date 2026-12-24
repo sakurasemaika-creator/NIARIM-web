@@ -89,19 +89,18 @@ try {
         JSON.stringify(sources),
       );
     }
-    // The hero shows the canvas phone; from 1180px wide the layers and
-    // timeline phones stand behind it on each side (owner's request,
-    // 2026-11-25: fill the space beside the copy with real screens), and
-    // at 760px and below the side screens peek out tilted (2026-12-15 SP
-    // finish). PC mode has its own section further down.
+    // The hero shows the canvas phone with the layers and timeline phones
+    // behind it on each side at every width (owner's request, 2026-11-25:
+    // fill the space beside the copy with real screens; the side screens
+    // peek out tilted on narrow screens, 2026-12-15 SP finish). PC mode
+    // has its own section further down.
     const stagePhones = await page
       .locator(".nr-hero-showcase [data-capture]")
       .evaluateAll(
         (figures) =>
           figures.filter((f) => f.getBoundingClientRect().width > 0).length,
       );
-    if (stagePhones !== (width >= 1180 || width <= 760 ? 3 : 1))
-      log("Hero phone captures", width, stagePhones);
+    if (stagePhones !== 3) log("Hero phone captures", width, stagePhones);
     const missingPair = await page.evaluate(
       () =>
         [
