@@ -50,10 +50,7 @@
       playButton.type = "button";
       playButton.className = "tp-effect-play";
       if (video.getAttribute("aria-label")) {
-        playButton.setAttribute(
-          "aria-label",
-          video.getAttribute("aria-label"),
-        );
+        playButton.setAttribute("aria-label", video.getAttribute("aria-label"));
       }
       if (video.dataset.i18nAttr) {
         playButton.dataset.i18nAttr = video.dataset.i18nAttr;
