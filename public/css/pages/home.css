@@ -495,7 +495,8 @@
   }
 
   .nr-btn,
-  .nr-launch .nr-play-badge-link {
+  .nr-launch .nr-play-badge-link,
+  .nr-launch .nr-ms-badge-link {
     width: 100%;
   }
 }
@@ -3926,8 +3927,9 @@ body:has(.capture-viewer[open]) {
   #main .nr-hero .nr-play-trademark {
     display: none;
   }
-  /* The three main routes: Play badge across the top, features and screens
-     as a matched pair under it. Nothing else competes in the first screen. */
+  /* The main routes: the two store badges as a pair across the top, features
+     and screens as a matched pair under them. Nothing else competes in the
+     first screen. */
   #main .nr-hero .nr-store-row {
     order: 5;
     display: grid;
@@ -3938,9 +3940,26 @@ body:has(.capture-viewer[open]) {
   #main .nr-hero .nr-store-row::after {
     display: none;
   }
-  #main .nr-hero .nr-play-badge-link {
-    grid-column: 1 / -1;
+  #main .nr-hero :is(.nr-play-badge-link, .nr-ms-badge-link) {
     justify-self: center;
+    align-items: center;
+  }
+  #main .nr-hero .nr-ms-badge-link {
+    padding-block: 6px;
+  }
+  #main .nr-hero .nr-ms-badge {
+    width: min(154px, 100%);
+    height: auto;
+  }
+  #main .nr-hero .nr-ms-badge-text {
+    display: flex;
+    width: 100%;
+    min-height: 54px;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 16px;
+    text-align: center;
   }
   #main .nr-hero .nr-play-badge-text {
     display: flex;

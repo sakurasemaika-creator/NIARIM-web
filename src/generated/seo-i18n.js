@@ -4,7 +4,7 @@ export const SEO_I18N = {
   ja: {
     "meta.home.title": "NIARIM（ニアリム）｜手描きアニメーション制作アプリ",
     "meta.home.description":
-      "NIARIMはAndroid向けの手描きアニメ制作アプリです。パラパラ漫画のように1コマずつ絵を重ねてアニメを作れます。ブラシ・レイヤー・フレーム編集・音声編集・動画の書き出しを無料で使えます。画面の広い端末ではPCモードで作業できます。",
+      "NIARIMはAndroid・Windows向けの手描きアニメ制作アプリです。パラパラ漫画のように1コマずつ絵を重ねてアニメを作れます。ブラシ・レイヤー・フレーム編集・音声編集・動画の書き出しを無料で使えます。画面の広い端末ではPCモードで作業できます。",
     "meta.about.title": "NIARIMとは | NIARIM",
     "meta.about.description":
       "手描きアニメ制作アプリNIARIMのコンセプト、対応環境、おすすめ機能をご紹介します。",
@@ -50,7 +50,7 @@ export const SEO_I18N = {
   en: {
     "meta.home.title": "NIARIM | Hand-drawn animation app for Android",
     "meta.home.description":
-      "NIARIM is a hand-drawn animation app for Android. Brushes, layers, frame editing, audio editing and video export are free. On wide screens it switches to PC mode.",
+      "NIARIM is a hand-drawn animation app for Android and Windows. Brushes, layers, frame editing, audio editing and video export are free. On wide screens it switches to PC mode.",
     "meta.about.title": "About NIARIM | NIARIM",
     "meta.about.description":
       "Learn about NIARIM’s concept, supported environments and recommended features.",
@@ -98,7 +98,7 @@ export const SEO_I18N = {
   "zh-Hans": {
     "meta.home.title": "NIARIM｜Android 手绘动画制作应用",
     "meta.home.description":
-      "NIARIM 是一款 Android 手绘动画制作应用。画笔、图层、帧编辑、音频编辑和视频导出均可免费使用，宽屏设备上会切换为 PC 模式。",
+      "NIARIM 是一款 Android 和 Windows 手绘动画制作应用。画笔、图层、帧编辑、音频编辑和视频导出均可免费使用，宽屏设备上会切换为 PC 模式。",
     "meta.about.title": "关于 NIARIM | NIARIM",
     "meta.about.description":
       "介绍手绘动画制作应用 NIARIM 的理念、支持环境以及推荐功能。",
@@ -140,7 +140,7 @@ export const SEO_I18N = {
   "zh-Hant": {
     "meta.home.title": "NIARIM｜Android 手繪動畫製作應用程式",
     "meta.home.description":
-      "NIARIM 是一款 Android 手繪動畫製作應用程式。筆刷、圖層、影格編輯、音訊編輯與影片匯出皆可免費使用，寬螢幕裝置上會切換為 PC 模式。",
+      "NIARIM 是一款 Android 與 Windows 手繪動畫製作應用程式。筆刷、圖層、影格編輯、音訊編輯與影片匯出皆可免費使用，寬螢幕裝置上會切換為 PC 模式。",
     "meta.about.title": "關於 NIARIM | NIARIM",
     "meta.about.description":
       "介紹手繪動畫製作應用程式 NIARIM 的理念、支援環境以及推薦功能。",
@@ -182,7 +182,7 @@ export const SEO_I18N = {
   ko: {
     "meta.home.title": "NIARIM | Android용 손그림 애니메이션 제작 앱",
     "meta.home.description":
-      "NIARIM은 Android용 손그림 애니메이션 제작 앱입니다. 브러시, 레이어, 프레임 편집, 오디오 편집, 동영상 내보내기를 무료로 사용할 수 있으며, 넓은 화면에서는 PC 모드로 전환됩니다.",
+      "NIARIM은 Android·Windows용 손그림 애니메이션 제작 앱입니다. 브러시, 레이어, 프레임 편집, 오디오 편집, 동영상 내보내기를 무료로 사용할 수 있으며, 넓은 화면에서는 PC 모드로 전환됩니다.",
     "meta.about.title": "NIARIM 소개 | NIARIM",
     "meta.about.description":
       "손그림 애니메이션 제작 앱 NIARIM의 콘셉트, 지원 환경, 추천 기능을 소개합니다.",
@@ -227,7 +227,7 @@ export const SEO_I18N = {
     "meta.home.title":
       "NIARIM | Application d’animation dessinée à la main pour Android",
     "meta.home.description":
-      "NIARIM est une application Android d’animation dessinée à la main. Pinceaux, calques, montage des images et du son et export vidéo sont gratuits. Sur grand écran, elle passe en mode PC.",
+      "NIARIM est une application Android et Windows d’animation dessinée à la main. Pinceaux, calques, montage des images et du son et export vidéo sont gratuits. Sur grand écran, elle passe en mode PC.",
     "meta.about.title": "À propos de NIARIM | NIARIM",
     "meta.about.description":
       "Découvrez le concept de NIARIM, les environnements pris en charge et les fonctionnalités recommandées.",
@@ -275,7 +275,7 @@ export const SEO_I18N = {
   es: {
     "meta.home.title": "NIARIM | App de animación dibujada a mano para Android",
     "meta.home.description":
-      "NIARIM es una app de animación dibujada a mano para Android. Pinceles, capas, edición de fotogramas y audio y exportación de vídeo son gratis. En pantallas anchas cambia al modo PC.",
+      "NIARIM es una app de animación dibujada a mano para Android y Windows. Pinceles, capas, edición de fotogramas y audio y exportación de vídeo son gratis. En pantallas anchas cambia al modo PC.",
     "meta.about.title": "Acerca de NIARIM | NIARIM",
     "meta.about.description":
       "Descubre el concepto de NIARIM, los entornos compatibles y las funciones recomendadas.",
@@ -336,8 +336,9 @@ export const PAGE_TRANSLATIONS = {
       "error404.body":
         "お探しのページは、移動または削除された可能性があります。URLをご確認いただくか、ホームからやり直してください。",
       "error404.cta": "ホームへ戻る",
-      "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "footer.tagline": "Android・Windows向け手描きアニメーション制作アプリ",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
       "nav.about": "NIARIMとは",
       "nav.coins": "オパール・ミッション",
       "footer.community": "コミュニティ",
@@ -354,7 +355,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "フォントライセンス",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play および Google Play ロゴは Google LLC の商標です。",
+        "Google Play および Google Play ロゴは Google LLC の商標です。Microsoft Store は Microsoft Corporation の商標です。",
       "a11y.globalNav": "グローバルナビゲーション",
       "lang.switch": "言語を切り替える",
       "a11y.openMenu": "メニューを開く",
@@ -373,8 +374,9 @@ export const PAGE_TRANSLATIONS = {
       "error404.body":
         "The page you’re looking for may have been moved or removed. Please check the URL, or start again from the home page.",
       "error404.cta": "Back to home",
-      "footer.tagline": "Hand-drawn animation app for Android",
+      "footer.tagline": "Hand-drawn animation app for Android and Windows",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
       "nav.about": "About",
       "nav.coins": "Opals & Missions",
       "footer.community": "Community",
@@ -392,7 +394,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Font licenses",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play and the Google Play logo are trademarks of Google LLC.",
+        "Google Play and the Google Play logo are trademarks of Google LLC. Microsoft Store is a trademark of Microsoft Corporation.",
       "a11y.globalNav": "Global navigation",
       "lang.switch": "Change language",
       "a11y.openMenu": "Open menu",
@@ -411,8 +413,9 @@ export const PAGE_TRANSLATIONS = {
       "error404.body":
         "您访问的页面可能已被移动或删除。请确认网址，或从首页重新开始。",
       "error404.cta": "返回首页",
-      "footer.tagline": "Android 手绘动画制作应用",
+      "footer.tagline": "Android 和 Windows 手绘动画制作应用",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
       "nav.about": "关于",
       "nav.coins": "欧泊与任务",
       "footer.community": "社区",
@@ -429,7 +432,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字体许可证",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。Microsoft Store 是 Microsoft Corporation 的商标。",
       "a11y.globalNav": "全局导航",
       "lang.switch": "切换语言",
       "a11y.openMenu": "打开菜单",
@@ -448,8 +451,9 @@ export const PAGE_TRANSLATIONS = {
       "error404.body":
         "您造訪的頁面可能已被移動或刪除。請確認網址，或從首頁重新開始。",
       "error404.cta": "返回首頁",
-      "footer.tagline": "Android 手繪動畫製作應用程式",
+      "footer.tagline": "Android 與 Windows 手繪動畫製作應用程式",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
       "nav.about": "關於",
       "nav.coins": "歐泊與任務",
       "footer.community": "社群",
@@ -466,7 +470,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字型授權",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。Microsoft Store 是 Microsoft Corporation 的商標。",
       "a11y.globalNav": "全域導覽",
       "lang.switch": "切換語言",
       "a11y.openMenu": "開啟選單",
@@ -485,8 +489,9 @@ export const PAGE_TRANSLATIONS = {
       "error404.body":
         "찾으시는 페이지가 이동되었거나 삭제되었을 수 있습니다. URL을 확인하시거나 홈에서 다시 시작해 주세요.",
       "error404.cta": "홈으로 돌아가기",
-      "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "footer.tagline": "Android·Windows용 손그림 애니메이션 제작 앱",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
       "nav.about": "소개",
       "nav.coins": "오팔·미션",
       "footer.community": "커뮤니티",
@@ -503,7 +508,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "글꼴 라이선스",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Microsoft Store는 Microsoft Corporation의 상표입니다.",
       "a11y.globalNav": "전체 내비게이션",
       "lang.switch": "언어 변경",
       "a11y.openMenu": "메뉴 열기",
@@ -523,8 +528,9 @@ export const PAGE_TRANSLATIONS = {
         "La page que vous recherchez a peut-être été déplacée ou supprimée. Veuillez vérifier l’URL ou recommencer depuis la page d’accueil.",
       "error404.cta": "Retour à l’accueil",
       "footer.tagline":
-        "Application d’animation dessinée à la main pour Android",
+        "Application d’animation dessinée à la main pour Android et Windows",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
       "nav.about": "À propos",
       "nav.coins": "Opales et missions",
       "footer.community": "Communauté",
@@ -542,7 +548,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licences des polices",
       "footer.rights": "Tous droits réservés.",
       "refresh.playBadge.trademark":
-        "Google Play et le logo Google Play sont des marques de Google LLC.",
+        "Google Play et le logo Google Play sont des marques de Google LLC. Microsoft Store est une marque de Microsoft Corporation.",
       "a11y.globalNav": "Navigation principale",
       "lang.switch": "Changer de langue",
       "a11y.openMenu": "Ouvrir le menu",
@@ -561,8 +567,10 @@ export const PAGE_TRANSLATIONS = {
       "error404.body":
         "Es posible que la página que buscas haya sido movida o eliminada. Comprueba la URL o vuelve a empezar desde la página de inicio.",
       "error404.cta": "Volver al inicio",
-      "footer.tagline": "App de animación dibujada a mano para Android",
+      "footer.tagline":
+        "App de animación dibujada a mano para Android y Windows",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
       "nav.about": "Acerca de",
       "nav.coins": "Ópalos y misiones",
       "footer.community": "Comunidad",
@@ -580,7 +588,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licencias de las fuentes",
       "footer.rights": "Todos los derechos reservados.",
       "refresh.playBadge.trademark":
-        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC. Microsoft Store es una marca comercial de Microsoft Corporation.",
       "a11y.globalNav": "Navegación principal",
       "lang.switch": "Cambiar idioma",
       "a11y.openMenu": "Abrir el menú",
@@ -590,7 +598,7 @@ export const PAGE_TRANSLATIONS = {
     ja: {
       "meta.home.title": "NIARIM（ニアリム）｜手描きアニメーション制作アプリ",
       "meta.home.description":
-        "NIARIMはAndroid向けの手描きアニメ制作アプリです。パラパラ漫画のように1コマずつ絵を重ねてアニメを作れます。ブラシ・レイヤー・フレーム編集・音声編集・動画の書き出しを無料で使えます。画面の広い端末ではPCモードで作業できます。",
+        "NIARIMはAndroid・Windows向けの手描きアニメ制作アプリです。パラパラ漫画のように1コマずつ絵を重ねてアニメを作れます。ブラシ・レイヤー・フレーム編集・音声編集・動画の書き出しを無料で使えます。画面の広い端末ではPCモードで作業できます。",
       "a11y.skipToMain": "本文へスキップ",
       "nav.features": "機能紹介",
       "nav.community": "作品広場",
@@ -605,12 +613,13 @@ export const PAGE_TRANSLATIONS = {
       "refresh.hero.lead":
         "パラパラ漫画のように1コマずつ絵を重ねてアニメを作れます。描画、フレーム編集、音声編集、動画の書き出しは無料で使えます。画面の広い端末では、左側のドックにツールをまとめたPCモードに自動で切り替わります。",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
       "refresh.action.explore": "機能を見る",
       "refresh.hero.viewScreens": "アプリ画面を見る",
       "refresh.hero.storeNote":
-        "NIARIMはGoogle Playで配信されるAndroidアプリです。公式ストアのリンクから入手できます。",
+        "NIARIMはAndroid版をGoogle Play、Windows版をMicrosoft Storeで配信しています。公式ストアのリンクから入手できます。",
       "refresh.playBadge.trademark":
-        "Google Play および Google Play ロゴは Google LLC の商標です。",
+        "Google Play および Google Play ロゴは Google LLC の商標です。Microsoft Store は Microsoft Corporation の商標です。",
       "refresh.hero.captureNote":
         "実際のアプリ画面です。アップデートにより表示が異なる場合があります。",
       "home.latestNews.label": "最新のお知らせ",
@@ -683,13 +692,14 @@ export const PAGE_TRANSLATIONS = {
         "NIARIMをダウンロードして、作画からアニメーションの書き出しまで。作品広場や使い方ガイドもアプリで利用できます。",
       "refresh.launch.features": "機能を見てみる",
       "refresh.launch.help": "使い方ガイド",
-      "refresh.launch.status": "Google PlayでNIARIMを入手できます。",
+      "refresh.launch.status":
+        "Android版はGoogle Play、Windows版はMicrosoft StoreでNIARIMを入手できます。",
       "viewer.open": "拡大する",
       "viewer.close": "閉じる",
       "viewer.phone": "スマートフォン",
       "viewer.desktop": "PCモード（DeX）",
       "viewer.zoom": "原寸表示",
-      "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "footer.tagline": "Android・Windows向け手描きアニメーション制作アプリ",
       "nav.about": "NIARIMとは",
       "nav.coins": "オパール・ミッション",
       "footer.community": "コミュニティ",
@@ -718,7 +728,7 @@ export const PAGE_TRANSLATIONS = {
     en: {
       "meta.home.title": "NIARIM | Hand-drawn animation app for Android",
       "meta.home.description":
-        "NIARIM is a hand-drawn animation app for Android. Brushes, layers, frame editing, audio editing and video export are free. On wide screens it switches to PC mode.",
+        "NIARIM is a hand-drawn animation app for Android and Windows. Brushes, layers, frame editing, audio editing and video export are free. On wide screens it switches to PC mode.",
       "a11y.skipToMain": "Skip to main content",
       "nav.features": "Features",
       "nav.community": "Work Plaza",
@@ -726,19 +736,20 @@ export const PAGE_TRANSLATIONS = {
       "nav.opals": "Opals",
       "nav.support": "Support",
       "nav.download": "Download",
-      "refresh.hero.reading": "Android app",
+      "refresh.hero.reading": "Android / Windows app",
       "hero.subtitle": "Blurring the line between creators and viewers.",
       "refresh.hero.strap":
         "Make hand-drawn animation on your phone<br>and export it as a video.",
       "refresh.hero.lead":
         "Drawing, frame editing, audio editing and video export are free. On wide screens, NIARIM switches to PC mode, with tools gathered in the dock on the left.",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
       "refresh.action.explore": "See the features",
       "refresh.hero.viewScreens": "See the app screens",
       "refresh.hero.storeNote":
-        "NIARIM is an Android app on Google Play. Get it from the official store listing.",
+        "NIARIM is available for Android on Google Play and for Windows on Microsoft Store. Get it from the official store listings.",
       "refresh.playBadge.trademark":
-        "Google Play and the Google Play logo are trademarks of Google LLC.",
+        "Google Play and the Google Play logo are trademarks of Google LLC. Microsoft Store is a trademark of Microsoft Corporation.",
       "refresh.hero.captureNote":
         "Screens are from the actual app and may differ after updates.",
       "home.latestNews.label": "Latest news",
@@ -806,18 +817,19 @@ export const PAGE_TRANSLATIONS = {
       "narrative.home.cta.heading": "Let’s actually make an animation!",
       "narrative.home.cta.body":
         "The moment you feel like drawing, you can just start. Whether it’s a single picture or a piece built from dozens of frames. Animate it by hand. Animate it with keyframes. Combine images and sound. Polish it all the way through and make it truly yours. And once it’s done, take it to the Work Plaza. Make it, publish it, discover it. Let’s make an animation with NIARIM!",
-      "refresh.launch.title": "Get NIARIM on Google Play",
+      "refresh.launch.title": "Get NIARIM on Google Play and Microsoft Store",
       "refresh.launch.body":
         "Download NIARIM to draw, animate and export, and explore the Work Plaza and the built-in guide.",
       "refresh.launch.features": "See the features",
       "refresh.launch.help": "Read the guide",
-      "refresh.launch.status": "NIARIM is available on Google Play.",
+      "refresh.launch.status":
+        "Get NIARIM for Android on Google Play and for Windows on Microsoft Store.",
       "viewer.open": "Enlarge",
       "viewer.close": "Close",
       "viewer.phone": "Phone",
       "viewer.desktop": "PC / DeX",
       "viewer.zoom": "Actual size",
-      "footer.tagline": "Hand-drawn animation app for Android",
+      "footer.tagline": "Hand-drawn animation app for Android and Windows",
       "nav.about": "About",
       "nav.coins": "Opals & Missions",
       "footer.community": "Community",
@@ -847,7 +859,7 @@ export const PAGE_TRANSLATIONS = {
     "zh-Hans": {
       "meta.home.title": "NIARIM｜Android 手绘动画制作应用",
       "meta.home.description":
-        "NIARIM 是一款 Android 手绘动画制作应用。画笔、图层、帧编辑、音频编辑和视频导出均可免费使用，宽屏设备上会切换为 PC 模式。",
+        "NIARIM 是一款 Android 和 Windows 手绘动画制作应用。画笔、图层、帧编辑、音频编辑和视频导出均可免费使用，宽屏设备上会切换为 PC 模式。",
       "a11y.skipToMain": "跳至主要内容",
       "nav.features": "功能介绍",
       "nav.community": "作品广场",
@@ -855,18 +867,19 @@ export const PAGE_TRANSLATIONS = {
       "nav.opals": "欧泊",
       "nav.support": "支持",
       "nav.download": "下载",
-      "refresh.hero.reading": "Android 应用",
+      "refresh.hero.reading": "Android / Windows 应用",
       "hero.subtitle": "让创作者与观众之间的界限变得模糊。",
       "refresh.hero.strap": "在手机上制作手绘动画，<br>并导出为视频。",
       "refresh.hero.lead":
         "绘画、帧编辑、音频编辑和视频导出均可免费使用。在宽屏设备上会自动切换为工具集中在左侧停靠栏的 PC 模式。",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
       "refresh.action.explore": "查看功能",
       "refresh.hero.viewScreens": "查看界面",
       "refresh.hero.storeNote":
-        "NIARIM面向Android，在Google Play提供。请使用官方商店链接。",
+        "NIARIM的Android版在Google Play提供，Windows版在Microsoft Store提供。请使用官方商店链接。",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。Microsoft Store 是 Microsoft Corporation 的商标。",
       "refresh.hero.captureNote": "截图来自真实应用，界面可能随更新变化。",
       "home.latestNews.label": "最新消息",
       "home.latestNews.all": "全部消息",
@@ -931,18 +944,19 @@ export const PAGE_TRANSLATIONS = {
       "narrative.home.cta.heading": "一起来做一部动画吧！",
       "narrative.home.cta.body":
         "只要想画，随时都能开始。无论是一张画，还是由几十张帧组成的作品。用手绘让它动起来。用关键帧让它动起来。把图像和声音结合在一起。精心打磨到最后，做成真正属于你自己的作品。完成之后，把它带到“作品广场”。去创作，去发布，去发现。用NIARIM，来做一部动画吧！",
-      "refresh.launch.title": "在Google Play获取NIARIM",
+      "refresh.launch.title": "在Google Play和Microsoft Store获取NIARIM",
       "refresh.launch.body":
         "下载 NIARIM，从绘画到动画导出，作品广场和内置指南也能在应用里使用。",
       "refresh.launch.features": "查看功能",
       "refresh.launch.help": "操作指南",
-      "refresh.launch.status": "可在 Google Play 获取 NIARIM。",
+      "refresh.launch.status":
+        "Android版在Google Play获取，Windows版在Microsoft Store获取。",
       "viewer.open": "放大查看",
       "viewer.close": "关闭",
       "viewer.phone": "手机",
       "viewer.desktop": "PC / DeX",
       "viewer.zoom": "原始大小",
-      "footer.tagline": "Android 手绘动画制作应用",
+      "footer.tagline": "Android 和 Windows 手绘动画制作应用",
       "nav.about": "关于",
       "nav.coins": "欧泊与任务",
       "footer.community": "社区",
@@ -971,7 +985,7 @@ export const PAGE_TRANSLATIONS = {
     "zh-Hant": {
       "meta.home.title": "NIARIM｜Android 手繪動畫製作應用程式",
       "meta.home.description":
-        "NIARIM 是一款 Android 手繪動畫製作應用程式。筆刷、圖層、影格編輯、音訊編輯與影片匯出皆可免費使用，寬螢幕裝置上會切換為 PC 模式。",
+        "NIARIM 是一款 Android 與 Windows 手繪動畫製作應用程式。筆刷、圖層、影格編輯、音訊編輯與影片匯出皆可免費使用，寬螢幕裝置上會切換為 PC 模式。",
       "a11y.skipToMain": "跳至主要內容",
       "nav.features": "功能介紹",
       "nav.community": "作品廣場",
@@ -979,18 +993,19 @@ export const PAGE_TRANSLATIONS = {
       "nav.opals": "歐泊",
       "nav.support": "支援",
       "nav.download": "下載",
-      "refresh.hero.reading": "Android 應用程式",
+      "refresh.hero.reading": "Android / Windows 應用程式",
       "hero.subtitle": "讓創作者與觀眾之間的界線變得模糊。",
       "refresh.hero.strap": "在手機上製作手繪動畫，<br>並匯出為影片。",
       "refresh.hero.lead":
         "繪圖、影格編輯、音訊編輯與影片匯出皆可免費使用。在寬螢幕裝置上會自動切換為工具集中在左側停靠列的 PC 模式。",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
       "refresh.action.explore": "查看功能",
       "refresh.hero.viewScreens": "查看畫面",
       "refresh.hero.storeNote":
-        "NIARIM為Android應用程式，在Google Play提供。請使用官方商店連結。",
+        "NIARIM的Android版在Google Play提供，Windows版在Microsoft Store提供。請使用官方商店連結。",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。Microsoft Store 是 Microsoft Corporation 的商標。",
       "refresh.hero.captureNote": "截圖來自真實應用程式，畫面可能隨更新改變。",
       "home.latestNews.label": "最新消息",
       "home.latestNews.all": "全部消息",
@@ -1055,18 +1070,19 @@ export const PAGE_TRANSLATIONS = {
       "narrative.home.cta.heading": "一起來做一部動畫吧！",
       "narrative.home.cta.body":
         "只要想畫，隨時都能開始。無論是一張畫，還是由數十張影格組成的作品。用手繪讓它動起來。用關鍵影格讓它動起來。把圖像和聲音結合在一起。精心打磨到最後，做成真正屬於你自己的作品。完成之後，把它帶到「作品廣場」。去創作，去發布，去發現。用NIARIM，來做一部動畫吧！",
-      "refresh.launch.title": "在Google Play取得NIARIM",
+      "refresh.launch.title": "在Google Play和Microsoft Store取得NIARIM",
       "refresh.launch.body":
         "下載 NIARIM，從繪圖到動畫匯出，作品廣場與內建指南也能在應用程式裡使用。",
       "refresh.launch.features": "探索功能",
       "refresh.launch.help": "操作指南",
-      "refresh.launch.status": "可在 Google Play 取得 NIARIM。",
+      "refresh.launch.status":
+        "Android版在Google Play取得，Windows版在Microsoft Store取得。",
       "viewer.open": "放大查看",
       "viewer.close": "關閉",
       "viewer.phone": "手機",
       "viewer.desktop": "PC / DeX",
       "viewer.zoom": "原始大小",
-      "footer.tagline": "Android 手繪動畫製作應用程式",
+      "footer.tagline": "Android 與 Windows 手繪動畫製作應用程式",
       "nav.about": "關於",
       "nav.coins": "歐泊與任務",
       "footer.community": "社群",
@@ -1095,7 +1111,7 @@ export const PAGE_TRANSLATIONS = {
     ko: {
       "meta.home.title": "NIARIM | Android용 손그림 애니메이션 제작 앱",
       "meta.home.description":
-        "NIARIM은 Android용 손그림 애니메이션 제작 앱입니다. 브러시, 레이어, 프레임 편집, 오디오 편집, 동영상 내보내기를 무료로 사용할 수 있으며, 넓은 화면에서는 PC 모드로 전환됩니다.",
+        "NIARIM은 Android·Windows용 손그림 애니메이션 제작 앱입니다. 브러시, 레이어, 프레임 편집, 오디오 편집, 동영상 내보내기를 무료로 사용할 수 있으며, 넓은 화면에서는 PC 모드로 전환됩니다.",
       "a11y.skipToMain": "본문으로 건너뛰기",
       "nav.features": "기능 소개",
       "nav.community": "작품 광장",
@@ -1103,19 +1119,20 @@ export const PAGE_TRANSLATIONS = {
       "nav.opals": "오팔",
       "nav.support": "지원",
       "nav.download": "다운로드",
-      "refresh.hero.reading": "Android 앱",
+      "refresh.hero.reading": "Android / Windows 앱",
       "hero.subtitle": "크리에이터와 시청자의 경계를 흐리게.",
       "refresh.hero.strap":
         "스마트폰으로 손그림 애니메이션을 만들고<br>동영상으로 내보낼 수 있는 앱입니다.",
       "refresh.hero.lead":
         "그리기, 프레임 편집, 오디오 편집, 동영상 내보내기는 무료입니다. 넓은 화면에서는 도구가 왼쪽 도크에 모이는 PC 모드로 자동 전환됩니다.",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
       "refresh.action.explore": "기능 보기",
       "refresh.hero.viewScreens": "화면 보기",
       "refresh.hero.storeNote":
-        "NIARIM은 Google Play에서 제공되는 Android 앱입니다. 공식 스토어 링크를 이용하세요.",
+        "NIARIM은 Android용은 Google Play에서, Windows용은 Microsoft Store에서 제공됩니다. 공식 스토어 링크를 이용하세요.",
       "refresh.playBadge.trademark":
-        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Microsoft Store는 Microsoft Corporation의 상표입니다.",
       "refresh.hero.captureNote":
         "실제 앱에서 촬영한 화면이며 업데이트에 따라 달라질 수 있습니다.",
       "home.latestNews.label": "최신 소식",
@@ -1182,18 +1199,19 @@ export const PAGE_TRANSLATIONS = {
       "narrative.home.cta.heading": "실제로 애니메이션을 만들어 보자!",
       "narrative.home.cta.body":
         "그리고 싶다는 생각이 들면 바로 시작할 수 있습니다. 그림 한 장이든, 수십 장의 프레임을 사용한 작품이든. 손그림으로 움직인다. 키프레임으로 움직인다. 이미지와 소리를 조합한다. 마무리까지 신경 써서 나만의 작품으로 완성한다. 그리고 완성되면 “NIARIM 작품 광장”으로. 만들고, 공개하고, 발견하자. NIARIM으로 애니메이션을 만들어 보자!",
-      "refresh.launch.title": "Google Play에서 NIARIM 받기",
+      "refresh.launch.title": "Google Play와 Microsoft Store에서 NIARIM 받기",
       "refresh.launch.body":
         "NIARIM을 다운로드하여 그림 그리기, 애니메이션 내보내기, 작품 광장을 이용하세요.",
       "refresh.launch.features": "기능 보기",
       "refresh.launch.help": "사용 가이드",
-      "refresh.launch.status": "Google Play에서 NIARIM을 받을 수 있습니다.",
+      "refresh.launch.status":
+        "Android용은 Google Play에서, Windows용은 Microsoft Store에서 NIARIM을 받을 수 있습니다.",
       "viewer.open": "확대하기",
       "viewer.close": "닫기",
       "viewer.phone": "스마트폰",
       "viewer.desktop": "PC / DeX",
       "viewer.zoom": "원본 크기",
-      "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "footer.tagline": "Android·Windows용 손그림 애니메이션 제작 앱",
       "nav.about": "소개",
       "nav.coins": "오팔·미션",
       "footer.community": "커뮤니티",
@@ -1223,7 +1241,7 @@ export const PAGE_TRANSLATIONS = {
       "meta.home.title":
         "NIARIM | Application d’animation dessinée à la main pour Android",
       "meta.home.description":
-        "NIARIM est une application Android d’animation dessinée à la main. Pinceaux, calques, montage des images et du son et export vidéo sont gratuits. Sur grand écran, elle passe en mode PC.",
+        "NIARIM est une application Android et Windows d’animation dessinée à la main. Pinceaux, calques, montage des images et du son et export vidéo sont gratuits. Sur grand écran, elle passe en mode PC.",
       "a11y.skipToMain": "Passer au contenu principal",
       "nav.features": "Fonctions",
       "nav.community": "Place des œuvres",
@@ -1231,19 +1249,20 @@ export const PAGE_TRANSLATIONS = {
       "nav.opals": "Opales",
       "nav.support": "Aide",
       "nav.download": "Télécharger",
-      "refresh.hero.reading": "Application Android",
+      "refresh.hero.reading": "Application Android / Windows",
       "hero.subtitle": "Estomper la frontière entre créateurs et spectateurs.",
       "refresh.hero.strap":
         "Créez des animations dessinées à la main sur téléphone<br>et exportez-les en vidéo.",
       "refresh.hero.lead":
         "Le dessin, le montage des images et du son et l’export vidéo sont gratuits. Sur grand écran, NIARIM passe en mode PC, avec les outils regroupés dans le panneau ancré à gauche.",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
       "refresh.action.explore": "Voir les fonctions",
       "refresh.hero.viewScreens": "Voir les écrans",
       "refresh.hero.storeNote":
-        "NIARIM est une application Android distribuée sur Google Play. Consultez la fiche officielle.",
+        "NIARIM est disponible pour Android sur Google Play et pour Windows sur Microsoft Store. Consultez les fiches officielles.",
       "refresh.playBadge.trademark":
-        "Google Play et le logo Google Play sont des marques de Google LLC.",
+        "Google Play et le logo Google Play sont des marques de Google LLC. Microsoft Store est une marque de Microsoft Corporation.",
       "refresh.hero.captureNote":
         "Captures de l’application réelle ; les écrans peuvent changer après une mise à jour.",
       "home.latestNews.label": "Dernière actualité",
@@ -1313,19 +1332,21 @@ export const PAGE_TRANSLATIONS = {
         "Passons à la pratique, créons une animation !",
       "narrative.home.cta.body":
         "Dès que l’envie de dessiner vous prend, vous pouvez commencer tout de suite. Que ce soit un seul dessin ou une œuvre construite à partir de dizaines d’images. Animez-la à la main. Animez-la avec des images clés. Combinez images et son. Peaufinez-la jusqu’au bout pour en faire une œuvre vraiment personnelle. Et une fois terminée, partagez-la dans la Place des œuvres. Créez, publiez, découvrez. Créons une animation avec NIARIM !",
-      "refresh.launch.title": "Téléchargez NIARIM sur Google Play",
+      "refresh.launch.title":
+        "Téléchargez NIARIM sur Google Play et Microsoft Store",
       "refresh.launch.body":
         "Dessinez, animez et exportez avec NIARIM, puis découvrez la Place des œuvres et le guide intégré.",
       "refresh.launch.features": "Voir les fonctions",
       "refresh.launch.help": "Consulter le guide",
-      "refresh.launch.status": "NIARIM est disponible sur Google Play.",
+      "refresh.launch.status":
+        "NIARIM pour Android sur Google Play, pour Windows sur Microsoft Store.",
       "viewer.open": "Agrandir",
       "viewer.close": "Fermer",
       "viewer.phone": "Téléphone",
       "viewer.desktop": "PC / DeX",
       "viewer.zoom": "Taille réelle",
       "footer.tagline":
-        "Application d’animation dessinée à la main pour Android",
+        "Application d’animation dessinée à la main pour Android et Windows",
       "nav.about": "À propos",
       "nav.coins": "Opales et missions",
       "footer.community": "Communauté",
@@ -1356,7 +1377,7 @@ export const PAGE_TRANSLATIONS = {
       "meta.home.title":
         "NIARIM | App de animación dibujada a mano para Android",
       "meta.home.description":
-        "NIARIM es una app de animación dibujada a mano para Android. Pinceles, capas, edición de fotogramas y audio y exportación de vídeo son gratis. En pantallas anchas cambia al modo PC.",
+        "NIARIM es una app de animación dibujada a mano para Android y Windows. Pinceles, capas, edición de fotogramas y audio y exportación de vídeo son gratis. En pantallas anchas cambia al modo PC.",
       "a11y.skipToMain": "Saltar al contenido principal",
       "nav.features": "Funciones",
       "nav.community": "Plaza de Obras",
@@ -1364,7 +1385,7 @@ export const PAGE_TRANSLATIONS = {
       "nav.opals": "Ópalos",
       "nav.support": "Ayuda",
       "nav.download": "Descargar",
-      "refresh.hero.reading": "App para Android",
+      "refresh.hero.reading": "App para Android / Windows",
       "hero.subtitle":
         "Difuminando la frontera entre creadores y espectadores.",
       "refresh.hero.strap":
@@ -1372,12 +1393,13 @@ export const PAGE_TRANSLATIONS = {
       "refresh.hero.lead":
         "Dibujar, editar fotogramas y audio y exportar vídeo es gratis. En pantallas anchas, NIARIM cambia al modo PC, con las herramientas reunidas en el panel acoplado de la izquierda.",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
       "refresh.action.explore": "Ver las funciones",
       "refresh.hero.viewScreens": "Ver las pantallas",
       "refresh.hero.storeNote":
-        "NIARIM es una aplicación para Android disponible en Google Play. Usa el enlace oficial.",
+        "NIARIM está disponible para Android en Google Play y para Windows en Microsoft Store. Usa los enlaces oficiales.",
       "refresh.playBadge.trademark":
-        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC. Microsoft Store es una marca comercial de Microsoft Corporation.",
       "refresh.hero.captureNote":
         "Capturas de la app real; pueden variar tras las actualizaciones.",
       "home.latestNews.label": "Última noticia",
@@ -1444,18 +1466,21 @@ export const PAGE_TRANSLATIONS = {
       "narrative.home.cta.heading": "¡Vamos a hacer una animación de verdad!",
       "narrative.home.cta.body":
         "En cuanto te den ganas de dibujar, puedes empezar enseguida. Ya sea un solo dibujo o una obra hecha con decenas de fotogramas. Anímala a mano. Anímala con fotogramas clave. Combina imágenes y sonido. Púlela hasta el final y hazla verdaderamente tuya. Y una vez terminada, llévala a la Plaza de Obras. Crea, publica, descubre. ¡Hagamos una animación con NIARIM!",
-      "refresh.launch.title": "Descarga NIARIM en Google Play",
+      "refresh.launch.title":
+        "Descarga NIARIM en Google Play y Microsoft Store",
       "refresh.launch.body":
         "Dibuja, anima y exporta con NIARIM, y descubre la Plaza de Obras y la guía integrada.",
       "refresh.launch.features": "Ver funciones",
       "refresh.launch.help": "Guía de uso",
-      "refresh.launch.status": "NIARIM está disponible en Google Play.",
+      "refresh.launch.status":
+        "NIARIM para Android en Google Play y para Windows en Microsoft Store.",
       "viewer.open": "Ampliar",
       "viewer.close": "Cerrar",
       "viewer.phone": "Móvil",
       "viewer.desktop": "PC / DeX",
       "viewer.zoom": "Tamaño real",
-      "footer.tagline": "App de animación dibujada a mano para Android",
+      "footer.tagline":
+        "App de animación dibujada a mano para Android y Windows",
       "nav.about": "Acerca de",
       "nav.coins": "Ópalos y misiones",
       "footer.community": "Comunidad",
@@ -1540,8 +1565,9 @@ export const PAGE_TRANSLATIONS = {
         "アプリ内のヘルプと同じ内容を、ウェブ上のガイドページでも検索・閲覧いただけます。",
       "about.cta.tips":
         "アプリの中の「活用Tips」では、実践的な使い方のコツをキーワードで検索しながら読めます。",
-      "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "footer.tagline": "Android・Windows向け手描きアニメーション制作アプリ",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
       "nav.about": "NIARIMとは",
       "nav.coins": "オパール・ミッション",
       "footer.community": "コミュニティ",
@@ -1558,7 +1584,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "フォントライセンス",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play および Google Play ロゴは Google LLC の商標です。",
+        "Google Play および Google Play ロゴは Google LLC の商標です。Microsoft Store は Microsoft Corporation の商標です。",
       "a11y.globalNav": "グローバルナビゲーション",
       "lang.switch": "言語を切り替える",
       "a11y.openMenu": "メニューを開く",
@@ -1619,8 +1645,9 @@ export const PAGE_TRANSLATIONS = {
         "Search and browse the same content as the app’s built-in Help screen, right here on the web.",
       "about.cta.tips":
         "In the app, the Tips screen lets you search practical tips and techniques by keyword.",
-      "footer.tagline": "Hand-drawn animation app for Android",
+      "footer.tagline": "Hand-drawn animation app for Android and Windows",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
       "nav.about": "About",
       "nav.coins": "Opals & Missions",
       "footer.community": "Community",
@@ -1638,7 +1665,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Font licenses",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play and the Google Play logo are trademarks of Google LLC.",
+        "Google Play and the Google Play logo are trademarks of Google LLC. Microsoft Store is a trademark of Microsoft Corporation.",
       "a11y.globalNav": "Global navigation",
       "lang.switch": "Change language",
       "a11y.openMenu": "Open menu",
@@ -1699,8 +1726,9 @@ export const PAGE_TRANSLATIONS = {
         "与应用内“帮助”页面相同的内容，也可以在网页版的指南页面中搜索、浏览。",
       "about.cta.tips":
         "在应用的“使用技巧”页面中，可以用关键词搜索并阅读实用的使用技巧。",
-      "footer.tagline": "Android 手绘动画制作应用",
+      "footer.tagline": "Android 和 Windows 手绘动画制作应用",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
       "nav.about": "关于",
       "nav.coins": "欧泊与任务",
       "footer.community": "社区",
@@ -1717,7 +1745,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字体许可证",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。Microsoft Store 是 Microsoft Corporation 的商标。",
       "a11y.globalNav": "全局导航",
       "lang.switch": "切换语言",
       "a11y.openMenu": "打开菜单",
@@ -1778,8 +1806,9 @@ export const PAGE_TRANSLATIONS = {
         "與應用程式內「說明」畫面相同的內容，也可以在網頁版的指南頁面中搜尋、瀏覽。",
       "about.cta.tips":
         "在應用程式的「使用技巧」畫面中，可以用關鍵字搜尋並閱讀實用的使用技巧。",
-      "footer.tagline": "Android 手繪動畫製作應用程式",
+      "footer.tagline": "Android 與 Windows 手繪動畫製作應用程式",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
       "nav.about": "關於",
       "nav.coins": "歐泊與任務",
       "footer.community": "社群",
@@ -1796,7 +1825,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字型授權",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。Microsoft Store 是 Microsoft Corporation 的商標。",
       "a11y.globalNav": "全域導覽",
       "lang.switch": "切換語言",
       "a11y.openMenu": "開啟選單",
@@ -1858,8 +1887,9 @@ export const PAGE_TRANSLATIONS = {
         "앱 내 도움말과 동일한 내용을 웹 가이드 페이지에서도 검색·열람하실 수 있습니다.",
       "about.cta.tips":
         "앱의 ‘활용 팁’ 화면에서는 실전적인 사용 요령과 테크닉을 키워드로 검색하며 읽을 수 있습니다.",
-      "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "footer.tagline": "Android·Windows용 손그림 애니메이션 제작 앱",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
       "nav.about": "소개",
       "nav.coins": "오팔·미션",
       "footer.community": "커뮤니티",
@@ -1876,7 +1906,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "글꼴 라이선스",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Microsoft Store는 Microsoft Corporation의 상표입니다.",
       "a11y.globalNav": "전체 내비게이션",
       "lang.switch": "언어 변경",
       "a11y.openMenu": "메뉴 열기",
@@ -1942,8 +1972,9 @@ export const PAGE_TRANSLATIONS = {
       "about.cta.tips":
         "Dans l’application, l’écran Astuces permet de rechercher des astuces et techniques pratiques par mot-clé.",
       "footer.tagline":
-        "Application d’animation dessinée à la main pour Android",
+        "Application d’animation dessinée à la main pour Android et Windows",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
       "nav.about": "À propos",
       "nav.coins": "Opales et missions",
       "footer.community": "Communauté",
@@ -1961,7 +1992,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licences des polices",
       "footer.rights": "Tous droits réservés.",
       "refresh.playBadge.trademark":
-        "Google Play et le logo Google Play sont des marques de Google LLC.",
+        "Google Play et le logo Google Play sont des marques de Google LLC. Microsoft Store est une marque de Microsoft Corporation.",
       "a11y.globalNav": "Navigation principale",
       "lang.switch": "Changer de langue",
       "a11y.openMenu": "Ouvrir le menu",
@@ -2023,8 +2054,10 @@ export const PAGE_TRANSLATIONS = {
         "Consulta aquí, en la web, el mismo contenido que la pantalla de ayuda integrada en la app.",
       "about.cta.tips":
         "En la app, la pantalla Consejos te permite buscar consejos y técnicas prácticas por palabra clave.",
-      "footer.tagline": "App de animación dibujada a mano para Android",
+      "footer.tagline":
+        "App de animación dibujada a mano para Android y Windows",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
       "nav.about": "Acerca de",
       "nav.coins": "Ópalos y misiones",
       "footer.community": "Comunidad",
@@ -2042,7 +2075,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licencias de las fuentes",
       "footer.rights": "Todos los derechos reservados.",
       "refresh.playBadge.trademark":
-        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC. Microsoft Store es una marca comercial de Microsoft Corporation.",
       "a11y.globalNav": "Navegación principal",
       "lang.switch": "Cambiar idioma",
       "a11y.openMenu": "Abrir el menú",
@@ -2154,8 +2187,9 @@ export const PAGE_TRANSLATIONS = {
       "narrative.community.9.heading": "作品を通じた交流",
       "narrative.community.9.body":
         "誰かの作品をみて、新しいアイデアが生まれる。つくった作品を公開して、また誰かがそれをみる。「自分もつくってみたい」そんな気持ちが、次の作品につながっていきます。あなたの作品が、誰かのお気に入りになる。そして、その作品をみた誰かが、また新しい作品をつくる。",
-      "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "footer.tagline": "Android・Windows向け手描きアニメーション制作アプリ",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
       "nav.about": "NIARIMとは",
       "nav.coins": "オパール・ミッション",
       "footer.community": "コミュニティ",
@@ -2173,7 +2207,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "フォントライセンス",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play および Google Play ロゴは Google LLC の商標です。",
+        "Google Play および Google Play ロゴは Google LLC の商標です。Microsoft Store は Microsoft Corporation の商標です。",
       "a11y.globalNav": "グローバルナビゲーション",
       "lang.switch": "言語を切り替える",
       "a11y.openMenu": "メニューを開く",
@@ -2309,8 +2343,9 @@ export const PAGE_TRANSLATIONS = {
         "From people to work. From work to people.",
       "narrative.community.9.body":
         'See someone’s work, and a new idea is born. Publish what you made, and someone else sees it in turn. That feeling of "I want to try making something too" carries into the next piece. Your work becomes someone’s favorite. And whoever saw it goes on to make something new of their own.',
-      "footer.tagline": "Hand-drawn animation app for Android",
+      "footer.tagline": "Hand-drawn animation app for Android and Windows",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
       "nav.about": "About",
       "nav.coins": "Opals & Missions",
       "footer.community": "Community",
@@ -2329,7 +2364,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Font licenses",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play and the Google Play logo are trademarks of Google LLC.",
+        "Google Play and the Google Play logo are trademarks of Google LLC. Microsoft Store is a trademark of Microsoft Corporation.",
       "a11y.globalNav": "Global navigation",
       "lang.switch": "Change language",
       "a11y.openMenu": "Open menu",
@@ -2464,8 +2499,9 @@ export const PAGE_TRANSLATIONS = {
       "narrative.community.9.heading": "从人到作品。从作品到人。",
       "narrative.community.9.body":
         "看到别人的作品，萌生出新的灵感。发布自己创作的作品，又被别人看到。“我也想试着创作”的心情，会延续到下一部作品之中。你的作品，会成为某个人的心头好。而看到这部作品的人，又会去创作全新的作品。",
-      "footer.tagline": "Android 手绘动画制作应用",
+      "footer.tagline": "Android 和 Windows 手绘动画制作应用",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
       "nav.about": "关于",
       "nav.coins": "欧泊与任务",
       "footer.community": "社区",
@@ -2483,7 +2519,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字体许可证",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。Microsoft Store 是 Microsoft Corporation 的商标。",
       "a11y.globalNav": "全局导航",
       "lang.switch": "切换语言",
       "a11y.openMenu": "打开菜单",
@@ -2622,8 +2658,9 @@ export const PAGE_TRANSLATIONS = {
       "narrative.community.9.heading": "從人到作品。從作品到人。",
       "narrative.community.9.body":
         "看到別人的作品，萌生出新的靈感。發布自己創作的作品，又被別人看到。「我也想試著創作」的心情，會延續到下一部作品之中。你的作品，會成為某個人的心頭好。而看到這部作品的人，又會去創作全新的作品。",
-      "footer.tagline": "Android 手繪動畫製作應用程式",
+      "footer.tagline": "Android 與 Windows 手繪動畫製作應用程式",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
       "nav.about": "關於",
       "nav.coins": "歐泊與任務",
       "footer.community": "社群",
@@ -2641,7 +2678,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字型授權",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。Microsoft Store 是 Microsoft Corporation 的商標。",
       "a11y.globalNav": "全域導覽",
       "lang.switch": "切換語言",
       "a11y.openMenu": "開啟選單",
@@ -2780,8 +2817,9 @@ export const PAGE_TRANSLATIONS = {
       "narrative.community.9.heading": "사람에서 작품으로. 작품에서 사람으로.",
       "narrative.community.9.body":
         "누군가의 작품을 보고 새로운 아이디어가 태어난다. 만든 작품을 공개하고, 또 누군가가 그것을 본다. “나도 만들어 보고 싶다”는 그 마음이 다음 작품으로 이어져 갑니다. 당신의 작품이 누군가의 즐겨찾는 작품이 된다. 그리고 그 작품을 본 누군가가, 또 새로운 작품을 만든다.",
-      "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "footer.tagline": "Android·Windows용 손그림 애니메이션 제작 앱",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
       "nav.about": "소개",
       "nav.coins": "오팔·미션",
       "footer.community": "커뮤니티",
@@ -2799,7 +2837,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "글꼴 라이선스",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Microsoft Store는 Microsoft Corporation의 상표입니다.",
       "a11y.globalNav": "전체 내비게이션",
       "lang.switch": "언어 변경",
       "a11y.openMenu": "메뉴 열기",
@@ -2940,8 +2978,9 @@ export const PAGE_TRANSLATIONS = {
       "narrative.community.9.body":
         "Voyez l’œuvre de quelqu’un, et une nouvelle idée naît. Publiez ce que vous avez créé, et quelqu’un d’autre le voit à son tour. Ce sentiment de « j’ai envie d’essayer de créer aussi » se prolonge dans l’œuvre suivante. Votre œuvre devient le favori de quelqu’un. Et celui qui l’a vue va à son tour créer quelque chose de nouveau.",
       "footer.tagline":
-        "Application d’animation dessinée à la main pour Android",
+        "Application d’animation dessinée à la main pour Android et Windows",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
       "nav.about": "À propos",
       "nav.coins": "Opales et missions",
       "footer.community": "Communauté",
@@ -2960,7 +2999,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licences des polices",
       "footer.rights": "Tous droits réservés.",
       "refresh.playBadge.trademark":
-        "Google Play et le logo Google Play sont des marques de Google LLC.",
+        "Google Play et le logo Google Play sont des marques de Google LLC. Microsoft Store est une marque de Microsoft Corporation.",
       "a11y.globalNav": "Navigation principale",
       "lang.switch": "Changer de langue",
       "a11y.openMenu": "Ouvrir le menu",
@@ -3098,8 +3137,10 @@ export const PAGE_TRANSLATIONS = {
         "De las personas a las obras. De las obras a las personas.",
       "narrative.community.9.body":
         "Ve la obra de alguien, y nace una nueva idea. Publica lo que creaste, y alguien más lo ve a su vez. Esa sensación de «yo también quiero intentar crear algo» se traslada a la siguiente obra. Tu obra se convierte en la favorita de alguien. Y quien la vio pasa a crear algo nuevo por su cuenta.",
-      "footer.tagline": "App de animación dibujada a mano para Android",
+      "footer.tagline":
+        "App de animación dibujada a mano para Android y Windows",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
       "nav.about": "Acerca de",
       "nav.coins": "Ópalos y misiones",
       "footer.community": "Comunidad",
@@ -3118,7 +3159,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licencias de las fuentes",
       "footer.rights": "Todos los derechos reservados.",
       "refresh.playBadge.trademark":
-        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC. Microsoft Store es una marca comercial de Microsoft Corporation.",
       "a11y.globalNav": "Navegación principal",
       "lang.switch": "Cambiar idioma",
       "a11y.openMenu": "Abrir el menú",
@@ -3191,8 +3232,9 @@ export const PAGE_TRANSLATIONS = {
       "childSafety.contact.form": "お問い合わせフォーム",
       "childSafety.contact.terms": "利用規約",
       "childSafety.contact.privacy": "プライバシーポリシー",
-      "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "footer.tagline": "Android・Windows向け手描きアニメーション制作アプリ",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
       "footer.support": "サポート",
       "nav.help": "使い方ガイド",
       "nav.faq": "よくある質問",
@@ -3204,7 +3246,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.childSafety": "子どもの安全基準",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play および Google Play ロゴは Google LLC の商標です。",
+        "Google Play および Google Play ロゴは Google LLC の商標です。Microsoft Store は Microsoft Corporation の商標です。",
       "a11y.globalNav": "グローバルナビゲーション",
       "lang.switch": "言語を切り替える",
       "a11y.openMenu": "メニューを開く",
@@ -3249,8 +3291,9 @@ export const PAGE_TRANSLATIONS = {
       "childSafety.contact.form": "Contact form",
       "childSafety.contact.terms": "Terms of Service",
       "childSafety.contact.privacy": "Privacy Policy",
-      "footer.tagline": "Hand-drawn animation app for Android",
+      "footer.tagline": "Hand-drawn animation app for Android and Windows",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
       "footer.support": "Support",
       "nav.help": "Guide",
       "nav.faq": "FAQ",
@@ -3262,7 +3305,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.childSafety": "Child Safety Standards",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play and the Google Play logo are trademarks of Google LLC.",
+        "Google Play and the Google Play logo are trademarks of Google LLC. Microsoft Store is a trademark of Microsoft Corporation.",
       "a11y.globalNav": "Global navigation",
       "lang.switch": "Change language",
       "a11y.openMenu": "Open menu",
@@ -3307,8 +3350,9 @@ export const PAGE_TRANSLATIONS = {
       "childSafety.contact.form": "联系表单",
       "childSafety.contact.terms": "使用条款",
       "childSafety.contact.privacy": "隐私政策",
-      "footer.tagline": "Android 手绘动画制作应用",
+      "footer.tagline": "Android 和 Windows 手绘动画制作应用",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
       "footer.support": "支持",
       "nav.help": "使用指南",
       "nav.faq": "常见问题",
@@ -3320,7 +3364,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.childSafety": "儿童安全标准",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。Microsoft Store 是 Microsoft Corporation 的商标。",
       "a11y.globalNav": "全局导航",
       "lang.switch": "切换语言",
       "a11y.openMenu": "打开菜单",
@@ -3365,8 +3409,9 @@ export const PAGE_TRANSLATIONS = {
       "childSafety.contact.form": "聯絡表單",
       "childSafety.contact.terms": "使用條款",
       "childSafety.contact.privacy": "隱私權政策",
-      "footer.tagline": "Android 手繪動畫製作應用程式",
+      "footer.tagline": "Android 與 Windows 手繪動畫製作應用程式",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
       "footer.support": "支援",
       "nav.help": "使用指南",
       "nav.faq": "常見問題",
@@ -3378,7 +3423,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.childSafety": "兒童安全標準",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。Microsoft Store 是 Microsoft Corporation 的商標。",
       "a11y.globalNav": "全域導覽",
       "lang.switch": "切換語言",
       "a11y.openMenu": "開啟選單",
@@ -3423,8 +3468,9 @@ export const PAGE_TRANSLATIONS = {
       "childSafety.contact.form": "문의 양식",
       "childSafety.contact.terms": "이용약관",
       "childSafety.contact.privacy": "개인정보처리방침",
-      "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "footer.tagline": "Android·Windows용 손그림 애니메이션 제작 앱",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
       "footer.support": "지원",
       "nav.help": "이용 가이드",
       "nav.faq": "자주 묻는 질문",
@@ -3436,7 +3482,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.childSafety": "아동 안전 기준",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Microsoft Store는 Microsoft Corporation의 상표입니다.",
       "a11y.globalNav": "전체 내비게이션",
       "lang.switch": "언어 변경",
       "a11y.openMenu": "메뉴 열기",
@@ -3484,8 +3530,9 @@ export const PAGE_TRANSLATIONS = {
       "childSafety.contact.terms": "Conditions d’utilisation",
       "childSafety.contact.privacy": "Politique de confidentialité",
       "footer.tagline":
-        "Application d’animation dessinée à la main pour Android",
+        "Application d’animation dessinée à la main pour Android et Windows",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
       "footer.support": "Aide",
       "nav.help": "Guide",
       "nav.faq": "FAQ",
@@ -3497,7 +3544,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.childSafety": "Normes de sécurité des enfants",
       "footer.rights": "Tous droits réservés.",
       "refresh.playBadge.trademark":
-        "Google Play et le logo Google Play sont des marques de Google LLC.",
+        "Google Play et le logo Google Play sont des marques de Google LLC. Microsoft Store est une marque de Microsoft Corporation.",
       "a11y.globalNav": "Navigation principale",
       "lang.switch": "Changer de langue",
       "a11y.openMenu": "Ouvrir le menu",
@@ -3544,8 +3591,10 @@ export const PAGE_TRANSLATIONS = {
       "childSafety.contact.form": "Formulario de contacto",
       "childSafety.contact.terms": "Términos del servicio",
       "childSafety.contact.privacy": "Política de privacidad",
-      "footer.tagline": "App de animación dibujada a mano para Android",
+      "footer.tagline":
+        "App de animación dibujada a mano para Android y Windows",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
       "footer.support": "Ayuda",
       "nav.help": "Guía",
       "nav.faq": "Preguntas frecuentes",
@@ -3557,7 +3606,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.childSafety": "Normas de seguridad infantil",
       "footer.rights": "Todos los derechos reservados.",
       "refresh.playBadge.trademark":
-        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC. Microsoft Store es una marca comercial de Microsoft Corporation.",
       "a11y.globalNav": "Navegación principal",
       "lang.switch": "Cambiar idioma",
       "a11y.openMenu": "Abrir el menú",
@@ -3618,8 +3667,9 @@ export const PAGE_TRANSLATIONS = {
       "contact.form.agree.post": "に同意のうえ送信する",
       "contact.error.agree": "プライバシーポリシーへの同意が必要です。",
       "contact.form.submit": "送信する",
-      "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "footer.tagline": "Android・Windows向け手描きアニメーション制作アプリ",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
       "nav.about": "NIARIMとは",
       "nav.coins": "オパール・ミッション",
       "footer.community": "コミュニティ",
@@ -3633,7 +3683,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "フォントライセンス",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play および Google Play ロゴは Google LLC の商標です。",
+        "Google Play および Google Play ロゴは Google LLC の商標です。Microsoft Store は Microsoft Corporation の商標です。",
       "a11y.globalNav": "グローバルナビゲーション",
       "lang.switch": "言語を切り替える",
       "a11y.openMenu": "メニューを開く",
@@ -3695,8 +3745,9 @@ export const PAGE_TRANSLATIONS = {
       "contact.form.agree.post": " and consent to submit this form",
       "contact.error.agree": "You must agree to the Privacy Policy.",
       "contact.form.submit": "Send",
-      "footer.tagline": "Hand-drawn animation app for Android",
+      "footer.tagline": "Hand-drawn animation app for Android and Windows",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
       "nav.about": "About",
       "nav.coins": "Opals & Missions",
       "footer.community": "Community",
@@ -3711,7 +3762,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Font licenses",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play and the Google Play logo are trademarks of Google LLC.",
+        "Google Play and the Google Play logo are trademarks of Google LLC. Microsoft Store is a trademark of Microsoft Corporation.",
       "a11y.globalNav": "Global navigation",
       "lang.switch": "Change language",
       "a11y.openMenu": "Open menu",
@@ -3773,8 +3824,9 @@ export const PAGE_TRANSLATIONS = {
       "contact.form.agree.post": "，并同意提交此表单",
       "contact.error.agree": "请先同意隐私政策。",
       "contact.form.submit": "提交",
-      "footer.tagline": "Android 手绘动画制作应用",
+      "footer.tagline": "Android 和 Windows 手绘动画制作应用",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
       "nav.about": "关于",
       "nav.coins": "欧泊与任务",
       "footer.community": "社区",
@@ -3788,7 +3840,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字体许可证",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。Microsoft Store 是 Microsoft Corporation 的商标。",
       "a11y.globalNav": "全局导航",
       "lang.switch": "切换语言",
       "a11y.openMenu": "打开菜单",
@@ -3849,8 +3901,9 @@ export const PAGE_TRANSLATIONS = {
       "contact.form.agree.post": "，並同意送出此表單",
       "contact.error.agree": "請先同意隱私權政策。",
       "contact.form.submit": "送出",
-      "footer.tagline": "Android 手繪動畫製作應用程式",
+      "footer.tagline": "Android 與 Windows 手繪動畫製作應用程式",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
       "nav.about": "關於",
       "nav.coins": "歐泊與任務",
       "footer.community": "社群",
@@ -3864,7 +3917,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字型授權",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。Microsoft Store 是 Microsoft Corporation 的商標。",
       "a11y.globalNav": "全域導覽",
       "lang.switch": "切換語言",
       "a11y.openMenu": "開啟選單",
@@ -3925,8 +3978,9 @@ export const PAGE_TRANSLATIONS = {
       "contact.form.agree.post": "에 동의하고 제출합니다",
       "contact.error.agree": "개인정보처리방침에 동의해 주세요.",
       "contact.form.submit": "제출하기",
-      "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "footer.tagline": "Android·Windows용 손그림 애니메이션 제작 앱",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
       "nav.about": "소개",
       "nav.coins": "오팔·미션",
       "footer.community": "커뮤니티",
@@ -3940,7 +3994,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "글꼴 라이선스",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Microsoft Store는 Microsoft Corporation의 상표입니다.",
       "a11y.globalNav": "전체 내비게이션",
       "lang.switch": "언어 변경",
       "a11y.openMenu": "메뉴 열기",
@@ -4006,8 +4060,9 @@ export const PAGE_TRANSLATIONS = {
         "Vous devez accepter la politique de confidentialité.",
       "contact.form.submit": "Envoyer",
       "footer.tagline":
-        "Application d’animation dessinée à la main pour Android",
+        "Application d’animation dessinée à la main pour Android et Windows",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
       "nav.about": "À propos",
       "nav.coins": "Opales et missions",
       "footer.community": "Communauté",
@@ -4022,7 +4077,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licences des polices",
       "footer.rights": "Tous droits réservés.",
       "refresh.playBadge.trademark":
-        "Google Play et le logo Google Play sont des marques de Google LLC.",
+        "Google Play et le logo Google Play sont des marques de Google LLC. Microsoft Store est une marque de Microsoft Corporation.",
       "a11y.globalNav": "Navigation principale",
       "lang.switch": "Changer de langue",
       "a11y.openMenu": "Ouvrir le menu",
@@ -4086,8 +4141,10 @@ export const PAGE_TRANSLATIONS = {
       "contact.form.agree.post": " y consiento el envío de este formulario",
       "contact.error.agree": "Debes aceptar la política de privacidad.",
       "contact.form.submit": "Enviar",
-      "footer.tagline": "App de animación dibujada a mano para Android",
+      "footer.tagline":
+        "App de animación dibujada a mano para Android y Windows",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
       "nav.about": "Acerca de",
       "nav.coins": "Ópalos y misiones",
       "footer.community": "Comunidad",
@@ -4102,7 +4159,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licencias de las fuentes",
       "footer.rights": "Todos los derechos reservados.",
       "refresh.playBadge.trademark":
-        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC. Microsoft Store es una marca comercial de Microsoft Corporation.",
       "a11y.globalNav": "Navegación principal",
       "lang.switch": "Cambiar idioma",
       "a11y.openMenu": "Abrir el menú",
@@ -4158,8 +4215,9 @@ export const PAGE_TRANSLATIONS = {
       "cta.title": "実際にアニメーションを つくってみよう！",
       "cta.body":
         "描きたいと思ったら今すぐにでも始められる。全フレーム手描きでもキーフレームアニメーションでもあなたのお好みで。納得するまでとことんこだわってあなただけのオリジナル作品をつくろう。完成したら作品広場でみんなにみてもらうことができます。逆に、他の人の作品をみることもできます。つくって、公開して、みつけよう。",
-      "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "footer.tagline": "Android・Windows向け手描きアニメーション制作アプリ",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
       "nav.about": "NIARIMとは",
       "nav.coins": "オパール・ミッション",
       "footer.community": "コミュニティ",
@@ -4173,7 +4231,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "フォントライセンス",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play および Google Play ロゴは Google LLC の商標です。",
+        "Google Play および Google Play ロゴは Google LLC の商標です。Microsoft Store は Microsoft Corporation の商標です。",
       "a11y.globalNav": "グローバルナビゲーション",
       "lang.switch": "言語を切り替える",
       "a11y.openMenu": "メニューを開く",
@@ -4223,8 +4281,9 @@ export const PAGE_TRANSLATIONS = {
       "cta.title": "Let’s actually make an animation!",
       "cta.body":
         "The moment you feel like drawing, you can start. Draw every frame by hand or use keyframe animation, whichever you prefer. Take it as far as you want and make an original work that is all yours. When it’s done, everyone can watch it in the Work Plaza, and you can watch other people’s works too. Make it, publish it, discover it.",
-      "footer.tagline": "Hand-drawn animation app for Android",
+      "footer.tagline": "Hand-drawn animation app for Android and Windows",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
       "nav.about": "About",
       "nav.coins": "Opals & Missions",
       "footer.community": "Community",
@@ -4239,7 +4298,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Font licenses",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play and the Google Play logo are trademarks of Google LLC.",
+        "Google Play and the Google Play logo are trademarks of Google LLC. Microsoft Store is a trademark of Microsoft Corporation.",
       "a11y.globalNav": "Global navigation",
       "lang.switch": "Change language",
       "a11y.openMenu": "Open menu",
@@ -4285,8 +4344,9 @@ export const PAGE_TRANSLATIONS = {
       "cta.title": "一起来做一部动画吧！",
       "cta.body":
         "想画的时候，现在就能开始。全部帧手绘也好，关键帧动画也好，随你喜欢。尽情打磨到满意为止，做出只属于你的原创作品吧。完成后可以在作品广场让大家观看，也可以观看别人的作品。去创作，去发布，去发现。",
-      "footer.tagline": "Android 手绘动画制作应用",
+      "footer.tagline": "Android 和 Windows 手绘动画制作应用",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
       "nav.about": "关于",
       "nav.coins": "欧泊与任务",
       "footer.community": "社区",
@@ -4300,7 +4360,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字体许可证",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。Microsoft Store 是 Microsoft Corporation 的商标。",
       "a11y.globalNav": "全局导航",
       "lang.switch": "切换语言",
       "a11y.openMenu": "打开菜单",
@@ -4347,8 +4407,9 @@ export const PAGE_TRANSLATIONS = {
       "cta.title": "一起來做一部動畫吧！",
       "cta.body":
         "想畫的時候，現在就能開始。全部影格手繪也好，關鍵影格動畫也好，隨你喜歡。盡情琢磨到滿意為止，做出只屬於你的原創作品吧。完成後可以在作品廣場讓大家觀看，也可以觀看別人的作品。去創作，去發布，去發現。",
-      "footer.tagline": "Android 手繪動畫製作應用程式",
+      "footer.tagline": "Android 與 Windows 手繪動畫製作應用程式",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
       "nav.about": "關於",
       "nav.coins": "歐泊與任務",
       "footer.community": "社群",
@@ -4362,7 +4423,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字型授權",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。Microsoft Store 是 Microsoft Corporation 的商標。",
       "a11y.globalNav": "全域導覽",
       "lang.switch": "切換語言",
       "a11y.openMenu": "開啟選單",
@@ -4411,8 +4472,9 @@ export const PAGE_TRANSLATIONS = {
       "cta.title": "실제로 애니메이션을 만들어 보자!",
       "cta.body":
         "그리고 싶다는 생각이 들면 지금 바로 시작할 수 있습니다. 모든 프레임을 손으로 그려도, 키프레임 애니메이션으로 만들어도 원하는 대로 고를 수 있습니다. 만족할 때까지 충분히 공들여 나만의 오리지널 작품을 만들어 보세요. 완성하면 작품 광장에서 모두에게 보여 줄 수 있고, 다른 사람의 작품도 볼 수 있습니다. 만들고, 공개하고, 발견하자.",
-      "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "footer.tagline": "Android·Windows용 손그림 애니메이션 제작 앱",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
       "nav.about": "소개",
       "nav.coins": "오팔·미션",
       "footer.community": "커뮤니티",
@@ -4426,7 +4488,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "글꼴 라이선스",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Microsoft Store는 Microsoft Corporation의 상표입니다.",
       "a11y.globalNav": "전체 내비게이션",
       "lang.switch": "언어 변경",
       "a11y.openMenu": "메뉴 열기",
@@ -4477,8 +4539,9 @@ export const PAGE_TRANSLATIONS = {
       "cta.body":
         "Dès que l’envie de dessiner vous prend, vous pouvez commencer. Dessinez chaque image à la main ou animez par images clés, comme vous préférez. Peaufinez jusqu’à être satisfait et créez une œuvre originale bien à vous. Une fois terminée, tout le monde pourra la voir dans la Place des œuvres, et vous pourrez voir les œuvres des autres. Créez, publiez, découvrez.",
       "footer.tagline":
-        "Application d’animation dessinée à la main pour Android",
+        "Application d’animation dessinée à la main pour Android et Windows",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
       "nav.about": "À propos",
       "nav.coins": "Opales et missions",
       "footer.community": "Communauté",
@@ -4493,7 +4556,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licences des polices",
       "footer.rights": "Tous droits réservés.",
       "refresh.playBadge.trademark":
-        "Google Play et le logo Google Play sont des marques de Google LLC.",
+        "Google Play et le logo Google Play sont des marques de Google LLC. Microsoft Store est une marque de Microsoft Corporation.",
       "a11y.globalNav": "Navigation principale",
       "lang.switch": "Changer de langue",
       "a11y.openMenu": "Ouvrir le menu",
@@ -4542,8 +4605,10 @@ export const PAGE_TRANSLATIONS = {
       "cta.title": "¡Vamos a hacer una animación de verdad!",
       "cta.body":
         "Cuando te den ganas de dibujar, puedes empezar enseguida. Dibuja cada fotograma a mano o usa animación por fotogramas clave, como prefieras. Cuida cada detalle hasta que te convenza y crea una obra original solo tuya. Cuando la termines, todos podrán verla en la Plaza de Obras, y tú también podrás ver las obras de los demás. Crea, publica, descubre.",
-      "footer.tagline": "App de animación dibujada a mano para Android",
+      "footer.tagline":
+        "App de animación dibujada a mano para Android y Windows",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
       "nav.about": "Acerca de",
       "nav.coins": "Ópalos y misiones",
       "footer.community": "Comunidad",
@@ -4558,7 +4623,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licencias de las fuentes",
       "footer.rights": "Todos los derechos reservados.",
       "refresh.playBadge.trademark":
-        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC. Microsoft Store es una marca comercial de Microsoft Corporation.",
       "a11y.globalNav": "Navegación principal",
       "lang.switch": "Cambiar idioma",
       "a11y.openMenu": "Abrir el menú",
@@ -4785,8 +4850,9 @@ export const PAGE_TRANSLATIONS = {
         "スマホのホーム画面に「起動画面」「作品をつくる」「作品広場」のウィジェットを置くと、タップ1回でその画面が開きます。どのウィジェットも、アプリのテーマに合わせるほか、背景色と文字・アイコンの色を選んだり、選んだ作品のフレーム1枚を表示したりできます。置いたマスの形（正方形・横長・縦長）に合った絵になります。",
       "top.unique.widget.theme": "アプリのテーマに合わせる",
       "top.unique.widget.custom": "色を選ぶ",
-      "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "footer.tagline": "Android・Windows向け手描きアニメーション制作アプリ",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
       "nav.about": "NIARIMとは",
       "nav.coins": "オパール・ミッション",
       "footer.community": "コミュニティ",
@@ -4803,7 +4869,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "フォントライセンス",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play および Google Play ロゴは Google LLC の商標です。",
+        "Google Play および Google Play ロゴは Google LLC の商標です。Microsoft Store は Microsoft Corporation の商標です。",
       "a11y.globalNav": "グローバルナビゲーション",
       "lang.switch": "言語を切り替える",
       "a11y.openMenu": "メニューを開く",
@@ -5101,8 +5167,9 @@ export const PAGE_TRANSLATIONS = {
         "Place the Launch screen, Create an Animation and Work Plaza widgets on your phone’s home screen to open those screens with one tap. Each one can match the app theme, use the background, text and icon colors you pick, or show one frame of a work you choose. The picture fits the shape of the space you give it (square, wide or tall).",
       "top.unique.widget.theme": "Match the app theme",
       "top.unique.widget.custom": "Pick a color",
-      "footer.tagline": "Hand-drawn animation app for Android",
+      "footer.tagline": "Hand-drawn animation app for Android and Windows",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
       "nav.about": "About",
       "nav.coins": "Opals & Missions",
       "footer.community": "Community",
@@ -5120,7 +5187,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Font licenses",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play and the Google Play logo are trademarks of Google LLC.",
+        "Google Play and the Google Play logo are trademarks of Google LLC. Microsoft Store is a trademark of Microsoft Corporation.",
       "a11y.globalNav": "Global navigation",
       "lang.switch": "Change language",
       "a11y.openMenu": "Open menu",
@@ -5418,8 +5485,9 @@ export const PAGE_TRANSLATIONS = {
         "在手机主屏幕上放置“启动页”“制作动画”和“作品广场”小组件，点按一次即可打开对应界面。每种小组件都可以跟随应用主题、自己选择背景色和文字与图标颜色，或显示所选作品的一帧画面。图片会配合所放位置的形状（正方形、横长、竖长）。",
       "top.unique.widget.theme": "跟随应用主题",
       "top.unique.widget.custom": "选择颜色",
-      "footer.tagline": "Android 手绘动画制作应用",
+      "footer.tagline": "Android 和 Windows 手绘动画制作应用",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
       "nav.about": "关于",
       "nav.coins": "欧泊与任务",
       "footer.community": "社区",
@@ -5436,7 +5504,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字体许可证",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。Microsoft Store 是 Microsoft Corporation 的商标。",
       "a11y.globalNav": "全局导航",
       "lang.switch": "切换语言",
       "a11y.openMenu": "打开菜单",
@@ -5726,8 +5794,9 @@ export const PAGE_TRANSLATIONS = {
         "在手機主畫面上放置「啟動頁」「製作動畫」和「作品廣場」小工具，點一下即可開啟對應畫面。每種小工具都可以跟隨應用程式主題、自己選擇背景色和文字與圖示顏色，或顯示所選作品的一個影格。圖片會配合所放位置的形狀（正方形、橫式、直式）。",
       "top.unique.widget.theme": "跟隨應用程式主題",
       "top.unique.widget.custom": "選擇顏色",
-      "footer.tagline": "Android 手繪動畫製作應用程式",
+      "footer.tagline": "Android 與 Windows 手繪動畫製作應用程式",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
       "nav.about": "關於",
       "nav.coins": "歐泊與任務",
       "footer.community": "社群",
@@ -5744,7 +5813,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字型授權",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。Microsoft Store 是 Microsoft Corporation 的商標。",
       "a11y.globalNav": "全域導覽",
       "lang.switch": "切換語言",
       "a11y.openMenu": "開啟選單",
@@ -6040,8 +6109,9 @@ export const PAGE_TRANSLATIONS = {
         "휴대폰 홈 화면에 ‘시작 화면’, ‘애니메이션 만들기’, ‘작품 광장’ 위젯을 두면 한 번 탭으로 그 화면이 열립니다. 어느 위젯이든 앱 테마에 맞추거나, 배경색과 글자·아이콘 색을 고르거나, 고른 작품의 프레임 한 장을 표시할 수 있습니다. 놓은 칸의 모양(정사각형, 가로로 긴 모양, 세로로 긴 모양)에 맞는 그림이 됩니다.",
       "top.unique.widget.theme": "앱 테마에 맞추기",
       "top.unique.widget.custom": "색 선택",
-      "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "footer.tagline": "Android·Windows용 손그림 애니메이션 제작 앱",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
       "nav.about": "소개",
       "nav.coins": "오팔·미션",
       "footer.community": "커뮤니티",
@@ -6058,7 +6128,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "글꼴 라이선스",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Microsoft Store는 Microsoft Corporation의 상표입니다.",
       "a11y.globalNav": "전체 내비게이션",
       "lang.switch": "언어 변경",
       "a11y.openMenu": "메뉴 열기",
@@ -6360,8 +6430,9 @@ export const PAGE_TRANSLATIONS = {
       "top.unique.widget.theme": "Suivre le thème de l’application",
       "top.unique.widget.custom": "Choisir une couleur",
       "footer.tagline":
-        "Application d’animation dessinée à la main pour Android",
+        "Application d’animation dessinée à la main pour Android et Windows",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
       "nav.about": "À propos",
       "nav.coins": "Opales et missions",
       "footer.community": "Communauté",
@@ -6379,7 +6450,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licences des polices",
       "footer.rights": "Tous droits réservés.",
       "refresh.playBadge.trademark":
-        "Google Play et le logo Google Play sont des marques de Google LLC.",
+        "Google Play et le logo Google Play sont des marques de Google LLC. Microsoft Store est une marque de Microsoft Corporation.",
       "a11y.globalNav": "Navigation principale",
       "lang.switch": "Changer de langue",
       "a11y.openMenu": "Ouvrir le menu",
@@ -6689,8 +6760,10 @@ export const PAGE_TRANSLATIONS = {
         "Coloca los widgets Arranque, Crear una animación y Plaza de Obras en la pantalla de inicio del teléfono para abrir esas pantallas con un toque. Cada uno puede seguir el tema de la app, usar el color de fondo y el color de texto e iconos que elijas, o mostrar un fotograma de una obra que elijas. La imagen se ajusta a la forma del espacio (cuadrado, ancho o alto).",
       "top.unique.widget.theme": "Seguir el tema de la app",
       "top.unique.widget.custom": "Elegir un color",
-      "footer.tagline": "App de animación dibujada a mano para Android",
+      "footer.tagline":
+        "App de animación dibujada a mano para Android y Windows",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
       "nav.about": "Acerca de",
       "nav.coins": "Ópalos y misiones",
       "footer.community": "Comunidad",
@@ -6708,7 +6781,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licencias de las fuentes",
       "footer.rights": "Todos los derechos reservados.",
       "refresh.playBadge.trademark":
-        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC. Microsoft Store es una marca comercial de Microsoft Corporation.",
       "a11y.globalNav": "Navegación principal",
       "lang.switch": "Cambiar idioma",
       "a11y.openMenu": "Abrir el menú",
@@ -7432,8 +7505,9 @@ export const PAGE_TRANSLATIONS = {
         "スマホのホーム画面に置ける3種類のウィジェット（起動画面／作品をつくる／作品広場）の設定です。ウィジェット自体の追加はホーム画面の長押しから行います（アプリ内には追加ボタンはありません）。3種類とも見た目を「アプリのテーマに合わせる」「色を選ぶ」「作品を選ぶ」から選べます。「色を選ぶ」では背景色と文字・アイコンの色を指定できます。「作品を選ぶ」では、プロジェクト一覧タブと同じ並び替え・表示方法・検索・お気に入り絞り込みを使って作品を選び、再生コントロール付きのプレビューで表示するフレームまで選べます。",
       "support.notSolved":
         "解決しないときは、お問い合わせフォームからご連絡ください。",
-      "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "footer.tagline": "Android・Windows向け手描きアニメーション制作アプリ",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
       "nav.about": "NIARIMとは",
       "nav.coins": "オパール・ミッション",
       "footer.community": "コミュニティ",
@@ -7447,7 +7521,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "フォントライセンス",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play および Google Play ロゴは Google LLC の商標です。",
+        "Google Play および Google Play ロゴは Google LLC の商標です。Microsoft Store は Microsoft Corporation の商標です。",
       "a11y.globalNav": "グローバルナビゲーション",
       "lang.switch": "言語を切り替える",
       "a11y.openMenu": "メニューを開く",
@@ -7895,8 +7969,9 @@ export const PAGE_TRANSLATIONS = {
         "Settings for the three widget types you can place on your phone’s home screen: Launch screen, Create an Animation, and Work Plaza. Widgets themselves are added by long-pressing the home screen, not from inside the app. For each widget, choose its look: “Match the app theme”, “Pick a color”, or “Choose a work”. “Pick a color” lets you set the background color and the text and icon color. “Choose a work” uses the same sort, display mode, search, and favorites filter as the project list tab, then lets you pick the exact frame to show in a preview with playback controls.",
       "support.notSolved":
         "Still need help? Send us a message through the contact form.",
-      "footer.tagline": "Hand-drawn animation app for Android",
+      "footer.tagline": "Hand-drawn animation app for Android and Windows",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
       "nav.about": "About",
       "nav.coins": "Opals & Missions",
       "footer.community": "Community",
@@ -7911,7 +7986,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Font licenses",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play and the Google Play logo are trademarks of Google LLC.",
+        "Google Play and the Google Play logo are trademarks of Google LLC. Microsoft Store is a trademark of Microsoft Corporation.",
       "a11y.globalNav": "Global navigation",
       "lang.switch": "Change language",
       "a11y.openMenu": "Open menu",
@@ -8344,8 +8419,9 @@ export const PAGE_TRANSLATIONS = {
       "help.entry78.desc":
         "可放置在手机主屏幕上的三种小组件（“启动页”／“创作作品”／“作品广场”）的设置。添加小组件本身需要长按主屏幕进行，应用内没有添加按钮。三种小组件都可以从“跟随应用主题”“选择颜色”“选择作品”中选择外观。“选择颜色”可以指定背景色以及文字与图标颜色。“选择作品”使用与项目标签页相同的排序、显示方式、搜索和星标筛选，选好作品后还可以在带播放控件的预览中选择要显示的具体帧。",
       "support.notSolved": "仍未解决？请通过联系表单与我们联系。",
-      "footer.tagline": "Android 手绘动画制作应用",
+      "footer.tagline": "Android 和 Windows 手绘动画制作应用",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
       "nav.about": "关于",
       "nav.coins": "欧泊与任务",
       "footer.community": "社区",
@@ -8359,7 +8435,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字体许可证",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。Microsoft Store 是 Microsoft Corporation 的商标。",
       "a11y.globalNav": "全局导航",
       "lang.switch": "切换语言",
       "a11y.openMenu": "打开菜单",
@@ -8793,8 +8869,9 @@ export const PAGE_TRANSLATIONS = {
       "help.entry78.desc":
         "可放在手機主畫面上的三種小工具（「啟動頁」／「創作作品」／「作品廣場」）設定。小工具本身需要長按主畫面才能加入，App 內沒有加入按鈕。三種小工具都可以從「跟隨應用程式主題」「選擇顏色」「選擇作品」中選擇外觀。「選擇顏色」可以指定背景色以及文字與圖示顏色。「選擇作品」會使用與「專案」分頁相同的排序、顯示方式、搜尋與我的最愛篩選，選好作品後還能在附播放控制項的預覽中選擇要顯示的確切影格。",
       "support.notSolved": "仍未解決嗎？請透過聯絡表單與我們聯繫。",
-      "footer.tagline": "Android 手繪動畫製作應用程式",
+      "footer.tagline": "Android 與 Windows 手繪動畫製作應用程式",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
       "nav.about": "關於",
       "nav.coins": "歐泊與任務",
       "footer.community": "社群",
@@ -8808,7 +8885,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字型授權",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。Microsoft Store 是 Microsoft Corporation 的商標。",
       "a11y.globalNav": "全域導覽",
       "lang.switch": "切換語言",
       "a11y.openMenu": "開啟選單",
@@ -9254,8 +9331,9 @@ export const PAGE_TRANSLATIONS = {
       "help.entry78.desc":
         "휴대폰 홈 화면에 배치할 수 있는 3종류의 위젯(“시작 화면”·“작품 만들기”·“작품 광장”) 설정입니다. 위젯 자체는 앱 안이 아니라 홈 화면을 길게 눌러서 추가합니다. 세 위젯 모두 모양을 “앱 테마에 맞추기”·“색 선택”·“작품 선택” 중에서 고를 수 있습니다. “색 선택”에서는 배경색과 글자·아이콘 색을 지정할 수 있습니다. “작품 선택”에서는 프로젝트 목록 탭과 동일한 정렬·보기 방식·검색·즐겨찾기 필터를 사용해 작품을 고른 뒤, 재생 컨트롤이 있는 미리보기로 표시할 프레임까지 선택할 수 있습니다.",
       "support.notSolved": "해결되지 않았다면 문의 양식으로 연락해 주세요.",
-      "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "footer.tagline": "Android·Windows용 손그림 애니메이션 제작 앱",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
       "nav.about": "소개",
       "nav.coins": "오팔·미션",
       "footer.community": "커뮤니티",
@@ -9269,7 +9347,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "글꼴 라이선스",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Microsoft Store는 Microsoft Corporation의 상표입니다.",
       "a11y.globalNav": "전체 내비게이션",
       "lang.switch": "언어 변경",
       "a11y.openMenu": "메뉴 열기",
@@ -9729,8 +9807,9 @@ export const PAGE_TRANSLATIONS = {
       "support.notSolved":
         "Le problème persiste ? Écrivez-nous via le formulaire de contact.",
       "footer.tagline":
-        "Application d’animation dessinée à la main pour Android",
+        "Application d’animation dessinée à la main pour Android et Windows",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
       "nav.about": "À propos",
       "nav.coins": "Opales et missions",
       "footer.community": "Communauté",
@@ -9745,7 +9824,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licences des polices",
       "footer.rights": "Tous droits réservés.",
       "refresh.playBadge.trademark":
-        "Google Play et le logo Google Play sont des marques de Google LLC.",
+        "Google Play et le logo Google Play sont des marques de Google LLC. Microsoft Store est une marque de Microsoft Corporation.",
       "a11y.globalNav": "Navigation principale",
       "lang.switch": "Changer de langue",
       "a11y.openMenu": "Ouvrir le menu",
@@ -10199,8 +10278,10 @@ export const PAGE_TRANSLATIONS = {
         "Ajustes de los tres tipos de widget que puedes colocar en la pantalla de inicio del teléfono: «Arranque», «Crear una animación» y «Plaza de Obras». Los widgets en sí se añaden manteniendo pulsada la pantalla de inicio, no desde dentro de la app. En cada widget puedes elegir el aspecto entre «Seguir el tema de la app», «Elegir un color» y «Elegir una obra». «Elegir un color» te deja indicar el color de fondo y el color de texto e iconos. «Elegir una obra» usa el mismo orden, modo de visualización, búsqueda y filtro de favoritos que la pestaña de proyectos, y luego te deja elegir el fotograma exacto en una vista previa con controles de reproducción.",
       "support.notSolved":
         "¿Sigues sin encontrar la solución? Escríbenos mediante el formulario de contacto.",
-      "footer.tagline": "App de animación dibujada a mano para Android",
+      "footer.tagline":
+        "App de animación dibujada a mano para Android y Windows",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
       "nav.about": "Acerca de",
       "nav.coins": "Ópalos y misiones",
       "footer.community": "Comunidad",
@@ -10215,7 +10296,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licencias de las fuentes",
       "footer.rights": "Todos los derechos reservados.",
       "refresh.playBadge.trademark":
-        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC. Microsoft Store es una marca comercial de Microsoft Corporation.",
       "a11y.globalNav": "Navegación principal",
       "lang.switch": "Cambiar idioma",
       "a11y.openMenu": "Abrir el menú",
@@ -10247,8 +10328,9 @@ export const PAGE_TRANSLATIONS = {
       "newsPage.lead": "アップデートやメンテナンスなどのお知らせを掲載します。",
       "newsPage.empty":
         "現在、公開中のお知らせはありません。新しい情報が入り次第、こちらに掲載します。",
-      "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "footer.tagline": "Android・Windows向け手描きアニメーション制作アプリ",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
       "nav.about": "NIARIMとは",
       "nav.coins": "オパール・ミッション",
       "footer.community": "コミュニティ",
@@ -10265,7 +10347,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "フォントライセンス",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play および Google Play ロゴは Google LLC の商標です。",
+        "Google Play および Google Play ロゴは Google LLC の商標です。Microsoft Store は Microsoft Corporation の商標です。",
       "a11y.globalNav": "グローバルナビゲーション",
       "lang.switch": "言語を切り替える",
       "a11y.openMenu": "メニューを開く",
@@ -10286,8 +10368,9 @@ export const PAGE_TRANSLATIONS = {
         "Announcements about updates, maintenance and more are posted here.",
       "newsPage.empty":
         "There are no announcements at this time. New updates will be posted here.",
-      "footer.tagline": "Hand-drawn animation app for Android",
+      "footer.tagline": "Hand-drawn animation app for Android and Windows",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
       "nav.about": "About",
       "nav.coins": "Opals & Missions",
       "footer.community": "Community",
@@ -10305,7 +10388,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Font licenses",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play and the Google Play logo are trademarks of Google LLC.",
+        "Google Play and the Google Play logo are trademarks of Google LLC. Microsoft Store is a trademark of Microsoft Corporation.",
       "a11y.globalNav": "Global navigation",
       "lang.switch": "Change language",
       "a11y.openMenu": "Open menu",
@@ -10323,8 +10406,9 @@ export const PAGE_TRANSLATIONS = {
       "newsPage.title": "最新消息",
       "newsPage.lead": "这里发布更新、维护等相关公告。",
       "newsPage.empty": "目前暂无公告，如有新消息将在此发布。",
-      "footer.tagline": "Android 手绘动画制作应用",
+      "footer.tagline": "Android 和 Windows 手绘动画制作应用",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
       "nav.about": "关于",
       "nav.coins": "欧泊与任务",
       "footer.community": "社区",
@@ -10341,7 +10425,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字体许可证",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。Microsoft Store 是 Microsoft Corporation 的商标。",
       "a11y.globalNav": "全局导航",
       "lang.switch": "切换语言",
       "a11y.openMenu": "打开菜单",
@@ -10359,8 +10443,9 @@ export const PAGE_TRANSLATIONS = {
       "newsPage.title": "最新消息",
       "newsPage.lead": "這裡發布更新、維護等相關公告。",
       "newsPage.empty": "目前暫無公告，如有新消息將於此發布。",
-      "footer.tagline": "Android 手繪動畫製作應用程式",
+      "footer.tagline": "Android 與 Windows 手繪動畫製作應用程式",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
       "nav.about": "關於",
       "nav.coins": "歐泊與任務",
       "footer.community": "社群",
@@ -10377,7 +10462,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字型授權",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。Microsoft Store 是 Microsoft Corporation 的商標。",
       "a11y.globalNav": "全域導覽",
       "lang.switch": "切換語言",
       "a11y.openMenu": "開啟選單",
@@ -10397,8 +10482,9 @@ export const PAGE_TRANSLATIONS = {
       "newsPage.lead": "업데이트, 점검 등의 소식을 이곳에서 안내합니다.",
       "newsPage.empty":
         "현재 공개된 소식이 없습니다. 새로운 정보가 있으면 이곳에 게시됩니다.",
-      "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "footer.tagline": "Android·Windows용 손그림 애니메이션 제작 앱",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
       "nav.about": "소개",
       "nav.coins": "오팔·미션",
       "footer.community": "커뮤니티",
@@ -10415,7 +10501,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "글꼴 라이선스",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Microsoft Store는 Microsoft Corporation의 상표입니다.",
       "a11y.globalNav": "전체 내비게이션",
       "lang.switch": "언어 변경",
       "a11y.openMenu": "메뉴 열기",
@@ -10437,8 +10523,9 @@ export const PAGE_TRANSLATIONS = {
       "newsPage.empty":
         "Aucune annonce pour le moment. Les nouvelles informations seront publiées ici.",
       "footer.tagline":
-        "Application d’animation dessinée à la main pour Android",
+        "Application d’animation dessinée à la main pour Android et Windows",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
       "nav.about": "À propos",
       "nav.coins": "Opales et missions",
       "footer.community": "Communauté",
@@ -10456,7 +10543,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licences des polices",
       "footer.rights": "Tous droits réservés.",
       "refresh.playBadge.trademark":
-        "Google Play et le logo Google Play sont des marques de Google LLC.",
+        "Google Play et le logo Google Play sont des marques de Google LLC. Microsoft Store est une marque de Microsoft Corporation.",
       "a11y.globalNav": "Navigation principale",
       "lang.switch": "Changer de langue",
       "a11y.openMenu": "Ouvrir le menu",
@@ -10477,8 +10564,10 @@ export const PAGE_TRANSLATIONS = {
         "Aquí publicamos los anuncios sobre actualizaciones, mantenimiento y más.",
       "newsPage.empty":
         "Por el momento no hay noticias publicadas. Las publicaremos aquí en cuanto haya información nueva.",
-      "footer.tagline": "App de animación dibujada a mano para Android",
+      "footer.tagline":
+        "App de animación dibujada a mano para Android y Windows",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
       "nav.about": "Acerca de",
       "nav.coins": "Ópalos y misiones",
       "footer.community": "Comunidad",
@@ -10496,7 +10585,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licencias de las fuentes",
       "footer.rights": "Todos los derechos reservados.",
       "refresh.playBadge.trademark":
-        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC. Microsoft Store es una marca comercial de Microsoft Corporation.",
       "a11y.globalNav": "Navegación principal",
       "lang.switch": "Cambiar idioma",
       "a11y.openMenu": "Abrir el menú",
@@ -10641,8 +10730,9 @@ export const PAGE_TRANSLATIONS = {
       "coins.toPremiumBody":
         "特典をまとめて使いたい人には、月額550円・年額5,500円のプレミアムプランもおすすめ。オパール集めをしなくても、対象機能をまとめて利用できます。",
       "coins.toPremiumCta": "プレミアムの料金を見る",
-      "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "footer.tagline": "Android・Windows向け手描きアニメーション制作アプリ",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
       "nav.about": "NIARIMとは",
       "nav.coins": "オパール・ミッション",
       "footer.community": "コミュニティ",
@@ -10659,7 +10749,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "フォントライセンス",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play および Google Play ロゴは Google LLC の商標です。",
+        "Google Play および Google Play ロゴは Google LLC の商標です。Microsoft Store は Microsoft Corporation の商標です。",
       "a11y.globalNav": "グローバルナビゲーション",
       "lang.switch": "言語を切り替える",
       "a11y.openMenu": "メニューを開く",
@@ -10801,8 +10891,9 @@ export const PAGE_TRANSLATIONS = {
       "coins.toPremiumBody":
         "For all-in-one benefits without Opal collecting, Premium is also available at ¥550/month or ¥5,500/year.",
       "coins.toPremiumCta": "See Premium plans",
-      "footer.tagline": "Hand-drawn animation app for Android",
+      "footer.tagline": "Hand-drawn animation app for Android and Windows",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
       "nav.about": "About",
       "nav.coins": "Opals & Missions",
       "footer.community": "Community",
@@ -10820,7 +10911,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Font licenses",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play and the Google Play logo are trademarks of Google LLC.",
+        "Google Play and the Google Play logo are trademarks of Google LLC. Microsoft Store is a trademark of Microsoft Corporation.",
       "a11y.globalNav": "Global navigation",
       "lang.switch": "Change language",
       "a11y.openMenu": "Open menu",
@@ -10950,8 +11041,9 @@ export const PAGE_TRANSLATIONS = {
       "coins.toPremiumBody":
         "无需攒欧泊也想使用整套功能？还可以选择每月 550 日元或每年 5,500 日元的 Premium 方案。",
       "coins.toPremiumCta": "查看 Premium 方案",
-      "footer.tagline": "Android 手绘动画制作应用",
+      "footer.tagline": "Android 和 Windows 手绘动画制作应用",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
       "nav.about": "关于",
       "nav.coins": "欧泊与任务",
       "footer.community": "社区",
@@ -10968,7 +11060,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字体许可证",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。Microsoft Store 是 Microsoft Corporation 的商标。",
       "a11y.globalNav": "全局导航",
       "lang.switch": "切换语言",
       "a11y.openMenu": "打开菜单",
@@ -11102,8 +11194,9 @@ export const PAGE_TRANSLATIONS = {
       "coins.toPremiumBody":
         "不想存歐泊也能使用整套功能：還可選擇每月 550 日圓或每年 5,500 日圓的 Premium 方案。",
       "coins.toPremiumCta": "查看 Premium 方案",
-      "footer.tagline": "Android 手繪動畫製作應用程式",
+      "footer.tagline": "Android 與 Windows 手繪動畫製作應用程式",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
       "nav.about": "關於",
       "nav.coins": "歐泊與任務",
       "footer.community": "社群",
@@ -11120,7 +11213,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字型授權",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。Microsoft Store 是 Microsoft Corporation 的商標。",
       "a11y.globalNav": "全域導覽",
       "lang.switch": "切換語言",
       "a11y.openMenu": "開啟選單",
@@ -11260,8 +11353,9 @@ export const PAGE_TRANSLATIONS = {
       "coins.toPremiumBody":
         "오팔을 모으지 않고 한 번에 혜택을 이용하고 싶다면 월 ¥550, 연 ¥5,500의 Premium 요금제도 있어요.",
       "coins.toPremiumCta": "Premium 요금제 보기",
-      "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "footer.tagline": "Android·Windows용 손그림 애니메이션 제작 앱",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
       "nav.about": "소개",
       "nav.coins": "오팔·미션",
       "footer.community": "커뮤니티",
@@ -11278,7 +11372,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "글꼴 라이선스",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Microsoft Store는 Microsoft Corporation의 상표입니다.",
       "a11y.globalNav": "전체 내비게이션",
       "lang.switch": "언어 변경",
       "a11y.openMenu": "메뉴 열기",
@@ -11423,8 +11517,9 @@ export const PAGE_TRANSLATIONS = {
         "Pour profiter de l’ensemble sans accumuler d’opales, Premium est aussi disponible à 550 ¥/mois ou 5 500 ¥/an.",
       "coins.toPremiumCta": "Voir les offres Premium",
       "footer.tagline":
-        "Application d’animation dessinée à la main pour Android",
+        "Application d’animation dessinée à la main pour Android et Windows",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
       "nav.about": "À propos",
       "nav.coins": "Opales et missions",
       "footer.community": "Communauté",
@@ -11442,7 +11537,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licences des polices",
       "footer.rights": "Tous droits réservés.",
       "refresh.playBadge.trademark":
-        "Google Play et le logo Google Play sont des marques de Google LLC.",
+        "Google Play et le logo Google Play sont des marques de Google LLC. Microsoft Store est une marque de Microsoft Corporation.",
       "a11y.globalNav": "Navigation principale",
       "lang.switch": "Changer de langue",
       "a11y.openMenu": "Ouvrir le menu",
@@ -11583,8 +11678,10 @@ export const PAGE_TRANSLATIONS = {
       "coins.toPremiumBody":
         "Si prefieres todas las ventajas sin reunir ópalos, también tienes Premium por 550 ¥/mes o 5500 ¥/año.",
       "coins.toPremiumCta": "Ver planes Premium",
-      "footer.tagline": "App de animación dibujada a mano para Android",
+      "footer.tagline":
+        "App de animación dibujada a mano para Android y Windows",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
       "nav.about": "Acerca de",
       "nav.coins": "Ópalos y misiones",
       "footer.community": "Comunidad",
@@ -11602,7 +11699,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licencias de las fuentes",
       "footer.rights": "Todos los derechos reservados.",
       "refresh.playBadge.trademark":
-        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC. Microsoft Store es una marca comercial de Microsoft Corporation.",
       "a11y.globalNav": "Navegación principal",
       "lang.switch": "Cambiar idioma",
       "a11y.openMenu": "Abrir el menú",
@@ -11685,8 +11782,9 @@ export const PAGE_TRANSLATIONS = {
       "premiumPage.start.renew":
         "月額・年額プランは、解約しない限り自動で更新されます。解約はGoogle Playの「お支払いと定期購入」からいつでもできます。",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
       "refresh.hero.storeNote":
-        "NIARIMはGoogle Playで配信されるAndroidアプリです。公式ストアのリンクから入手できます。",
+        "NIARIMはAndroid版をGoogle Play、Windows版をMicrosoft Storeで配信しています。公式ストアのリンクから入手できます。",
       "premiumPage.faq.title": "プレミアムプランについてのご注意",
       "premiumPage.faq.item1":
         "無料版でご利用中の基本制作機能が、プレミアム加入によって制限されることはありません。",
@@ -11698,7 +11796,7 @@ export const PAGE_TRANSLATIONS = {
       "premium.coinsBody":
         "ログインやミッションでオパールを集め、好きな機能を選んで交換できます。コンプリートパック（プレミアム会員と同内容）もご紹介します。",
       "premium.coinsCta": "オパール・ミッションをチェック",
-      "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "footer.tagline": "Android・Windows向け手描きアニメーション制作アプリ",
       "nav.about": "NIARIMとは",
       "footer.community": "コミュニティ",
       "nav.news": "お知らせ",
@@ -11714,7 +11812,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "フォントライセンス",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play および Google Play ロゴは Google LLC の商標です。",
+        "Google Play および Google Play ロゴは Google LLC の商標です。Microsoft Store は Microsoft Corporation の商標です。",
       "a11y.globalNav": "グローバルナビゲーション",
       "lang.switch": "言語を切り替える",
       "a11y.openMenu": "メニューを開く",
@@ -11795,8 +11893,9 @@ export const PAGE_TRANSLATIONS = {
       "premiumPage.start.renew":
         "Monthly and annual plans renew automatically until you cancel. You can cancel at any time in Google Play under “Payments & subscriptions”.",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
       "refresh.hero.storeNote":
-        "NIARIM is an Android app on Google Play. Get it from the official store listing.",
+        "NIARIM is available for Android on Google Play and for Windows on Microsoft Store. Get it from the official store listings.",
       "premiumPage.faq.title": "About the Premium plan",
       "premiumPage.faq.item1":
         "Core creation features available in the free version are never restricted by subscribing to Premium.",
@@ -11808,7 +11907,7 @@ export const PAGE_TRANSLATIONS = {
       "premium.coinsBody":
         "Collect Opals through sign-ins and missions to use eligible Premium features at no extra cost. Pick the features and durations that suit you.",
       "premium.coinsCta": "Explore Opals and benefits",
-      "footer.tagline": "Hand-drawn animation app for Android",
+      "footer.tagline": "Hand-drawn animation app for Android and Windows",
       "nav.about": "About",
       "footer.community": "Community",
       "nav.news": "News",
@@ -11825,7 +11924,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Font licenses",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play and the Google Play logo are trademarks of Google LLC.",
+        "Google Play and the Google Play logo are trademarks of Google LLC. Microsoft Store is a trademark of Microsoft Corporation.",
       "a11y.globalNav": "Global navigation",
       "lang.switch": "Change language",
       "a11y.openMenu": "Open menu",
@@ -11903,8 +12002,9 @@ export const PAGE_TRANSLATIONS = {
       "premiumPage.start.renew":
         "月度方案和年度方案在取消之前会自动续订。可随时在Google Play的“付款和订阅”中取消。",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
       "refresh.hero.storeNote":
-        "NIARIM面向Android，在Google Play提供。请使用官方商店链接。",
+        "NIARIM的Android版在Google Play提供，Windows版在Microsoft Store提供。请使用官方商店链接。",
       "premiumPage.faq.title": "关于 Premium 方案的说明",
       "premiumPage.faq.item1":
         "免费版中可使用的基础创作功能，不会因订阅 Premium 而受到限制。",
@@ -11916,7 +12016,7 @@ export const PAGE_TRANSLATIONS = {
       "premium.coinsBody":
         "登录和完成任务赚取欧泊，就能使用指定 Premium 功能，无需额外付费。功能与期限可自由选择。",
       "premium.coinsCta": "查看欧泊与权益",
-      "footer.tagline": "Android 手绘动画制作应用",
+      "footer.tagline": "Android 和 Windows 手绘动画制作应用",
       "nav.about": "关于",
       "footer.community": "社区",
       "nav.news": "最新消息",
@@ -11932,7 +12032,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字体许可证",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。Microsoft Store 是 Microsoft Corporation 的商标。",
       "a11y.globalNav": "全局导航",
       "lang.switch": "切换语言",
       "a11y.openMenu": "打开菜单",
@@ -12010,8 +12110,9 @@ export const PAGE_TRANSLATIONS = {
       "premiumPage.start.renew":
         "月繳方案及年繳方案在取消之前會自動續訂。可隨時於Google Play之「付款和訂閱」中取消。",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
       "refresh.hero.storeNote":
-        "NIARIM為Android應用程式，在Google Play提供。請使用官方商店連結。",
+        "NIARIM的Android版在Google Play提供，Windows版在Microsoft Store提供。請使用官方商店連結。",
       "premiumPage.faq.title": "關於 Premium 方案的說明",
       "premiumPage.faq.item1":
         "免費版中可使用的基礎創作功能，不會因訂閱 Premium 而受到限制。",
@@ -12023,7 +12124,7 @@ export const PAGE_TRANSLATIONS = {
       "premium.coinsBody":
         "登入及完成任務取得歐泊，就能使用指定 Premium 功能，無需額外付費。功能與期限可自行選擇。",
       "premium.coinsCta": "查看歐泊與權益",
-      "footer.tagline": "Android 手繪動畫製作應用程式",
+      "footer.tagline": "Android 與 Windows 手繪動畫製作應用程式",
       "nav.about": "關於",
       "footer.community": "社群",
       "nav.news": "最新消息",
@@ -12039,7 +12140,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字型授權",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。Microsoft Store 是 Microsoft Corporation 的商標。",
       "a11y.globalNav": "全域導覽",
       "lang.switch": "切換語言",
       "a11y.openMenu": "開啟選單",
@@ -12120,8 +12221,9 @@ export const PAGE_TRANSLATIONS = {
       "premiumPage.start.renew":
         "월간·연간 플랜은 해지할 때까지 자동으로 갱신됩니다. 해지는 Google Play의 “결제 및 정기 결제”에서 언제든지 할 수 있습니다.",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
       "refresh.hero.storeNote":
-        "NIARIM은 Google Play에서 제공되는 Android 앱입니다. 공식 스토어 링크를 이용하세요.",
+        "NIARIM은 Android용은 Google Play에서, Windows용은 Microsoft Store에서 제공됩니다. 공식 스토어 링크를 이용하세요.",
       "premiumPage.faq.title": "프리미엄 플랜에 대한 안내",
       "premiumPage.faq.item1":
         "무료 버전에서 이용 중인 기본 제작 기능이 프리미엄 가입으로 인해 제한되는 일은 없습니다.",
@@ -12133,7 +12235,7 @@ export const PAGE_TRANSLATIONS = {
       "premium.coinsBody":
         "로그인과 미션으로 오팔을 모으면 대상 Premium 기능을 추가 결제 없이 사용할 수 있습니다. 필요한 기능과 기간을 고르세요.",
       "premium.coinsCta": "오팔·혜택 보기",
-      "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "footer.tagline": "Android·Windows용 손그림 애니메이션 제작 앱",
       "nav.about": "소개",
       "footer.community": "커뮤니티",
       "nav.news": "소식",
@@ -12149,7 +12251,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "글꼴 라이선스",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Microsoft Store는 Microsoft Corporation의 상표입니다.",
       "a11y.globalNav": "전체 내비게이션",
       "lang.switch": "언어 변경",
       "a11y.openMenu": "메뉴 열기",
@@ -12234,8 +12336,9 @@ export const PAGE_TRANSLATIONS = {
       "premiumPage.start.renew":
         "Les formules mensuelle et annuelle sont renouvelées automatiquement jusqu’à leur résiliation. Vous pouvez résilier à tout moment dans Google Play, sous « Paiements et abonnements ».",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
       "refresh.hero.storeNote":
-        "NIARIM est une application Android distribuée sur Google Play. Consultez la fiche officielle.",
+        "NIARIM est disponible pour Android sur Google Play et pour Windows sur Microsoft Store. Consultez les fiches officielles.",
       "premiumPage.faq.title": "À propos de l’offre Premium",
       "premiumPage.faq.item1":
         "Les fonctionnalités de création de base disponibles dans la version gratuite ne sont jamais restreintes par l’abonnement Premium.",
@@ -12249,7 +12352,7 @@ export const PAGE_TRANSLATIONS = {
         "Collectez des opales avec les connexions et les missions pour utiliser certaines fonctions Premium sans payer davantage. Choisissez la fonction et la durée.",
       "premium.coinsCta": "Voir les opales et avantages",
       "footer.tagline":
-        "Application d’animation dessinée à la main pour Android",
+        "Application d’animation dessinée à la main pour Android et Windows",
       "nav.about": "À propos",
       "footer.community": "Communauté",
       "nav.news": "Actualités",
@@ -12266,7 +12369,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licences des polices",
       "footer.rights": "Tous droits réservés.",
       "refresh.playBadge.trademark":
-        "Google Play et le logo Google Play sont des marques de Google LLC.",
+        "Google Play et le logo Google Play sont des marques de Google LLC. Microsoft Store est une marque de Microsoft Corporation.",
       "a11y.globalNav": "Navigation principale",
       "lang.switch": "Changer de langue",
       "a11y.openMenu": "Ouvrir le menu",
@@ -12351,8 +12454,9 @@ export const PAGE_TRANSLATIONS = {
       "premiumPage.start.renew":
         "Los planes mensual y anual se renuevan automáticamente hasta que los canceles. Puedes cancelarlos en cualquier momento en Google Play, en «Pagos y suscripciones».",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
       "refresh.hero.storeNote":
-        "NIARIM es una aplicación para Android disponible en Google Play. Usa el enlace oficial.",
+        "NIARIM está disponible para Android en Google Play y para Windows en Microsoft Store. Usa los enlaces oficiales.",
       "premiumPage.faq.title": "Sobre el plan Premium",
       "premiumPage.faq.item1":
         "Las funciones de creación básicas disponibles en la versión gratuita nunca se ven restringidas por suscribirte a Premium.",
@@ -12365,7 +12469,8 @@ export const PAGE_TRANSLATIONS = {
       "premium.coinsBody":
         "Consigue ópalos al iniciar sesión y completar misiones para usar funciones Premium disponibles sin coste adicional. Elige las funciones y la duración.",
       "premium.coinsCta": "Explorar ópalos y ventajas",
-      "footer.tagline": "App de animación dibujada a mano para Android",
+      "footer.tagline":
+        "App de animación dibujada a mano para Android y Windows",
       "nav.about": "Acerca de",
       "footer.community": "Comunidad",
       "nav.news": "Noticias",
@@ -12382,7 +12487,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licencias de las fuentes",
       "footer.rights": "Todos los derechos reservados.",
       "refresh.playBadge.trademark":
-        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC. Microsoft Store es una marca comercial de Microsoft Corporation.",
       "a11y.globalNav": "Navegación principal",
       "lang.switch": "Cambiar idioma",
       "a11y.openMenu": "Abrir el menú",
@@ -12438,8 +12543,9 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.title": "NIARIMアカウントを削除",
       "legal.privacy.site.body":
         "本節は、NIARIMの公式サイト（以下「本サイト」といいます。）での情報の取扱いを定めます。\n1. お問い合わせフォーム：入力されたお名前・メールアドレス・お問い合わせ内容・添付ファイルは、お問い合わせへの回答のため、メール送信サービスのResend（Resend, Inc.、米国）を通じて開発者のメールボックスへ送られます。届いたメールはお問い合わせへの回答と対応の記録のため保管します。\n2. 送信回数の制限：お問い合わせフォームの連続送信を防ぐため、送信元のIPアドレスごとに送信の回数と時刻を記録します。この記録は、最後の送信から24時間で自動的に削除されます。\n3. 言語の保存：表示する言語を選んだ場合に限り、その言語をブラウザーのCookie（niarim_lang、有効期間1年）に保存します。本サイトは、広告・アクセス解析のためのCookieやトラッキングを使用しません。\n4. 作品広場：作品広場のページでは、作品のサムネイル画像をYouTube（Google LLC、米国）のサーバーから読み込みます。その際、お使いのIPアドレスやブラウザーの情報がGoogleに送られます（Googleのプライバシーポリシー：https://policies.google.com/privacy）。\n5. 配信：本サイトは、Cloudflare, Inc.（米国）のサービスで配信しています。配信と不正なアクセスの防止のため、Cloudflareがアクセスの記録（IPアドレス等）を処理します（Cloudflareのプライバシーポリシー：https://www.cloudflare.com/privacypolicy/）。\n6. アカウントの削除：アカウントの削除のページでは、本人確認のためGoogleアカウントでログインします（第7条第6項）。",
-      "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "footer.tagline": "Android・Windows向け手描きアニメーション制作アプリ",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
       "nav.about": "NIARIMとは",
       "nav.coins": "オパール・ミッション",
       "footer.community": "コミュニティ",
@@ -12456,7 +12562,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "フォントライセンス",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play および Google Play ロゴは Google LLC の商標です。",
+        "Google Play および Google Play ロゴは Google LLC の商標です。Microsoft Store は Microsoft Corporation の商標です。",
       "a11y.globalNav": "グローバルナビゲーション",
       "lang.switch": "言語を切り替える",
       "a11y.openMenu": "メニューを開く",
@@ -12516,8 +12622,9 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.title": "Delete your NIARIM account",
       "legal.privacy.site.body":
         "This section sets out how information is handled on the NIARIM official website (the “Website”).\n1. Contact form: the name, email address, message and attachments you enter are sent to the developer’s mailbox through the email delivery service Resend (Resend, Inc., United States) so that the developer can reply. The emails received are kept to answer the inquiry and as a record of how it was handled.\n2. Sending limit: to prevent repeated submissions of the contact form, the number and time of submissions are recorded for each sending IP address. This record is deleted automatically 24 hours after the last submission.\n3. Language: only when you choose a display language, that language is saved in a browser cookie (niarim_lang, valid for one year). The Website does not use cookies or tracking for advertising or analytics.\n4. Work Plaza: the Work Plaza page loads the thumbnail images of works from YouTube (Google LLC, United States) servers. In doing so, your IP address and browser information are sent to Google (Google Privacy Policy: https://policies.google.com/privacy).\n5. Delivery: the Website is delivered using the services of Cloudflare, Inc. (United States). To deliver the Website and prevent unauthorized access, Cloudflare processes access records such as IP addresses (Cloudflare Privacy Policy: https://www.cloudflare.com/privacypolicy/).\n6. Account deletion: the account deletion page uses sign-in with a Google account to confirm your identity (Article 7, paragraph 6).",
-      "footer.tagline": "Hand-drawn animation app for Android",
+      "footer.tagline": "Hand-drawn animation app for Android and Windows",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
       "nav.about": "About",
       "nav.coins": "Opals & Missions",
       "footer.community": "Community",
@@ -12535,7 +12642,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Font licenses",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play and the Google Play logo are trademarks of Google LLC.",
+        "Google Play and the Google Play logo are trademarks of Google LLC. Microsoft Store is a trademark of Microsoft Corporation.",
       "a11y.globalNav": "Global navigation",
       "lang.switch": "Change language",
       "a11y.openMenu": "Open menu",
@@ -12589,8 +12696,9 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.title": "删除 NIARIM 账号",
       "legal.privacy.site.body":
         "本节规定NIARIM官方网站（以下称“本网站”）中的信息处理方式。\n1. 咨询表单：您输入的姓名、电子邮件地址、咨询内容及附件，将通过邮件发送服务Resend（Resend, Inc.，美国）发送到开发者的邮箱，以便回复。收到的邮件将为回复咨询并留存处理记录而保存。\n2. 发送次数限制：为防止连续提交咨询表单，本网站会按发送来源的IP地址记录发送次数和时间。该记录在最后一次发送的24小时后自动删除。\n3. 语言保存：仅在您选择显示语言时，会将该语言保存到浏览器的Cookie（niarim_lang，有效期1年）中。本网站不使用用于广告或访问分析的Cookie或跟踪技术。\n4. 作品广场：作品广场页面会从YouTube（Google LLC，美国）的服务器加载作品的缩略图。此时，您的IP地址和浏览器信息会发送给Google（Google隐私权政策：https://policies.google.com/privacy）。\n5. 发布：本网站通过Cloudflare, Inc.（美国）的服务发布。为发布本网站并防止非法访问，Cloudflare会处理访问记录（IP地址等）（Cloudflare隐私政策：https://www.cloudflare.com/privacypolicy/）。\n6. 删除账号：账号删除页面使用Google账号登录来确认本人身份（第7条第6款）。",
-      "footer.tagline": "Android 手绘动画制作应用",
+      "footer.tagline": "Android 和 Windows 手绘动画制作应用",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
       "nav.about": "关于",
       "nav.coins": "欧泊与任务",
       "footer.community": "社区",
@@ -12607,7 +12715,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字体许可证",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。Microsoft Store 是 Microsoft Corporation 的商标。",
       "a11y.globalNav": "全局导航",
       "lang.switch": "切换语言",
       "a11y.openMenu": "打开菜单",
@@ -12661,8 +12769,9 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.title": "刪除 NIARIM 帳號",
       "legal.privacy.site.body":
         "本節規定NIARIM官方網站（以下稱「本網站」）中之資訊處理方式。\n1. 聯絡表單：您輸入之姓名、電子郵件地址、詢問內容及附件，將透過郵件傳送服務Resend（Resend, Inc.，美國）傳送至開發者之信箱，以便回覆。收到之郵件將為回覆詢問及留存處理紀錄而保存。\n2. 傳送次數限制：為防止連續送出聯絡表單，本網站會依傳送來源之IP位址記錄傳送次數及時間。該紀錄於最後一次傳送之24小時後自動刪除。\n3. 語言儲存：僅於您選擇顯示語言時，會將該語言儲存於瀏覽器之Cookie（niarim_lang，有效期間1年）。本網站不使用用於廣告或存取分析之Cookie或追蹤技術。\n4. 作品廣場：作品廣場頁面會自YouTube（Google LLC，美國）之伺服器載入作品之縮圖。此時，您的IP位址及瀏覽器資訊會傳送予Google（Google隱私權政策：https://policies.google.com/privacy）。\n5. 發布：本網站透過Cloudflare, Inc.（美國）之服務發布。為發布本網站並防止未經授權之存取，Cloudflare會處理存取紀錄（IP位址等）（Cloudflare隱私權政策：https://www.cloudflare.com/privacypolicy/）。\n6. 刪除帳戶：帳戶刪除頁面使用Google帳戶登入以確認本人身分（第7條第6項）。",
-      "footer.tagline": "Android 手繪動畫製作應用程式",
+      "footer.tagline": "Android 與 Windows 手繪動畫製作應用程式",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
       "nav.about": "關於",
       "nav.coins": "歐泊與任務",
       "footer.community": "社群",
@@ -12679,7 +12788,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字型授權",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。Microsoft Store 是 Microsoft Corporation 的商標。",
       "a11y.globalNav": "全域導覽",
       "lang.switch": "切換語言",
       "a11y.openMenu": "開啟選單",
@@ -12734,8 +12843,9 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.title": "NIARIM 계정 삭제",
       "legal.privacy.site.body":
         "본 항목은 NIARIM 공식 사이트(이하 “본 사이트”)에서의 정보 취급을 정합니다.\n1. 문의 양식: 입력하신 이름·이메일 주소·문의 내용·첨부 파일은 답변을 위해 메일 발송 서비스 Resend(Resend, Inc., 미국)를 통해 개발자의 메일함으로 전송됩니다. 받은 메일은 문의 답변과 대응 기록을 위해 보관합니다.\n2. 전송 횟수 제한: 문의 양식의 연속 전송을 막기 위해 보낸 곳의 IP 주소별로 전송 횟수와 시각을 기록합니다. 이 기록은 마지막 전송으로부터 24시간 후 자동으로 삭제됩니다.\n3. 언어 저장: 표시 언어를 선택한 경우에 한하여 그 언어를 브라우저의 쿠키(niarim_lang, 유효 기간 1년)에 저장합니다. 본 사이트는 광고·접속 분석을 위한 쿠키나 추적을 사용하지 않습니다.\n4. 작품 광장: 작품 광장 페이지는 작품의 썸네일 이미지를 YouTube(Google LLC, 미국)의 서버에서 불러옵니다. 이때 이용자의 IP 주소와 브라우저 정보가 Google에 전송됩니다(Google 개인정보처리방침: https://policies.google.com/privacy).\n5. 배포: 본 사이트는 Cloudflare, Inc.(미국)의 서비스로 배포됩니다. 배포와 부정 접속 방지를 위해 Cloudflare가 접속 기록(IP 주소 등)을 처리합니다(Cloudflare 개인정보처리방침: https://www.cloudflare.com/privacypolicy/).\n6. 계정 삭제: 계정 삭제 페이지에서는 본인 확인을 위해 Google 계정으로 로그인합니다(제7조 제6항).",
-      "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "footer.tagline": "Android·Windows용 손그림 애니메이션 제작 앱",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
       "nav.about": "소개",
       "nav.coins": "오팔·미션",
       "footer.community": "커뮤니티",
@@ -12752,7 +12862,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "글꼴 라이선스",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Microsoft Store는 Microsoft Corporation의 상표입니다.",
       "a11y.globalNav": "전체 내비게이션",
       "lang.switch": "언어 변경",
       "a11y.openMenu": "메뉴 열기",
@@ -12816,8 +12926,9 @@ export const PAGE_TRANSLATIONS = {
       "legal.privacy.site.body":
         "La présente section décrit le traitement de l’information sur le site officiel de NIARIM (le « Site »).\n1. Formulaire de contact : le nom, l’adresse e-mail, le message et les pièces jointes que vous saisissez sont envoyés à la boîte de réception du développeur par l’intermédiaire du service d’envoi d’e-mails Resend (Resend, Inc., États-Unis) afin qu’il puisse vous répondre. Les e-mails reçus sont conservés pour répondre à la demande et garder une trace de son traitement.\n2. Limite d’envoi : pour empêcher les envois répétés du formulaire de contact, le nombre et l’heure des envois sont enregistrés pour chaque adresse IP d’origine. Cet enregistrement est supprimé automatiquement 24 heures après le dernier envoi.\n3. Langue : uniquement lorsque vous choisissez une langue d’affichage, celle-ci est enregistrée dans un cookie du navigateur (niarim_lang, valable un an). Le Site n’utilise ni cookies ni traçage à des fins publicitaires ou d’analyse.\n4. Place des œuvres : la page Place des œuvres charge les miniatures des œuvres depuis les serveurs de YouTube (Google LLC, États-Unis). Votre adresse IP et les informations de votre navigateur sont alors transmises à Google (règles de confidentialité de Google : https://policies.google.com/privacy).\n5. Diffusion : le Site est diffusé au moyen des services de Cloudflare, Inc. (États-Unis). Pour diffuser le Site et empêcher les accès non autorisés, Cloudflare traite des enregistrements d’accès tels que les adresses IP (politique de confidentialité de Cloudflare : https://www.cloudflare.com/privacypolicy/).\n6. Suppression du compte : la page de suppression du compte utilise la connexion avec un compte Google pour vérifier votre identité (article 7, paragraphe 6).",
       "footer.tagline":
-        "Application d’animation dessinée à la main pour Android",
+        "Application d’animation dessinée à la main pour Android et Windows",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
       "nav.about": "À propos",
       "nav.coins": "Opales et missions",
       "footer.community": "Communauté",
@@ -12835,7 +12946,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licences des polices",
       "footer.rights": "Tous droits réservés.",
       "refresh.playBadge.trademark":
-        "Google Play et le logo Google Play sont des marques de Google LLC.",
+        "Google Play et le logo Google Play sont des marques de Google LLC. Microsoft Store est une marque de Microsoft Corporation.",
       "a11y.globalNav": "Navigation principale",
       "lang.switch": "Changer de langue",
       "a11y.openMenu": "Ouvrir le menu",
@@ -12898,8 +13009,10 @@ export const PAGE_TRANSLATIONS = {
       "accountDeletion.title": "Eliminar tu cuenta de NIARIM",
       "legal.privacy.site.body":
         "Esta sección describe el tratamiento de la información en el sitio web oficial de NIARIM (el «Sitio»).\n1. Formulario de contacto: el nombre, la dirección de correo electrónico, el mensaje y los archivos adjuntos que introduzca se envían al buzón del desarrollador a través del servicio de envío de correo Resend (Resend, Inc., Estados Unidos) para poder responderle. Los correos recibidos se conservan para responder a la consulta y dejar constancia de su gestión.\n2. Límite de envíos: para evitar envíos repetidos del formulario de contacto, se registran el número y la hora de los envíos por cada dirección IP de origen. Este registro se elimina automáticamente 24 horas después del último envío.\n3. Idioma: solo cuando usted elige un idioma de visualización, ese idioma se guarda en una cookie del navegador (niarim_lang, válida durante un año). El Sitio no utiliza cookies ni seguimiento con fines publicitarios o de análisis.\n4. Plaza de Obras: la página de la Plaza de Obras carga las miniaturas de las obras desde los servidores de YouTube (Google LLC, Estados Unidos). Al hacerlo, su dirección IP y la información de su navegador se envían a Google (Política de Privacidad de Google: https://policies.google.com/privacy).\n5. Distribución: el Sitio se distribuye mediante los servicios de Cloudflare, Inc. (Estados Unidos). Para distribuir el Sitio e impedir accesos no autorizados, Cloudflare trata registros de acceso como las direcciones IP (Política de privacidad de Cloudflare: https://www.cloudflare.com/privacypolicy/).\n6. Eliminación de la cuenta: la página de eliminación de la cuenta utiliza el inicio de sesión con una cuenta de Google para confirmar su identidad (artículo 7, apartado 6).",
-      "footer.tagline": "App de animación dibujada a mano para Android",
+      "footer.tagline":
+        "App de animación dibujada a mano para Android y Windows",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
       "nav.about": "Acerca de",
       "nav.coins": "Ópalos y misiones",
       "footer.community": "Comunidad",
@@ -12917,7 +13030,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licencias de las fuentes",
       "footer.rights": "Todos los derechos reservados.",
       "refresh.playBadge.trademark":
-        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC. Microsoft Store es una marca comercial de Microsoft Corporation.",
       "a11y.globalNav": "Navegación principal",
       "lang.switch": "Cambiar idioma",
       "a11y.openMenu": "Abrir el menú",
@@ -12983,8 +13096,9 @@ export const PAGE_TRANSLATIONS = {
         "1. 本規約の解釈にあたっては、日本法を準拠法とします。\n2. 本アプリに関して紛争が生じた場合には、開発者の所在地を管轄する裁判所またはユーザーの住所地を管轄する裁判所（訴額に応じて地方裁判所または簡易裁判所）を第一審の管轄裁判所とします。",
       "legal.terms.contact.body.html":
         '本規約に関するお問い合わせは、<a href="/contact/">お問い合わせフォーム</a>よりご連絡ください。',
-      "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "footer.tagline": "Android・Windows向け手描きアニメーション制作アプリ",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
       "nav.about": "NIARIMとは",
       "nav.coins": "オパール・ミッション",
       "footer.community": "コミュニティ",
@@ -13001,7 +13115,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "フォントライセンス",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play および Google Play ロゴは Google LLC の商標です。",
+        "Google Play および Google Play ロゴは Google LLC の商標です。Microsoft Store は Microsoft Corporation の商標です。",
       "a11y.globalNav": "グローバルナビゲーション",
       "lang.switch": "言語を切り替える",
       "a11y.openMenu": "メニューを開く",
@@ -13069,8 +13183,9 @@ export const PAGE_TRANSLATIONS = {
         "1. These Terms shall be governed by and construed in accordance with the laws of Japan.\n2. In the event a dispute arises in connection with the App, the court having jurisdiction over the developer’s place of business or the court having jurisdiction over the user’s domicile (the district court or the summary court, depending on the amount in dispute) shall be the court of first instance.",
       "legal.terms.contact.body.html":
         'If you have any inquiries regarding these Terms, please contact us via the <a href="/contact/">contact form</a>.',
-      "footer.tagline": "Hand-drawn animation app for Android",
+      "footer.tagline": "Hand-drawn animation app for Android and Windows",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
       "nav.about": "About",
       "nav.coins": "Opals & Missions",
       "footer.community": "Community",
@@ -13088,7 +13203,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Font licenses",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play and the Google Play logo are trademarks of Google LLC.",
+        "Google Play and the Google Play logo are trademarks of Google LLC. Microsoft Store is a trademark of Microsoft Corporation.",
       "a11y.globalNav": "Global navigation",
       "lang.switch": "Change language",
       "a11y.openMenu": "Open menu",
@@ -13152,8 +13267,9 @@ export const PAGE_TRANSLATIONS = {
         "1. 本条款的解释适用日本法律。\n2. 若因本应用产生纠纷，以管辖开发者所在地的法院或管辖用户住所地的法院（根据诉讼标的额为地方法院或简易法院）作为第一审管辖法院。",
       "legal.terms.contact.body.html":
         '有关本条款的咨询，请通过<a href="/contact/">联系表单</a>与我们联系。',
-      "footer.tagline": "Android 手绘动画制作应用",
+      "footer.tagline": "Android 和 Windows 手绘动画制作应用",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
       "nav.about": "关于",
       "nav.coins": "欧泊与任务",
       "footer.community": "社区",
@@ -13170,7 +13286,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字体许可证",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。Microsoft Store 是 Microsoft Corporation 的商标。",
       "a11y.globalNav": "全局导航",
       "lang.switch": "切换语言",
       "a11y.openMenu": "打开菜单",
@@ -13234,8 +13350,9 @@ export const PAGE_TRANSLATIONS = {
         "1. 本條款之解釋以日本法為準據法。\n2. 因本應用程式發生紛爭時，以管轄開發者所在地之法院或管轄使用者住所地之法院（依訴訟標的額為地方法院或簡易法院）為第一審管轄法院。",
       "legal.terms.contact.body.html":
         '有關本條款之相關詢問，請透過<a href="/contact/">聯絡表單</a>與我們聯繫。',
-      "footer.tagline": "Android 手繪動畫製作應用程式",
+      "footer.tagline": "Android 與 Windows 手繪動畫製作應用程式",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
       "nav.about": "關於",
       "nav.coins": "歐泊與任務",
       "footer.community": "社群",
@@ -13252,7 +13369,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字型授權",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。Microsoft Store 是 Microsoft Corporation 的商標。",
       "a11y.globalNav": "全域導覽",
       "lang.switch": "切換語言",
       "a11y.openMenu": "開啟選單",
@@ -13316,8 +13433,9 @@ export const PAGE_TRANSLATIONS = {
         "1. 본 약관의 해석에 있어서는 일본법을 준거법으로 합니다.\n2. 본 앱에 관하여 분쟁이 발생한 경우에는 개발자의 소재지를 관할하는 법원 또는 사용자의 주소지를 관할하는 법원(소송가액에 따라 지방재판소 또는 간이재판소)을 제1심의 관할 법원으로 합니다.",
       "legal.terms.contact.body.html":
         '본 약관에 관한 문의는 <a href="/contact/">문의 양식</a>을 통해 연락해 주십시오.',
-      "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "footer.tagline": "Android·Windows용 손그림 애니메이션 제작 앱",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
       "nav.about": "소개",
       "nav.coins": "오팔·미션",
       "footer.community": "커뮤니티",
@@ -13334,7 +13452,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "글꼴 라이선스",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Microsoft Store는 Microsoft Corporation의 상표입니다.",
       "a11y.globalNav": "전체 내비게이션",
       "lang.switch": "언어 변경",
       "a11y.openMenu": "메뉴 열기",
@@ -13407,8 +13525,9 @@ export const PAGE_TRANSLATIONS = {
       "legal.terms.contact.body.html":
         'Pour toute question relative aux présentes conditions, veuillez nous contacter via le <a href="/contact/">formulaire de contact</a>.',
       "footer.tagline":
-        "Application d’animation dessinée à la main pour Android",
+        "Application d’animation dessinée à la main pour Android et Windows",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
       "nav.about": "À propos",
       "nav.coins": "Opales et missions",
       "footer.community": "Communauté",
@@ -13426,7 +13545,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licences des polices",
       "footer.rights": "Tous droits réservés.",
       "refresh.playBadge.trademark":
-        "Google Play et le logo Google Play sont des marques de Google LLC.",
+        "Google Play et le logo Google Play sont des marques de Google LLC. Microsoft Store est une marque de Microsoft Corporation.",
       "a11y.globalNav": "Navigation principale",
       "lang.switch": "Changer de langue",
       "a11y.openMenu": "Ouvrir le menu",
@@ -13496,8 +13615,10 @@ export const PAGE_TRANSLATIONS = {
         "1. Estos Términos se regirán e interpretarán conforme a las leyes de Japón.\n2. En caso de que surja una disputa relacionada con la Aplicación, el tribunal que tenga jurisdicción sobre el lugar de establecimiento del desarrollador o el tribunal que tenga jurisdicción sobre el domicilio del usuario (el tribunal de distrito o el tribunal sumario, según la cuantía del litigio) será el tribunal de primera instancia.",
       "legal.terms.contact.body.html":
         'Si tiene alguna consulta sobre estos Términos, póngase en contacto con nosotros a través del <a href="/contact/">formulario de contacto</a>.',
-      "footer.tagline": "App de animación dibujada a mano para Android",
+      "footer.tagline":
+        "App de animación dibujada a mano para Android y Windows",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
       "nav.about": "Acerca de",
       "nav.coins": "Ópalos y misiones",
       "footer.community": "Comunidad",
@@ -13515,7 +13636,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licencias de las fuentes",
       "footer.rights": "Todos los derechos reservados.",
       "refresh.playBadge.trademark":
-        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC. Microsoft Store es una marca comercial de Microsoft Corporation.",
       "a11y.globalNav": "Navegación principal",
       "lang.switch": "Cambiar idioma",
       "a11y.openMenu": "Abrir el menú",
@@ -13572,8 +13693,9 @@ export const PAGE_TRANSLATIONS = {
       "tokushoho.environment.label": "動作環境",
       "tokushoho.environment.value":
         "Android 7.0以上の端末（Google Playに対応しているもの）",
-      "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "footer.tagline": "Android・Windows向け手描きアニメーション制作アプリ",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
       "nav.about": "NIARIMとは",
       "nav.coins": "オパール・ミッション",
       "footer.community": "コミュニティ",
@@ -13589,7 +13711,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "フォントライセンス",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play および Google Play ロゴは Google LLC の商標です。",
+        "Google Play および Google Play ロゴは Google LLC の商標です。Microsoft Store は Microsoft Corporation の商標です。",
       "a11y.globalNav": "グローバルナビゲーション",
       "lang.switch": "言語を切り替える",
       "a11y.openMenu": "メニューを開く",
@@ -13645,8 +13767,9 @@ export const PAGE_TRANSLATIONS = {
       "tokushoho.environment.label": "System requirements",
       "tokushoho.environment.value":
         "A device with Android 7.0 or later that supports Google Play",
-      "footer.tagline": "Hand-drawn animation app for Android",
+      "footer.tagline": "Hand-drawn animation app for Android and Windows",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
       "nav.about": "About",
       "nav.coins": "Opals & Missions",
       "footer.community": "Community",
@@ -13662,7 +13785,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Font licenses",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play and the Google Play logo are trademarks of Google LLC.",
+        "Google Play and the Google Play logo are trademarks of Google LLC. Microsoft Store is a trademark of Microsoft Corporation.",
       "a11y.globalNav": "Global navigation",
       "lang.switch": "Change language",
       "a11y.openMenu": "Open menu",
@@ -13714,8 +13837,9 @@ export const PAGE_TRANSLATIONS = {
       "tokushoho.environment.label": "运行环境",
       "tokushoho.environment.value":
         "Android 7.0 及以上、支持 Google Play 的设备",
-      "footer.tagline": "Android 手绘动画制作应用",
+      "footer.tagline": "Android 和 Windows 手绘动画制作应用",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
       "nav.about": "关于",
       "nav.coins": "欧泊与任务",
       "footer.community": "社区",
@@ -13731,7 +13855,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字体许可证",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。Microsoft Store 是 Microsoft Corporation 的商标。",
       "a11y.globalNav": "全局导航",
       "lang.switch": "切换语言",
       "a11y.openMenu": "打开菜单",
@@ -13783,8 +13907,9 @@ export const PAGE_TRANSLATIONS = {
       "tokushoho.environment.label": "執行環境",
       "tokushoho.environment.value":
         "Android 7.0 以上、支援 Google Play 的裝置",
-      "footer.tagline": "Android 手繪動畫製作應用程式",
+      "footer.tagline": "Android 與 Windows 手繪動畫製作應用程式",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
       "nav.about": "關於",
       "nav.coins": "歐泊與任務",
       "footer.community": "社群",
@@ -13800,7 +13925,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "字型授權",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。Microsoft Store 是 Microsoft Corporation 的商標。",
       "a11y.globalNav": "全域導覽",
       "lang.switch": "切換語言",
       "a11y.openMenu": "開啟選單",
@@ -13854,8 +13979,9 @@ export const PAGE_TRANSLATIONS = {
       "tokushoho.environment.label": "동작 환경",
       "tokushoho.environment.value":
         "Android 7.0 이상, Google Play를 지원하는 기기",
-      "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "footer.tagline": "Android·Windows용 손그림 애니메이션 제작 앱",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
       "nav.about": "소개",
       "nav.coins": "오팔·미션",
       "footer.community": "커뮤니티",
@@ -13871,7 +13997,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "글꼴 라이선스",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Microsoft Store는 Microsoft Corporation의 상표입니다.",
       "a11y.globalNav": "전체 내비게이션",
       "lang.switch": "언어 변경",
       "a11y.openMenu": "메뉴 열기",
@@ -13930,8 +14056,9 @@ export const PAGE_TRANSLATIONS = {
       "tokushoho.environment.value":
         "Un appareil sous Android 7.0 ou version ultérieure compatible avec Google Play",
       "footer.tagline":
-        "Application d’animation dessinée à la main pour Android",
+        "Application d’animation dessinée à la main pour Android et Windows",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
       "nav.about": "À propos",
       "nav.coins": "Opales et missions",
       "footer.community": "Communauté",
@@ -13947,7 +14074,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licences des polices",
       "footer.rights": "Tous droits réservés.",
       "refresh.playBadge.trademark":
-        "Google Play et le logo Google Play sont des marques de Google LLC.",
+        "Google Play et le logo Google Play sont des marques de Google LLC. Microsoft Store est une marque de Microsoft Corporation.",
       "a11y.globalNav": "Navigation principale",
       "lang.switch": "Changer de langue",
       "a11y.openMenu": "Ouvrir le menu",
@@ -14003,8 +14130,10 @@ export const PAGE_TRANSLATIONS = {
       "tokushoho.environment.label": "Requisitos del sistema",
       "tokushoho.environment.value":
         "Un dispositivo con Android 7.0 o posterior compatible con Google Play",
-      "footer.tagline": "App de animación dibujada a mano para Android",
+      "footer.tagline":
+        "App de animación dibujada a mano para Android y Windows",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
       "nav.about": "Acerca de",
       "nav.coins": "Ópalos y misiones",
       "footer.community": "Comunidad",
@@ -14020,7 +14149,7 @@ export const PAGE_TRANSLATIONS = {
       "footer.fontLicenses": "Licencias de las fuentes",
       "footer.rights": "Todos los derechos reservados.",
       "refresh.playBadge.trademark":
-        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC. Microsoft Store es una marca comercial de Microsoft Corporation.",
       "a11y.globalNav": "Navegación principal",
       "lang.switch": "Cambiar idioma",
       "a11y.openMenu": "Abrir el menú",

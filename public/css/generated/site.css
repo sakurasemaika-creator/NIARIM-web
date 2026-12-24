@@ -2128,7 +2128,22 @@ margin-top: var(--space-md);
 .footer-brand .footer-play-link .nr-play-badge {
 height: 52px;
 }
+.footer-brand :is(.footer-play-link, .footer-ms-link) {
+display: flex;
+width: fit-content;
+}
+.footer-brand .footer-ms-link {
+margin-top: 4px;
+padding-block: 6px;
+}
+.footer-brand .footer-ms-link .nr-ms-badge {
+height: 40px;
+}
 .footer-brand .footer-play-link .nr-play-badge-text {
+white-space: nowrap;
+padding-inline: 20px;
+}
+.footer-brand .footer-ms-link .nr-ms-badge-text {
 white-space: nowrap;
 padding-inline: 20px;
 }
@@ -2841,13 +2856,15 @@ border-radius: var(--radius-pill);
 border: 1.5px solid var(--rule-strong);
 font-size: 1rem;
 }
-.nr-play-badge-link {
+.nr-play-badge-link,
+.nr-ms-badge-link {
 display: inline-flex;
 justify-content: center;
 line-height: 0;
 border-radius: 10px;
 }
-.nr-play-badge-link:focus-visible {
+.nr-play-badge-link:focus-visible,
+.nr-ms-badge-link:focus-visible {
 outline: 3px solid currentColor;
 outline-offset: 2px;
 }
@@ -2856,7 +2873,16 @@ display: block;
 width: auto;
 height: 72px;
 }
-.nr-play-badge-text {
+.nr-ms-badge {
+display: block;
+width: auto;
+height: 55px;
+}
+.nr-ms-badge-link {
+padding-block: 8px;
+}
+.nr-play-badge-text,
+.nr-ms-badge-text {
 display: inline-flex;
 flex: 1 1 auto;
 min-height: 52px;
@@ -2873,10 +2899,12 @@ text-align: center;
 text-decoration: none;
 transition: background-color 0.15s ease;
 }
-.nr-play-badge-link:hover .nr-play-badge-text {
+.nr-play-badge-link:hover .nr-play-badge-text,
+.nr-ms-badge-link:hover .nr-ms-badge-text {
 background: color-mix(in srgb, var(--pencil-ink) 82%, var(--color-black));
 }
-.nr-play-badge-link [hidden] {
+.nr-play-badge-link [hidden],
+.nr-ms-badge-link [hidden] {
 display: none !important;
 }
 .nr-enhanced .site-header {

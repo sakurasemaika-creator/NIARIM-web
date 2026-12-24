@@ -18,8 +18,9 @@
       "newsPage.lead": "アップデートやメンテナンスなどのお知らせを掲載します。",
       "newsPage.empty":
         "現在、公開中のお知らせはありません。新しい情報が入り次第、こちらに掲載します。",
-      "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "footer.tagline": "Android・Windows向け手描きアニメーション制作アプリ",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
       "nav.about": "NIARIMとは",
       "nav.coins": "オパール・ミッション",
       "footer.community": "コミュニティ",
@@ -36,7 +37,7 @@
       "footer.fontLicenses": "フォントライセンス",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play および Google Play ロゴは Google LLC の商標です。",
+        "Google Play および Google Play ロゴは Google LLC の商標です。Microsoft Store は Microsoft Corporation の商標です。",
       "a11y.globalNav": "グローバルナビゲーション",
       "lang.switch": "言語を切り替える",
       "a11y.openMenu": "メニューを開く",
@@ -64,8 +65,9 @@
         "Announcements about updates, maintenance and more are posted here.",
       "newsPage.empty":
         "There are no announcements at this time. New updates will be posted here.",
-      "footer.tagline": "Hand-drawn animation app for Android",
+      "footer.tagline": "Hand-drawn animation app for Android and Windows",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
       "nav.about": "About",
       "nav.coins": "Opals & Missions",
       "footer.community": "Community",
@@ -83,7 +85,7 @@
       "footer.fontLicenses": "Font licenses",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play and the Google Play logo are trademarks of Google LLC.",
+        "Google Play and the Google Play logo are trademarks of Google LLC. Microsoft Store is a trademark of Microsoft Corporation.",
       "a11y.globalNav": "Global navigation",
       "lang.switch": "Change language",
       "a11y.openMenu": "Open menu",
@@ -108,8 +110,9 @@
       "newsPage.title": "最新消息",
       "newsPage.lead": "这里发布更新、维护等相关公告。",
       "newsPage.empty": "目前暂无公告，如有新消息将在此发布。",
-      "footer.tagline": "Android 手绘动画制作应用",
+      "footer.tagline": "Android 和 Windows 手绘动画制作应用",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
       "nav.about": "关于",
       "nav.coins": "欧泊与任务",
       "footer.community": "社区",
@@ -126,7 +129,7 @@
       "footer.fontLicenses": "字体许可证",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。Microsoft Store 是 Microsoft Corporation 的商标。",
       "a11y.globalNav": "全局导航",
       "lang.switch": "切换语言",
       "a11y.openMenu": "打开菜单",
@@ -151,8 +154,9 @@
       "newsPage.title": "最新消息",
       "newsPage.lead": "這裡發布更新、維護等相關公告。",
       "newsPage.empty": "目前暫無公告，如有新消息將於此發布。",
-      "footer.tagline": "Android 手繪動畫製作應用程式",
+      "footer.tagline": "Android 與 Windows 手繪動畫製作應用程式",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
       "nav.about": "關於",
       "nav.coins": "歐泊與任務",
       "footer.community": "社群",
@@ -169,7 +173,7 @@
       "footer.fontLicenses": "字型授權",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。Microsoft Store 是 Microsoft Corporation 的商標。",
       "a11y.globalNav": "全域導覽",
       "lang.switch": "切換語言",
       "a11y.openMenu": "開啟選單",
@@ -196,8 +200,9 @@
       "newsPage.lead": "업데이트, 점검 등의 소식을 이곳에서 안내합니다.",
       "newsPage.empty":
         "현재 공개된 소식이 없습니다. 새로운 정보가 있으면 이곳에 게시됩니다.",
-      "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "footer.tagline": "Android·Windows용 손그림 애니메이션 제작 앱",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
       "nav.about": "소개",
       "nav.coins": "오팔·미션",
       "footer.community": "커뮤니티",
@@ -214,7 +219,7 @@
       "footer.fontLicenses": "글꼴 라이선스",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Microsoft Store는 Microsoft Corporation의 상표입니다.",
       "a11y.globalNav": "전체 내비게이션",
       "lang.switch": "언어 변경",
       "a11y.openMenu": "메뉴 열기",
@@ -243,8 +248,9 @@
       "newsPage.empty":
         "Aucune annonce pour le moment. Les nouvelles informations seront publiées ici.",
       "footer.tagline":
-        "Application d’animation dessinée à la main pour Android",
+        "Application d’animation dessinée à la main pour Android et Windows",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
       "nav.about": "À propos",
       "nav.coins": "Opales et missions",
       "footer.community": "Communauté",
@@ -262,7 +268,7 @@
       "footer.fontLicenses": "Licences des polices",
       "footer.rights": "Tous droits réservés.",
       "refresh.playBadge.trademark":
-        "Google Play et le logo Google Play sont des marques de Google LLC.",
+        "Google Play et le logo Google Play sont des marques de Google LLC. Microsoft Store est une marque de Microsoft Corporation.",
       "a11y.globalNav": "Navigation principale",
       "lang.switch": "Changer de langue",
       "a11y.openMenu": "Ouvrir le menu",
@@ -290,8 +296,10 @@
         "Aquí publicamos los anuncios sobre actualizaciones, mantenimiento y más.",
       "newsPage.empty":
         "Por el momento no hay noticias publicadas. Las publicaremos aquí en cuanto haya información nueva.",
-      "footer.tagline": "App de animación dibujada a mano para Android",
+      "footer.tagline":
+        "App de animación dibujada a mano para Android y Windows",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
       "nav.about": "Acerca de",
       "nav.coins": "Ópalos y misiones",
       "footer.community": "Comunidad",
@@ -309,7 +317,7 @@
       "footer.fontLicenses": "Licencias de las fuentes",
       "footer.rights": "Todos los derechos reservados.",
       "refresh.playBadge.trademark":
-        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC. Microsoft Store es una marca comercial de Microsoft Corporation.",
       "a11y.globalNav": "Navegación principal",
       "lang.switch": "Cambiar idioma",
       "a11y.openMenu": "Abrir el menú",

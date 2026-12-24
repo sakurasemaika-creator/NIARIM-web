@@ -50,7 +50,7 @@ for (const pathname of SEO_PAGE_PATHS) {
 
 const app = applicationSchema(origin, langs);
 assert.deepEqual(app["@type"], ["SoftwareApplication", "MobileApplication"]);
-assert.deepEqual(app.operatingSystem, ["Android", "iOS"]);
+assert.deepEqual(app.operatingSystem, ["Android", "Windows"]);
 assert.deepEqual(app.inLanguage, langs);
 
 const alternate = ogLocaleAlternateMarkup(

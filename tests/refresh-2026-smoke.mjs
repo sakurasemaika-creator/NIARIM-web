@@ -184,6 +184,34 @@ try {
         )
       )
         log("Google Play store links", JSON.stringify(store));
+      // Microsoft Store beside it (Windows): same three places, same checks.
+      const msStore = await page
+        .locator("[data-ms-store-link]")
+        .evaluateAll((links) =>
+          links.map((link) => ({
+            visible: link.getClientRects().length > 0,
+            href: link.href,
+            target: link.target,
+            rel: link.rel,
+            name: (
+              link.querySelector("img:not([hidden])")?.alt || link.innerText
+            ).trim(),
+            height: link.getBoundingClientRect().height,
+          })),
+        );
+      if (
+        msStore.length !== 3 ||
+        msStore.some(
+          (link) =>
+            !link.visible ||
+            link.href !== "https://apps.microsoft.com/detail/9N1M29B6ZLPQ" ||
+            link.target !== "_blank" ||
+            link.rel !== "noopener noreferrer" ||
+            !link.name.includes("Microsoft") ||
+            link.height < 48,
+        )
+      )
+        log("Microsoft Store links", JSON.stringify(msStore));
     }
     if (width === 390) {
       // The palette swatches were removed from the home gallery on

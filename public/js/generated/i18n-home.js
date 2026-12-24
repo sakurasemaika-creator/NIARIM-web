@@ -6,7 +6,7 @@
     ja: {
       "meta.home.title": "NIARIM（ニアリム）｜手描きアニメーション制作アプリ",
       "meta.home.description":
-        "NIARIMはAndroid向けの手描きアニメ制作アプリです。パラパラ漫画のように1コマずつ絵を重ねてアニメを作れます。ブラシ・レイヤー・フレーム編集・音声編集・動画の書き出しを無料で使えます。画面の広い端末ではPCモードで作業できます。",
+        "NIARIMはAndroid・Windows向けの手描きアニメ制作アプリです。パラパラ漫画のように1コマずつ絵を重ねてアニメを作れます。ブラシ・レイヤー・フレーム編集・音声編集・動画の書き出しを無料で使えます。画面の広い端末ではPCモードで作業できます。",
       "a11y.skipToMain": "本文へスキップ",
       "nav.features": "機能紹介",
       "nav.community": "作品広場",
@@ -21,12 +21,13 @@
       "refresh.hero.lead":
         "パラパラ漫画のように1コマずつ絵を重ねてアニメを作れます。描画、フレーム編集、音声編集、動画の書き出しは無料で使えます。画面の広い端末では、左側のドックにツールをまとめたPCモードに自動で切り替わります。",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
       "refresh.action.explore": "機能を見る",
       "refresh.hero.viewScreens": "アプリ画面を見る",
       "refresh.hero.storeNote":
-        "NIARIMはGoogle Playで配信されるAndroidアプリです。公式ストアのリンクから入手できます。",
+        "NIARIMはAndroid版をGoogle Play、Windows版をMicrosoft Storeで配信しています。公式ストアのリンクから入手できます。",
       "refresh.playBadge.trademark":
-        "Google Play および Google Play ロゴは Google LLC の商標です。",
+        "Google Play および Google Play ロゴは Google LLC の商標です。Microsoft Store は Microsoft Corporation の商標です。",
       "refresh.hero.captureNote":
         "実際のアプリ画面です。アップデートにより表示が異なる場合があります。",
       "home.latestNews.label": "最新のお知らせ",
@@ -99,13 +100,14 @@
         "NIARIMをダウンロードして、作画からアニメーションの書き出しまで。作品広場や使い方ガイドもアプリで利用できます。",
       "refresh.launch.features": "機能を見てみる",
       "refresh.launch.help": "使い方ガイド",
-      "refresh.launch.status": "Google PlayでNIARIMを入手できます。",
+      "refresh.launch.status":
+        "Android版はGoogle Play、Windows版はMicrosoft StoreでNIARIMを入手できます。",
       "viewer.open": "拡大する",
       "viewer.close": "閉じる",
       "viewer.phone": "スマートフォン",
       "viewer.desktop": "PCモード（DeX）",
       "viewer.zoom": "原寸表示",
-      "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "footer.tagline": "Android・Windows向け手描きアニメーション制作アプリ",
       "nav.about": "NIARIMとは",
       "nav.coins": "オパール・ミッション",
       "footer.community": "コミュニティ",
@@ -142,7 +144,7 @@
     en: {
       "meta.home.title": "NIARIM | Hand-drawn animation app for Android",
       "meta.home.description":
-        "NIARIM is a hand-drawn animation app for Android. Brushes, layers, frame editing, audio editing and video export are free. On wide screens it switches to PC mode.",
+        "NIARIM is a hand-drawn animation app for Android and Windows. Brushes, layers, frame editing, audio editing and video export are free. On wide screens it switches to PC mode.",
       "a11y.skipToMain": "Skip to main content",
       "nav.features": "Features",
       "nav.community": "Work Plaza",
@@ -150,19 +152,20 @@
       "nav.opals": "Opals",
       "nav.support": "Support",
       "nav.download": "Download",
-      "refresh.hero.reading": "Android app",
+      "refresh.hero.reading": "Android / Windows app",
       "hero.subtitle": "Blurring the line between creators and viewers.",
       "refresh.hero.strap":
         "Make hand-drawn animation on your phone<br>and export it as a video.",
       "refresh.hero.lead":
         "Drawing, frame editing, audio editing and video export are free. On wide screens, NIARIM switches to PC mode, with tools gathered in the dock on the left.",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
       "refresh.action.explore": "See the features",
       "refresh.hero.viewScreens": "See the app screens",
       "refresh.hero.storeNote":
-        "NIARIM is an Android app on Google Play. Get it from the official store listing.",
+        "NIARIM is available for Android on Google Play and for Windows on Microsoft Store. Get it from the official store listings.",
       "refresh.playBadge.trademark":
-        "Google Play and the Google Play logo are trademarks of Google LLC.",
+        "Google Play and the Google Play logo are trademarks of Google LLC. Microsoft Store is a trademark of Microsoft Corporation.",
       "refresh.hero.captureNote":
         "Screens are from the actual app and may differ after updates.",
       "home.latestNews.label": "Latest news",
@@ -230,18 +233,19 @@
       "narrative.home.cta.heading": "Let’s actually make an animation!",
       "narrative.home.cta.body":
         "The moment you feel like drawing, you can just start. Whether it’s a single picture or a piece built from dozens of frames. Animate it by hand. Animate it with keyframes. Combine images and sound. Polish it all the way through and make it truly yours. And once it’s done, take it to the Work Plaza. Make it, publish it, discover it. Let’s make an animation with NIARIM!",
-      "refresh.launch.title": "Get NIARIM on Google Play",
+      "refresh.launch.title": "Get NIARIM on Google Play and Microsoft Store",
       "refresh.launch.body":
         "Download NIARIM to draw, animate and export, and explore the Work Plaza and the built-in guide.",
       "refresh.launch.features": "See the features",
       "refresh.launch.help": "Read the guide",
-      "refresh.launch.status": "NIARIM is available on Google Play.",
+      "refresh.launch.status":
+        "Get NIARIM for Android on Google Play and for Windows on Microsoft Store.",
       "viewer.open": "Enlarge",
       "viewer.close": "Close",
       "viewer.phone": "Phone",
       "viewer.desktop": "PC / DeX",
       "viewer.zoom": "Actual size",
-      "footer.tagline": "Hand-drawn animation app for Android",
+      "footer.tagline": "Hand-drawn animation app for Android and Windows",
       "nav.about": "About",
       "nav.coins": "Opals & Missions",
       "footer.community": "Community",
@@ -279,7 +283,7 @@
     "zh-Hans": {
       "meta.home.title": "NIARIM｜Android 手绘动画制作应用",
       "meta.home.description":
-        "NIARIM 是一款 Android 手绘动画制作应用。画笔、图层、帧编辑、音频编辑和视频导出均可免费使用，宽屏设备上会切换为 PC 模式。",
+        "NIARIM 是一款 Android 和 Windows 手绘动画制作应用。画笔、图层、帧编辑、音频编辑和视频导出均可免费使用，宽屏设备上会切换为 PC 模式。",
       "a11y.skipToMain": "跳至主要内容",
       "nav.features": "功能介绍",
       "nav.community": "作品广场",
@@ -287,18 +291,19 @@
       "nav.opals": "欧泊",
       "nav.support": "支持",
       "nav.download": "下载",
-      "refresh.hero.reading": "Android 应用",
+      "refresh.hero.reading": "Android / Windows 应用",
       "hero.subtitle": "让创作者与观众之间的界限变得模糊。",
       "refresh.hero.strap": "在手机上制作手绘动画，<br>并导出为视频。",
       "refresh.hero.lead":
         "绘画、帧编辑、音频编辑和视频导出均可免费使用。在宽屏设备上会自动切换为工具集中在左侧停靠栏的 PC 模式。",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
       "refresh.action.explore": "查看功能",
       "refresh.hero.viewScreens": "查看界面",
       "refresh.hero.storeNote":
-        "NIARIM面向Android，在Google Play提供。请使用官方商店链接。",
+        "NIARIM的Android版在Google Play提供，Windows版在Microsoft Store提供。请使用官方商店链接。",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。Microsoft Store 是 Microsoft Corporation 的商标。",
       "refresh.hero.captureNote": "截图来自真实应用，界面可能随更新变化。",
       "home.latestNews.label": "最新消息",
       "home.latestNews.all": "全部消息",
@@ -363,18 +368,19 @@
       "narrative.home.cta.heading": "一起来做一部动画吧！",
       "narrative.home.cta.body":
         "只要想画，随时都能开始。无论是一张画，还是由几十张帧组成的作品。用手绘让它动起来。用关键帧让它动起来。把图像和声音结合在一起。精心打磨到最后，做成真正属于你自己的作品。完成之后，把它带到“作品广场”。去创作，去发布，去发现。用NIARIM，来做一部动画吧！",
-      "refresh.launch.title": "在Google Play获取NIARIM",
+      "refresh.launch.title": "在Google Play和Microsoft Store获取NIARIM",
       "refresh.launch.body":
         "下载 NIARIM，从绘画到动画导出，作品广场和内置指南也能在应用里使用。",
       "refresh.launch.features": "查看功能",
       "refresh.launch.help": "操作指南",
-      "refresh.launch.status": "可在 Google Play 获取 NIARIM。",
+      "refresh.launch.status":
+        "Android版在Google Play获取，Windows版在Microsoft Store获取。",
       "viewer.open": "放大查看",
       "viewer.close": "关闭",
       "viewer.phone": "手机",
       "viewer.desktop": "PC / DeX",
       "viewer.zoom": "原始大小",
-      "footer.tagline": "Android 手绘动画制作应用",
+      "footer.tagline": "Android 和 Windows 手绘动画制作应用",
       "nav.about": "关于",
       "nav.coins": "欧泊与任务",
       "footer.community": "社区",
@@ -411,7 +417,7 @@
     "zh-Hant": {
       "meta.home.title": "NIARIM｜Android 手繪動畫製作應用程式",
       "meta.home.description":
-        "NIARIM 是一款 Android 手繪動畫製作應用程式。筆刷、圖層、影格編輯、音訊編輯與影片匯出皆可免費使用，寬螢幕裝置上會切換為 PC 模式。",
+        "NIARIM 是一款 Android 與 Windows 手繪動畫製作應用程式。筆刷、圖層、影格編輯、音訊編輯與影片匯出皆可免費使用，寬螢幕裝置上會切換為 PC 模式。",
       "a11y.skipToMain": "跳至主要內容",
       "nav.features": "功能介紹",
       "nav.community": "作品廣場",
@@ -419,18 +425,19 @@
       "nav.opals": "歐泊",
       "nav.support": "支援",
       "nav.download": "下載",
-      "refresh.hero.reading": "Android 應用程式",
+      "refresh.hero.reading": "Android / Windows 應用程式",
       "hero.subtitle": "讓創作者與觀眾之間的界線變得模糊。",
       "refresh.hero.strap": "在手機上製作手繪動畫，<br>並匯出為影片。",
       "refresh.hero.lead":
         "繪圖、影格編輯、音訊編輯與影片匯出皆可免費使用。在寬螢幕裝置上會自動切換為工具集中在左側停靠列的 PC 模式。",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
       "refresh.action.explore": "查看功能",
       "refresh.hero.viewScreens": "查看畫面",
       "refresh.hero.storeNote":
-        "NIARIM為Android應用程式，在Google Play提供。請使用官方商店連結。",
+        "NIARIM的Android版在Google Play提供，Windows版在Microsoft Store提供。請使用官方商店連結。",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。Microsoft Store 是 Microsoft Corporation 的商標。",
       "refresh.hero.captureNote": "截圖來自真實應用程式，畫面可能隨更新改變。",
       "home.latestNews.label": "最新消息",
       "home.latestNews.all": "全部消息",
@@ -495,18 +502,19 @@
       "narrative.home.cta.heading": "一起來做一部動畫吧！",
       "narrative.home.cta.body":
         "只要想畫，隨時都能開始。無論是一張畫，還是由數十張影格組成的作品。用手繪讓它動起來。用關鍵影格讓它動起來。把圖像和聲音結合在一起。精心打磨到最後，做成真正屬於你自己的作品。完成之後，把它帶到「作品廣場」。去創作，去發布，去發現。用NIARIM，來做一部動畫吧！",
-      "refresh.launch.title": "在Google Play取得NIARIM",
+      "refresh.launch.title": "在Google Play和Microsoft Store取得NIARIM",
       "refresh.launch.body":
         "下載 NIARIM，從繪圖到動畫匯出，作品廣場與內建指南也能在應用程式裡使用。",
       "refresh.launch.features": "探索功能",
       "refresh.launch.help": "操作指南",
-      "refresh.launch.status": "可在 Google Play 取得 NIARIM。",
+      "refresh.launch.status":
+        "Android版在Google Play取得，Windows版在Microsoft Store取得。",
       "viewer.open": "放大查看",
       "viewer.close": "關閉",
       "viewer.phone": "手機",
       "viewer.desktop": "PC / DeX",
       "viewer.zoom": "原始大小",
-      "footer.tagline": "Android 手繪動畫製作應用程式",
+      "footer.tagline": "Android 與 Windows 手繪動畫製作應用程式",
       "nav.about": "關於",
       "nav.coins": "歐泊與任務",
       "footer.community": "社群",
@@ -543,7 +551,7 @@
     ko: {
       "meta.home.title": "NIARIM | Android용 손그림 애니메이션 제작 앱",
       "meta.home.description":
-        "NIARIM은 Android용 손그림 애니메이션 제작 앱입니다. 브러시, 레이어, 프레임 편집, 오디오 편집, 동영상 내보내기를 무료로 사용할 수 있으며, 넓은 화면에서는 PC 모드로 전환됩니다.",
+        "NIARIM은 Android·Windows용 손그림 애니메이션 제작 앱입니다. 브러시, 레이어, 프레임 편집, 오디오 편집, 동영상 내보내기를 무료로 사용할 수 있으며, 넓은 화면에서는 PC 모드로 전환됩니다.",
       "a11y.skipToMain": "본문으로 건너뛰기",
       "nav.features": "기능 소개",
       "nav.community": "작품 광장",
@@ -551,19 +559,20 @@
       "nav.opals": "오팔",
       "nav.support": "지원",
       "nav.download": "다운로드",
-      "refresh.hero.reading": "Android 앱",
+      "refresh.hero.reading": "Android / Windows 앱",
       "hero.subtitle": "크리에이터와 시청자의 경계를 흐리게.",
       "refresh.hero.strap":
         "스마트폰으로 손그림 애니메이션을 만들고<br>동영상으로 내보낼 수 있는 앱입니다.",
       "refresh.hero.lead":
         "그리기, 프레임 편집, 오디오 편집, 동영상 내보내기는 무료입니다. 넓은 화면에서는 도구가 왼쪽 도크에 모이는 PC 모드로 자동 전환됩니다.",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
       "refresh.action.explore": "기능 보기",
       "refresh.hero.viewScreens": "화면 보기",
       "refresh.hero.storeNote":
-        "NIARIM은 Google Play에서 제공되는 Android 앱입니다. 공식 스토어 링크를 이용하세요.",
+        "NIARIM은 Android용은 Google Play에서, Windows용은 Microsoft Store에서 제공됩니다. 공식 스토어 링크를 이용하세요.",
       "refresh.playBadge.trademark":
-        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Microsoft Store는 Microsoft Corporation의 상표입니다.",
       "refresh.hero.captureNote":
         "실제 앱에서 촬영한 화면이며 업데이트에 따라 달라질 수 있습니다.",
       "home.latestNews.label": "최신 소식",
@@ -630,18 +639,19 @@
       "narrative.home.cta.heading": "실제로 애니메이션을 만들어 보자!",
       "narrative.home.cta.body":
         "그리고 싶다는 생각이 들면 바로 시작할 수 있습니다. 그림 한 장이든, 수십 장의 프레임을 사용한 작품이든. 손그림으로 움직인다. 키프레임으로 움직인다. 이미지와 소리를 조합한다. 마무리까지 신경 써서 나만의 작품으로 완성한다. 그리고 완성되면 “NIARIM 작품 광장”으로. 만들고, 공개하고, 발견하자. NIARIM으로 애니메이션을 만들어 보자!",
-      "refresh.launch.title": "Google Play에서 NIARIM 받기",
+      "refresh.launch.title": "Google Play와 Microsoft Store에서 NIARIM 받기",
       "refresh.launch.body":
         "NIARIM을 다운로드하여 그림 그리기, 애니메이션 내보내기, 작품 광장을 이용하세요.",
       "refresh.launch.features": "기능 보기",
       "refresh.launch.help": "사용 가이드",
-      "refresh.launch.status": "Google Play에서 NIARIM을 받을 수 있습니다.",
+      "refresh.launch.status":
+        "Android용은 Google Play에서, Windows용은 Microsoft Store에서 NIARIM을 받을 수 있습니다.",
       "viewer.open": "확대하기",
       "viewer.close": "닫기",
       "viewer.phone": "스마트폰",
       "viewer.desktop": "PC / DeX",
       "viewer.zoom": "원본 크기",
-      "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "footer.tagline": "Android·Windows용 손그림 애니메이션 제작 앱",
       "nav.about": "소개",
       "nav.coins": "오팔·미션",
       "footer.community": "커뮤니티",
@@ -679,7 +689,7 @@
       "meta.home.title":
         "NIARIM | Application d’animation dessinée à la main pour Android",
       "meta.home.description":
-        "NIARIM est une application Android d’animation dessinée à la main. Pinceaux, calques, montage des images et du son et export vidéo sont gratuits. Sur grand écran, elle passe en mode PC.",
+        "NIARIM est une application Android et Windows d’animation dessinée à la main. Pinceaux, calques, montage des images et du son et export vidéo sont gratuits. Sur grand écran, elle passe en mode PC.",
       "a11y.skipToMain": "Passer au contenu principal",
       "nav.features": "Fonctions",
       "nav.community": "Place des œuvres",
@@ -687,19 +697,20 @@
       "nav.opals": "Opales",
       "nav.support": "Aide",
       "nav.download": "Télécharger",
-      "refresh.hero.reading": "Application Android",
+      "refresh.hero.reading": "Application Android / Windows",
       "hero.subtitle": "Estomper la frontière entre créateurs et spectateurs.",
       "refresh.hero.strap":
         "Créez des animations dessinées à la main sur téléphone<br>et exportez-les en vidéo.",
       "refresh.hero.lead":
         "Le dessin, le montage des images et du son et l’export vidéo sont gratuits. Sur grand écran, NIARIM passe en mode PC, avec les outils regroupés dans le panneau ancré à gauche.",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
       "refresh.action.explore": "Voir les fonctions",
       "refresh.hero.viewScreens": "Voir les écrans",
       "refresh.hero.storeNote":
-        "NIARIM est une application Android distribuée sur Google Play. Consultez la fiche officielle.",
+        "NIARIM est disponible pour Android sur Google Play et pour Windows sur Microsoft Store. Consultez les fiches officielles.",
       "refresh.playBadge.trademark":
-        "Google Play et le logo Google Play sont des marques de Google LLC.",
+        "Google Play et le logo Google Play sont des marques de Google LLC. Microsoft Store est une marque de Microsoft Corporation.",
       "refresh.hero.captureNote":
         "Captures de l’application réelle ; les écrans peuvent changer après une mise à jour.",
       "home.latestNews.label": "Dernière actualité",
@@ -769,19 +780,21 @@
         "Passons à la pratique, créons une animation !",
       "narrative.home.cta.body":
         "Dès que l’envie de dessiner vous prend, vous pouvez commencer tout de suite. Que ce soit un seul dessin ou une œuvre construite à partir de dizaines d’images. Animez-la à la main. Animez-la avec des images clés. Combinez images et son. Peaufinez-la jusqu’au bout pour en faire une œuvre vraiment personnelle. Et une fois terminée, partagez-la dans la Place des œuvres. Créez, publiez, découvrez. Créons une animation avec NIARIM !",
-      "refresh.launch.title": "Téléchargez NIARIM sur Google Play",
+      "refresh.launch.title":
+        "Téléchargez NIARIM sur Google Play et Microsoft Store",
       "refresh.launch.body":
         "Dessinez, animez et exportez avec NIARIM, puis découvrez la Place des œuvres et le guide intégré.",
       "refresh.launch.features": "Voir les fonctions",
       "refresh.launch.help": "Consulter le guide",
-      "refresh.launch.status": "NIARIM est disponible sur Google Play.",
+      "refresh.launch.status":
+        "NIARIM pour Android sur Google Play, pour Windows sur Microsoft Store.",
       "viewer.open": "Agrandir",
       "viewer.close": "Fermer",
       "viewer.phone": "Téléphone",
       "viewer.desktop": "PC / DeX",
       "viewer.zoom": "Taille réelle",
       "footer.tagline":
-        "Application d’animation dessinée à la main pour Android",
+        "Application d’animation dessinée à la main pour Android et Windows",
       "nav.about": "À propos",
       "nav.coins": "Opales et missions",
       "footer.community": "Communauté",
@@ -820,7 +833,7 @@
       "meta.home.title":
         "NIARIM | App de animación dibujada a mano para Android",
       "meta.home.description":
-        "NIARIM es una app de animación dibujada a mano para Android. Pinceles, capas, edición de fotogramas y audio y exportación de vídeo son gratis. En pantallas anchas cambia al modo PC.",
+        "NIARIM es una app de animación dibujada a mano para Android y Windows. Pinceles, capas, edición de fotogramas y audio y exportación de vídeo son gratis. En pantallas anchas cambia al modo PC.",
       "a11y.skipToMain": "Saltar al contenido principal",
       "nav.features": "Funciones",
       "nav.community": "Plaza de Obras",
@@ -828,7 +841,7 @@
       "nav.opals": "Ópalos",
       "nav.support": "Ayuda",
       "nav.download": "Descargar",
-      "refresh.hero.reading": "App para Android",
+      "refresh.hero.reading": "App para Android / Windows",
       "hero.subtitle":
         "Difuminando la frontera entre creadores y espectadores.",
       "refresh.hero.strap":
@@ -836,12 +849,13 @@
       "refresh.hero.lead":
         "Dibujar, editar fotogramas y audio y exportar vídeo es gratis. En pantallas anchas, NIARIM cambia al modo PC, con las herramientas reunidas en el panel acoplado de la izquierda.",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
       "refresh.action.explore": "Ver las funciones",
       "refresh.hero.viewScreens": "Ver las pantallas",
       "refresh.hero.storeNote":
-        "NIARIM es una aplicación para Android disponible en Google Play. Usa el enlace oficial.",
+        "NIARIM está disponible para Android en Google Play y para Windows en Microsoft Store. Usa los enlaces oficiales.",
       "refresh.playBadge.trademark":
-        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC. Microsoft Store es una marca comercial de Microsoft Corporation.",
       "refresh.hero.captureNote":
         "Capturas de la app real; pueden variar tras las actualizaciones.",
       "home.latestNews.label": "Última noticia",
@@ -908,18 +922,21 @@
       "narrative.home.cta.heading": "¡Vamos a hacer una animación de verdad!",
       "narrative.home.cta.body":
         "En cuanto te den ganas de dibujar, puedes empezar enseguida. Ya sea un solo dibujo o una obra hecha con decenas de fotogramas. Anímala a mano. Anímala con fotogramas clave. Combina imágenes y sonido. Púlela hasta el final y hazla verdaderamente tuya. Y una vez terminada, llévala a la Plaza de Obras. Crea, publica, descubre. ¡Hagamos una animación con NIARIM!",
-      "refresh.launch.title": "Descarga NIARIM en Google Play",
+      "refresh.launch.title":
+        "Descarga NIARIM en Google Play y Microsoft Store",
       "refresh.launch.body":
         "Dibuja, anima y exporta con NIARIM, y descubre la Plaza de Obras y la guía integrada.",
       "refresh.launch.features": "Ver funciones",
       "refresh.launch.help": "Guía de uso",
-      "refresh.launch.status": "NIARIM está disponible en Google Play.",
+      "refresh.launch.status":
+        "NIARIM para Android en Google Play y para Windows en Microsoft Store.",
       "viewer.open": "Ampliar",
       "viewer.close": "Cerrar",
       "viewer.phone": "Móvil",
       "viewer.desktop": "PC / DeX",
       "viewer.zoom": "Tamaño real",
-      "footer.tagline": "App de animación dibujada a mano para Android",
+      "footer.tagline":
+        "App de animación dibujada a mano para Android y Windows",
       "nav.about": "Acerca de",
       "nav.coins": "Ópalos y misiones",
       "footer.community": "Comunidad",

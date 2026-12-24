@@ -34,6 +34,7 @@ const dictionaries = [
 ].map((name) => read("js/" + name + ".js"));
 const listing =
   "https://play.google.com/store/apps/details?id=com.niarim.niarim";
+const msListing = "https://apps.microsoft.com/detail/9N1M29B6ZLPQ";
 const langs = ["ja", "en", "zh-Hans", "zh-Hant", "ko", "fr", "es"];
 
 function dictionary() {
@@ -43,10 +44,10 @@ function dictionary() {
 }
 const translate = dictionary();
 
-function storeLinks(html) {
+function storeLinks(html, attr = "data-play-store-link") {
   return Array.from(
     html.matchAll(
-      /<a\b([^>]*\bdata-play-store-link\b[^>]*)>([\s\S]*?)<\/a\s*>/g,
+      new RegExp(`<a\\b([^>]*\\b${attr}\\b[^>]*)>([\\s\\S]*?)<\\/a\\s*>`, "g"),
     ),
     ([, opening, inner]) => ({ opening, inner }),
   );
@@ -56,7 +57,10 @@ function storeLinks(html) {
 // for IntersectionObserver (none: the browser has none).
 function storefront(html, { lang = "ja", badgeLangs, intersection } = {}) {
   const listeners = {};
-  const links = storeLinks(html).map(({ opening }) => {
+  const links = [
+    ...storeLinks(html),
+    ...storeLinks(html, "data-ms-store-link"),
+  ].map(({ opening }) => {
     const link = {
       hidden: /\bhidden\b/.test(opening),
       href: opening.match(/\bhref="([^"]+)"/)?.[1],
@@ -67,7 +71,10 @@ function storefront(html, { lang = "ja", badgeLangs, intersection } = {}) {
       hasAttribute: (name) =>
         new RegExp(`(?:^|\\s)${name}(?=[\\s=]|$)`).test(opening),
       querySelector(selector) {
-        assert.equal(selector, ".nr-play-badge-text");
+        assert.ok(
+          [".nr-play-badge-text", ".nr-ms-badge-text"].includes(selector),
+          selector,
+        );
         return this.text;
       },
       appendChild(child) {
@@ -99,8 +106,11 @@ function storefront(html, { lang = "ja", badgeLangs, intersection } = {}) {
       };
     },
     querySelectorAll(selector) {
-      assert.equal(selector, "[data-play-store-link]");
-      return links;
+      if (selector === "[data-play-store-link]")
+        return links.filter((l) => l.hasAttribute("data-play-store-link"));
+      if (selector === "[data-ms-store-link]")
+        return links.filter((l) => l.hasAttribute("data-ms-store-link"));
+      assert.fail(selector);
     },
     addEventListener(type, listener) {
       listeners[type] = listener;
@@ -108,7 +118,10 @@ function storefront(html, { lang = "ja", badgeLangs, intersection } = {}) {
   };
   const window = {};
   runInNewContext(config, { window });
-  if (badgeLangs) window.NIARIM_CONFIG.GOOGLE_PLAY_BADGE_LANGS = badgeLangs;
+  if (badgeLangs) {
+    window.NIARIM_CONFIG.GOOGLE_PLAY_BADGE_LANGS = badgeLangs;
+    window.NIARIM_CONFIG.MICROSOFT_STORE_BADGE_LANGS = badgeLangs;
+  }
   if (intersection) window.IntersectionObserver = intersection;
   window.NIARIM_I18N = { translate };
   runInNewContext(script, { document, window, URL });
@@ -154,6 +167,27 @@ test("the store links are real, visible links in the HTML", () => {
     config,
     new RegExp(`GOOGLE_PLAY_URL:\\s*"${listing.replace(/[?.]/g, "\\$&")}"`),
   );
+  // Microsoft Store sits beside Google Play everywhere the Play badge is.
+  assert.equal(storeLinks(home, "data-ms-store-link").length, 3);
+  assert.equal(storeLinks(premium, "data-ms-store-link").length, 2);
+  for (const html of [home, premium]) {
+    for (const { opening, inner } of storeLinks(html, "data-ms-store-link")) {
+      assert.doesNotMatch(opening, /\bhidden\b/);
+      assert.match(opening, new RegExp(`\\bhref="${msListing}"`));
+      assert.match(opening, /\btarget="_blank"/);
+      assert.match(opening, /\brel="noopener noreferrer"/);
+      assert.match(opening, /\bdata-ms-badge\b/);
+      const label = inner.match(
+        /<span\s+class="nr-ms-badge-text"\s+data-i18n="refresh\.msBadge\.alt"\s*>([\s\S]*?)<\/span\s*>/,
+      );
+      assert.ok(label, "the link holds only its text label");
+      assert.equal(label[1].trim(), translate("ja", "refresh.msBadge.alt"));
+    }
+  }
+  for (const lang of langs) {
+    assert.match(translate(lang, "refresh.msBadge.alt"), /Microsoft/);
+  }
+  assert.match(config, new RegExp(`MICROSOFT_STORE_URL:\\s*"${msListing}"`));
 });
 
 test("every page shows the released state, with no pending copy left", () => {
@@ -188,16 +222,23 @@ test("every page shows the released state, with no pending copy left", () => {
   assert.match(premium, /data-i18n="refresh\.hero\.storeNote"/);
   for (const lang of langs) {
     assert.match(translate(lang, "refresh.playBadge.trademark"), /Google LLC/);
+    assert.match(
+      translate(lang, "refresh.playBadge.trademark"),
+      /Microsoft Corporation/,
+    );
   }
 });
 
 test("a language without a listed badge keeps the text link as it is", () => {
   for (const lang of langs) {
     const { links, badgeOf } = storefront(home, { lang, badgeLangs: [] });
-    assert.equal(links.length, 3);
+    assert.equal(links.length, 6);
     for (const link of links) {
       assert.equal(link.hidden, false);
-      assert.equal(link.href, listing);
+      assert.equal(
+        link.href,
+        link.hasAttribute("data-ms-store-link") ? msListing : listing,
+      );
       assert.equal(link.target, "_blank");
       assert.equal(link.rel, "noopener noreferrer");
       assert.equal(link.text.hidden, false);
@@ -209,14 +250,24 @@ test("a language without a listed badge keeps the text link as it is", () => {
 test("Google's badge replaces the text only once it has loaded", () => {
   for (const lang of langs) {
     const { links, badgeOf } = storefront(home, { lang, badgeLangs: langs });
+    assert.equal(links.length, 6);
     for (const link of links) {
       const badge = badgeOf(link);
       assert.ok(badge);
-      assert.equal(badge.className, "nr-play-badge");
-      assert.equal(badge.width, 646);
-      assert.equal(badge.height, 250);
-      assert.equal(badge.src, `/assets/badges/google-play/${lang}.webp`);
-      assert.equal(badge.alt, translate(lang, "refresh.playBadge.alt"));
+      const ms = link.hasAttribute("data-ms-store-link");
+      assert.equal(badge.className, ms ? "nr-ms-badge" : "nr-play-badge");
+      assert.equal(badge.width, ms ? 161 : 646);
+      assert.equal(badge.height, ms ? 44 : 250);
+      assert.equal(
+        badge.src,
+        ms
+          ? `/assets/badges/microsoft-store/${lang}.svg`
+          : `/assets/badges/google-play/${lang}.webp`,
+      );
+      assert.equal(
+        badge.alt,
+        translate(lang, ms ? "refresh.msBadge.alt" : "refresh.playBadge.alt"),
+      );
       assert.equal(badge.hidden, true);
       assert.equal(link.text.hidden, false);
       badge.listeners.load();
@@ -235,7 +286,10 @@ test("a missing badge image keeps the visible text link, never a broken image", 
     assert.equal(badgeOf(link), undefined);
     assert.equal(link.text.hidden, false);
     assert.equal(link.hidden, false);
-    assert.equal(link.href, listing);
+    assert.equal(
+      link.href,
+      link.hasAttribute("data-ms-store-link") ? msListing : listing,
+    );
   }
 });
 
@@ -271,6 +325,15 @@ test("every page's footer has the store link, its badge asked for near the viewp
     assert.equal(links.length, 1, page);
     assert.match(links[0].opening, /\bdata-play-badge\b/, page);
     assert.match(links[0].opening, /\bdata-play-badge-lazy\b/, page);
+    const msLinks = storeLinks(footer, "data-ms-store-link");
+    assert.equal(msLinks.length, 1, page);
+    assert.match(msLinks[0].opening, /\bdata-ms-badge\b/, page);
+    assert.match(msLinks[0].opening, /\bdata-ms-badge-lazy\b/, page);
+    assert.match(
+      msLinks[0].opening,
+      new RegExp(`\\bhref="${msListing}"`),
+      page,
+    );
     assert.match(
       read(page),
       /<script\b[^>]*src="\/js\/store-release-link\.js/,
@@ -297,16 +360,22 @@ test("every page's footer has the store link, its badge asked for near the viewp
     badgeLangs: langs,
     intersection: Intersection,
   });
-  const [hero, download, footer] = links;
+  const [hero, download, footer, msHero, msDownload, msFooter] = links;
   assert.ok(badgeOf(hero), "the page's own links ask for the badge at once");
   assert.ok(badgeOf(download));
-  assert.deepEqual(observed, [footer]);
+  assert.ok(badgeOf(msHero));
+  assert.ok(badgeOf(msDownload));
+  assert.deepEqual(observed, [footer, msFooter]);
   assert.equal(badgeOf(footer), undefined, "nothing is asked for yet");
+  assert.equal(badgeOf(msFooter), undefined);
   changeLanguage("fr");
   assert.equal(badgeOf(footer), undefined, "nor after a language change");
+  assert.equal(badgeOf(msFooter), undefined);
   assert.equal(footer.text.hidden, false);
   reveal(footer);
+  reveal(msFooter);
   assert.deepEqual(observed, []);
+  assert.equal(badgeOf(msFooter).src, "/assets/badges/microsoft-store/fr.svg");
   const badge = badgeOf(footer);
   assert.equal(badge.src, "/assets/badges/google-play/fr.webp");
   badge.listeners.load();
@@ -316,20 +385,25 @@ test("every page's footer has the store link, its badge asked for near the viewp
 test("the store link is Google's badge or a plain site button, not an imitation", () => {
   for (const html of [home, premium]) {
     assert.doesNotMatch(html, /nr-play-mark|▶/);
-    for (const { inner } of storeLinks(html)) {
+    for (const { inner } of [
+      ...storeLinks(html),
+      ...storeLinks(html, "data-ms-store-link"),
+    ]) {
       assert.doesNotMatch(inner, /<(?:img|svg|use|picture)\b/);
     }
   }
   assert.doesNotMatch(css, /nr-play-badge-text[^{]*::(?:before|after)/);
   // The rule for the label itself, not the footer's narrower override.
-  const rule = css.match(/(?:^|\n)\.nr-play-badge-text\s*\{([^}]*)\}/)?.[1];
+  const rule = css.match(
+    /(?:^|\n)\.nr-play-badge-text,\n\.nr-ms-badge-text\s*\{([^}]*)\}/,
+  )?.[1];
   assert.ok(rule, "the text label is styled");
   assert.match(rule, /background:\s*var\(--pencil-ink\)/);
   assert.match(rule, /color:\s*var\(--color-white\)/);
   assert.ok(Number(rule.match(/min-height:\s*(\d+)px/)?.[1]) >= 48);
   assert.match(
     css,
-    /\.nr-play-badge-link \[hidden\]\s*\{\s*display:\s*none !important;/,
+    /\.nr-play-badge-link \[hidden\],\n\.nr-ms-badge-link \[hidden\]\s*\{\s*display:\s*none !important;/,
   );
 });
 
@@ -371,5 +445,28 @@ test("every language has Google's official badge, unaltered and listed", () => {
     assert.equal((bits & 0x3fff) + 1, 646, `${lang}.webp width`);
     assert.equal(((bits >>> 14) & 0x3fff) + 1, 250, `${lang}.webp height`);
     assert.ok(webp.length < png.length, `${lang}.webp is smaller`);
+  }
+});
+
+test("every language has Microsoft's official badge, unaltered and listed", () => {
+  const window = {};
+  runInNewContext(config, { window });
+  assert.deepEqual(
+    [...window.NIARIM_CONFIG.MICROSOFT_STORE_BADGE_LANGS].sort(),
+    [...langs].sort(),
+  );
+  for (const lang of langs) {
+    const file = new URL(
+      `../public/assets/badges/microsoft-store/${lang}.svg`,
+      import.meta.url,
+    );
+    assert.ok(existsSync(file), `${lang}.svg`);
+    const svg = readFileSync(file, "utf8");
+    // Microsoft's badge generator ships every badge at 161 x 44.
+    assert.match(
+      svg,
+      /<svg width="161" height="44" viewBox="0 0 161 44"/,
+      lang,
+    );
   }
 });

@@ -2465,10 +2465,27 @@ p {
 .footer-brand .footer-play-link .nr-play-badge {
   height: 52px;
 }
+/* Microsoft Store under Google Play in the footer, at the same visible
+   height as the Play badge above it (52px of image, ~40px of artwork). */
+.footer-brand :is(.footer-play-link, .footer-ms-link) {
+  display: flex;
+  width: fit-content;
+}
+.footer-brand .footer-ms-link {
+  margin-top: 4px;
+  padding-block: 6px;
+}
+.footer-brand .footer-ms-link .nr-ms-badge {
+  height: 40px;
+}
 /* In the footer the brand column is narrow, so the fallback text wrapped
    onto two lines at 243px. Keep it on one line with tighter side padding;
    the hero's badge keeps its own size. */
 .footer-brand .footer-play-link .nr-play-badge-text {
+  white-space: nowrap;
+  padding-inline: 20px;
+}
+.footer-brand .footer-ms-link .nr-ms-badge-text {
   white-space: nowrap;
   padding-inline: 20px;
 }
@@ -3395,13 +3412,15 @@ h6 {
 /* ---- from the former niarim-game-site.css ---- */
 /* Google's official badge is shown as is: no frame, shadow or recolouring
    (Google Play badge guidelines). The PNG carries its own clear space. */
-.nr-play-badge-link {
+.nr-play-badge-link,
+.nr-ms-badge-link {
   display: inline-flex;
   justify-content: center;
   line-height: 0;
   border-radius: 10px;
 }
-.nr-play-badge-link:focus-visible {
+.nr-play-badge-link:focus-visible,
+.nr-ms-badge-link:focus-visible {
   outline: 3px solid currentColor;
   outline-offset: 2px;
 }
@@ -3410,10 +3429,24 @@ h6 {
   width: auto;
   height: 72px;
 }
+/* Microsoft's official badge is shown as is, at the same visible height as
+   the Play badge beside it (72px of Play image, ~55px of artwork; the
+   Microsoft SVG is all artwork, 161x44). */
+.nr-ms-badge {
+  display: block;
+  width: auto;
+  height: 55px;
+}
+/* Clear space around the badge so the link box matches the Play link's
+   (72px tall) and stays a comfortable tap target. */
+.nr-ms-badge-link {
+  padding-block: 8px;
+}
 /* The store link's text label, shown until (and unless) Google's badge image
    for the page language has loaded. A plain site button in the red-pencil
    accent, so it never reads as an imitation of Google's badge. */
-.nr-play-badge-text {
+.nr-play-badge-text,
+.nr-ms-badge-text {
   display: inline-flex;
   flex: 1 1 auto;
   min-height: 52px;
@@ -3430,10 +3463,12 @@ h6 {
   text-decoration: none;
   transition: background-color 0.15s ease;
 }
-.nr-play-badge-link:hover .nr-play-badge-text {
+.nr-play-badge-link:hover .nr-play-badge-text,
+.nr-ms-badge-link:hover .nr-ms-badge-text {
   background: color-mix(in srgb, var(--pencil-ink) 82%, var(--color-black));
 }
-.nr-play-badge-link [hidden] {
+.nr-play-badge-link [hidden],
+.nr-ms-badge-link [hidden] {
   display: none !important;
 }
 /* Shared presentation on informational tabs; policy text remains readable. */

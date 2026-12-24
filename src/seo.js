@@ -143,7 +143,7 @@ export function applicationSchema(origin, languages) {
     name: "NIARIM",
     url: `${base}/`,
     applicationCategory: "MultimediaApplication",
-    operatingSystem: ["Android", "iOS"],
+    operatingSystem: ["Android", "Windows"],
     inLanguage: languages,
     description:
       "NIARIM is a drawing and animation creation app for turning hand-drawn artwork into animated stories.",

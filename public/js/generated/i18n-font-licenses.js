@@ -36,6 +36,7 @@
       "common.menuClose": "メニューを閉じる",
       "common.menuOpen": "メニューを開く",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
     },
     en: {
       "meta.font-licenses.title": "Font licenses | NIARIM",
@@ -69,6 +70,7 @@
       "common.menuClose": "Close menu",
       "common.menuOpen": "Open menu",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
     },
     "zh-Hans": {
       "meta.font-licenses.title": "字体许可证 | NIARIM",
@@ -102,6 +104,7 @@
       "common.menuClose": "关闭菜单",
       "common.menuOpen": "打开菜单",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
     },
     "zh-Hant": {
       "meta.font-licenses.title": "字型授權 | NIARIM",
@@ -135,6 +138,7 @@
       "common.menuClose": "關閉選單",
       "common.menuOpen": "開啟選單",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
     },
     ko: {
       "meta.font-licenses.title": "글꼴 라이선스 | NIARIM",
@@ -169,6 +173,7 @@
       "common.menuClose": "메뉴 닫기",
       "common.menuOpen": "메뉴 열기",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
     },
     fr: {
       "meta.font-licenses.title": "Licences des polices | NIARIM",
@@ -203,6 +208,7 @@
       "common.menuClose": "Fermer le menu",
       "common.menuOpen": "Ouvrir le menu",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
     },
     es: {
       "meta.font-licenses.title": "Licencias de las fuentes | NIARIM",
@@ -237,6 +243,7 @@
       "common.menuClose": "Cerrar menú",
       "common.menuOpen": "Abrir menú",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
     },
   };
   Object.keys(B).forEach(function (l) {

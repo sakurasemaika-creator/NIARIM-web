@@ -79,8 +79,9 @@
       "premiumPage.start.renew":
         "月額・年額プランは、解約しない限り自動で更新されます。解約はGoogle Playの「お支払いと定期購入」からいつでもできます。",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
       "refresh.hero.storeNote":
-        "NIARIMはGoogle Playで配信されるAndroidアプリです。公式ストアのリンクから入手できます。",
+        "NIARIMはAndroid版をGoogle Play、Windows版をMicrosoft Storeで配信しています。公式ストアのリンクから入手できます。",
       "premiumPage.faq.title": "プレミアムプランについてのご注意",
       "premiumPage.faq.item1":
         "無料版でご利用中の基本制作機能が、プレミアム加入によって制限されることはありません。",
@@ -92,7 +93,7 @@
       "premium.coinsBody":
         "ログインやミッションでオパールを集め、好きな機能を選んで交換できます。コンプリートパック（プレミアム会員と同内容）もご紹介します。",
       "premium.coinsCta": "オパール・ミッションをチェック",
-      "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "footer.tagline": "Android・Windows向け手描きアニメーション制作アプリ",
       "nav.about": "NIARIMとは",
       "footer.community": "コミュニティ",
       "nav.news": "お知らせ",
@@ -108,7 +109,7 @@
       "footer.fontLicenses": "フォントライセンス",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play および Google Play ロゴは Google LLC の商標です。",
+        "Google Play および Google Play ロゴは Google LLC の商標です。Microsoft Store は Microsoft Corporation の商標です。",
       "a11y.globalNav": "グローバルナビゲーション",
       "lang.switch": "言語を切り替える",
       "a11y.openMenu": "メニューを開く",
@@ -196,8 +197,9 @@
       "premiumPage.start.renew":
         "Monthly and annual plans renew automatically until you cancel. You can cancel at any time in Google Play under “Payments & subscriptions”.",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
       "refresh.hero.storeNote":
-        "NIARIM is an Android app on Google Play. Get it from the official store listing.",
+        "NIARIM is available for Android on Google Play and for Windows on Microsoft Store. Get it from the official store listings.",
       "premiumPage.faq.title": "About the Premium plan",
       "premiumPage.faq.item1":
         "Core creation features available in the free version are never restricted by subscribing to Premium.",
@@ -209,7 +211,7 @@
       "premium.coinsBody":
         "Collect Opals through sign-ins and missions to use eligible Premium features at no extra cost. Pick the features and durations that suit you.",
       "premium.coinsCta": "Explore Opals and benefits",
-      "footer.tagline": "Hand-drawn animation app for Android",
+      "footer.tagline": "Hand-drawn animation app for Android and Windows",
       "nav.about": "About",
       "footer.community": "Community",
       "nav.news": "News",
@@ -226,7 +228,7 @@
       "footer.fontLicenses": "Font licenses",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play and the Google Play logo are trademarks of Google LLC.",
+        "Google Play and the Google Play logo are trademarks of Google LLC. Microsoft Store is a trademark of Microsoft Corporation.",
       "a11y.globalNav": "Global navigation",
       "lang.switch": "Change language",
       "a11y.openMenu": "Open menu",
@@ -311,8 +313,9 @@
       "premiumPage.start.renew":
         "月度方案和年度方案在取消之前会自动续订。可随时在Google Play的“付款和订阅”中取消。",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
       "refresh.hero.storeNote":
-        "NIARIM面向Android，在Google Play提供。请使用官方商店链接。",
+        "NIARIM的Android版在Google Play提供，Windows版在Microsoft Store提供。请使用官方商店链接。",
       "premiumPage.faq.title": "关于 Premium 方案的说明",
       "premiumPage.faq.item1":
         "免费版中可使用的基础创作功能，不会因订阅 Premium 而受到限制。",
@@ -324,7 +327,7 @@
       "premium.coinsBody":
         "登录和完成任务赚取欧泊，就能使用指定 Premium 功能，无需额外付费。功能与期限可自由选择。",
       "premium.coinsCta": "查看欧泊与权益",
-      "footer.tagline": "Android 手绘动画制作应用",
+      "footer.tagline": "Android 和 Windows 手绘动画制作应用",
       "nav.about": "关于",
       "footer.community": "社区",
       "nav.news": "最新消息",
@@ -340,7 +343,7 @@
       "footer.fontLicenses": "字体许可证",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。Microsoft Store 是 Microsoft Corporation 的商标。",
       "a11y.globalNav": "全局导航",
       "lang.switch": "切换语言",
       "a11y.openMenu": "打开菜单",
@@ -425,8 +428,9 @@
       "premiumPage.start.renew":
         "月繳方案及年繳方案在取消之前會自動續訂。可隨時於Google Play之「付款和訂閱」中取消。",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
       "refresh.hero.storeNote":
-        "NIARIM為Android應用程式，在Google Play提供。請使用官方商店連結。",
+        "NIARIM的Android版在Google Play提供，Windows版在Microsoft Store提供。請使用官方商店連結。",
       "premiumPage.faq.title": "關於 Premium 方案的說明",
       "premiumPage.faq.item1":
         "免費版中可使用的基礎創作功能，不會因訂閱 Premium 而受到限制。",
@@ -438,7 +442,7 @@
       "premium.coinsBody":
         "登入及完成任務取得歐泊，就能使用指定 Premium 功能，無需額外付費。功能與期限可自行選擇。",
       "premium.coinsCta": "查看歐泊與權益",
-      "footer.tagline": "Android 手繪動畫製作應用程式",
+      "footer.tagline": "Android 與 Windows 手繪動畫製作應用程式",
       "nav.about": "關於",
       "footer.community": "社群",
       "nav.news": "最新消息",
@@ -454,7 +458,7 @@
       "footer.fontLicenses": "字型授權",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。Microsoft Store 是 Microsoft Corporation 的商標。",
       "a11y.globalNav": "全域導覽",
       "lang.switch": "切換語言",
       "a11y.openMenu": "開啟選單",
@@ -542,8 +546,9 @@
       "premiumPage.start.renew":
         "월간·연간 플랜은 해지할 때까지 자동으로 갱신됩니다. 해지는 Google Play의 “결제 및 정기 결제”에서 언제든지 할 수 있습니다.",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
       "refresh.hero.storeNote":
-        "NIARIM은 Google Play에서 제공되는 Android 앱입니다. 공식 스토어 링크를 이용하세요.",
+        "NIARIM은 Android용은 Google Play에서, Windows용은 Microsoft Store에서 제공됩니다. 공식 스토어 링크를 이용하세요.",
       "premiumPage.faq.title": "프리미엄 플랜에 대한 안내",
       "premiumPage.faq.item1":
         "무료 버전에서 이용 중인 기본 제작 기능이 프리미엄 가입으로 인해 제한되는 일은 없습니다.",
@@ -555,7 +560,7 @@
       "premium.coinsBody":
         "로그인과 미션으로 오팔을 모으면 대상 Premium 기능을 추가 결제 없이 사용할 수 있습니다. 필요한 기능과 기간을 고르세요.",
       "premium.coinsCta": "오팔·혜택 보기",
-      "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "footer.tagline": "Android·Windows용 손그림 애니메이션 제작 앱",
       "nav.about": "소개",
       "footer.community": "커뮤니티",
       "nav.news": "소식",
@@ -571,7 +576,7 @@
       "footer.fontLicenses": "글꼴 라이선스",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Microsoft Store는 Microsoft Corporation의 상표입니다.",
       "a11y.globalNav": "전체 내비게이션",
       "lang.switch": "언어 변경",
       "a11y.openMenu": "메뉴 열기",
@@ -663,8 +668,9 @@
       "premiumPage.start.renew":
         "Les formules mensuelle et annuelle sont renouvelées automatiquement jusqu’à leur résiliation. Vous pouvez résilier à tout moment dans Google Play, sous « Paiements et abonnements ».",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
       "refresh.hero.storeNote":
-        "NIARIM est une application Android distribuée sur Google Play. Consultez la fiche officielle.",
+        "NIARIM est disponible pour Android sur Google Play et pour Windows sur Microsoft Store. Consultez les fiches officielles.",
       "premiumPage.faq.title": "À propos de l’offre Premium",
       "premiumPage.faq.item1":
         "Les fonctionnalités de création de base disponibles dans la version gratuite ne sont jamais restreintes par l’abonnement Premium.",
@@ -678,7 +684,7 @@
         "Collectez des opales avec les connexions et les missions pour utiliser certaines fonctions Premium sans payer davantage. Choisissez la fonction et la durée.",
       "premium.coinsCta": "Voir les opales et avantages",
       "footer.tagline":
-        "Application d’animation dessinée à la main pour Android",
+        "Application d’animation dessinée à la main pour Android et Windows",
       "nav.about": "À propos",
       "footer.community": "Communauté",
       "nav.news": "Actualités",
@@ -695,7 +701,7 @@
       "footer.fontLicenses": "Licences des polices",
       "footer.rights": "Tous droits réservés.",
       "refresh.playBadge.trademark":
-        "Google Play et le logo Google Play sont des marques de Google LLC.",
+        "Google Play et le logo Google Play sont des marques de Google LLC. Microsoft Store est une marque de Microsoft Corporation.",
       "a11y.globalNav": "Navigation principale",
       "lang.switch": "Changer de langue",
       "a11y.openMenu": "Ouvrir le menu",
@@ -787,8 +793,9 @@
       "premiumPage.start.renew":
         "Los planes mensual y anual se renuevan automáticamente hasta que los canceles. Puedes cancelarlos en cualquier momento en Google Play, en «Pagos y suscripciones».",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
       "refresh.hero.storeNote":
-        "NIARIM es una aplicación para Android disponible en Google Play. Usa el enlace oficial.",
+        "NIARIM está disponible para Android en Google Play y para Windows en Microsoft Store. Usa los enlaces oficiales.",
       "premiumPage.faq.title": "Sobre el plan Premium",
       "premiumPage.faq.item1":
         "Las funciones de creación básicas disponibles en la versión gratuita nunca se ven restringidas por suscribirte a Premium.",
@@ -801,7 +808,8 @@
       "premium.coinsBody":
         "Consigue ópalos al iniciar sesión y completar misiones para usar funciones Premium disponibles sin coste adicional. Elige las funciones y la duración.",
       "premium.coinsCta": "Explorar ópalos y ventajas",
-      "footer.tagline": "App de animación dibujada a mano para Android",
+      "footer.tagline":
+        "App de animación dibujada a mano para Android y Windows",
       "nav.about": "Acerca de",
       "footer.community": "Comunidad",
       "nav.news": "Noticias",
@@ -818,7 +826,7 @@
       "footer.fontLicenses": "Licencias de las fuentes",
       "footer.rights": "Todos los derechos reservados.",
       "refresh.playBadge.trademark":
-        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC. Microsoft Store es una marca comercial de Microsoft Corporation.",
       "a11y.globalNav": "Navegación principal",
       "lang.switch": "Cambiar idioma",
       "a11y.openMenu": "Abrir el menú",

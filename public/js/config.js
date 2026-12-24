@@ -17,6 +17,23 @@ window.NIARIM_CONFIG = {
   // 使える値: "ja", "en", "fr", "es", "ko", "zh-Hans", "zh-Hant"
   GOOGLE_PLAY_BADGE_LANGS: ["ja", "en", "fr", "es", "ko", "zh-Hans", "zh-Hant"],
 
+  // Microsoft StoreのNIARIMのストアページ（Windows版）
+  MICROSOFT_STORE_URL: "https://apps.microsoft.com/detail/9N1M29B6ZLPQ",
+
+  // Microsoft Storeの公式バッジ画像（/assets/badges/microsoft-store/<言語>.svg。
+  // Microsoftのバッジ生成で配布されるSVGをそのまま置いたもの）を置いた言語。
+  // Google Playと同じく、ここに並べた言語だけバッジを表示し、それ以外は
+  // 「Microsoft Store で手に入れよう」の文字のボタンを表示する。
+  MICROSOFT_STORE_BADGE_LANGS: [
+    "ja",
+    "en",
+    "fr",
+    "es",
+    "ko",
+    "zh-Hans",
+    "zh-Hant",
+  ],
+
   // 公式X（空のときは、Xへのリンクを表示しない）
   X_URL: "",
 };

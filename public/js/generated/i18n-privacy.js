@@ -52,8 +52,9 @@
       "accountDeletion.title": "NIARIMアカウントを削除",
       "legal.privacy.site.body":
         "本節は、NIARIMの公式サイト（以下「本サイト」といいます。）での情報の取扱いを定めます。\n1. お問い合わせフォーム：入力されたお名前・メールアドレス・お問い合わせ内容・添付ファイルは、お問い合わせへの回答のため、メール送信サービスのResend（Resend, Inc.、米国）を通じて開発者のメールボックスへ送られます。届いたメールはお問い合わせへの回答と対応の記録のため保管します。\n2. 送信回数の制限：お問い合わせフォームの連続送信を防ぐため、送信元のIPアドレスごとに送信の回数と時刻を記録します。この記録は、最後の送信から24時間で自動的に削除されます。\n3. 言語の保存：表示する言語を選んだ場合に限り、その言語をブラウザーのCookie（niarim_lang、有効期間1年）に保存します。本サイトは、広告・アクセス解析のためのCookieやトラッキングを使用しません。\n4. 作品広場：作品広場のページでは、作品のサムネイル画像をYouTube（Google LLC、米国）のサーバーから読み込みます。その際、お使いのIPアドレスやブラウザーの情報がGoogleに送られます（Googleのプライバシーポリシー：https://policies.google.com/privacy）。\n5. 配信：本サイトは、Cloudflare, Inc.（米国）のサービスで配信しています。配信と不正なアクセスの防止のため、Cloudflareがアクセスの記録（IPアドレス等）を処理します（Cloudflareのプライバシーポリシー：https://www.cloudflare.com/privacypolicy/）。\n6. アカウントの削除：アカウントの削除のページでは、本人確認のためGoogleアカウントでログインします（第7条第6項）。",
-      "footer.tagline": "Android向け手描きアニメーション制作アプリ",
+      "footer.tagline": "Android・Windows向け手描きアニメーション制作アプリ",
       "refresh.playBadge.alt": "Google Play で手に入れよう",
+      "refresh.msBadge.alt": "Microsoft Store で手に入れよう",
       "nav.about": "NIARIMとは",
       "nav.coins": "オパール・ミッション",
       "footer.community": "コミュニティ",
@@ -70,7 +71,7 @@
       "footer.fontLicenses": "フォントライセンス",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play および Google Play ロゴは Google LLC の商標です。",
+        "Google Play および Google Play ロゴは Google LLC の商標です。Microsoft Store は Microsoft Corporation の商標です。",
       "a11y.globalNav": "グローバルナビゲーション",
       "lang.switch": "言語を切り替える",
       "a11y.openMenu": "メニューを開く",
@@ -137,8 +138,9 @@
       "accountDeletion.title": "Delete your NIARIM account",
       "legal.privacy.site.body":
         "This section sets out how information is handled on the NIARIM official website (the “Website”).\n1. Contact form: the name, email address, message and attachments you enter are sent to the developer’s mailbox through the email delivery service Resend (Resend, Inc., United States) so that the developer can reply. The emails received are kept to answer the inquiry and as a record of how it was handled.\n2. Sending limit: to prevent repeated submissions of the contact form, the number and time of submissions are recorded for each sending IP address. This record is deleted automatically 24 hours after the last submission.\n3. Language: only when you choose a display language, that language is saved in a browser cookie (niarim_lang, valid for one year). The Website does not use cookies or tracking for advertising or analytics.\n4. Work Plaza: the Work Plaza page loads the thumbnail images of works from YouTube (Google LLC, United States) servers. In doing so, your IP address and browser information are sent to Google (Google Privacy Policy: https://policies.google.com/privacy).\n5. Delivery: the Website is delivered using the services of Cloudflare, Inc. (United States). To deliver the Website and prevent unauthorized access, Cloudflare processes access records such as IP addresses (Cloudflare Privacy Policy: https://www.cloudflare.com/privacypolicy/).\n6. Account deletion: the account deletion page uses sign-in with a Google account to confirm your identity (Article 7, paragraph 6).",
-      "footer.tagline": "Hand-drawn animation app for Android",
+      "footer.tagline": "Hand-drawn animation app for Android and Windows",
       "refresh.playBadge.alt": "Get it on Google Play",
+      "refresh.msBadge.alt": "Get it from Microsoft",
       "nav.about": "About",
       "nav.coins": "Opals & Missions",
       "footer.community": "Community",
@@ -156,7 +158,7 @@
       "footer.fontLicenses": "Font licenses",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play and the Google Play logo are trademarks of Google LLC.",
+        "Google Play and the Google Play logo are trademarks of Google LLC. Microsoft Store is a trademark of Microsoft Corporation.",
       "a11y.globalNav": "Global navigation",
       "lang.switch": "Change language",
       "a11y.openMenu": "Open menu",
@@ -217,8 +219,9 @@
       "accountDeletion.title": "删除 NIARIM 账号",
       "legal.privacy.site.body":
         "本节规定NIARIM官方网站（以下称“本网站”）中的信息处理方式。\n1. 咨询表单：您输入的姓名、电子邮件地址、咨询内容及附件，将通过邮件发送服务Resend（Resend, Inc.，美国）发送到开发者的邮箱，以便回复。收到的邮件将为回复咨询并留存处理记录而保存。\n2. 发送次数限制：为防止连续提交咨询表单，本网站会按发送来源的IP地址记录发送次数和时间。该记录在最后一次发送的24小时后自动删除。\n3. 语言保存：仅在您选择显示语言时，会将该语言保存到浏览器的Cookie（niarim_lang，有效期1年）中。本网站不使用用于广告或访问分析的Cookie或跟踪技术。\n4. 作品广场：作品广场页面会从YouTube（Google LLC，美国）的服务器加载作品的缩略图。此时，您的IP地址和浏览器信息会发送给Google（Google隐私权政策：https://policies.google.com/privacy）。\n5. 发布：本网站通过Cloudflare, Inc.（美国）的服务发布。为发布本网站并防止非法访问，Cloudflare会处理访问记录（IP地址等）（Cloudflare隐私政策：https://www.cloudflare.com/privacypolicy/）。\n6. 删除账号：账号删除页面使用Google账号登录来确认本人身份（第7条第6款）。",
-      "footer.tagline": "Android 手绘动画制作应用",
+      "footer.tagline": "Android 和 Windows 手绘动画制作应用",
       "refresh.playBadge.alt": "下载应用，请到 Google Play",
+      "refresh.msBadge.alt": "在 Microsoft Store 获取",
       "nav.about": "关于",
       "nav.coins": "欧泊与任务",
       "footer.community": "社区",
@@ -235,7 +238,7 @@
       "footer.fontLicenses": "字体许可证",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 徽标是 Google LLC 的商标。",
+        "Google Play 和 Google Play 徽标是 Google LLC 的商标。Microsoft Store 是 Microsoft Corporation 的商标。",
       "a11y.globalNav": "全局导航",
       "lang.switch": "切换语言",
       "a11y.openMenu": "打开菜单",
@@ -296,8 +299,9 @@
       "accountDeletion.title": "刪除 NIARIM 帳號",
       "legal.privacy.site.body":
         "本節規定NIARIM官方網站（以下稱「本網站」）中之資訊處理方式。\n1. 聯絡表單：您輸入之姓名、電子郵件地址、詢問內容及附件，將透過郵件傳送服務Resend（Resend, Inc.，美國）傳送至開發者之信箱，以便回覆。收到之郵件將為回覆詢問及留存處理紀錄而保存。\n2. 傳送次數限制：為防止連續送出聯絡表單，本網站會依傳送來源之IP位址記錄傳送次數及時間。該紀錄於最後一次傳送之24小時後自動刪除。\n3. 語言儲存：僅於您選擇顯示語言時，會將該語言儲存於瀏覽器之Cookie（niarim_lang，有效期間1年）。本網站不使用用於廣告或存取分析之Cookie或追蹤技術。\n4. 作品廣場：作品廣場頁面會自YouTube（Google LLC，美國）之伺服器載入作品之縮圖。此時，您的IP位址及瀏覽器資訊會傳送予Google（Google隱私權政策：https://policies.google.com/privacy）。\n5. 發布：本網站透過Cloudflare, Inc.（美國）之服務發布。為發布本網站並防止未經授權之存取，Cloudflare會處理存取紀錄（IP位址等）（Cloudflare隱私權政策：https://www.cloudflare.com/privacypolicy/）。\n6. 刪除帳戶：帳戶刪除頁面使用Google帳戶登入以確認本人身分（第7條第6項）。",
-      "footer.tagline": "Android 手繪動畫製作應用程式",
+      "footer.tagline": "Android 與 Windows 手繪動畫製作應用程式",
       "refresh.playBadge.alt": "立即前往 Google Play 下載",
+      "refresh.msBadge.alt": "在 Microsoft Store 取得",
       "nav.about": "關於",
       "nav.coins": "歐泊與任務",
       "footer.community": "社群",
@@ -314,7 +318,7 @@
       "footer.fontLicenses": "字型授權",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 和 Google Play 標誌是 Google LLC 的商標。",
+        "Google Play 和 Google Play 標誌是 Google LLC 的商標。Microsoft Store 是 Microsoft Corporation 的商標。",
       "a11y.globalNav": "全域導覽",
       "lang.switch": "切換語言",
       "a11y.openMenu": "開啟選單",
@@ -376,8 +380,9 @@
       "accountDeletion.title": "NIARIM 계정 삭제",
       "legal.privacy.site.body":
         "본 항목은 NIARIM 공식 사이트(이하 “본 사이트”)에서의 정보 취급을 정합니다.\n1. 문의 양식: 입력하신 이름·이메일 주소·문의 내용·첨부 파일은 답변을 위해 메일 발송 서비스 Resend(Resend, Inc., 미국)를 통해 개발자의 메일함으로 전송됩니다. 받은 메일은 문의 답변과 대응 기록을 위해 보관합니다.\n2. 전송 횟수 제한: 문의 양식의 연속 전송을 막기 위해 보낸 곳의 IP 주소별로 전송 횟수와 시각을 기록합니다. 이 기록은 마지막 전송으로부터 24시간 후 자동으로 삭제됩니다.\n3. 언어 저장: 표시 언어를 선택한 경우에 한하여 그 언어를 브라우저의 쿠키(niarim_lang, 유효 기간 1년)에 저장합니다. 본 사이트는 광고·접속 분석을 위한 쿠키나 추적을 사용하지 않습니다.\n4. 작품 광장: 작품 광장 페이지는 작품의 썸네일 이미지를 YouTube(Google LLC, 미국)의 서버에서 불러옵니다. 이때 이용자의 IP 주소와 브라우저 정보가 Google에 전송됩니다(Google 개인정보처리방침: https://policies.google.com/privacy).\n5. 배포: 본 사이트는 Cloudflare, Inc.(미국)의 서비스로 배포됩니다. 배포와 부정 접속 방지를 위해 Cloudflare가 접속 기록(IP 주소 등)을 처리합니다(Cloudflare 개인정보처리방침: https://www.cloudflare.com/privacypolicy/).\n6. 계정 삭제: 계정 삭제 페이지에서는 본인 확인을 위해 Google 계정으로 로그인합니다(제7조 제6항).",
-      "footer.tagline": "Android용 손그림 애니메이션 제작 앱",
+      "footer.tagline": "Android·Windows용 손그림 애니메이션 제작 앱",
       "refresh.playBadge.alt": "Google Play에서 다운로드",
+      "refresh.msBadge.alt": "Microsoft Store에서 다운로드",
       "nav.about": "소개",
       "nav.coins": "오팔·미션",
       "footer.community": "커뮤니티",
@@ -394,7 +399,7 @@
       "footer.fontLicenses": "글꼴 라이선스",
       "footer.rights": "All Rights Reserved.",
       "refresh.playBadge.trademark":
-        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다.",
+        "Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Microsoft Store는 Microsoft Corporation의 상표입니다.",
       "a11y.globalNav": "전체 내비게이션",
       "lang.switch": "언어 변경",
       "a11y.openMenu": "메뉴 열기",
@@ -465,8 +470,9 @@
       "legal.privacy.site.body":
         "La présente section décrit le traitement de l’information sur le site officiel de NIARIM (le « Site »).\n1. Formulaire de contact : le nom, l’adresse e-mail, le message et les pièces jointes que vous saisissez sont envoyés à la boîte de réception du développeur par l’intermédiaire du service d’envoi d’e-mails Resend (Resend, Inc., États-Unis) afin qu’il puisse vous répondre. Les e-mails reçus sont conservés pour répondre à la demande et garder une trace de son traitement.\n2. Limite d’envoi : pour empêcher les envois répétés du formulaire de contact, le nombre et l’heure des envois sont enregistrés pour chaque adresse IP d’origine. Cet enregistrement est supprimé automatiquement 24 heures après le dernier envoi.\n3. Langue : uniquement lorsque vous choisissez une langue d’affichage, celle-ci est enregistrée dans un cookie du navigateur (niarim_lang, valable un an). Le Site n’utilise ni cookies ni traçage à des fins publicitaires ou d’analyse.\n4. Place des œuvres : la page Place des œuvres charge les miniatures des œuvres depuis les serveurs de YouTube (Google LLC, États-Unis). Votre adresse IP et les informations de votre navigateur sont alors transmises à Google (règles de confidentialité de Google : https://policies.google.com/privacy).\n5. Diffusion : le Site est diffusé au moyen des services de Cloudflare, Inc. (États-Unis). Pour diffuser le Site et empêcher les accès non autorisés, Cloudflare traite des enregistrements d’accès tels que les adresses IP (politique de confidentialité de Cloudflare : https://www.cloudflare.com/privacypolicy/).\n6. Suppression du compte : la page de suppression du compte utilise la connexion avec un compte Google pour vérifier votre identité (article 7, paragraphe 6).",
       "footer.tagline":
-        "Application d’animation dessinée à la main pour Android",
+        "Application d’animation dessinée à la main pour Android et Windows",
       "refresh.playBadge.alt": "Disponible sur Google Play",
+      "refresh.msBadge.alt": "Disponible sur Microsoft Store",
       "nav.about": "À propos",
       "nav.coins": "Opales et missions",
       "footer.community": "Communauté",
@@ -484,7 +490,7 @@
       "footer.fontLicenses": "Licences des polices",
       "footer.rights": "Tous droits réservés.",
       "refresh.playBadge.trademark":
-        "Google Play et le logo Google Play sont des marques de Google LLC.",
+        "Google Play et le logo Google Play sont des marques de Google LLC. Microsoft Store est une marque de Microsoft Corporation.",
       "a11y.globalNav": "Navigation principale",
       "lang.switch": "Changer de langue",
       "a11y.openMenu": "Ouvrir le menu",
@@ -554,8 +560,10 @@
       "accountDeletion.title": "Eliminar tu cuenta de NIARIM",
       "legal.privacy.site.body":
         "Esta sección describe el tratamiento de la información en el sitio web oficial de NIARIM (el «Sitio»).\n1. Formulario de contacto: el nombre, la dirección de correo electrónico, el mensaje y los archivos adjuntos que introduzca se envían al buzón del desarrollador a través del servicio de envío de correo Resend (Resend, Inc., Estados Unidos) para poder responderle. Los correos recibidos se conservan para responder a la consulta y dejar constancia de su gestión.\n2. Límite de envíos: para evitar envíos repetidos del formulario de contacto, se registran el número y la hora de los envíos por cada dirección IP de origen. Este registro se elimina automáticamente 24 horas después del último envío.\n3. Idioma: solo cuando usted elige un idioma de visualización, ese idioma se guarda en una cookie del navegador (niarim_lang, válida durante un año). El Sitio no utiliza cookies ni seguimiento con fines publicitarios o de análisis.\n4. Plaza de Obras: la página de la Plaza de Obras carga las miniaturas de las obras desde los servidores de YouTube (Google LLC, Estados Unidos). Al hacerlo, su dirección IP y la información de su navegador se envían a Google (Política de Privacidad de Google: https://policies.google.com/privacy).\n5. Distribución: el Sitio se distribuye mediante los servicios de Cloudflare, Inc. (Estados Unidos). Para distribuir el Sitio e impedir accesos no autorizados, Cloudflare trata registros de acceso como las direcciones IP (Política de privacidad de Cloudflare: https://www.cloudflare.com/privacypolicy/).\n6. Eliminación de la cuenta: la página de eliminación de la cuenta utiliza el inicio de sesión con una cuenta de Google para confirmar su identidad (artículo 7, apartado 6).",
-      "footer.tagline": "App de animación dibujada a mano para Android",
+      "footer.tagline":
+        "App de animación dibujada a mano para Android y Windows",
       "refresh.playBadge.alt": "Disponible en Google Play",
+      "refresh.msBadge.alt": "Disponible en Microsoft Store",
       "nav.about": "Acerca de",
       "nav.coins": "Ópalos y misiones",
       "footer.community": "Comunidad",
@@ -573,7 +581,7 @@
       "footer.fontLicenses": "Licencias de las fuentes",
       "footer.rights": "Todos los derechos reservados.",
       "refresh.playBadge.trademark":
-        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+        "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC. Microsoft Store es una marca comercial de Microsoft Corporation.",
       "a11y.globalNav": "Navegación principal",
       "lang.switch": "Cambiar idioma",
       "a11y.openMenu": "Abrir el menú",
