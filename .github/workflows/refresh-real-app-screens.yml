@@ -80,6 +80,26 @@ jobs:
             [08_workspace]=workspace
             [09_widget]=widget
           )
+          # Report every missing capture at once: the capture test can pass
+          # while silently skipping a screen, and failing on the first
+          # missing file (in associative-array order) hides the rest.
+          missing=0
+          for key in "${!mapping[@]}"; do
+            for variant in 1 2 3 4; do
+              suffix="" ; if [ "$variant" != 1 ]; then suffix="_v$variant"; fi
+              for prefix in webref_ webref_pc_; do
+                png="$src/${prefix}${key}${suffix}.png"
+                if [ ! -s "$png" ]; then
+                  echo "::error::Missing capture $png"
+                  missing=$((missing+1))
+                fi
+              done
+            done
+          done
+          if [ "$missing" != 0 ]; then
+            echo "::error::$missing of 72 captures missing from NIARIM $APP_CAPTURE_SHA"
+            exit 1
+          fi
           total=0
           for key in "${!mapping[@]}"; do
             name="${mapping[$key]}"
