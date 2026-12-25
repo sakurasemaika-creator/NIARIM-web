@@ -27,6 +27,7 @@ jobs:
           echo "APP_CAPTURE_SHA=$(git -C _app rev-parse HEAD)" >> "$GITHUB_ENV"
       - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2
         with:
+          flutter-version: "3.47.2"
           channel: stable
           cache: false
       - name: Install capture fonts and encoders
@@ -43,9 +44,9 @@ jobs:
           if(!match) throw Error('Cannot find app capture theme catalog');
           const app=[...match[1].matchAll(/Color\(0xFF([0-9A-Fa-f]{6})\)/g)].map(m=>'#'+m[1].toUpperCase());
           const js=fs.readFileSync('public/js/refresh-2026.js','utf8');
-          const expectedMatch=js.match(/var colors=([\s\S]*?\];)/);
+          const expectedMatch=js.match(/var colors\s*=\s*([\s\S]*?\];)/);
           if(!expectedMatch)throw Error('Cannot find web gallery theme catalog');
-          const expected=JSON.parse(expectedMatch[1].replace(/;$/,'')).flat();
+          const expected=JSON.parse(expectedMatch[1].replace(/;$/,'').replace(/,\s*\]/g,']')).flat();
           if(app.length!==36||JSON.stringify(app)!==JSON.stringify(expected)){
             throw Error('App theme accents and website screenshot frame colors differ');
           }

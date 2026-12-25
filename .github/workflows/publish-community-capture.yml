@@ -1,10 +1,8 @@
 name: Publish verified NIARIM community screen
+# 一回限りの公開用。参照artifactは期限切れで取得できないため、
+# pushでは起動しない（Nodeアクション更新で再起動して失敗した）。
+# 再公開が必要な場合はrefresh-real-app-screensを使う。
 on:
-  push:
-    branches: [dev_branch]
-    paths:
-      - ".github/workflows/publish-community-capture.yml"
-      - "tests/studio-2026-contract.mjs"
   workflow_dispatch:
 permissions:
   contents: write

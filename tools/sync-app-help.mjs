@@ -32,8 +32,17 @@ if (!entries) throw Error("Cannot find the app Help entry list");
 
 function helpEntry(block) {
   const topic = block.match(/\btopicKey:\s*'([^']+)'/)?.[1];
-  const title = block.match(/\btitle:\s*l10n\.(\w+)/)?.[1];
-  const description = block.match(/\bdescription:\s*l10n\.(\w+)/)?.[1];
+  // title/description may be conditional (PC mouse wording first, the
+  // default touch wording in the else branch). The website shows the
+  // default wording, so take the last l10n key in each segment.
+  const segmentKey = (name, next) => {
+    const segment = block.match(
+      new RegExp(`\\b${name}:([\\s\\S]*?)\\b${next}:`),
+    )?.[1];
+    return [...(segment ?? "").matchAll(/l10n\.(\w+)/g)].at(-1)?.[1];
+  };
+  const title = segmentKey("title", "description");
+  const description = segmentKey("description", "category");
   if (!topic || !title || !description)
     throw Error(`Unsupported Help entry: ${block.trim()}`);
   return [topic, { title, description }];
