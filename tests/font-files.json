@@ -331,6 +331,11 @@
     "NotoSerifTC-subset.v17-home.woff2": "f71bbc2388d0acd3a01f58b2328b06829400b7eafc6712e1e7b40f05253aeefa",
     "NotoSerifTC-subset.v17-pages.woff2": "ced69f3a479119be29355dd9364cbd0b44eca5d8e7e07e2a531ed83ef2b0749d",
     "NotoSerifTC-subset.v17-legal.woff2": "1e48d9a26b7403cb0e02a63dcfabe063fd023846ac9c5ba618b9240f13a0f203",
-    "NotoSerifTC-subset.v17-rest.woff2": "45322a3948e75f8617ad00c6a55a4546cab3162ddb49c8535b6462b005a34b34"
+    "NotoSerifTC-subset.v17-rest.woff2": "45322a3948e75f8617ad00c6a55a4546cab3162ddb49c8535b6462b005a34b34",
+    "NotoSerifKR-subset.v17-kern.woff2": "359ff13e10652269d9504c39ed455b4c527a8598083b0a15d2eab44572e5d730",
+    "NotoSerifKR-subset.v17-home.woff2": "e94463b8cd28d14a7f83ba6a430537f318a05c613e096b9dbb625f0e61f57371",
+    "NotoSerifKR-subset.v17-pages.woff2": "a1ac887155963c91b95d376a0b7dac3751e18e58bd5488d0034fdfac641df4bb",
+    "NotoSerifKR-subset.v17-legal.woff2": "0ffce9581ffbb19d08fa867b67e78a649dd8ebe85276add7362d3097672d5245",
+    "NotoSerifKR-subset.v17-rest.woff2": "89daf8887fed18e91c3e096fc0ce94722ee5bb242a0f2ce74485c608fc62df3f"
   }
 }

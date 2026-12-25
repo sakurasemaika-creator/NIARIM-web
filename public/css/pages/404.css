@@ -1277,7 +1277,7 @@ body[data-i18n-title="meta.home.title"] #faq {
 @font-face {
   font-family: "NotoSerifKR";
   font-display: swap;
-  src: url("/assets/fonts/NotoSerifKR-subset.v16-kern.woff2") format("woff2");
+  src: url("/assets/fonts/NotoSerifKR-subset.v17-kern.woff2") format("woff2");
   unicode-range:
     U+2018, U+3002, U+3042, U+304A, U+304D, U+3051, U+3059, U+3063, U+3066,
     U+3068;
@@ -1285,7 +1285,7 @@ body[data-i18n-title="meta.home.title"] #faq {
 @font-face {
   font-family: "NotoSerifKR";
   font-display: swap;
-  src: url("/assets/fonts/NotoSerifKR-subset.v16-home.woff2") format("woff2");
+  src: url("/assets/fonts/NotoSerifKR-subset.v17-home.woff2") format("woff2");
   unicode-range:
     U+AC00-AC01, U+AC04, U+AC19, U+AC1C, U+AC70, U+AC74, U+AC8C, U+ACAC, U+ACB9,
     U+ACBD, U+ACC4, U+ACE0, U+ACF5, U+ACFC, U+AD00, U+AD11, U+AD50, U+AD6C,
@@ -1318,7 +1318,7 @@ body[data-i18n-title="meta.home.title"] #faq {
 @font-face {
   font-family: "NotoSerifKR";
   font-display: swap;
-  src: url("/assets/fonts/NotoSerifKR-subset.v16-pages.woff2") format("woff2");
+  src: url("/assets/fonts/NotoSerifKR-subset.v17-pages.woff2") format("woff2");
   unicode-range:
     U+AC08, U+AC10-AC12, U+AC15-AC16, U+AC2F, U+AC31, U+AC71, U+AC78,
     U+AC80-AC81, U+AC83, U+ACA8-ACA9, U+ACB0, U+ACE1, U+ACE7-ACE8, U+ACF1,
@@ -1369,7 +1369,7 @@ body[data-i18n-title="meta.home.title"] #faq {
 @font-face {
   font-family: "NotoSerifKR";
   font-display: swap;
-  src: url("/assets/fonts/NotoSerifKR-subset.v16-legal.woff2") format("woff2");
+  src: url("/assets/fonts/NotoSerifKR-subset.v17-legal.woff2") format("woff2");
   unicode-range:
     U+3010-3011, U+AC1D, U+AD74, U+B140, U+B150, U+B2DD, U+B78D, U+B7AB, U+B8B0,
     U+BBFC, U+BD07, U+C148, U+C220, U+C635, U+C775, U+C7C1, U+CC45, U+CCA0,
@@ -1378,7 +1378,7 @@ body[data-i18n-title="meta.home.title"] #faq {
 @font-face {
   font-family: "NotoSerifKR";
   font-display: swap;
-  src: url("/assets/fonts/NotoSerifKR-subset.v16-rest.woff2") format("woff2");
+  src: url("/assets/fonts/NotoSerifKR-subset.v17-rest.woff2") format("woff2");
   unicode-range:
     U+2194, U+25A3, U+2713, U+300C-300D, U+3044, U+3046, U+3058, U+306F, U+307E,
     U+3088, U+4E24, U+4E2D, U+4E30, U+4EFD, U+4EFF, U+4F48, U+4F53-4F54, U+5167,
@@ -1389,13 +1389,13 @@ body[data-i18n-title="meta.home.title"] #faq {
     U+8AAA, U+8FA6, U+8FD0, U+9002, U+92B3, U+9304, U+957F, U+95B1, U+95E8,
     U+9875, U+98CE, U+98DE, U+9A6C, U+9AD4, U+9C7C, U+9EC3, U+9F7F, U+9F99,
     U+AC20, U+ACA0, U+ACBC, U+B084, U+B0C4, U+B0C8, U+B358, U+B371, U+B3D5,
-    U+B3FC, U+B410, U+B4B7, U+B515, U+B73B, U+B744, U+B790, U+B7A8, U+B7B5,
-    U+B7F0, U+B807, U+B81B, U+B834, U+B840, U+B8E9, U+B987, U+BA58, U+BA5C,
-    U+BAB0, U+BB18, U+BE4C, U+C149, U+C154, U+C1FC, U+C219, U+C288, U+C4F4,
-    U+C50C, U+C528, U+C564, U+C5E3, U+C610, U+C654, U+C6E0, U+C721, U+C820,
-    U+CC0D, U+CD1D, U+CE98, U+CEA1, U+CF00, U+CF20, U+D234, U+D29C, U+D2C0,
-    U+D2F8, U+D338, U+D399, U+D3BC, U+D5E4, U+D639, U+D640, U+FF0F, U+FF1D,
-    U+FF5C;
+    U+B3FC, U+B410, U+B4B7, U+B515, U+B611, U+B73B, U+B744, U+B790, U+B7A8,
+    U+B7B5, U+B7F0, U+B807, U+B81B, U+B834, U+B840, U+B8E9, U+B987, U+BA58,
+    U+BA5C, U+BAB0, U+BB18, U+BE4C, U+C149, U+C154, U+C1FC, U+C219, U+C288,
+    U+C4F4, U+C50C, U+C528, U+C564, U+C5E3, U+C610, U+C654, U+C6E0, U+C721,
+    U+C820, U+CC0D, U+CD1D, U+CE98, U+CEA1, U+CF00, U+CF20, U+D234, U+D29C,
+    U+D2C0, U+D2F8, U+D338, U+D399, U+D3BC, U+D5E4, U+D639, U+D640, U+FF0F,
+    U+FF1D, U+FF5C;
 }
 
 /* 簡体字中国語の補完（Noto Serif SC） */
