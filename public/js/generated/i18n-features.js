@@ -6,7 +6,7 @@
     ja: {
       "meta.features.title": "NIARIMのおすすめ機能 | NIARIM",
       "meta.features.description":
-        "カスタムブラシ、自動線画、墨溜まり、混色、自動塗りなど、NIARIMのおすすめ機能を実際の画面と描いた絵で紹介します。",
+        "カスタムブラシ、自動線画、墨溜まりフィルター、混色、自動塗りなど、NIARIMのおすすめ機能を実際の画面と描いた絵で紹介します。",
       "a11y.skipToMain": "本文へスキップ",
       "nav.features": "機能紹介",
       "nav.community": "作品広場",
@@ -18,7 +18,7 @@
       "top.unique.lead": "NIARIMで実際に描いた絵と、アプリの画面を紹介します。",
       "top.unique.brush.title": "ブラシカスタム",
       "top.unique.lineart.title": "自動線画",
-      "top.unique.ink.title": "墨溜まり",
+      "top.unique.ink.title": "墨溜まりフィルター",
       "top.unique.mix.title": "混色",
       "top.unique.bucket.title": "とぎれた線をつないで塗る",
       "refresh.tool1.title": "自動塗り",
@@ -48,7 +48,7 @@
         "ラフから、形を保ったまま整った線画を作ります。重なって描かれた線は1本の線に整え、間に隙間が空いて並んだ線は別の線として残します。",
       "top.unique.lineart.before": "ラフ",
       "top.unique.ink.body":
-        "線の角や交わる所に、インクが溜まったような太りを付けます。どの角度までの角に付けるかを選べます。",
+        "描画フィルターです。線の角や交わる所に、インクが溜まったような太りを付けます。どの角度までの角に付けるかを選べます。",
       "top.unique.ink.before": "元の線",
       "top.unique.mix.body":
         "ブラシの混色モードで、下の色との混ざり方を選べます。油彩風混色は不透明な絵の具のように下の色を覆い、その色を拾って引きずった所で混ざります。水彩風混色は透明な色で塗り、ほかの色と重なる所では色水のようにやわらかくにじんで混ざります。どれだけ透けるか、どこまで広がるかは、ブラシの水分量で変わります。混ざる所では、黄色の上の青は緑に、赤の上の青は紫になり、明るさが急に変わりません。下の3枚は同じ色と同じ線で、混色モードを変えて描いたものです。",
@@ -90,7 +90,7 @@
       "top.unique.fill.deep": "二号影",
       "top.unique.fill.s4": "色を変えて自動塗りし直す",
       "top.unique.share.body":
-        "プロジェクトを.niashareファイルにして、ほかの人や自分のほかの端末に渡せます。受け取った人が開くと、複製が自分のプロジェクト一覧に追加されます。自動塗りを使っている作品は「自動塗り設定を含める」で設定も一緒に渡せます。パーツごとの線を描いた人が渡し、受け取った人が色を決めて自動塗りし、共有で返す、という分担ができます。自動塗り設定だけを.niafillファイルで渡すこともできます。",
+        "プロジェクトを.niashareファイルにして、ほかの人や自分のほかの端末に渡せます。受け取った人が開くと、複製が自分のプロジェクト一覧に追加されます。自動塗りを使っている作品は「自動塗り設定を含める」で設定も一緒に渡せます。パーツごとの線を描いた人が渡し、受け取った人が色を決めて自動塗りし、共有で返す、という分担ができます。自動塗り設定だけを共有カードで渡すこともできます。",
       "top.unique.filterOverview.body":
         "フィルターには、描画フィルターと演出フィルターの2種類があります。",
       "top.unique.filterDifference.title":
@@ -416,7 +416,7 @@
     en: {
       "meta.features.title": "NIARIM Featured Tools | NIARIM",
       "meta.features.description":
-        "Explore NIARIM’s featured tools with real app screens and pictures drawn in the app, including custom brushes, automatic line art, ink pooling, color mixing and auto fill.",
+        "Explore NIARIM’s featured tools with real app screens and pictures drawn in the app, including custom brushes, automatic line art, the ink pooling filter, color mixing and auto fill.",
       "a11y.skipToMain": "Skip to main content",
       "nav.features": "Features",
       "nav.community": "Work Plaza",
@@ -429,7 +429,7 @@
         "See pictures actually drawn in NIARIM, along with the app screens.",
       "top.unique.brush.title": "Brush customization",
       "top.unique.lineart.title": "Auto line art",
-      "top.unique.ink.title": "Ink Pooling",
+      "top.unique.ink.title": "Ink Pooling Filter",
       "top.unique.mix.title": "Color Mixing",
       "top.unique.bucket.title": "Join open lines and fill",
       "refresh.tool1.title": "Autofill",
@@ -459,7 +459,7 @@
         "Turns a rough sketch into clean line art while keeping its shape. Lines drawn over each other are tidied into a single line, while lines running side by side with a gap between them stay separate.",
       "top.unique.lineart.before": "Rough",
       "top.unique.ink.body":
-        "Adds the swelling of pooled ink at corners and where lines meet. You choose up to which angle a corner gets it.",
+        "A drawing filter. It adds the swelling of pooled ink at corners and where lines meet. You choose up to which angle a corner gets it.",
       "top.unique.ink.before": "Original lines",
       "top.unique.mix.body":
         "A brush’s mixing mode sets how it mixes with the color underneath. Oil-style mixing covers what’s underneath like opaque paint, and mixes where it picks up the color underneath and drags it along. Watercolor-style mixing paints in transparent color that softly runs into other colors where they meet, like colored water; how see-through it is and how far it spreads depend on the brush’s Water setting. Where colors mix, blue over yellow turns green and blue over red turns purple, without sudden jumps in brightness. The three pictures below use the same colors and the same stroke, each with a different mixing mode.",
@@ -500,7 +500,7 @@
       "top.unique.fill.deep": "Second shadow",
       "top.unique.fill.s4": "Change colors and run autofill again",
       "top.unique.share.body":
-        "Save a project as a .niashare file and pass it to someone else or to another of your devices. When they open it, a copy is added to their own project list. For a work that uses autofill, “Include autofill settings” sends the settings along too, so one person can draw the part outlines and pass the project on, and the other can choose the colors, run autofill and share it back. Autofill settings can also be passed on alone as .niafill files.",
+        "Save a project as a .niashare file and pass it to someone else or to another of your devices. When they open it, a copy is added to their own project list. For a work that uses autofill, “Include autofill settings” sends the settings along too, so one person can draw the part outlines and pass the project on, and the other can choose the colors, run autofill and share it back. Autofill settings can also be passed on alone as a share card.",
       "top.unique.filterOverview.body":
         "NIARIM has two types of filters: drawing filters and effect filters.",
       "top.unique.filterDifference.title":
@@ -834,7 +834,7 @@
     "zh-Hans": {
       "meta.features.title": "NIARIM 推荐功能 | NIARIM",
       "meta.features.description":
-        "通过实际应用界面和绘制效果，了解 NIARIM 的推荐功能，包括自定义画笔、自动线稿、墨色积聚、混色和自动填色。",
+        "通过实际应用界面和绘制效果，了解 NIARIM 的推荐功能，包括自定义画笔、自动线稿、积墨滤镜、混色和自动填色。",
       "a11y.skipToMain": "跳至主要内容",
       "nav.features": "功能介绍",
       "nav.community": "作品广场",
@@ -846,7 +846,7 @@
       "top.unique.lead": "以下示例展示在 NIARIM 中实际绘制的图画和应用界面。",
       "top.unique.brush.title": "笔刷自定义",
       "top.unique.lineart.title": "自动线稿",
-      "top.unique.ink.title": "积墨",
+      "top.unique.ink.title": "积墨滤镜",
       "top.unique.mix.title": "混色",
       "top.unique.bucket.title": "连接断开的线条后填充",
       "refresh.tool1.title": "自动上色",
@@ -876,7 +876,7 @@
         "将草图整理成保持原有形状的整洁线稿。重叠绘制的线条会整理成一条线，之间留有间隙、并排的线条则会保留为分开的线。",
       "top.unique.lineart.before": "草图",
       "top.unique.ink.body":
-        "在线的转角和交叉处加上墨水积聚般的加粗。可以选择应用到多大角度的转角。",
+        "这是一种绘图滤镜。在线的转角和交叉处加上墨水积聚般的加粗。可以选择应用到多大角度的转角。",
       "top.unique.ink.before": "原来的线",
       "top.unique.mix.body":
         "用画笔的混色模式，可以选择与下面颜色的混合方式。油画风混色像不透明的颜料一样盖住下面的颜色，在沾起下面的颜色并拖动的地方才会混合。水彩风混色用透明的颜色上色，与其他颜色相接的地方会像彩色的水一样柔和地晕开、交融。透明程度和扩散范围随画笔的水分量变化。混合的地方，黄色上的蓝会变成绿色、红色上的蓝会变成紫色，亮度不会突然变化。下面3张图使用相同的颜色和相同的线条，以不同的混色模式画成。",
@@ -915,7 +915,7 @@
       "top.unique.fill.deep": "二层阴影",
       "top.unique.fill.s4": "换色后重新自动上色",
       "top.unique.share.body":
-        "可以把项目做成 .niashare 文件，交给别人或自己的其他设备。对方打开后，副本会添加到自己的项目列表。使用自动上色的作品可以通过“包含自动上色设置”把设置一起传递，因此可以由一个人画好各部分的线后交出，另一个人决定颜色、执行自动上色，再同样共享回来。也可以只用 .niafill 文件传递自动上色设置。",
+        "可以把项目做成 .niashare 文件，交给别人或自己的其他设备。对方打开后，副本会添加到自己的项目列表。使用自动上色的作品可以通过“包含自动上色设置”把设置一起传递，因此可以由一个人画好各部分的线后交出，另一个人决定颜色、执行自动上色，再同样共享回来。也可以只用分享卡传递自动上色设置。",
       "top.unique.filterOverview.body":
         "NIARIM提供两种滤镜：绘图滤镜和演出滤镜。",
       "top.unique.filterDifference.title": "绘图滤镜与演出滤镜的区别",
@@ -1233,7 +1233,7 @@
     "zh-Hant": {
       "meta.features.title": "NIARIM 推薦功能 | NIARIM",
       "meta.features.description":
-        "透過實際應用畫面與繪製成果，了解 NIARIM 的推薦功能，包括自訂筆刷、自動線稿、墨色堆積、混色與自動上色。",
+        "透過實際應用畫面與繪製成果，了解 NIARIM 的推薦功能，包括自訂筆刷、自動線稿、積墨濾鏡、混色與自動上色。",
       "a11y.skipToMain": "跳至主要內容",
       "nav.features": "功能介紹",
       "nav.community": "作品廣場",
@@ -1246,7 +1246,7 @@
         "以下範例展示在 NIARIM 中實際繪製的圖畫與應用程式畫面。",
       "top.unique.brush.title": "筆刷自訂",
       "top.unique.lineart.title": "自動線稿",
-      "top.unique.ink.title": "積墨",
+      "top.unique.ink.title": "積墨濾鏡",
       "top.unique.mix.title": "混色",
       "top.unique.bucket.title": "連接斷開的線條後填色",
       "refresh.tool1.title": "自動上色",
@@ -1276,7 +1276,7 @@
         "將草圖整理成保持原有形狀的整潔線稿。重疊繪製的線條會整理成一條線，之間留有間隙、並排的線條則會保留為分開的線。",
       "top.unique.lineart.before": "草圖",
       "top.unique.ink.body":
-        "在線的轉角與交叉處加上墨水積聚般的加粗。可以選擇套用到多大角度的轉角。",
+        "這是一種繪圖濾鏡。在線的轉角與交叉處加上墨水積聚般的加粗。可以選擇套用到多大角度的轉角。",
       "top.unique.ink.before": "原本的線",
       "top.unique.mix.body":
         "用筆刷的混色模式，可以選擇與下面顏色的混合方式。油畫風混色像不透明的顏料一樣蓋住下面的顏色，在沾起下面的顏色並拖動的地方才會混合。水彩風混色用透明的顏色上色，與其他顏色相接的地方會像彩色的水一樣柔和地暈開、交融。透明程度和擴散範圍隨筆刷的水分量變化。混合的地方，黃色上的藍會變成綠色、紅色上的藍會變成紫色，亮度不會突然變化。下面3張圖使用相同的顏色和相同的線條，以不同的混色模式畫成。",
@@ -1315,7 +1315,7 @@
       "top.unique.fill.deep": "二層陰影",
       "top.unique.fill.s4": "換色後重新自動上色",
       "top.unique.share.body":
-        "可以把專案做成 .niashare 檔案，交給別人或自己的其他裝置。對方開啟後，副本會加入自己的專案列表。使用自動上色的作品可以透過「包含自動上色設定」把設定一起傳遞，因此可以由一個人畫好各部分的線後交出，另一個人決定顏色、執行自動上色，再同樣共享回來。也可以只用 .niafill 檔案傳遞自動上色設定。",
+        "可以把專案做成 .niashare 檔案，交給別人或自己的其他裝置。對方開啟後，副本會加入自己的專案列表。使用自動上色的作品可以透過「包含自動上色設定」把設定一起傳遞，因此可以由一個人畫好各部分的線後交出，另一個人決定顏色、執行自動上色，再同樣共享回來。也可以只用分享卡傳遞自動上色設定。",
       "top.unique.filterOverview.body":
         "NIARIM提供兩種濾鏡：繪圖濾鏡和演出濾鏡。",
       "top.unique.filterDifference.title": "繪圖濾鏡與演出濾鏡的差異",
@@ -1634,7 +1634,7 @@
     ko: {
       "meta.features.title": "NIARIM 추천 기능 | NIARIM",
       "meta.features.description":
-        "실제 앱 화면과 그림 결과를 통해 커스텀 브러시, 자동 선화, 먹 번짐, 혼색, 자동 채색 등 NIARIM의 추천 기능을 소개합니다.",
+        "실제 앱 화면과 그림 결과를 통해 커스텀 브러시, 자동 선화, 먹물 고임 필터, 혼색, 자동 채색 등 NIARIM의 추천 기능을 소개합니다.",
       "a11y.skipToMain": "본문으로 건너뛰기",
       "nav.features": "기능 소개",
       "nav.community": "작품 광장",
@@ -1647,7 +1647,7 @@
         "아래 예시에서는 NIARIM으로 실제로 그린 그림과 앱 화면을 소개합니다.",
       "top.unique.brush.title": "브러시 사용자 지정",
       "top.unique.lineart.title": "자동 선화",
-      "top.unique.ink.title": "먹물 고임",
+      "top.unique.ink.title": "먹물 고임 필터",
       "top.unique.mix.title": "혼색",
       "top.unique.bucket.title": "끊긴 선을 이어서 채우기",
       "refresh.tool1.title": "자동 채색",
@@ -1677,7 +1677,7 @@
         "러프를 형태를 유지한 채 깔끔한 선화로 만듭니다. 겹쳐 그린 선은 하나의 선으로 정리하고, 사이에 틈이 있어 나란히 있는 선은 별개의 선으로 남깁니다.",
       "top.unique.lineart.before": "러프",
       "top.unique.ink.body":
-        "선의 모서리와 교차하는 곳에 먹물이 고인 듯한 두께를 더합니다. 어느 각도까지의 모서리에 넣을지 고를 수 있습니다.",
+        "드로잉 필터입니다. 선의 모서리와 교차하는 곳에 먹물이 고인 듯한 두께를 더합니다. 어느 각도까지의 모서리에 넣을지 고를 수 있습니다.",
       "top.unique.ink.before": "원래 선",
       "top.unique.mix.body":
         "브러시의 혼색 모드로 아래 색과 섞이는 방식을 고를 수 있습니다. 유화풍 혼색은 불투명한 물감처럼 아래 색을 덮고, 아래 색을 묻혀 끌고 간 곳에서 섞입니다. 수채화풍 혼색은 투명한 색으로 칠하며, 다른 색과 만나는 곳에서는 물감을 탄 물처럼 부드럽게 번지며 섞입니다. 얼마나 비쳐 보이는지, 어디까지 퍼지는지는 브러시의 수분량에 따라 달라집니다. 섞이는 곳에서는 노랑 위의 파랑은 초록, 빨강 위의 파랑은 보라가 되고 밝기가 갑자기 변하지 않습니다. 아래 세 장은 같은 색과 같은 선으로, 혼색 모드를 바꿔 그렸습니다.",
@@ -1718,7 +1718,7 @@
       "top.unique.fill.deep": "2차 그림자",
       "top.unique.fill.s4": "색 바꿔 다시 자동 채색",
       "top.unique.share.body":
-        '프로젝트를 .niashare 파일로 만들어 다른 사람이나 내 다른 기기에 보낼 수 있습니다. 받은 사람이 열면 복제본이 자신의 프로젝트 목록에 추가됩니다. 자동 채색을 쓰는 작품은 "자동 채색 설정 포함"으로 설정도 함께 보낼 수 있어서, 한 사람이 파츠별 선을 그려 보내고, 받은 사람이 색을 정해 자동 채색한 뒤 다시 공유해 돌려주는 식으로 나누어 작업할 수 있습니다. 자동 채색 설정만 .niafill 파일로 보낼 수도 있습니다.',
+        '프로젝트를 .niashare 파일로 만들어 다른 사람이나 내 다른 기기에 보낼 수 있습니다. 받은 사람이 열면 복제본이 자신의 프로젝트 목록에 추가됩니다. 자동 채색을 쓰는 작품은 "자동 채색 설정 포함"으로 설정도 함께 보낼 수 있어서, 한 사람이 파츠별 선을 그려 보내고, 받은 사람이 색을 정해 자동 채색한 뒤 다시 공유해 돌려주는 식으로 나누어 작업할 수 있습니다. 자동 채색 설정만 공유 카드로 보낼 수도 있습니다.',
       "top.unique.filterOverview.body":
         "NIARIM에는 그리기 필터와 연출 필터, 두 종류의 필터가 있습니다.",
       "top.unique.filterDifference.title": "그리기 필터와 연출 필터의 차이",
@@ -2042,7 +2042,7 @@
     fr: {
       "meta.features.title": "Fonctions phares de NIARIM | NIARIM",
       "meta.features.description":
-        "Découvrez les fonctions phares de NIARIM à travers de vrais écrans et des résultats dessinés : pinceaux personnalisés, line art automatique, accumulation d’encre, mélange des couleurs et remplissage automatique.",
+        "Découvrez les fonctions phares de NIARIM à travers de vrais écrans et des résultats dessinés : pinceaux personnalisés, line art automatique, filtre d’accumulation d’encre, mélange des couleurs et remplissage automatique.",
       "a11y.skipToMain": "Passer au contenu principal",
       "nav.features": "Fonctions",
       "nav.community": "Place des œuvres",
@@ -2055,7 +2055,7 @@
         "Les exemples ci-dessous montrent des dessins réalisés dans NIARIM et les écrans de l’application.",
       "top.unique.brush.title": "Personnalisation des pinceaux",
       "top.unique.lineart.title": "Encrage automatique",
-      "top.unique.ink.title": "Accumulation d’encre",
+      "top.unique.ink.title": "Filtre d’accumulation d’encre",
       "top.unique.mix.title": "Mélange de couleurs",
       "top.unique.bucket.title": "Relier les traits ouverts et remplir",
       "refresh.tool1.title": "Remplissage automatique",
@@ -2085,7 +2085,7 @@
         "Transforme une esquisse en encrage propre tout en conservant sa forme. Les traits dessinés les uns sur les autres sont réunis en un seul trait, tandis que les traits côte à côte séparés par un espace restent distincts.",
       "top.unique.lineart.before": "Esquisse",
       "top.unique.ink.body":
-        "Ajoute l’épaississement de l’encre accumulée aux angles et aux croisements. Vous choisissez jusqu’à quel angle il s’applique.",
+        "Un filtre de dessin. Il ajoute l’épaississement de l’encre accumulée aux angles et aux croisements. Vous choisissez jusqu’à quel angle il s’applique.",
       "top.unique.ink.before": "Traits d’origine",
       "top.unique.mix.body":
         "Le mode de mélange d’un pinceau décide comment il se mélange à la couleur du dessous. Le mélange façon huile couvre ce qui est dessous comme une peinture opaque, et se mélange là où il reprend la couleur du dessous et l’entraîne. Le mélange façon aquarelle peint une couleur transparente qui, là où elle rencontre d’autres couleurs, s’y fond doucement comme de l’eau colorée ; sa transparence et la distance à laquelle elle s’étale dépendent de la quantité d’eau du pinceau. Là où les couleurs se mélangent, le bleu sur du jaune devient vert, sur du rouge il devient violet, sans saut brusque de luminosité. Les trois images ci-dessous utilisent les mêmes couleurs et le même trait, chacune avec un autre mode de mélange.",
@@ -2127,7 +2127,7 @@
       "top.unique.fill.deep": "Ombre secondaire",
       "top.unique.fill.s4": "Changer les couleurs et relancer",
       "top.unique.share.body":
-        "Enregistrez un projet en fichier .niashare pour le passer à quelqu’un ou à un autre de vos appareils. À l’ouverture, une copie s’ajoute à sa propre liste de projets. Pour une œuvre qui utilise le remplissage auto, « Inclure les réglages de remplissage automatique » transmet aussi les réglages : l’un peut tracer les contours des parties et passer le projet, l’autre choisir les couleurs, lancer le remplissage auto et le renvoyer. Les réglages de remplissage auto se passent aussi seuls en fichiers .niafill.",
+        "Enregistrez un projet en fichier .niashare pour le passer à quelqu’un ou à un autre de vos appareils. À l’ouverture, une copie s’ajoute à sa propre liste de projets. Pour une œuvre qui utilise le remplissage auto, « Inclure les réglages de remplissage automatique » transmet aussi les réglages : l’un peut tracer les contours des parties et passer le projet, l’autre choisir les couleurs, lancer le remplissage auto et le renvoyer. Les réglages de remplissage auto se passent aussi seuls sous forme de carte de partage.",
       "top.unique.filterOverview.body":
         "NIARIM propose deux types de filtres : les filtres de dessin et les filtres d’effet.",
       "top.unique.filterDifference.title":
@@ -2466,7 +2466,7 @@
     es: {
       "meta.features.title": "Funciones destacadas de NIARIM | NIARIM",
       "meta.features.description":
-        "Descubre las funciones destacadas de NIARIM con pantallas reales y resultados dibujados: pinceles personalizados, línea limpia automática, acumulación de tinta, mezcla de colores y relleno automático.",
+        "Descubre las funciones destacadas de NIARIM con pantallas reales y resultados dibujados: pinceles personalizados, línea limpia automática, filtro de acumulación de tinta, mezcla de colores y relleno automático.",
       "a11y.skipToMain": "Saltar al contenido principal",
       "nav.features": "Funciones",
       "nav.community": "Plaza de Obras",
@@ -2479,7 +2479,7 @@
         "Los ejemplos siguientes muestran dibujos hechos en NIARIM y las pantallas de la aplicación.",
       "top.unique.brush.title": "Personalización de pinceles",
       "top.unique.lineart.title": "Entintado automático",
-      "top.unique.ink.title": "Acumulación de tinta",
+      "top.unique.ink.title": "Filtro de acumulación de tinta",
       "top.unique.mix.title": "Mezcla de colores",
       "top.unique.bucket.title": "Unir líneas abiertas y rellenar",
       "refresh.tool1.title": "Relleno automático",
@@ -2509,7 +2509,7 @@
         "Convierte un boceto en un entintado limpio manteniendo su forma. Las líneas dibujadas unas sobre otras se ordenan en una sola línea, mientras que las líneas paralelas separadas por un hueco se mantienen como líneas distintas.",
       "top.unique.lineart.before": "Boceto",
       "top.unique.ink.body":
-        "Añade el ensanchamiento de la tinta acumulada en las esquinas y los cruces. Puedes elegir hasta qué ángulo se aplica.",
+        "Un filtro de dibujo. Añade el ensanchamiento de la tinta acumulada en las esquinas y los cruces. Puedes elegir hasta qué ángulo se aplica.",
       "top.unique.ink.before": "Líneas originales",
       "top.unique.mix.body":
         "El modo de mezcla de un pincel decide cómo se mezcla con el color de debajo. La mezcla estilo óleo cubre lo que hay debajo como una pintura opaca y se mezcla donde recoge el color de debajo y lo arrastra. La mezcla estilo acuarela pinta con un color transparente que, donde se encuentra con otros colores, se funde suavemente con ellos como agua coloreada; cuánto transparenta y hasta dónde se extiende depende de la cantidad de agua del pincel. Donde se mezclan, el azul sobre amarillo se vuelve verde y sobre rojo, morado, sin saltos bruscos de brillo. Las tres imágenes de abajo usan los mismos colores y el mismo trazo, cada una con otro modo de mezcla.",
@@ -2551,7 +2551,7 @@
       "top.unique.fill.deep": "Segunda sombra",
       "top.unique.fill.s4": "Cambiar colores y volver a ejecutar",
       "top.unique.share.body":
-        "Guarda un proyecto como archivo .niashare y pásalo a otra persona o a otro de tus dispositivos. Al abrirlo, se añade una copia a su propia lista de proyectos. En una obra que usa relleno automático, «Incluir ajustes de relleno automático» envía también los ajustes, así que una persona puede trazar los contornos de las partes y pasar el proyecto, y la otra elegir los colores, ejecutar el relleno automático y devolverlo. Los ajustes de relleno automático también se pueden pasar solos como archivos .niafill.",
+        "Guarda un proyecto como archivo .niashare y pásalo a otra persona o a otro de tus dispositivos. Al abrirlo, se añade una copia a su propia lista de proyectos. En una obra que usa relleno automático, «Incluir ajustes de relleno automático» envía también los ajustes, así que una persona puede trazar los contornos de las partes y pasar el proyecto, y la otra elegir los colores, ejecutar el relleno automático y devolverlo. Los ajustes de relleno automático también se pueden pasar solos como tarjeta para compartir.",
       "top.unique.filterOverview.body":
         "NIARIM tiene dos tipos de filtros: filtros de dibujo y filtros de efecto.",
       "top.unique.filterDifference.title":

@@ -143,7 +143,7 @@
       "narrative.premium.1.body":
         "プレミアムでは、制作だけでなく作品の公開もさらに快適になります。",
       "narrative.premium.2.heading": "",
-      "narrative.premium.2.body": "NIARIMのエンドマークは、MP4・WebM・AVIの本編末尾に付く5秒のロゴです。エンドマーク特典が有効な間は、作品ごとに表示を切り替えられます。期限後も作品の設定は保存されます。GIFには付きません。",
+      "narrative.premium.2.body": "NIARIMのエンドマークは、MP4・WebM・AVIの本編末尾に付く5秒のロゴです。エンドマーク特典が有効な間は、作品ごとに表示を切り替えられます。期限後も作品の設定は保存されます。GIFにはエンドマークの代わりに、隅へ小さくNIARIMのアイコンとアプリ名が入ります。",
 
       "narrative.community.1.heading": "作品広場",
       "narrative.community.1.body":
@@ -306,7 +306,7 @@
       "narrative.premium.1.body":
         "Premium makes not just creating, but also publishing your work, even more comfortable.",
       "narrative.premium.2.heading": "",
-      "narrative.premium.2.body": "The NIARIM end mark is a five-second logo appended to MP4, WebM, and AVI exports. While the benefit is active, you can show or hide it per project. Project preferences are kept after expiry. GIFs do not include it.",
+      "narrative.premium.2.body": "The NIARIM end mark is a five-second logo appended to MP4, WebM, and AVI exports. While the benefit is active, you can show or hide it per project. Project preferences are kept after expiry. GIFs instead carry a small NIARIM icon and app name in a corner.",
 
       "narrative.community.1.heading": "Work Plaza",
       "narrative.community.1.body":
@@ -454,7 +454,7 @@
       "narrative.premium.1.heading": "开通 Premium，创作更自由。",
       "narrative.premium.1.body":
         "Premium 会员不仅能让创作更舒适，发布作品也会更加轻松。",
-      "narrative.premium.2.body": "NIARIM 片尾标记是 MP4、WebM 和 AVI 末尾的 5 秒标志。片尾标记权益有效时可按作品切换显示。到期后仍保留设置。GIF 不添加片尾标记。",
+      "narrative.premium.2.body": "NIARIM 片尾标记是 MP4、WebM 和 AVI 末尾的 5 秒标志。片尾标记权益有效时可按作品切换显示。到期后仍保留设置。GIF 不添加片尾标记，而是在角落加入小号 NIARIM 图标和应用名称。",
 
       "narrative.community.1.heading": "作品广场",
       "narrative.community.1.body":
@@ -600,7 +600,7 @@
       "narrative.premium.1.heading": "成為 Premium 會員，創作更自由。",
       "narrative.premium.1.body":
         "Premium 不僅能讓創作更舒適，發布作品也會更加輕鬆。",
-      "narrative.premium.2.body": "NIARIM 片尾標記是 MP4、WebM 和 AVI 末尾的 5 秒標誌。片尾標記權益有效時，可依作品切換顯示。到期後仍保留作品的設定。GIF 不會加上片尾標記。",
+      "narrative.premium.2.body": "NIARIM 片尾標記是 MP4、WebM 和 AVI 末尾的 5 秒標誌。片尾標記權益有效時，可依作品切換顯示。到期後仍保留作品的設定。GIF 不會加上片尾標記，而是在角落加入小尺寸的 NIARIM 圖示與應用程式名稱。",
 
       "narrative.community.1.heading": "作品廣場",
       "narrative.community.1.body":
@@ -747,7 +747,7 @@
       "narrative.premium.1.heading": "프리미엄으로 더 자유롭게.",
       "narrative.premium.1.body":
         "프리미엄에서는 제작뿐 아니라 작품 공개도 한층 쾌적해집니다.",
-      "narrative.premium.2.body": "NIARIM 엔드마크는 MP4, WebM, AVI 본편 끝에 붙는 5초 로고입니다. 엔드마크 혜택이 유효한 동안에는 작품별로 표시 여부를 바꿀 수 있습니다. 만료 후에도 작품의 설정은 저장되며, GIF에는 붙지 않습니다.",
+      "narrative.premium.2.body": "NIARIM 엔드마크는 MP4, WebM, AVI 본편 끝에 붙는 5초 로고입니다. 엔드마크 혜택이 유효한 동안에는 작품별로 표시 여부를 바꿀 수 있습니다. 만료 후에도 작품의 설정은 저장되며, GIF에는 엔드마크 대신 모서리에 작은 NIARIM 아이콘과 앱 이름이 들어갑니다.",
 
       "narrative.community.1.heading": "NIARIM 작품 광장",
       "narrative.community.1.body":
@@ -909,7 +909,7 @@
       "narrative.premium.1.heading": "Plus de liberté avec Premium.",
       "narrative.premium.1.body":
         "Premium rend non seulement la création, mais aussi la publication de votre travail, encore plus confortable.",
-      "narrative.premium.2.body": "La marque de fin NIARIM est un logo de cinq secondes ajouté à la fin des exports MP4, WebM et AVI. Tant que l’avantage de la marque de fin est actif, vous pouvez l’afficher ou la masquer pour chaque projet. Le réglage du projet est conservé après expiration. Elle n’est pas ajoutée aux GIF.",
+      "narrative.premium.2.body": "La marque de fin NIARIM est un logo de cinq secondes ajouté à la fin des exports MP4, WebM et AVI. Tant que l’avantage de la marque de fin est actif, vous pouvez l’afficher ou la masquer pour chaque projet. Le réglage du projet est conservé après expiration. Les GIF portent à la place une petite icône NIARIM et le nom de l’application dans un coin.",
 
       "narrative.community.1.heading": "Place des œuvres",
       "narrative.community.1.body":
@@ -1066,7 +1066,7 @@
       "narrative.premium.1.heading": "Más libertad con Premium.",
       "narrative.premium.1.body":
         "Premium hace que no solo crear, sino también publicar tu trabajo, sea aún más cómodo.",
-      "narrative.premium.2.body": "La marca final de NIARIM dura cinco segundos y se añade a MP4, WebM y AVI. Mientras la ventaja de la marca final esté activa, puedes mostrarla u ocultarla por proyecto. El ajuste se conserva al caducar. Los GIF no la incluyen.",
+      "narrative.premium.2.body": "La marca final de NIARIM dura cinco segundos y se añade a MP4, WebM y AVI. Mientras la ventaja de la marca final esté activa, puedes mostrarla u ocultarla por proyecto. El ajuste se conserva al caducar. Los GIF llevan en su lugar un pequeño icono de NIARIM y el nombre de la aplicación en una esquina.",
 
       "narrative.community.1.heading": "Plaza de Obras",
       "narrative.community.1.body":

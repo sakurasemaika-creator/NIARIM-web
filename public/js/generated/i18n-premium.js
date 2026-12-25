@@ -43,7 +43,7 @@
       "premiumPage.premium.yearly.basis": "月払いを12か月続けた場合",
       "premiumPage.premium.yearly.fullPrice": "6,600円",
       "premiumPage.priceNote":
-        "料金や購入条件は変更される場合があります。ご購入前にGoogle Playに表示される最新の料金・条件をご確認ください。",
+        "料金や購入条件は変更される場合があります。ご購入前にGoogle Playに表示される最新の料金・条件をご確認ください。Premiumの購入はAndroid版（Google Play）でのみ提供しており、Windows版では現在購入できません。Android版で購入したPremiumは、同じGoogleアカウントでログインすることでWindows版でも利用できます。",
       "premiumPage.premium.item1.title": "広告非表示",
       "premiumPage.premium.item1.body":
         "アプリ内の広告表示がすべてなくなります。",
@@ -69,7 +69,7 @@
       "premiumPage.premium.item7.body":
         "「作品広場」への投稿数が、無料版の1日1作品から1日3作品に増えます。",
       "narrative.premium.2.body":
-        "NIARIMのエンドマークは、MP4・WebM・AVIの本編末尾に付く5秒のロゴです。エンドマーク特典が有効な間は、作品ごとに表示を切り替えられます。期限後も作品の設定は保存されます。GIFには付きません。",
+        "NIARIMのエンドマークは、MP4・WebM・AVIの本編末尾に付く5秒のロゴです。エンドマーク特典が有効な間は、作品ごとに表示を切り替えられます。期限後も作品の設定は保存されます。GIFにはエンドマークの代わりに、隅へ小さくNIARIMのアイコンとアプリ名が入ります。",
       "premiumPage.start.step1":
         "ホーム画面の「契約状態」を開き、「プレミアム会員について詳しく見る」を選びます。プレミアムの機能を選んだときに表示される「プレミアム会員の詳細を見る」からも開けます。",
       "premiumPage.start.step2":
@@ -161,7 +161,7 @@
       "premiumPage.premium.yearly.basis": "12 monthly payments",
       "premiumPage.premium.yearly.fullPrice": "¥6,600",
       "premiumPage.priceNote":
-        "Prices and purchase terms may change. Please check the latest prices and terms on Google Play before purchasing. The prices on this page are in Japanese yen; Google Play shows the price in your local currency.",
+        "Prices and purchase terms may change. Please check the latest prices and terms on Google Play before purchasing. Premium can currently be purchased only in the Android version (Google Play); it cannot be purchased in the Windows version. Premium purchased on Android can also be used on Windows by signing in with the same Google account. The prices on this page are in Japanese yen; Google Play shows the price in your local currency.",
       "premiumPage.premium.item1.title": "No ads",
       "premiumPage.premium.item1.body": "Removes all in-app advertising.",
       "premiumPage.premium.item2.title": "Show or hide the Official End Mark",
@@ -187,7 +187,7 @@
       "premiumPage.premium.item7.body":
         "Post up to 3 works a day to the Work Plaza, up from 1 a day on the free plan.",
       "narrative.premium.2.body":
-        "The NIARIM end mark is a five-second logo appended to MP4, WebM, and AVI exports. While the benefit is active, you can show or hide it per project. Project preferences are kept after expiry. GIFs do not include it.",
+        "The NIARIM end mark is a five-second logo appended to MP4, WebM, and AVI exports. While the benefit is active, you can show or hide it per project. Project preferences are kept after expiry. GIFs instead carry a small NIARIM icon and app name in a corner.",
       "premiumPage.start.step1":
         "In the app, open “Membership status” on Home and choose “Learn about Premium”. You can also get there from “Learn about Premium membership”, shown when you choose a Premium feature.",
       "premiumPage.start.step2":
@@ -279,7 +279,7 @@
       "premiumPage.premium.yearly.basis": "按月支付12个月",
       "premiumPage.premium.yearly.fullPrice": "6,600 日元",
       "premiumPage.priceNote":
-        "价格及购买条件可能调整。购买前请以 Google Play 显示的最新价格及条款为准。本页面的价格以日元标示，Google Play 会以您所在地区的币种显示价格。",
+        "价格及购买条件可能调整。购买前请以 Google Play 显示的最新价格及条款为准。Premium 目前只能在 Android 版（Google Play）购买，Windows 版无法购买。在 Android 版购买的 Premium，使用同一 Google 账号登录后也可在 Windows 版使用。本页面的价格以日元标示，Google Play 会以您所在地区的币种显示价格。",
       "premiumPage.premium.item1.title": "移除广告",
       "premiumPage.premium.item1.body": "移除应用内所有广告显示。",
       "premiumPage.premium.item2.title": "显示或隐藏官方片尾标记",
@@ -303,7 +303,7 @@
       "premiumPage.premium.item7.body":
         "“作品广场”的投稿数量从免费版的每天1个提升为每天3个。",
       "narrative.premium.2.body":
-        "NIARIM 片尾标记是 MP4、WebM 和 AVI 末尾的 5 秒标志。片尾标记权益有效时可按作品切换显示。到期后仍保留设置。GIF 不添加片尾标记。",
+        "NIARIM 片尾标记是 MP4、WebM 和 AVI 末尾的 5 秒标志。片尾标记权益有效时可按作品切换显示。到期后仍保留设置。GIF 不添加片尾标记，而是在角落加入小号 NIARIM 图标和应用名称。",
       "premiumPage.start.step1":
         "在应用主页打开“会员状态”，选择“了解 Premium 会员”。选择 Premium 功能时显示的“了解 Premium 会员详情”也可以打开。",
       "premiumPage.start.step2":
@@ -394,7 +394,7 @@
       "premiumPage.premium.yearly.basis": "按月支付12個月",
       "premiumPage.premium.yearly.fullPrice": "6,600 日圓",
       "premiumPage.priceNote":
-        "價格及購買條件可能調整。購買前請以 Google Play 顯示的最新價格及條款為準。本頁價格以日圓標示，Google Play 則會以你所在地區的幣別顯示價格。",
+        "價格及購買條件可能調整。購買前請以 Google Play 顯示的最新價格及條款為準。Premium 目前只能在 Android 版（Google Play）購買，Windows 版無法購買。在 Android 版購買的 Premium，使用同一 Google 帳戶登入後也可在 Windows 版使用。本頁價格以日圓標示，Google Play 則會以你所在地區的幣別顯示價格。",
       "premiumPage.premium.item1.title": "移除廣告",
       "premiumPage.premium.item1.body": "移除應用程式內所有廣告顯示。",
       "premiumPage.premium.item2.title": "顯示或隱藏官方片尾標記",
@@ -418,7 +418,7 @@
       "premiumPage.premium.item7.body":
         "「作品廣場」的投稿數量從免費版的每天1個提升為每天3個。",
       "narrative.premium.2.body":
-        "NIARIM 片尾標記是 MP4、WebM 和 AVI 末尾的 5 秒標誌。片尾標記權益有效時，可依作品切換顯示。到期後仍保留作品的設定。GIF 不會加上片尾標記。",
+        "NIARIM 片尾標記是 MP4、WebM 和 AVI 末尾的 5 秒標誌。片尾標記權益有效時，可依作品切換顯示。到期後仍保留作品的設定。GIF 不會加上片尾標記，而是在角落加入小尺寸的 NIARIM 圖示與應用程式名稱。",
       "premiumPage.start.step1":
         "在應用程式首頁開啟「會員狀態」，選擇「了解 Premium 會員」。選擇 Premium 功能時顯示的「了解 Premium 會員詳情」也可以開啟。",
       "premiumPage.start.step2":
@@ -510,7 +510,7 @@
       "premiumPage.premium.yearly.basis": "월간 플랜 12개월 합계",
       "premiumPage.premium.yearly.fullPrice": "6,600엔",
       "premiumPage.priceNote":
-        "요금과 구매 조건은 변경될 수 있습니다. 구매 전에 Google Play에 표시된 최신 요금과 조건을 확인해 주세요. 이 페이지의 요금은 일본 엔화 기준입니다. Google Play에서는 현지 통화로 요금이 표시됩니다.",
+        "요금과 구매 조건은 변경될 수 있습니다. 구매 전에 Google Play에 표시된 최신 요금과 조건을 확인해 주세요. 프리미엄은 현재 Android 버전(Google Play)에서만 구매할 수 있으며 Windows 버전에서는 구매할 수 없습니다. Android 버전에서 구매한 프리미엄은 같은 Google 계정으로 로그인하면 Windows 버전에서도 이용할 수 있습니다. 이 페이지의 요금은 일본 엔화 기준입니다. Google Play에서는 현지 통화로 요금이 표시됩니다.",
       "premiumPage.premium.item1.title": "광고 제거",
       "premiumPage.premium.item1.body": "앱 내 모든 광고 표시가 사라집니다.",
       "premiumPage.premium.item2.title": "공식 엔드마크 표시 전환",
@@ -536,7 +536,7 @@
       "premiumPage.premium.item7.body":
         "'작품 광장'에 게시할 수 있는 작품 수가 무료 버전의 하루 1개에서 하루 3개로 늘어납니다.",
       "narrative.premium.2.body":
-        "NIARIM 엔드마크는 MP4, WebM, AVI 본편 끝에 붙는 5초 로고입니다. 엔드마크 혜택이 유효한 동안에는 작품별로 표시 여부를 바꿀 수 있습니다. 만료 후에도 작품의 설정은 저장되며, GIF에는 붙지 않습니다.",
+        "NIARIM 엔드마크는 MP4, WebM, AVI 본편 끝에 붙는 5초 로고입니다. 엔드마크 혜택이 유효한 동안에는 작품별로 표시 여부를 바꿀 수 있습니다. 만료 후에도 작품의 설정은 저장되며, GIF에는 엔드마크 대신 모서리에 작은 NIARIM 아이콘과 앱 이름이 들어갑니다.",
       "premiumPage.start.step1":
         "앱 홈 화면에서 “계약 상태”를 열고 “프리미엄 회원 자세히 보기”를 선택합니다. 프리미엄 기능을 선택했을 때 표시되는 같은 이름의 버튼에서도 열 수 있습니다.",
       "premiumPage.start.step2":
@@ -628,7 +628,7 @@
       "premiumPage.premium.yearly.basis": "12 mensualités",
       "premiumPage.premium.yearly.fullPrice": "6 600 ¥",
       "premiumPage.priceNote":
-        "Les prix et les conditions d’achat peuvent changer. Vérifiez les tarifs et les conditions en vigueur sur Google Play avant votre achat. Les prix indiqués sur cette page sont en yens japonais. Google Play affiche le prix dans votre devise locale.",
+        "Les prix et les conditions d’achat peuvent changer. Vérifiez les tarifs et les conditions en vigueur sur Google Play avant votre achat. Premium ne peut actuellement être acheté que dans la version Android (Google Play) ; il ne peut pas être acheté dans la version Windows. Premium acheté sur Android peut aussi être utilisé sur Windows en se connectant avec le même compte Google. Les prix indiqués sur cette page sont en yens japonais. Google Play affiche le prix dans votre devise locale.",
       "premiumPage.premium.item1.title": "Sans publicité",
       "premiumPage.premium.item1.body":
         "Supprime toutes les publicités dans l’application.",
@@ -658,7 +658,7 @@
       "premiumPage.premium.item7.body":
         "Publiez jusqu’à 3 œuvres par jour dans la Place des œuvres, contre 1 par jour avec le plan gratuit.",
       "narrative.premium.2.body":
-        "La marque de fin NIARIM est un logo de cinq secondes ajouté à la fin des exports MP4, WebM et AVI. Tant que l’avantage de la marque de fin est actif, vous pouvez l’afficher ou la masquer pour chaque projet. Le réglage du projet est conservé après expiration. Elle n’est pas ajoutée aux GIF.",
+        "La marque de fin NIARIM est un logo de cinq secondes ajouté à la fin des exports MP4, WebM et AVI. Tant que l’avantage de la marque de fin est actif, vous pouvez l’afficher ou la masquer pour chaque projet. Le réglage du projet est conservé après expiration. Les GIF portent à la place une petite icône NIARIM et le nom de l’application dans un coin.",
       "premiumPage.start.step1":
         "Dans l’application, ouvrez « Statut d’adhésion » depuis l’accueil, puis choisissez « Découvrir Premium ». Vous pouvez aussi passer par « En savoir plus sur l’abonnement Premium », affiché lorsque vous choisissez une fonctionnalité Premium.",
       "premiumPage.start.step2":
@@ -753,7 +753,7 @@
       "premiumPage.premium.yearly.basis": "12 pagos mensuales",
       "premiumPage.premium.yearly.fullPrice": "6600 ¥",
       "premiumPage.priceNote":
-        "Los precios y las condiciones de compra pueden cambiar. Consulta los precios y las condiciones vigentes en Google Play antes de comprar. Los precios de esta página están en yenes japoneses. Google Play muestra el precio en tu moneda local.",
+        "Los precios y las condiciones de compra pueden cambiar. Consulta los precios y las condiciones vigentes en Google Play antes de comprar. Premium solo puede comprarse actualmente en la versión de Android (Google Play); no puede comprarse en la versión de Windows. Premium comprado en Android también puede usarse en Windows iniciando sesión con la misma cuenta de Google. Los precios de esta página están en yenes japoneses. Google Play muestra el precio en tu moneda local.",
       "premiumPage.premium.item1.title": "Sin anuncios",
       "premiumPage.premium.item1.body":
         "Elimina toda la publicidad dentro de la app.",
@@ -783,7 +783,7 @@
       "premiumPage.premium.item7.body":
         "Publica hasta 3 obras al día en la Plaza de Obras, frente a 1 al día en el plan gratuito.",
       "narrative.premium.2.body":
-        "La marca final de NIARIM dura cinco segundos y se añade a MP4, WebM y AVI. Mientras la ventaja de la marca final esté activa, puedes mostrarla u ocultarla por proyecto. El ajuste se conserva al caducar. Los GIF no la incluyen.",
+        "La marca final de NIARIM dura cinco segundos y se añade a MP4, WebM y AVI. Mientras la ventaja de la marca final esté activa, puedes mostrarla u ocultarla por proyecto. El ajuste se conserva al caducar. Los GIF llevan en su lugar un pequeño icono de NIARIM y el nombre de la aplicación en una esquina.",
       "premiumPage.start.step1":
         "En la app, abre «Estado de membresía» desde Inicio y elige «Conocer Premium». También puedes llegar desde «Más información sobre la suscripción Premium», que aparece al elegir una función Premium.",
       "premiumPage.start.step2":

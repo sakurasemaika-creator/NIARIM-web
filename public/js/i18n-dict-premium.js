@@ -20,7 +20,7 @@
       "premiumPage.lead":
         "無料版でも動画書き出しを含む基本的な制作機能はすべてご利用いただけます。プレミアムプランでは、広告の非表示や仕上げのための追加機能をご利用いただけます。",
       "premiumPage.priceNote":
-        "料金や購入条件は変更される場合があります。ご購入前にGoogle Playに表示される最新の料金・条件をご確認ください。",
+        "料金や購入条件は変更される場合があります。ご購入前にGoogle Playに表示される最新の料金・条件をご確認ください。Premiumの購入はAndroid版（Google Play）でのみ提供しており、Windows版では現在購入できません。Android版で購入したPremiumは、同じGoogleアカウントでログインすることでWindows版でも利用できます。",
       "premiumPage.free.title": "無料版",
       "premiumPage.free.price": "0円",
       "premiumPage.free.item1":
@@ -90,7 +90,7 @@
       "premiumPage.lead":
         "Even the free version includes every core creation feature, including video export. The Premium plan removes ads and adds extra tools for finishing your work.",
       "premiumPage.priceNote":
-        "Prices and purchase terms may change. Please check the latest prices and terms on Google Play before purchasing. The prices on this page are in Japanese yen; Google Play shows the price in your local currency.",
+        "Prices and purchase terms may change. Please check the latest prices and terms on Google Play before purchasing. Premium can currently be purchased only in the Android version (Google Play); it cannot be purchased in the Windows version. Premium purchased on Android can also be used on Windows by signing in with the same Google account. The prices on this page are in Japanese yen; Google Play shows the price in your local currency.",
       "premiumPage.free.title": "Free",
       "premiumPage.free.price": "¥0",
       "premiumPage.free.item1":
@@ -160,7 +160,7 @@
       "premiumPage.lead":
         "即使是免费版，也能使用包括视频导出在内的全部基础创作功能。Premium 方案可移除广告，并提供用于最终润色的附加功能。",
       "premiumPage.priceNote":
-        "价格及购买条件可能调整。购买前请以 Google Play 显示的最新价格及条款为准。本页面的价格以日元标示，Google Play 会以您所在地区的币种显示价格。",
+        "价格及购买条件可能调整。购买前请以 Google Play 显示的最新价格及条款为准。Premium 目前只能在 Android 版（Google Play）购买，Windows 版无法购买。在 Android 版购买的 Premium，使用同一 Google 账号登录后也可在 Windows 版使用。本页面的价格以日元标示，Google Play 会以您所在地区的币种显示价格。",
       "premiumPage.free.title": "免费版",
       "premiumPage.free.price": "0 日元",
       "premiumPage.free.item1": "全部基础创作功能（绘画、动画、编辑、音频）",
@@ -226,7 +226,7 @@
       "premiumPage.lead":
         "即使是免費版，也能使用包括影片匯出在內的全部基礎創作功能。Premium 方案可移除廣告，並提供用於最終潤飾的附加功能。",
       "premiumPage.priceNote":
-        "價格及購買條件可能調整。購買前請以 Google Play 顯示的最新價格及條款為準。本頁價格以日圓標示，Google Play 則會以你所在地區的幣別顯示價格。",
+        "價格及購買條件可能調整。購買前請以 Google Play 顯示的最新價格及條款為準。Premium 目前只能在 Android 版（Google Play）購買，Windows 版無法購買。在 Android 版購買的 Premium，使用同一 Google 帳戶登入後也可在 Windows 版使用。本頁價格以日圓標示，Google Play 則會以你所在地區的幣別顯示價格。",
       "premiumPage.free.title": "免費版",
       "premiumPage.free.price": "0 日圓",
       "premiumPage.free.item1": "全部基礎創作功能（繪圖、動畫、編輯、音訊）",
@@ -292,7 +292,7 @@
       "premiumPage.lead":
         "무료 버전에서도 영상 내보내기를 포함한 모든 기본 제작 기능을 이용할 수 있습니다. 프리미엄 플랜에서는 광고가 사라지고, 마무리 작업을 위한 추가 기능을 이용할 수 있습니다.",
       "premiumPage.priceNote":
-        "요금과 구매 조건은 변경될 수 있습니다. 구매 전에 Google Play에 표시된 최신 요금과 조건을 확인해 주세요. 이 페이지의 요금은 일본 엔화 기준입니다. Google Play에서는 현지 통화로 요금이 표시됩니다.",
+        "요금과 구매 조건은 변경될 수 있습니다. 구매 전에 Google Play에 표시된 최신 요금과 조건을 확인해 주세요. 프리미엄은 현재 Android 버전(Google Play)에서만 구매할 수 있으며 Windows 버전에서는 구매할 수 없습니다. Android 버전에서 구매한 프리미엄은 같은 Google 계정으로 로그인하면 Windows 버전에서도 이용할 수 있습니다. 이 페이지의 요금은 일본 엔화 기준입니다. Google Play에서는 현지 통화로 요금이 표시됩니다.",
       "premiumPage.free.title": "무료 버전",
       "premiumPage.free.price": "0엔",
       "premiumPage.free.item1":
@@ -362,7 +362,7 @@
       "premiumPage.lead":
         "Même la version gratuite inclut toutes les fonctionnalités de création essentielles, y compris l’export vidéo. L’offre Premium supprime les publicités et ajoute des outils supplémentaires pour la finition.",
       "premiumPage.priceNote":
-        "Les prix et les conditions d’achat peuvent changer. Vérifiez les tarifs et les conditions en vigueur sur Google Play avant votre achat. Les prix indiqués sur cette page sont en yens japonais. Google Play affiche le prix dans votre devise locale.",
+        "Les prix et les conditions d’achat peuvent changer. Vérifiez les tarifs et les conditions en vigueur sur Google Play avant votre achat. Premium ne peut actuellement être acheté que dans la version Android (Google Play) ; il ne peut pas être acheté dans la version Windows. Premium acheté sur Android peut aussi être utilisé sur Windows en se connectant avec le même compte Google. Les prix indiqués sur cette page sont en yens japonais. Google Play affiche le prix dans votre devise locale.",
       "premiumPage.free.title": "Gratuit",
       "premiumPage.free.price": "0 ¥",
       "premiumPage.free.item1":
@@ -433,7 +433,7 @@
       "premiumPage.lead":
         "Incluso la versión gratuita incluye todas las funciones de creación básicas, incluida la exportación de vídeo. El plan Premium elimina los anuncios y añade herramientas adicionales para el acabado.",
       "premiumPage.priceNote":
-        "Los precios y las condiciones de compra pueden cambiar. Consulta los precios y las condiciones vigentes en Google Play antes de comprar. Los precios de esta página están en yenes japoneses. Google Play muestra el precio en tu moneda local.",
+        "Los precios y las condiciones de compra pueden cambiar. Consulta los precios y las condiciones vigentes en Google Play antes de comprar. Premium solo puede comprarse actualmente en la versión de Android (Google Play); no puede comprarse en la versión de Windows. Premium comprado en Android también puede usarse en Windows iniciando sesión con la misma cuenta de Google. Los precios de esta página están en yenes japoneses. Google Play muestra el precio en tu moneda local.",
       "premiumPage.free.title": "Gratis",
       "premiumPage.free.price": "0 ¥",
       "premiumPage.free.item1":
