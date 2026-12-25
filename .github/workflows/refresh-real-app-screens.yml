@@ -1,7 +1,7 @@
 name: Refresh real app screenshots from current NIARIM dev_branch
 # One production-Flutter capture per app screen, four uniquely themed premium variants.
 # Every image must come from the current app branch; do not publish outdated captures.
-# 2026-12-25: re-run after audio clip display fix (NIARIM 5123f8c).
+# 2026-12-25: re-run after capture audio-sheet / cover-replacement fix (NIARIM 4247551).
 on:
   workflow_dispatch:
   push:
