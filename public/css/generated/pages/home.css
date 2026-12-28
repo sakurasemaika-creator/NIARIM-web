@@ -1940,7 +1940,7 @@ max-height: calc(var(--tp-tile) * 464 / 346 + 2px);
 align-self: center;
 }
 #main
-:is(.tp-pair, .tp-brush-items, .tp-mix-sheet, .tp-steps, .tp-filter-grid)
+:is(.tp-pair, .tp-brush-items, .tp-mix-sheet, .tp-mix-compare, .tp-steps, .tp-filter-grid)
 figure {
 display: grid;
 gap: 8px;
@@ -1949,14 +1949,14 @@ min-height: 0;
 margin: 0;
 }
 #main
-:is(.tp-pair, .tp-brush-items, .tp-mix-sheet, .tp-steps, .tp-filter-grid)
+:is(.tp-pair, .tp-brush-items, .tp-mix-sheet, .tp-mix-compare, .tp-steps, .tp-filter-grid)
 figcaption {
 color: var(--ink-2);
 font: 400 var(--fs-small) / 1.5 var(--font-sans);
 text-align: center;
 text-wrap: balance;
 }
-#main :is(.tp-pair, .tp-mix-sheet, .tp-steps, .tp-filter-grid) img {
+#main :is(.tp-pair, .tp-mix-sheet, .tp-mix-compare, .tp-steps, .tp-filter-grid) img {
 display: block;
 width: 100%;
 height: auto;
@@ -2055,6 +2055,12 @@ display: grid;
 grid-template-columns: repeat(3, minmax(0, calc(var(--tp-tile) * 1.5)));
 gap: 28px var(--tp-gap);
 margin-top: 24px;
+}
+#main .tp-mix-compare {
+display: grid;
+grid-template-columns: repeat(2, minmax(0, calc(var(--tp-tile) * 1.5)));
+gap: var(--tp-gap);
+margin-top: 16px;
 }
 #main .tp-mix-edge-text {
 grid-column: 1 / span 2;
@@ -3027,13 +3033,58 @@ background: #232943;
 #main .tp-effect-video {
 cursor: pointer;
 }
+#main .tp-effect-play {
+grid-row: 1;
+grid-column: 1;
+z-index: 2;
+display: grid;
+place-items: center;
+width: 100%;
+height: 100%;
+margin: 0;
+padding: 0;
+border: 0;
+border-radius: var(--radius-sheet);
+background: transparent;
+cursor: pointer;
+-webkit-tap-highlight-color: transparent;
+}
+#main .tp-effect-play::before {
+content: "";
+grid-row: 1;
+grid-column: 1;
+width: 68px;
+height: 68px;
+border-radius: 50%;
+background: rgba(255, 92, 122, 0.94);
+box-shadow: 0 10px 26px rgba(40, 36, 44, 0.35);
+transition: transform 0.25s ease-out;
+}
+#main .tp-effect-play::after {
+content: "";
+grid-row: 1;
+grid-column: 1;
+width: 20px;
+height: 24px;
+margin-left: 5px;
+background: #fff;
+clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+#main .tp-effect-play:hover::before,
+#main .tp-effect-play:focus-visible::before {
+transform: scale(1.08);
+}
+#main .tp-effect-play:focus-visible {
+outline: 3px solid var(--ink);
+outline-offset: 3px;
+}
 #main .tp-effect-duration {
 grid-row: 1;
 grid-column: 1;
 justify-self: end;
 align-self: end;
 z-index: 1;
-margin: 0 10px 48px 0;
+margin: 0 10px 10px 0;
 padding: 2px 8px;
 border-radius: 999px;
 background: rgba(23, 22, 28, 0.78);
@@ -3041,6 +3092,9 @@ color: #fff;
 font: 600 0.75rem / 1.5 var(--font-sans);
 font-variant-numeric: tabular-nums;
 pointer-events: none;
+}
+#main .tp-effect-demo-grid figure.is-loaded .tp-effect-duration {
+margin-bottom: 48px;
 }
 #main .tp-effect-demo-grid figcaption {
 color: var(--ink);
@@ -3490,46 +3544,6 @@ box-shadow: 0 4px 14px rgba(40, 36, 44, 0.22);
 #main .tp-effect-demo-grid {
 gap: 22px;
 }
-#main .tp-effect-demo-grid figure {
-position: relative;
-}
-#main .tp-effect-demo-grid figure::before {
-content: "";
-grid-row: 1;
-grid-column: 1;
-z-index: 2;
-justify-self: center;
-align-self: center;
-width: 68px;
-height: 68px;
-border-radius: 50%;
-pointer-events: none;
-background: rgba(255, 92, 122, 0.94);
-box-shadow: 0 10px 26px rgba(40, 36, 44, 0.35);
-transition:
-opacity 0.25s ease-out,
-transform 0.25s ease-out;
-}
-#main .tp-effect-demo-grid figure::after {
-content: "";
-grid-row: 1;
-grid-column: 1;
-z-index: 3;
-justify-self: center;
-align-self: center;
-pointer-events: none;
-width: 20px;
-height: 24px;
-margin-left: 5px;
-background: #fff;
-clip-path: polygon(0 0, 100% 50%, 0 100%);
-transition: opacity 0.25s ease-out;
-}
-#main .tp-effect-demo-grid figure.is-playing::before,
-#main .tp-effect-demo-grid figure.is-playing::after {
-opacity: 0;
-transform: scale(0.85);
-}
 }
 @supports (animation-timeline: view()) {
 @media (max-width: 760px) and (prefers-reduced-motion: no-preference) {
@@ -3551,8 +3565,7 @@ transform: none;
 }
 }
 @media (prefers-reduced-motion: reduce) {
-#main .tp-effect-demo-grid figure::before,
-#main .tp-effect-demo-grid figure::after {
+#main .tp-effect-play::before {
 transition: none;
 }
 }

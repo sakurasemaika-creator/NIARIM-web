@@ -2224,7 +2224,7 @@ body:has(.capture-viewer[open]) {
 }
 
 #main
-  :is(.tp-pair, .tp-brush-items, .tp-mix-sheet, .tp-steps, .tp-filter-grid)
+  :is(.tp-pair, .tp-brush-items, .tp-mix-sheet, .tp-mix-compare, .tp-steps, .tp-filter-grid)
   figure {
   display: grid;
   gap: 8px;
@@ -2234,7 +2234,7 @@ body:has(.capture-viewer[open]) {
 }
 
 #main
-  :is(.tp-pair, .tp-brush-items, .tp-mix-sheet, .tp-steps, .tp-filter-grid)
+  :is(.tp-pair, .tp-brush-items, .tp-mix-sheet, .tp-mix-compare, .tp-steps, .tp-filter-grid)
   figcaption {
   color: var(--ink-2);
   font: 400 var(--fs-small) / 1.5 var(--font-sans);
@@ -2242,7 +2242,7 @@ body:has(.capture-viewer[open]) {
   text-wrap: balance;
 }
 /* The samples' tiles: white paper, a hairline, the sheet radius. */
-#main :is(.tp-pair, .tp-mix-sheet, .tp-steps, .tp-filter-grid) img {
+#main :is(.tp-pair, .tp-mix-sheet, .tp-mix-compare, .tp-steps, .tp-filter-grid) img {
   display: block;
   width: 100%;
   height: auto;
@@ -2368,6 +2368,14 @@ body:has(.capture-viewer[open]) {
   grid-template-columns: repeat(3, minmax(0, calc(var(--tp-tile) * 1.5)));
   gap: 28px var(--tp-gap);
   margin-top: 24px;
+}
+
+/* Ordinary digital mixing beside NIARIM mixing, same colour pairs. */
+#main .tp-mix-compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, calc(var(--tp-tile) * 1.5)));
+  gap: var(--tp-gap);
+  margin-top: 16px;
 }
 
 #main .tp-mix-edge-text {

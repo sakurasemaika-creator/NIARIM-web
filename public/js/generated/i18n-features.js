@@ -52,6 +52,11 @@
       "top.unique.ink.before": "元の線",
       "top.unique.mix.body":
         "ブラシの混色モードで、下の色との混ざり方を選べます。油彩風混色は不透明な絵の具のように下の色を覆い、その色を拾って引きずった所で混ざります。水彩風混色は透明な色で塗り、ほかの色と重なる所では色水のようにやわらかくにじんで混ざります。どれだけ透けるか、どこまで広がるかは、ブラシの水分量で変わります。混ざる所では、黄色の上の青は緑に、赤の上の青は紫になり、明るさが急に変わりません。下の3枚は同じ色と同じ線で、混色モードを変えて描いたものです。",
+      "top.unique.mix.vividTitle": "色が濁らない混色",
+      "top.unique.mix.vividBody":
+        "普通のデジタルの混色では、青と黄色を混ぜると中間が灰色っぽく濁ります。NIARIMの混色は絵の具のように色相を回るので、青と黄色の間は緑になり、鮮やかなまま混ざります。赤と青の間も、濁らず紫になります。下は同じ色の組み合わせを、普通のデジタルの混色とNIARIMの混色で並べたものです。",
+      "top.unique.mix.vividDigital": "普通のデジタルの混色",
+      "top.unique.mix.vividNiarim": "NIARIMの混色",
       "top.unique.mix.before": "デジタル",
       "top.unique.mix.oil": "油彩風混色",
       "top.unique.mix.watercolor": "水彩風混色",
@@ -463,6 +468,11 @@
       "top.unique.ink.before": "Original lines",
       "top.unique.mix.body":
         "A brush’s mixing mode sets how it mixes with the color underneath. Oil-style mixing covers what’s underneath like opaque paint, and mixes where it picks up the color underneath and drags it along. Watercolor-style mixing paints in transparent color that softly runs into other colors where they meet, like colored water; how see-through it is and how far it spreads depend on the brush’s Water setting. Where colors mix, blue over yellow turns green and blue over red turns purple, without sudden jumps in brightness. The three pictures below use the same colors and the same stroke, each with a different mixing mode.",
+      "top.unique.mix.vividTitle": "Mixing without muddy colors",
+      "top.unique.mix.vividBody":
+        "With ordinary digital mixing, blue and yellow meet in a greyish, muddy middle. NIARIM mixing travels around the hue wheel the way paint does, so blue and yellow meet in green and stay vivid. Red and blue meet in purple, without going muddy. Below, the same colour pairs are shown with ordinary digital mixing and with NIARIM mixing.",
+      "top.unique.mix.vividDigital": "Ordinary digital mixing",
+      "top.unique.mix.vividNiarim": "NIARIM mixing",
       "top.unique.mix.before": "Digital",
       "top.unique.mix.oil": "Oil-style mixing",
       "top.unique.mix.watercolor": "Watercolor-style mixing",
@@ -880,6 +890,11 @@
       "top.unique.ink.before": "原来的线",
       "top.unique.mix.body":
         "用画笔的混色模式，可以选择与下面颜色的混合方式。油画风混色像不透明的颜料一样盖住下面的颜色，在沾起下面的颜色并拖动的地方才会混合。水彩风混色用透明的颜色上色，与其他颜色相接的地方会像彩色的水一样柔和地晕开、交融。透明程度和扩散范围随画笔的水分量变化。混合的地方，黄色上的蓝会变成绿色、红色上的蓝会变成紫色，亮度不会突然变化。下面3张图使用相同的颜色和相同的线条，以不同的混色模式画成。",
+      "top.unique.mix.vividTitle": "不会变浑浊的混色",
+      "top.unique.mix.vividBody":
+        "普通的数字混色中，蓝色和黄色混合时中间会变得灰蒙蒙的。NIARIM的混色像颜料一样沿色相环混合，蓝色和黄色之间会变成绿色，保持鲜艳。红色和蓝色之间也不会变浑浊，而是变成紫色。下面是相同的颜色组合，分别用普通数字混色和NIARIM混色呈现。",
+      "top.unique.mix.vividDigital": "普通数字混色",
+      "top.unique.mix.vividNiarim": "NIARIM混色",
       "top.unique.mix.before": "数字",
       "top.unique.mix.oil": "油画风混色",
       "top.unique.mix.watercolor": "水彩风混色",
@@ -1280,6 +1295,11 @@
       "top.unique.ink.before": "原本的線",
       "top.unique.mix.body":
         "用筆刷的混色模式，可以選擇與下面顏色的混合方式。油畫風混色像不透明的顏料一樣蓋住下面的顏色，在沾起下面的顏色並拖動的地方才會混合。水彩風混色用透明的顏色上色，與其他顏色相接的地方會像彩色的水一樣柔和地暈開、交融。透明程度和擴散範圍隨筆刷的水分量變化。混合的地方，黃色上的藍會變成綠色、紅色上的藍會變成紫色，亮度不會突然變化。下面3張圖使用相同的顏色和相同的線條，以不同的混色模式畫成。",
+      "top.unique.mix.vividTitle": "不會變混濁的混色",
+      "top.unique.mix.vividBody":
+        "普通的數位混色中，藍色和黃色混合時中間會變得灰灰的。NIARIM的混色像顏料一樣沿色相環混合，藍色和黃色之間會變成綠色，保持鮮豔。紅色和藍色之間也不會變混濁，而是變成紫色。下面是相同的顏色組合，分別用普通數位混色和NIARIM混色呈現。",
+      "top.unique.mix.vividDigital": "普通數位混色",
+      "top.unique.mix.vividNiarim": "NIARIM混色",
       "top.unique.mix.before": "數位",
       "top.unique.mix.oil": "油畫風混色",
       "top.unique.mix.watercolor": "水彩風混色",
@@ -1681,6 +1701,11 @@
       "top.unique.ink.before": "원래 선",
       "top.unique.mix.body":
         "브러시의 혼색 모드로 아래 색과 섞이는 방식을 고를 수 있습니다. 유화풍 혼색은 불투명한 물감처럼 아래 색을 덮고, 아래 색을 묻혀 끌고 간 곳에서 섞입니다. 수채화풍 혼색은 투명한 색으로 칠하며, 다른 색과 만나는 곳에서는 물감을 탄 물처럼 부드럽게 번지며 섞입니다. 얼마나 비쳐 보이는지, 어디까지 퍼지는지는 브러시의 수분량에 따라 달라집니다. 섞이는 곳에서는 노랑 위의 파랑은 초록, 빨강 위의 파랑은 보라가 되고 밝기가 갑자기 변하지 않습니다. 아래 세 장은 같은 색과 같은 선으로, 혼색 모드를 바꿔 그렸습니다.",
+      "top.unique.mix.vividTitle": "색이 탁해지지 않는 혼색",
+      "top.unique.mix.vividBody":
+        "보통의 디지털 혼색에서는 파랑과 노랑을 섞으면 중간이 회색빛으로 탁해집니다. NIARIM의 혼색은 물감처럼 색상을 따라 돌아, 파랑과 노랑 사이는 초록이 되어 선명한 채로 섞입니다. 빨강과 파랑 사이도 탁해지지 않고 보라가 됩니다. 아래는 같은 색 조합을 보통의 디지털 혼색과 NIARIM 혼색으로 나란히 놓은 것입니다.",
+      "top.unique.mix.vividDigital": "보통의 디지털 혼색",
+      "top.unique.mix.vividNiarim": "NIARIM 혼색",
       "top.unique.mix.before": "디지털",
       "top.unique.mix.oil": "유화풍 혼색",
       "top.unique.mix.watercolor": "수채화풍 혼색",
@@ -2089,6 +2114,11 @@
       "top.unique.ink.before": "Traits d’origine",
       "top.unique.mix.body":
         "Le mode de mélange d’un pinceau décide comment il se mélange à la couleur du dessous. Le mélange façon huile couvre ce qui est dessous comme une peinture opaque, et se mélange là où il reprend la couleur du dessous et l’entraîne. Le mélange façon aquarelle peint une couleur transparente qui, là où elle rencontre d’autres couleurs, s’y fond doucement comme de l’eau colorée ; sa transparence et la distance à laquelle elle s’étale dépendent de la quantité d’eau du pinceau. Là où les couleurs se mélangent, le bleu sur du jaune devient vert, sur du rouge il devient violet, sans saut brusque de luminosité. Les trois images ci-dessous utilisent les mêmes couleurs et le même trait, chacune avec un autre mode de mélange.",
+      "top.unique.mix.vividTitle": "Un mélange qui ne ternit pas les couleurs",
+      "top.unique.mix.vividBody":
+        "Avec un mélange numérique ordinaire, le bleu et le jaune se rencontrent dans un milieu grisâtre et terne. Le mélange de NIARIM tourne autour du cercle des teintes comme la peinture : le bleu et le jaune se rencontrent en vert et restent vifs. Le rouge et le bleu se rencontrent en violet, sans ternir. Ci-dessous, les mêmes paires de couleurs sont montrées en mélange numérique ordinaire et en mélange NIARIM.",
+      "top.unique.mix.vividDigital": "Mélange numérique ordinaire",
+      "top.unique.mix.vividNiarim": "Mélange NIARIM",
       "top.unique.mix.before": "Numérique",
       "top.unique.mix.oil": "Mélange façon huile",
       "top.unique.mix.watercolor": "Mélange façon aquarelle",
@@ -2513,6 +2543,11 @@
       "top.unique.ink.before": "Líneas originales",
       "top.unique.mix.body":
         "El modo de mezcla de un pincel decide cómo se mezcla con el color de debajo. La mezcla estilo óleo cubre lo que hay debajo como una pintura opaca y se mezcla donde recoge el color de debajo y lo arrastra. La mezcla estilo acuarela pinta con un color transparente que, donde se encuentra con otros colores, se funde suavemente con ellos como agua coloreada; cuánto transparenta y hasta dónde se extiende depende de la cantidad de agua del pincel. Donde se mezclan, el azul sobre amarillo se vuelve verde y sobre rojo, morado, sin saltos bruscos de brillo. Las tres imágenes de abajo usan los mismos colores y el mismo trazo, cada una con otro modo de mezcla.",
+      "top.unique.mix.vividTitle": "Mezcla sin colores turbios",
+      "top.unique.mix.vividBody":
+        "Con la mezcla digital habitual, el azul y el amarillo se encuentran en un centro grisáceo y turbio. La mezcla de NIARIM recorre el círculo de tonos como la pintura, así que el azul y el amarillo se encuentran en verde y se mantienen vivos. El rojo y el azul se encuentran en morado, sin enturbiarse. Abajo, las mismas parejas de colores se muestran con la mezcla digital habitual y con la mezcla de NIARIM.",
+      "top.unique.mix.vividDigital": "Mezcla digital habitual",
+      "top.unique.mix.vividNiarim": "Mezcla de NIARIM",
       "top.unique.mix.before": "Digital",
       "top.unique.mix.oil": "Mezcla estilo óleo",
       "top.unique.mix.watercolor": "Mezcla estilo acuarela",
