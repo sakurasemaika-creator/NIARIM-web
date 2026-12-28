@@ -3,8 +3,8 @@
  *
  * 法律は日本の特定商取引法なので、日本語が元の文。ほかの6言語は項目名と
  * 説明を訳し、販売事業者の名前とメールアドレスはそのまま出す。
- * 代表者は氏名をそのまま出し、所在地・電話番号は請求があったときに
- * 開示する（所有者の判断、2026-11-25）。価格は /premium/ の表示（月額550円・年額5,500円、税込）と
+ * 代表者は氏名をそのまま出し、所在地はバーチャルオフィス クレアの
+ * 指定表記（建物名なし、2026-12-28確認）で出し、電話番号は請求があったときに開示する。価格は /premium/ の表示（月額550円・年額5,500円、税込）と
  * 同じにすること。フランス語は「:」の前に改行しない空白（U+00A0）、
  * « » の内側にも U+00A0 を入れる。
  */
@@ -16,7 +16,7 @@
       "meta.tokushoho.title": "特定商取引法に基づく表記 | NIARIM",
       "meta.tokushoho.description":
         "NIARIM Premium（アプリ内の定期購入）の販売事業者、販売価格、支払方法、解約・返品などの表記です。",
-      "tokushoho.updated": "最終更新日：2026年11月27日",
+      "tokushoho.updated": "最終更新日：2026年12月28日",
       "tokushoho.notice":
         "日本の特定商取引法に基づき、NIARIMのアプリ内で販売する定期購入（NIARIM Premium）について表示しています。",
       "tokushoho.seller.label": "販売事業者",
@@ -26,7 +26,7 @@
         "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "所在地",
       "tokushoho.address.value":
-        "請求があった場合は、遅滞なく開示いたします。",
+        "〒064-0805 北海道札幌市中央区南5条西15丁目2-3-503",
       "tokushoho.phone.label": "電話番号",
       "tokushoho.phone.value": "請求があった場合は、遅滞なく開示いたします。",
       "tokushoho.email.label": "メールアドレス",
@@ -60,7 +60,7 @@
         "Notice under the Specified Commercial Transactions Act | NIARIM",
       "meta.tokushoho.description":
         "Seller, prices, payment, cancellation and returns for NIARIM Premium, the subscription sold in the NIARIM app.",
-      "tokushoho.updated": "Last updated: November 27, 2026",
+      "tokushoho.updated": "Last updated: December 28, 2026",
       "tokushoho.notice":
         "Under Japan’s Specified Commercial Transactions Act, this page describes NIARIM Premium, the subscription sold in the NIARIM app.",
       "tokushoho.seller.label": "Seller",
@@ -69,7 +69,7 @@
       "tokushoho.representative.value":
         "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "Address",
-      "tokushoho.address.value": "Disclosed without delay upon request.",
+      "tokushoho.address.value": "〒064-0805 北海道札幌市中央区南5条西15丁目2-3-503",
       "tokushoho.phone.label": "Phone number",
       "tokushoho.phone.value": "Disclosed without delay upon request.",
       "tokushoho.email.label": "Email",
@@ -102,7 +102,7 @@
       "meta.tokushoho.title": "特定商业交易法相关标示 | NIARIM",
       "meta.tokushoho.description":
         "NIARIM Premium（应用内订阅）的销售者、价格、付款方式、取消与退货等信息。",
-      "tokushoho.updated": "最后更新日期：2026年11月27日",
+      "tokushoho.updated": "最后更新日期：2026年12月28日",
       "tokushoho.notice":
         "本页面依据日本的特定商业交易法，标示 NIARIM 应用内销售的订阅（NIARIM Premium）的相关信息。",
       "tokushoho.seller.label": "销售者",
@@ -110,7 +110,7 @@
       "tokushoho.representative.label": "代表人",
       "tokushoho.representative.value": "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "地址",
-      "tokushoho.address.value": "如有请求，将及时告知。",
+      "tokushoho.address.value": "〒064-0805 北海道札幌市中央区南5条西15丁目2-3-503",
       "tokushoho.phone.label": "电话号码",
       "tokushoho.phone.value": "如有请求，将及时告知。",
       "tokushoho.email.label": "电子邮箱",
@@ -141,7 +141,7 @@
       "meta.tokushoho.title": "特定商業交易法相關標示 | NIARIM",
       "meta.tokushoho.description":
         "NIARIM Premium（應用程式內訂閱）的銷售者、價格、付款方式、取消與退貨等資訊。",
-      "tokushoho.updated": "最後更新日期：2026年11月27日",
+      "tokushoho.updated": "最後更新日期：2026年12月28日",
       "tokushoho.notice":
         "本頁面依據日本的特定商業交易法，標示 NIARIM 應用程式內銷售的訂閱（NIARIM Premium）的相關資訊。",
       "tokushoho.seller.label": "銷售者",
@@ -149,7 +149,7 @@
       "tokushoho.representative.label": "代表人",
       "tokushoho.representative.value": "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "地址",
-      "tokushoho.address.value": "如有請求，將及時告知。",
+      "tokushoho.address.value": "〒064-0805 北海道札幌市中央区南5条西15丁目2-3-503",
       "tokushoho.phone.label": "電話號碼",
       "tokushoho.phone.value": "如有請求，將及時告知。",
       "tokushoho.email.label": "電子郵件",
@@ -180,7 +180,7 @@
       "meta.tokushoho.title": "일본 특정상거래법에 따른 표기 | NIARIM",
       "meta.tokushoho.description":
         "NIARIM Premium(앱 내 정기 결제)의 판매 사업자, 가격, 결제 방법, 해지·반품 등에 관한 표기입니다.",
-      "tokushoho.updated": "최종 업데이트: 2026년 11월 27일",
+      "tokushoho.updated": "최종 업데이트: 2026년 12월 28일",
       "tokushoho.notice":
         "일본 특정상거래법에 따라 NIARIM 앱에서 판매하는 정기 결제(NIARIM Premium)에 관한 정보를 표기합니다.",
       "tokushoho.seller.label": "판매 사업자",
@@ -188,7 +188,7 @@
       "tokushoho.representative.label": "대표자",
       "tokushoho.representative.value": "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "소재지",
-      "tokushoho.address.value": "요청이 있으면 지체 없이 공개합니다.",
+      "tokushoho.address.value": "〒064-0805 北海道札幌市中央区南5条西15丁目2-3-503",
       "tokushoho.phone.label": "전화번호",
       "tokushoho.phone.value": "요청이 있으면 지체 없이 공개합니다.",
       "tokushoho.email.label": "이메일 주소",
@@ -222,7 +222,7 @@
         "Mentions selon la loi sur les transactions commerciales spécifiées | NIARIM",
       "meta.tokushoho.description":
         "Vendeur, prix, paiement, résiliation et retours de NIARIM Premium, l’abonnement vendu dans l’application NIARIM.",
-      "tokushoho.updated": "Dernière mise à jour : 27 novembre 2026",
+      "tokushoho.updated": "Dernière mise à jour : 28 décembre 2026",
       "tokushoho.notice":
         "Conformément à la loi japonaise sur les transactions commerciales spécifiées, cette page présente NIARIM Premium, l’abonnement vendu dans l’application NIARIM.",
       "tokushoho.seller.label": "Vendeur",
@@ -232,7 +232,7 @@
         "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "Adresse",
       "tokushoho.address.value":
-        "Information communiquée sans délai sur demande.",
+        "〒064-0805 北海道札幌市中央区南5条西15丁目2-3-503",
       "tokushoho.phone.label": "Téléphone",
       "tokushoho.phone.value":
         "Information communiquée sans délai sur demande.",
@@ -267,7 +267,7 @@
         "Aviso según la Ley de Transacciones Comerciales Específicas | NIARIM",
       "meta.tokushoho.description":
         "Vendedor, precios, pago, cancelación y devoluciones de NIARIM Premium, la suscripción que se vende en la app NIARIM.",
-      "tokushoho.updated": "Última actualización: 27 de noviembre de 2026",
+      "tokushoho.updated": "Última actualización: 28 de diciembre de 2026",
       "tokushoho.notice":
         "Conforme a la Ley de Transacciones Comerciales Específicas de Japón, esta página describe NIARIM Premium, la suscripción que se vende en la app NIARIM.",
       "tokushoho.seller.label": "Vendedor",
@@ -276,7 +276,7 @@
       "tokushoho.representative.value":
         "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "Dirección",
-      "tokushoho.address.value": "Se comunicará sin demora si se solicita.",
+      "tokushoho.address.value": "〒064-0805 北海道札幌市中央区南5条西15丁目2-3-503",
       "tokushoho.phone.label": "Teléfono",
       "tokushoho.phone.value": "Se comunicará sin demora si se solicita.",
       "tokushoho.email.label": "Correo electrónico",

@@ -50,7 +50,7 @@ NIARIM-web/
 │   ├── privacy/index.html
 │   ├── terms/index.html
 │   ├── child-safety/index.html # 子どもの安全基準・CSAE/CSAM通報と対応方針
-│   ├── tokushoho/index.html    # 特定商取引法に基づく表記（NIARIM Premiumの販売。代表者・所在地・電話番号は請求時に開示）
+│   ├── tokushoho/index.html    # 特定商取引法に基づく表記（NIARIM Premiumの販売。所在地はクレア指定表記、代表者名は表示、電話番号は請求時に開示）
 │   ├── contact/index.html
 │   ├── news/index.html
 │   ├── features/index.html

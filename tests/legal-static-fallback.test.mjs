@@ -65,8 +65,10 @@ for (const page of ["terms", "privacy"]) {
 // The notice under the Specified Commercial Transactions Act (/tokushoho/):
 // the static Japanese text is the dictionary's, every language has every
 // item, the representative is named (the same proper name in every
-// language), the address and telephone number are "disclosed on request"
-// (owner, 2026-11-25), and the prices are the ones /premium/ shows.
+// language), the address is the virtual-office operator's designated
+// notation without the building name (confirmed 2026-12-28), the telephone
+// number is "disclosed on request", and the prices are the ones /premium/
+// shows.
 function tokushoho() {
   const window = { NIARIM_I18N_DICT: {} };
   const context = vm.createContext({ window });
@@ -119,9 +121,10 @@ test("tokushoho has every item in every language", () => {
   for (const lang of ["en", "zh-Hans", "zh-Hant", "ko", "fr", "es"]) {
     for (const key of keys) {
       assert.ok(dict[lang]?.[key], `${lang} ${key}`);
-      // The seller and the representative are proper names, written the
-      // same in every language; everything else is translated.
-      if (!/\.(seller|representative)\.value$/.test(key))
+      // The seller and the representative are proper names and the address
+      // is a Japanese postal address, written the same in every language;
+      // everything else is translated.
+      if (!/\.(seller|representative|address)\.value$/.test(key))
         assert.notEqual(dict[lang][key], dict.ja[key], `${lang} ${key}`);
     }
     for (const field of ["title", "description"])
@@ -135,9 +138,14 @@ test("tokushoho has every item in every language", () => {
       `${lang} representative is named`,
     );
     assert.equal(
+      table["tokushoho.address.value"],
+      "〒064-0805 北海道札幌市中央区南5条西15丁目2-3-503",
+      `${lang} address uses the designated notation`,
+    );
+    assert.notEqual(
       table["tokushoho.phone.value"],
       table["tokushoho.address.value"],
-      `${lang} address and phone are disclosed on request`,
+      `${lang} phone is disclosed on request`,
     );
     assert.notEqual(
       table["tokushoho.address.value"],

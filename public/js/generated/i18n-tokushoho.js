@@ -15,7 +15,7 @@
       "nav.support": "サポート",
       "nav.download": "ダウンロード",
       "footer.tokushoho": "特定商取引法に基づく表記",
-      "tokushoho.updated": "最終更新日：2026年11月27日",
+      "tokushoho.updated": "最終更新日：2026年12月28日",
       "tokushoho.notice":
         "日本の特定商取引法に基づき、NIARIMのアプリ内で販売する定期購入（NIARIM Premium）について表示しています。",
       "tokushoho.seller.label": "販売事業者",
@@ -23,7 +23,7 @@
       "tokushoho.representative.label": "代表者",
       "tokushoho.representative.value": "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "所在地",
-      "tokushoho.address.value": "請求があった場合は、遅滞なく開示いたします。",
+      "tokushoho.address.value": "〒064-0805 北海道札幌市中央区南5条西15丁目2-3-503",
       "tokushoho.phone.label": "電話番号",
       "tokushoho.phone.value": "請求があった場合は、遅滞なく開示いたします。",
       "tokushoho.email.label": "メールアドレス",
@@ -96,7 +96,7 @@
       "nav.download": "Download",
       "footer.tokushoho":
         "Notice under the Specified Commercial Transactions Act",
-      "tokushoho.updated": "Last updated: November 27, 2026",
+      "tokushoho.updated": "Last updated: December 28, 2026",
       "tokushoho.notice":
         "Under Japan’s Specified Commercial Transactions Act, this page describes NIARIM Premium, the subscription sold in the NIARIM app.",
       "tokushoho.seller.label": "Seller",
@@ -104,7 +104,7 @@
       "tokushoho.representative.label": "Representative",
       "tokushoho.representative.value": "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "Address",
-      "tokushoho.address.value": "Disclosed without delay upon request.",
+      "tokushoho.address.value": "〒064-0805 北海道札幌市中央区南5条西15丁目2-3-503",
       "tokushoho.phone.label": "Phone number",
       "tokushoho.phone.value": "Disclosed without delay upon request.",
       "tokushoho.email.label": "Email",
@@ -175,7 +175,7 @@
       "nav.support": "支持",
       "nav.download": "下载",
       "footer.tokushoho": "特定商业交易法相关标示",
-      "tokushoho.updated": "最后更新日期：2026年11月27日",
+      "tokushoho.updated": "最后更新日期：2026年12月28日",
       "tokushoho.notice":
         "本页面依据日本的特定商业交易法，标示 NIARIM 应用内销售的订阅（NIARIM Premium）的相关信息。",
       "tokushoho.seller.label": "销售者",
@@ -183,7 +183,7 @@
       "tokushoho.representative.label": "代表人",
       "tokushoho.representative.value": "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "地址",
-      "tokushoho.address.value": "如有请求，将及时告知。",
+      "tokushoho.address.value": "〒064-0805 北海道札幌市中央区南5条西15丁目2-3-503",
       "tokushoho.phone.label": "电话号码",
       "tokushoho.phone.value": "如有请求，将及时告知。",
       "tokushoho.email.label": "电子邮箱",
@@ -252,7 +252,7 @@
       "nav.support": "支援",
       "nav.download": "下載",
       "footer.tokushoho": "特定商業交易法相關標示",
-      "tokushoho.updated": "最後更新日期：2026年11月27日",
+      "tokushoho.updated": "最後更新日期：2026年12月28日",
       "tokushoho.notice":
         "本頁面依據日本的特定商業交易法，標示 NIARIM 應用程式內銷售的訂閱（NIARIM Premium）的相關資訊。",
       "tokushoho.seller.label": "銷售者",
@@ -260,7 +260,7 @@
       "tokushoho.representative.label": "代表人",
       "tokushoho.representative.value": "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "地址",
-      "tokushoho.address.value": "如有請求，將及時告知。",
+      "tokushoho.address.value": "〒064-0805 北海道札幌市中央区南5条西15丁目2-3-503",
       "tokushoho.phone.label": "電話號碼",
       "tokushoho.phone.value": "如有請求，將及時告知。",
       "tokushoho.email.label": "電子郵件",
@@ -329,7 +329,7 @@
       "nav.support": "지원",
       "nav.download": "다운로드",
       "footer.tokushoho": "일본 특정상거래법에 따른 표기",
-      "tokushoho.updated": "최종 업데이트: 2026년 11월 27일",
+      "tokushoho.updated": "최종 업데이트: 2026년 12월 28일",
       "tokushoho.notice":
         "일본 특정상거래법에 따라 NIARIM 앱에서 판매하는 정기 결제(NIARIM Premium)에 관한 정보를 표기합니다.",
       "tokushoho.seller.label": "판매 사업자",
@@ -337,7 +337,7 @@
       "tokushoho.representative.label": "대표자",
       "tokushoho.representative.value": "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "소재지",
-      "tokushoho.address.value": "요청이 있으면 지체 없이 공개합니다.",
+      "tokushoho.address.value": "〒064-0805 北海道札幌市中央区南5条西15丁目2-3-503",
       "tokushoho.phone.label": "전화번호",
       "tokushoho.phone.value": "요청이 있으면 지체 없이 공개합니다.",
       "tokushoho.email.label": "이메일 주소",
@@ -410,7 +410,7 @@
       "nav.download": "Télécharger",
       "footer.tokushoho":
         "Mentions selon la loi sur les transactions commerciales spécifiées",
-      "tokushoho.updated": "Dernière mise à jour : 27 novembre 2026",
+      "tokushoho.updated": "Dernière mise à jour : 28 décembre 2026",
       "tokushoho.notice":
         "Conformément à la loi japonaise sur les transactions commerciales spécifiées, cette page présente NIARIM Premium, l’abonnement vendu dans l’application NIARIM.",
       "tokushoho.seller.label": "Vendeur",
@@ -419,7 +419,7 @@
       "tokushoho.representative.value": "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "Adresse",
       "tokushoho.address.value":
-        "Information communiquée sans délai sur demande.",
+        "〒064-0805 北海道札幌市中央区南5条西15丁目2-3-503",
       "tokushoho.phone.label": "Téléphone",
       "tokushoho.phone.value":
         "Information communiquée sans délai sur demande.",
@@ -494,7 +494,7 @@
       "nav.download": "Descargar",
       "footer.tokushoho":
         "Aviso según la Ley de Transacciones Comerciales Específicas",
-      "tokushoho.updated": "Última actualización: 27 de noviembre de 2026",
+      "tokushoho.updated": "Última actualización: 28 de diciembre de 2026",
       "tokushoho.notice":
         "Conforme a la Ley de Transacciones Comerciales Específicas de Japón, esta página describe NIARIM Premium, la suscripción que se vende en la app NIARIM.",
       "tokushoho.seller.label": "Vendedor",
@@ -502,7 +502,7 @@
       "tokushoho.representative.label": "Representante",
       "tokushoho.representative.value": "Mizuki Nakura（名倉瑞月）",
       "tokushoho.address.label": "Dirección",
-      "tokushoho.address.value": "Se comunicará sin demora si se solicita.",
+      "tokushoho.address.value": "〒064-0805 北海道札幌市中央区南5条西15丁目2-3-503",
       "tokushoho.phone.label": "Teléfono",
       "tokushoho.phone.value": "Se comunicará sin demora si se solicita.",
       "tokushoho.email.label": "Correo electrónico",
